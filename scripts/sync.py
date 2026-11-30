@@ -159,7 +159,7 @@ for name,fn in [('RetroAchievements',ra),('Steam',steam)]:
         status='error'
         print(name+': '+type(e).__name__)
     provider_requests[name]=allocation-budget
-    data['providers'][name]={'status':status}
+    data['providers'][name]={'status':status,'requests':provider_requests[name],'checkedAt':date(now)}
     print(name+': '+status)
 data['initialImportComplete']=all(data['providers'].get(p,{}).get('status')=='connected' for p in ('Steam','RetroAchievements')) if initial else True
 save()
