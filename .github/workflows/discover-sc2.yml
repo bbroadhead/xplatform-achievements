@@ -1,0 +1,17 @@
+name: Discover SC2 profile
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exchange temporary authorization code
+        env:
+          BATTLENET_CLIENT_ID: ${{ secrets.BATTLENET_CLIENT_ID }}
+          BATTLENET_CLIENT_SECRET: ${{ secrets.BATTLENET_CLIENT_SECRET }}
+          SC2_AUTH_CODE: ${{ secrets.SC2_AUTH_CODE }}
+        run: python3 scripts/discover_sc2_ci.py
