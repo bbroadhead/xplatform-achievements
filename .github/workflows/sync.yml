@@ -20,7 +20,9 @@ jobs:
           STEAM_USER_ID: ${{ secrets.STEAM_USER_ID }}
           RA_API_KEY: ${{ secrets.RA_API_KEY }}
           RA_USERNAME: ${{ secrets.RA_USERNAME }}
-        run: python3 scripts/sync.py
+        run: |
+          python3 -m py_compile scripts/sync.py scripts/sync_parallel.py
+          python3 scripts/sync_parallel.py
       - name: Sync Battle.net profile
         env:
           BATTLENET_CLIENT_ID: ${{ secrets.BATTLENET_CLIENT_ID }}
@@ -30,6 +32,12 @@ jobs:
           SC2_REALM_ID: ${{ secrets.SC2_REALM_ID }}
           SC2_PROFILE_ID: ${{ secrets.SC2_PROFILE_ID }}
         run: python3 scripts/sync_battlenet.py
+      - name: Save achievement checkpoint
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if ! git diff --cached --quiet; then git commit -m "Checkpoint achievement import"; git pull --rebase; git push; fi
       - name: Cache artwork
         if: success()
         env:
