@@ -64,5 +64,44 @@ function cards(games,showPlatform=false){return games.length?'<div class="game">
 document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.activity){activityPage+=Number(b.dataset.activity);render()}if(b.dataset.sc2page){sc2Page+=Number(b.dataset.sc2page);render()}if(b.dataset.game){sc2Category='';sc2Page=0;selectedGame=b.dataset.game;page='Library';achievementMode='all';render();window.scrollTo(0,0)}if(b.hasAttribute('data-back')){selectedGame=null;render()}if(b.dataset.pager){libraryPage+=Number(b.dataset.pager);render()}if(b.dataset.page){activityPage=0;achievementMode='all';page=b.dataset.page;selectedGame=null;libraryPage=0;query='';render()}if(b.dataset.filter){activityPage=0;filter=b.dataset.filter;selectedGame=null;libraryPage=0;render()}if(b.dataset.collection){activeCollection=b.dataset.collection;collectionPage=0;collectionQuery='';render()}if(b.dataset.cpager){collectionPage+=Number(b.dataset.cpager);render()}if(b.dataset.rename){const c=collections.find(c=>c.id===b.dataset.rename);const n=prompt('Rename collection',c.name);if(n&&n.trim()){c.name=n.trim().slice(0,80);persistCollections();render()}}if(b.dataset.delete){if(confirm('Delete this collection? Games will remain in your library.')){collections=collections.filter(c=>c.id!==b.dataset.delete);if(activeCollection===b.dataset.delete)activeCollection=null;persistCollections();render()}}});
 document.addEventListener('input',e=>{if(e.target.id==='collectionSearch'){collectionQuery=e.target.value;collectionPage=0;const pos=e.target.selectionStart;render();const el=document.querySelector('#collectionSearch');el.focus();el.setSelectionRange(pos,pos)}if(e.target.id==='search'){query=e.target.value;libraryPage=0;let pos=e.target.selectionStart;render();let el=document.querySelector('#search');el.focus();el.setSelectionRange(pos,pos)}});document.addEventListener('submit',e=>{if(e.target.id==='collection'){e.preventDefault();const name=String(new FormData(e.target).get('name')||'').trim();if(!name)return;const id=crypto.randomUUID();collections.push({id,name,games:[]});activeCollection=id;collectionPage=0;collectionQuery='';persistCollections();render()}});
 document.addEventListener('change',e=>{if(e.target.dataset.member){const c=collections.find(c=>c.id===activeCollection);if(c){const k=e.target.dataset.member;c.games=e.target.checked?[...new Set([...c.games,k])]:c.games.filter(x=>x!==k);persistCollections();render()}return}if(e.target.id==='sc2Category'){sc2Category=e.target.value;sc2Page=0;render();return}if(e.target.id==='sortMode')sortMode=e.target.value;else if(e.target.id==='completion')completion=e.target.value;else if(e.target.id==='achievementMode'){achievementMode=e.target.value;activityPage=0;sc2Page=0;}else return;libraryPage=0;render()});
-render();try{let r=await fetch('./data.json',{cache:'no-store'});if(r.ok){let d=await r.json();if(Array.isArray(d.games)){data=d;render()}}}catch{}
+let refreshing=false;
+const refreshIndicator=document.createElement('div');
+refreshIndicator.setAttribute('role','status');
+refreshIndicator.setAttribute('aria-live','polite');
+refreshIndicator.style.cssText='position:fixed;top:calc(env(safe-area-inset-top, 0px) + 12px);left:50%;transform:translate(-50%,-150%);opacity:0;z-index:9999;pointer-events:none;background:#20242d;color:#eee;border:1px solid #d9b66b;border-radius:24px;padding:10px 18px;box-shadow:0 4px 16px #0006;transition:transform .18s,opacity .18s;white-space:nowrap;font-size:14px';
+document.body.append(refreshIndicator);
+function refreshMessage(message,visible=true){refreshIndicator.textContent=message;refreshIndicator.style.opacity=visible?'1':'0';refreshIndicator.style.transform=visible?'translate(-50%,0)':'translate(-50%,-150%)'}
+let refreshTimer;
+async function refreshData(show=false){
+ if(refreshing)return;
+ refreshing=true;clearTimeout(refreshTimer);
+ if(show)refreshMessage('Refreshing…');
+ try{
+  const r=await fetch('./data.json',{cache:'no-store'});
+  if(!r.ok)throw Error('HTTP '+r.status);
+  const d=await r.json();if(!Array.isArray(d.games))throw Error('Invalid data');
+  data=d;render();
+  if(show)refreshMessage('Up to date');
+ }catch(e){if(show)refreshMessage('Refresh failed — try again')}
+ finally{refreshing=false;if(show)refreshTimer=setTimeout(()=>refreshMessage('',false),1500)}
+}
+let pull=null;
+const threshold=85;
+document.documentElement.style.overscrollBehaviorY='none';
+document.addEventListener('touchstart',e=>{
+ if(refreshing||e.touches.length!==1||window.scrollY>1||e.target.closest('input,textarea,select,[contenteditable]')){pull=null;return}
+ clearTimeout(refreshTimer);pull={x:e.touches[0].clientX,y:e.touches[0].clientY,d:0};
+},{passive:true});
+document.addEventListener('touchmove',e=>{
+ if(!pull)return;
+ if(e.touches.length!==1){pull=null;refreshMessage('',false);return}
+ const t=e.touches[0],dy=t.clientY-pull.y,dx=Math.abs(t.clientX-pull.x);
+ if(dy<0||dx>Math.max(12,dy)||window.scrollY>1){pull=null;refreshMessage('',false);return}
+ if(dy<8)return;
+ if(e.cancelable)e.preventDefault();
+ pull.d=dy;refreshMessage(dy>=threshold?'Release to refresh':'Pull down to refresh');
+},{passive:false});
+document.addEventListener('touchend',()=>{if(!pull)return;const ready=pull.d>=threshold;pull=null;if(ready)refreshData(true);else refreshMessage('',false)},{passive:true});
+document.addEventListener('touchcancel',()=>{pull=null;if(!refreshing)refreshMessage('',false)},{passive:true});
+render();await refreshData();
 </script></body></html>
