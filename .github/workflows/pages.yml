@@ -22,7 +22,12 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v5
-      - run: mkdir site && cp index.html data.json site/ && cp -R assets site/
+      - run: |
+          mkdir site
+          cp index.html data.json manifest.webmanifest site/
+          cp -R assets site/
+          python3 -m pip install Pillow
+          python3 -c "from PIL import Image; im=Image.open('site/assets/app-icon.png').convert('RGBA'); [im.resize((s,s),Image.Resampling.LANCZOS).save(f'site/assets/app-icon-{s}.png') for s in (192,512)]"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
