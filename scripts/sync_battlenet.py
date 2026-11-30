@@ -5,7 +5,7 @@ p=Path('data.json')
 data=json.loads(p.read_text())
 now=int(time.time())
 previous=data.setdefault('providers',{}).get('Battle.net',{})
-if now-previous.get('attemptedAt',0)<86400:
+if now-previous.get('attemptedAt',0)<86400 and previous.get('catalogVersion')==1:
     print('Battle.net: cached status retained')
     raise SystemExit(0)
 requests=0
@@ -42,17 +42,40 @@ try:
             if game is None:
                 game={'platform':'Battle.net','id':'sc2','name':'StarCraft II','achievements':[]}
                 data['games'].append(game)
+            catalog=data.get('sc2Catalog',{})
+            if now-catalog.get('attemptedAt',0)>=30*86400 or not catalog:
+                catalog['attemptedAt']=now
+                try:
+                    static=request(f'https://{region}.api.blizzard.com/sc2/static/profile/{rid}',{'Authorization':'Bearer '+token,'Accept':'application/json'})
+                    raw=static.get('achievements')
+                    if not isinstance(raw,list) or not raw: raise ValueError('catalog format')
+                    definitions={}
+                    for a in raw:
+                        aid=str(a.get('id') or a.get('achievementId') or '')
+                        name=a.get('title') or a.get('name')
+                        if not aid.isdigit() or not isinstance(name,str) or not name: raise ValueError('definition format')
+                        icon=a.get('icon') or a.get('imageUrl') or ''
+                        if isinstance(icon,dict): icon=icon.get('url','')
+                        definitions[aid]={'id':aid,'name':name,'description':a.get('description',''),'points':a.get('points',0),'icon':icon if isinstance(icon,str) and icon.startswith('https://') else '', 'category':str(a.get('categoryId') or a.get('category') or '')}
+                    catalog.update(definitions=definitions,checkedAt=now,status='cached')
+                except urllib.error.HTTPError as e:
+                    catalog['status']='HTTP '+str(e.code)
+                except Exception as e:
+                    catalog['status']=type(e).__name__
+                data['sc2Catalog']=catalog
+            definitions=catalog.get('definitions',{})
             existing={str(a['id']):a for a in game['achievements']}
-            game['achievements']=[dict(existing.get(i,{'id':i,'name':'Achievement '+i}),unlocked=True) for i in sorted(ids)]
-            game.update(unlocked=len(ids),total=0,achievementCatalogPending=True,achievementPoints=summary.get('totalAchievementPoints'))
-            status='earned achievements imported; catalog pending'
+            game['achievements']=[dict(definitions.get(i,existing.get(i,{'id':i,'name':'Achievement '+i})),unlocked=i in ids) for i in sorted(set(definitions)|ids)]
+            known=bool(definitions) and ids.issubset(definitions)
+            game.update(unlocked=len(ids),total=len(definitions) if known else 0,achievementCatalogPending=not known,achievementPoints=summary.get('totalAchievementPoints'))
+            status='connected' if known else 'earned achievements imported; catalog '+catalog.get('status','pending')
         else:
             status='credentials validated; SC2 profile ID required'
 except urllib.error.HTTPError as e:
     status='HTTP '+str(e.code)
 except Exception as e:
     status='error: '+type(e).__name__
-data['providers']['Battle.net']={'status':status,'requests':requests,'attemptedAt':now}
+data['providers']['Battle.net']={'status':status,'requests':requests,'attemptedAt':now,'catalogVersion':1}
 tmp=p.with_suffix('.bnet.tmp')
 tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 tmp.replace(p)
