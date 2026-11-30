@@ -1,0 +1,20 @@
+name: Test SC2 achievement availability
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe SC2 profile endpoints
+        env:
+          BATTLENET_CLIENT_ID: ${{ secrets.BATTLENET_CLIENT_ID }}
+          BATTLENET_CLIENT_SECRET: ${{ secrets.BATTLENET_CLIENT_SECRET }}
+          BATTLENET_REGION: ${{ secrets.BATTLENET_REGION }}
+          SC2_REGION_ID: ${{ secrets.SC2_REGION_ID }}
+          SC2_REALM_ID: ${{ secrets.SC2_REALM_ID }}
+          SC2_PROFILE_ID: ${{ secrets.SC2_PROFILE_ID }}
+        run: python3 scripts/probe_sc2.py
