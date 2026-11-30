@@ -48,12 +48,14 @@ def steam():
         changed=g.get('syncedPlaytime')!=g['playtime'] or g.get('syncedLastPlayed')!=g['lastPlayed']
         age=now-g.get('checked',0)
         if now>=g.get('retryAfter',0) and (age>=30*86400 or (changed and age>=3600)):
-            queue.append((not changed,g.get('checked',0),g))
+            queue.append((bool(g.get('checked')),not changed,g.get('checked',0),g))
     failures=0
-    work=sorted(queue,key=lambda x:x[:2])
-    if data.get('initialImportComplete',False): work=work[:35]
+    work=sorted(queue,key=lambda x:x[:3])
+    steam_initial=not data.get('steamInitialComplete',False) or any(not g.get('checked') for g in games.values() if g['platform']=='Steam')
+    if not steam_initial: work=work[:35]
     print(f'Steam: {len(work)} games queued',flush=True)
-    for index,(_,__,g) in enumerate(work,1):
+    processed=0
+    for index,(_,__,___,g) in enumerate(work,1):
         try:
             if not g.get('schemaChecked') or now-g['schemaChecked']>=30*86400:
                 s=get(base+'ISteamUserStats/GetSchemaForGame/v2/',dict(key=key,appid=g['id'],l='english'))
@@ -68,16 +70,23 @@ def steam():
                 if any(a['id'] not in states for a in defs): raise ValueError()
                 g['achievements']=[dict(a,unlocked=bool(states[a['id']]['achieved']),date=date(states[a['id']].get('unlocktime'))) for a in defs]
             else: g['achievements']=[]
+            processed+=1
             g.update(total=len(g['achievements']),unlocked=sum(a['unlocked'] for a in g['achievements']),checked=now,syncedPlaytime=g['playtime'],syncedLastPlayed=g['lastPlayed'],retryAfter=0,errors=0)
         except Exception as e:
             failures+=1
+            print('Steam game '+str(g['id'])+': '+('HTTP '+str(e.code) if isinstance(e,urllib.error.HTTPError) else type(e).__name__),flush=True)
             g['errors']=g.get('errors',0)+1
             g['retryAfter']=now+min(7*86400,3600*2**min(g['errors'],7))
-            if isinstance(e,RuntimeError) or (isinstance(e,urllib.error.HTTPError) and e.code in (403,429,503)): break
+            if isinstance(e,RuntimeError) or (isinstance(e,urllib.error.HTTPError) and e.code in (429,503)): break
         if index%25==0:
             save()
             print(f'Steam: processed {index}/{len(work)}',flush=True)
-    return 'partial' if failures or len(queue)>len(work) or any(g['platform']=='Steam' and not g.get('checked') for g in games.values()) else 'connected'
+    owned=[g for g in games.values() if g['platform']=='Steam']
+    remaining=sum(not g.get('checked') for g in owned)
+    data['steamInitialComplete']=remaining==0
+    data['steamSyncStats']={'games':len(owned),'imported':len(owned)-remaining,'remaining':remaining,'queued':len(queue),'processed':processed,'failed':failures,'deferred':sum(g.get('retryAfter',0)>now for g in owned)}
+    print('Steam summary: '+json.dumps(data['steamSyncStats']),flush=True)
+    return 'partial' if failures or len(queue)>len(work) or remaining else 'connected'
 def ra():
     params=dict(y=os.environ['RA_API_KEY'],u=os.environ['RA_USERNAME'])
     offset=0
@@ -151,7 +160,8 @@ def ra():
     data['raDetailsComplete']=all(g.get('raChecked') for g in games.values() if g['platform']=='RetroAchievements')
     return 'partial' if failures or len(queue)>len(work) or not data['raDetailsComplete'] else 'connected'
 for name,fn in [('RetroAchievements',ra),('Steam',steam)]:
-    budget=(6000 if not data.get('raDetailsComplete') else 40) if name=='RetroAchievements' else (4000 if not data.get('initialImportComplete') else 80)
+    started=time.monotonic()
+    budget=(6000 if not data.get('raDetailsComplete') else 40) if name=='RetroAchievements' else (4000 if not data.get('steamInitialComplete') else 80)
     allocation=budget
     try:
         status=fn()
@@ -161,7 +171,7 @@ for name,fn in [('RetroAchievements',ra),('Steam',steam)]:
     provider_requests[name]=allocation-budget
     data['providers'][name]={'status':status,'requests':provider_requests[name],'checkedAt':date(now)}
     print(name+': '+status)
-data['initialImportComplete']=all(data['providers'].get(p,{}).get('status')=='connected' for p in ('Steam','RetroAchievements')) if initial else True
+data['initialImportComplete']=bool(data.get('steamInitialComplete') and data.get('raDetailsComplete'))
 save()
 print('Initial import complete:',data['initialImportComplete'])
 print('Requests used by provider:',provider_requests)
