@@ -105,7 +105,7 @@ document.addEventListener('touchmove',e=>{
  if(e.cancelable)e.preventDefault();
  pull.d=dy;refreshMessage(dy>=threshold?'Release to refresh':'Pull down to refresh');
 },{passive:false});
-document.addEventListener('touchend',()=>{if(!pull)return;const ready=pull.d>=threshold;pull=null;if(ready)refreshData(true);else refreshMessage('',false)},{passive:true});
+document.addEventListener('touchend',()=>{if(!pull)return;const ready=pull.d>=threshold;pull=null;if(ready){refreshing=true;refreshMessage('Reloading page…');window.location.reload()}else refreshMessage('',false)},{passive:true});
 document.addEventListener('touchcancel',()=>{pull=null;if(!refreshing)refreshMessage('',false)},{passive:true});
 render();await refreshData();
 </script></body></html>
