@@ -7,6 +7,7 @@ now=int(time.time())
 initial=not data.get('initialImportComplete',False) or not data.get('raDetailsComplete',False)
 limit=10000 if initial else 80
 budget=limit
+provider_requests={}
 started=time.monotonic()
 def save():
     data['games']=sorted(games.values(),key=lambda g:(g['platform'],g['name'].lower()))
@@ -80,17 +81,43 @@ def steam():
 def ra():
     params=dict(y=os.environ['RA_API_KEY'],u=os.environ['RA_USERNAME'])
     offset=0
-    while True:
-        r=get('https://retroachievements.org/API/API_GetUserCompletionProgress.php',dict(params,c=100,o=offset))
+    reconcile=not data.get('raReconciled') or now-data['raReconciled']>=86400 or not data.get('raDetailsComplete')
+    if not reconcile:
+        events=get('https://retroachievements.org/API/API_GetAchievementsEarnedBetween.php',dict(params,f=max(0,data.get('raCursor',now-86400)-300),t=now))
+        if not isinstance(events,list): raise ValueError('unlock response')
+        for event in events:
+            g=games.get(('RetroAchievements',str(event['GameID'])))
+            if not g or not g.get('raChecked'):
+                reconcile=True; continue
+            a=next((a for a in g['achievements'] if str(a['id'])==str(event['AchievementID'])),None)
+            if a is None:
+                reconcile=True; continue
+            a['unlocked']=True
+            a['date']=min(filter(None,[a.get('date'),event['Date']]))
+            if int(event['HardcoreMode']):
+                a['hardcore']=True; a['hardcoreDate']=event['Date']
+            g['unlocked']=sum(bool(a.get('unlocked')) for a in g['achievements'])
+            g['hardcore']=sum(bool(a.get('hardcore')) for a in g['achievements'])
+            g['raSignature']=[g['total'],g['unlocked'],g['hardcore']]
+        if not reconcile: data['raCursor']=now; save()
+    while reconcile:
+        r=get('https://retroachievements.org/API/API_GetUserCompletionProgress.php',dict(params,c=500,o=offset))
         rows=r['Results']
         for a in rows:
             k=('RetroAchievements',str(a['GameID']))
             g=games.setdefault(k,dict(platform=k[0],id=k[1],achievements=[]))
-            g.update(name=a['Title'],total=int(a['MaxPossible']),unlocked=int(a['NumAwarded']),hardcore=int(a['NumAwardedHardcore']),console=a.get('ConsoleName',''),artwork='https://media.retroachievements.org'+a['ImageIcon'] if a.get('ImageIcon','').startswith('/') else '')
+            g.update(name=a['Title'],total=int(a['MaxPossible']),unlocked=int(a['NumAwarded']),hardcore=int(a['NumAwardedHardcore']),console=a.get('ConsoleName',''),raAward=a.get('HighestAwardKind'),raAwardDate=a.get('HighestAwardDate'),artwork='https://media.retroachievements.org'+a['ImageIcon'] if a.get('ImageIcon','').startswith('/') else '')
         offset+=len(rows)
         save()
         print(f'RetroAchievements: processed {offset} games',flush=True)
-        if len(rows)<100 or offset>=int(r.get('Total',offset)): break
+        if offset>=int(r['Total']):
+            data['raReconciled']=now; data['raCursor']=now; break
+        if not rows: raise ValueError('incomplete pagination')
+    if reconcile or now-data.get('raAwardsChecked',0)>=86400:
+        awards=get('https://retroachievements.org/API/API_GetUserAwards.php',params)
+        data['raAwards']={k:awards[k] for k in ('MasteryAwardsCount','CompletionAwardsCount','BeatenHardcoreAwardsCount','BeatenSoftcoreAwardsCount') if k in awards}
+        data['raAwardsChecked']=now
+        save()
     queue=[]
     for g in games.values():
         if g['platform']!='RetroAchievements': continue
@@ -111,7 +138,7 @@ def ra():
                 earned=a.get('DateEarned') or a.get('DateEarnedHardcore')
                 badge=a.get('BadgeName','')
                 records.append(dict(id=str(a['ID']),name=a['Title'],description=a.get('Description',''),points=a.get('Points',0),unlocked=bool(earned),hardcore=bool(a.get('DateEarnedHardcore')),date=earned,hardcoreDate=a.get('DateEarnedHardcore'),icon='https://media.retroachievements.org/Badge/'+badge+'.png' if badge else '',lockedIcon='https://media.retroachievements.org/Badge/'+badge+'_lock.png' if badge else ''))
-            if len(records)!=g['total'] or sum(a['unlocked'] for a in records)!=g['unlocked']: raise ValueError()
+            if len(records)!=g['total'] or sum(a['unlocked'] for a in records)!=g['unlocked'] or sum(a['hardcore'] for a in records)!=g['hardcore']: raise ValueError()
             g.update(achievements=records,raSignature=[g['total'],g['unlocked'],g['hardcore']],raChecked=now,raRetryAfter=0,raErrors=0)
         except Exception as e:
             failures+=1
@@ -124,14 +151,17 @@ def ra():
     data['raDetailsComplete']=all(g.get('raChecked') for g in games.values() if g['platform']=='RetroAchievements')
     return 'partial' if failures or len(queue)>len(work) or not data['raDetailsComplete'] else 'connected'
 for name,fn in [('RetroAchievements',ra),('Steam',steam)]:
+    budget=(6000 if not data.get('raDetailsComplete') else 40) if name=='RetroAchievements' else (4000 if not data.get('initialImportComplete') else 80)
+    allocation=budget
     try:
         status=fn()
     except Exception as e:
         status='error'
         print(name+': '+type(e).__name__)
+    provider_requests[name]=allocation-budget
     data['providers'][name]={'status':status}
     print(name+': '+status)
 data['initialImportComplete']=all(data['providers'].get(p,{}).get('status')=='connected' for p in ('Steam','RetroAchievements')) if initial else True
 save()
 print('Initial import complete:',data['initialImportComplete'])
-print('Requests used:',limit-budget)
+print('Requests used by provider:',provider_requests)
