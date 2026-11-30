@@ -4,7 +4,7 @@ P=Path('data.json')
 data=json.loads(P.read_text())
 games={ (g['platform'],str(g['id'])):g for g in data['games'] if 'id' in g}
 now=int(time.time())
-initial=not data.get('initialImportComplete',False)
+initial=not data.get('initialImportComplete',False) or not data.get('raDetailsComplete',False)
 limit=10000 if initial else 80
 budget=limit
 started=time.monotonic()
@@ -50,7 +50,7 @@ def steam():
             queue.append((not changed,g.get('checked',0),g))
     failures=0
     work=sorted(queue,key=lambda x:x[:2])
-    if not initial: work=work[:35]
+    if data.get('initialImportComplete',False): work=work[:35]
     print(f'Steam: {len(work)} games queued',flush=True)
     for index,(_,__,g) in enumerate(work,1):
         try:
@@ -90,8 +90,39 @@ def ra():
         offset+=len(rows)
         save()
         print(f'RetroAchievements: processed {offset} games',flush=True)
-        if len(rows)<100 or offset>=int(r.get('Total',offset)): return 'connected'
-    return 'partial'
+        if len(rows)<100 or offset>=int(r.get('Total',offset)): break
+    queue=[]
+    for g in games.values():
+        if g['platform']!='RetroAchievements': continue
+        signature=[g['total'],g['unlocked'],g['hardcore']]
+        if g.get('raSignature')!=signature or now-g.get('raChecked',0)>=30*86400:
+            if now>=g.get('raRetryAfter',0): queue.append(g)
+    queue.sort(key=lambda g:g.get('raChecked',0))
+    work=queue if initial else queue[:20]
+    failures=0
+    for i,g in enumerate(work,1):
+        try:
+            r=get('https://retroachievements.org/API/API_GetGameInfoAndUserProgress.php',dict(params,g=g['id']))
+            raw=r.get('Achievements')
+            if not isinstance(raw,(dict,list)): raise ValueError()
+            rows=list(raw.values()) if isinstance(raw,dict) else raw
+            records=[]
+            for a in rows:
+                earned=a.get('DateEarned') or a.get('DateEarnedHardcore')
+                badge=a.get('BadgeName','')
+                records.append(dict(id=str(a['ID']),name=a['Title'],description=a.get('Description',''),points=a.get('Points',0),unlocked=bool(earned),hardcore=bool(a.get('DateEarnedHardcore')),date=earned,hardcoreDate=a.get('DateEarnedHardcore'),icon='https://media.retroachievements.org/Badge/'+badge+'.png' if badge else '',lockedIcon='https://media.retroachievements.org/Badge/'+badge+'_lock.png' if badge else ''))
+            if len(records)!=g['total'] or sum(a['unlocked'] for a in records)!=g['unlocked']: raise ValueError()
+            g.update(achievements=records,raSignature=[g['total'],g['unlocked'],g['hardcore']],raChecked=now,raRetryAfter=0,raErrors=0)
+        except Exception as e:
+            failures+=1
+            g['raErrors']=g.get('raErrors',0)+1
+            g['raRetryAfter']=now+min(7*86400,3600*2**min(g['raErrors'],7))
+            if isinstance(e,RuntimeError) or (isinstance(e,urllib.error.HTTPError) and e.code in (403,429,503)): break
+        if i%25==0:
+            save()
+            print(f'RetroAchievements details: {i}/{len(work)}',flush=True)
+    data['raDetailsComplete']=all(g.get('raChecked') for g in games.values() if g['platform']=='RetroAchievements')
+    return 'partial' if failures or len(queue)>len(work) or not data['raDetailsComplete'] else 'connected'
 for name,fn in [('RetroAchievements',ra),('Steam',steam)]:
     try:
         status=fn()
