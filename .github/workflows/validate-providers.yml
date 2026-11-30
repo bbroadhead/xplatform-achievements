@@ -1,0 +1,19 @@
+name: Validate provider credentials
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check provider API access without publishing account data
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+          STEAM_USER_ID: ${{ secrets.STEAM_USER_ID }}
+          RA_API_KEY: ${{ secrets.RA_API_KEY }}
+          RA_USERNAME: ${{ secrets.RA_USERNAME }}
+          SGDB_API_KEY: ${{ secrets.SGDB_API_KEY }}
+        run: python3 scripts/validate_providers.py
