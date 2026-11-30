@@ -34,7 +34,18 @@ try:
             if not isinstance(result.get('summary'),dict): raise ValueError('profile response')
             summary=result['summary']
             data['sc2Profile']={'displayName':summary.get('displayName'),'portrait':summary.get('portrait'),'updated':datetime.now(timezone.utc).isoformat()}
-            status='profile connected; achievement source pending'
+            earned=result.get('earnedAchievements')
+            if not isinstance(earned,list): raise ValueError('missing earned achievements')
+            ids={str(a['achievementId']) for a in earned if isinstance(a,dict) and a.get('achievementId') is not None}
+            data['sc2Profile'].update(totalAchievementPoints=summary.get('totalAchievementPoints'),earnedAchievementCount=len(ids))
+            game=next((g for g in data['games'] if g['platform']=='Battle.net' and g['id']=='sc2'),None)
+            if game is None:
+                game={'platform':'Battle.net','id':'sc2','name':'StarCraft II','achievements':[]}
+                data['games'].append(game)
+            existing={str(a['id']):a for a in game['achievements']}
+            game['achievements']=[dict(existing.get(i,{'id':i,'name':'Achievement '+i}),unlocked=True) for i in sorted(ids)]
+            game.update(unlocked=len(ids),total=0,achievementCatalogPending=True,achievementPoints=summary.get('totalAchievementPoints'))
+            status='earned achievements imported; catalog pending'
         else:
             status='credentials validated; SC2 profile ID required'
 except urllib.error.HTTPError as e:
