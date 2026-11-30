@@ -50,7 +50,11 @@ def main():
         "Authorization": "Basic " + auth, "Content-Type": "application/x-www-form-urlencoded"},
         urllib.parse.urlencode({"grant_type": "authorization_code", "code": result["code"],
                                 "redirect_uri": redirect}).encode())["access_token"]
-    profiles = request("https://us.api.blizzard.com/sc2/player", {"Authorization": "Bearer " + token})
+    headers = {"Authorization": "Bearer " + token}
+    identity = request("https://oauth.battle.net/userinfo", headers)
+    account = str(identity.get("id") or identity.get("sub") or "")
+    if not account.isdigit(): raise ValueError("missing numeric account ID")
+    profiles = request("https://us.api.blizzard.com/sc2/player/" + account, headers)
     rows = profiles if isinstance(profiles, list) else profiles.get("profiles", [])
     if not rows:
         print("No recognized SC2 profiles returned.")
