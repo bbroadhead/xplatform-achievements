@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/configure-pages@v5
       - run: mkdir site && cp index.html data.json site/ && cp -R assets site/
       - uses: actions/upload-pages-artifact@v3
