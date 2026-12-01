@@ -385661,8 +385661,8 @@
       "playtime": 0,
       "lastPlayed": 0,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3681610/library_600x900.jpg",
-      "errors": 1,
-      "retryAfter": 1796148951
+      "errors": 2,
+      "retryAfter": 1796174108
     },
     {
       "platform": "Steam",
@@ -614278,8 +614278,8 @@
         }
       ],
       "schemaChecked": 1796065658,
-      "errors": 2,
-      "retryAfter": 1796156151
+      "errors": 3,
+      "retryAfter": 1796188508
     },
     {
       "platform": "Steam",
@@ -1497825,13 +1497825,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-01T18:04:23+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-01T21:15:08+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 3,
-      "checkedAt": "2026-12-01T18:04:23+00:00"
+      "requests": 5,
+      "checkedAt": "2026-12-01T21:15:08+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1497843,26 +1497843,26 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-01T18:04:23+00:00",
+  "updated": "2026-12-01T21:15:08+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1796068181,
-  "raCursor": 1796148263,
+  "raReconciled": 1796159708,
+  "raCursor": 1796159708,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1796068181,
+  "raAwardsChecked": 1796159708,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1793,
     "imported": 1791,
     "remaining": 2,
-    "queued": 0,
+    "queued": 2,
     "processed": 0,
-    "failed": 0,
+    "failed": 2,
     "deferred": 2
   },
   "raSyncStats": {
