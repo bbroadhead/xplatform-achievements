@@ -236,7 +236,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -390,7 +392,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -496,7 +500,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -758,7 +764,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -1116,7 +1124,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -1990,7 +2000,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -2768,7 +2780,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 5358334,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/c7b6acd0f2894410608d7abb51518d78.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -2910,7 +2926,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 36353,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/e446f07a50433b9be61afe2111331c73.jpg",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -3772,7 +3792,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 36914,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/6e573fed1a66eb9f2389477d34a10b60.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -4658,7 +4682,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 35266,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/010036f8916f9feae80f97a35b101f1d.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -5796,7 +5824,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 35331,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/194f71f3f322c4bbe1bd7b9d71285142.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -6862,7 +6894,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -7484,7 +7518,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -8586,7 +8622,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 38179,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/279e15ba1f35e19bb1ca79a85a6d0a85.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -9208,7 +9248,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 34839,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/a8acac6db18421876c283612b5b0aa0e.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -10250,7 +10294,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 38012,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/8164a0c13d70c3caee61a85d035d5f25.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -10392,7 +10440,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 5438532,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/c7ce07421d74747c76594bc8d5f27336.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -11530,7 +11582,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -13364,7 +13418,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 35162,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/1f7e1150692e876c7418f2e7183b69b5.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -15258,7 +15316,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -15568,7 +15628,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -16778,7 +16840,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 37922,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/394ef49f1d019ccaf6caf070c403cb32.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -17508,7 +17574,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 33624,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/aedfc9ce6f9548cae0642eb628fa23c7.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -22030,7 +22100,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 35465,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/d24296a1f65e4eedeb7b0426f1411cba.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -26108,7 +26182,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 37285,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/6bc12f11f086c6c9dd8d09f936775fce.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -27174,7 +27252,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 4618,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/32e38175cc1892e2cc645dd5194d2958.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -28492,7 +28574,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 34195,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/aa82fd1c7df60df76d515816cbdb76a0.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -29822,7 +29908,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 38124,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/7edaadde50012f0860952123564eb1ba.jpg",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -31356,7 +31446,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 37510,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/304678bd2a45713cc7bfcb1a9e19c8e4.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -32662,7 +32756,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 34645,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/36d6a670240681fbbf69cbba0c9065ce.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -33332,7 +33430,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -36198,7 +36298,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 5262140,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/b5e76414155c3e87c1334b8f6974d8c5.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -36712,7 +36816,11 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbId": 5256783,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/a8ffabff48085152a30744aa70858865.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "RetroAchievements",
@@ -37394,7 +37502,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -37536,7 +37646,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -37678,7 +37790,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -37844,7 +37958,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -37938,7 +38054,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "RetroAchievements",
@@ -38044,7 +38162,9 @@
       ],
       "raChecked": 1796068181,
       "raRetryAfter": 0,
-      "raErrors": 0
+      "raErrors": 0,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "Steam",
@@ -38800,7 +38920,11 @@
       "syncedPlaytime": 503,
       "syncedLastPlayed": 1794133392,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5513437,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/76a7ad82a16a6eae875078ca7ec594fa.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -39092,7 +39216,11 @@
       "syncedPlaytime": 1098,
       "syncedLastPlayed": 1756688747,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5434823,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/dc8993369601d577d1fcc22a5453da4a.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -40402,7 +40530,11 @@
       "syncedPlaytime": 69,
       "syncedLastPlayed": 1730537250,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5325584,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/c3c25f1f935df6a160e928e45c8afaa1.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -41404,7 +41536,11 @@
       "syncedPlaytime": 109,
       "syncedLastPlayed": 1737219615,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 7676,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/1d4a068f9d38b8e9b858ad69cdb2812f.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -44916,7 +45052,11 @@
       "syncedPlaytime": 146,
       "syncedLastPlayed": 1723430359,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5324935,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/d2007b33b69f02b7379f79f9fee5adcc.jpg",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -46152,7 +46292,10 @@
       "syncedPlaytime": 894,
       "syncedLastPlayed": 1752309708,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5451874,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "Steam",
@@ -46732,7 +46875,11 @@
       "syncedPlaytime": 253,
       "syncedLastPlayed": 1723429463,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5341453,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/57eed0962a79e0b82524f048f56e0cb1.jpg",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -48280,7 +48427,11 @@
       "syncedPlaytime": 185,
       "syncedLastPlayed": 1781487234,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5436187,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/d51ba45d0cb39745382abf81877079e5.jpg",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -50500,7 +50651,11 @@
       "syncedPlaytime": 1002,
       "syncedLastPlayed": 1781431573,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5491257,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/81e398969eba3c2b5708fc0c8a099143.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -51560,7 +51715,10 @@
       "syncedPlaytime": 680,
       "syncedLastPlayed": 1739023935,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5460905,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "Steam",
@@ -52748,7 +52906,11 @@
       "syncedPlaytime": 1036,
       "syncedLastPlayed": 1781433613,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5371467,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/b75c5854954c9a77e3503d27bfa42f9b.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -54288,7 +54450,10 @@
       "syncedPlaytime": 26,
       "syncedLastPlayed": 1715932006,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5289364,
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 1803918374
     },
     {
       "platform": "Steam",
@@ -56012,7 +56177,11 @@
       "syncedPlaytime": 20,
       "syncedLastPlayed": 1654394547,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 7717,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/5b47026d28305ac93a74dc60cb4ee8ee.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -56352,7 +56521,11 @@
       "syncedPlaytime": 102,
       "syncedLastPlayed": 1684573983,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5805,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/41f23026ac93e502391d327966d5a70a.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -64816,7 +64989,11 @@
       "syncedPlaytime": 66,
       "syncedLastPlayed": 1683100135,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5158403,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/6f5c304b81cf69a74a91dd096bbe4dc0.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -70768,7 +70945,11 @@
       "syncedPlaytime": 135,
       "syncedLastPlayed": 1778874061,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5368519,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/a1c0a7864116a996bd36cefc6e3a090f.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -72298,7 +72479,11 @@
       "syncedPlaytime": 31,
       "syncedLastPlayed": 1720192105,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5208937,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/b2c37ec545c5322ffa38d51a078d71ee.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -73202,7 +73387,11 @@
       "syncedPlaytime": 57,
       "syncedLastPlayed": 1720190182,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5353985,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/83e8a4f54fecc05499169e145490d353.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -74182,7 +74371,11 @@
       "syncedPlaytime": 1180,
       "syncedLastPlayed": 1789259708,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5526581,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/14c3102fd456e41ac8eadd0f0b359136.png",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -78770,7 +78963,11 @@
       "syncedPlaytime": 446,
       "syncedLastPlayed": 1781409277,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5420082,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/d7e4683930eed885afc03cfc00e1ccdd.jpg",
+      "sgdbChecked": 1796142374,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1497449,6 +1497646,9 @@
       "requests": 3,
       "attemptedAt": 1796142346,
       "catalogVersion": 1
+    },
+    "SteamGridDB": {
+      "status": "connected"
     }
   },
   "updated": "2026-12-01T16:15:51+00:00",
