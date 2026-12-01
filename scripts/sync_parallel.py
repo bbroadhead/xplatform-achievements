@@ -22,6 +22,7 @@ for name,out in results:
     data['games']=[g for g in data['games'] if g['platform']!=name]+[g for g in part['games'] if g['platform']==name]
     for k in providers[name]:
         if k in part: data[k]=part[k]
+    if name in part.get('profiles',{}): data.setdefault('profiles',{})[name]=part['profiles'][name]
     if name in part.get('providers',{}): data.setdefault('providers',{})[name]=part['providers'][name]
     data['updated']=max(data.get('updated') or '',part.get('updated') or '')
     out.unlink()
