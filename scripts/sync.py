@@ -63,12 +63,16 @@ def sync_profile(name, loader):
         print(name+' profile: '+type(e).__name__,flush=True)
 def steam_profile(base,key,uid):
     p=get(base+'ISteamUser/GetPlayerSummaries/v2/',dict(key=key,steamids=uid))['response']['players'][0]
-    return dict(displayName=p.get('personaname'),avatar=p.get('avatarfull'),profileUrl=p.get('profileurl'))
+    profile=dict(displayName=p.get('personaname'),avatar=p.get('avatarfull'),profileUrl=p.get('profileurl'),joinedAt=date(p.get('timecreated')))
+    try:
+        profile['level']=get(base+'IPlayerService/GetSteamLevel/v1/',dict(key=key,steamid=uid))['response'].get('player_level')
+    except Exception: pass
+    return profile
 def ra_profile(params):
     p=get('https://retroachievements.org/API/API_GetUserProfile.php',params)
     avatar=p.get('UserPic') or ''
     if avatar.startswith('/'): avatar='https://retroachievements.org'+avatar
-    return dict(displayName=p.get('User') or params['u'],avatar=avatar,points=p.get('TotalPoints'),profileUrl='https://retroachievements.org/user/'+urllib.parse.quote(params['u'],safe=''))
+    return dict(displayName=p.get('User') or params['u'],avatar=avatar,points=p.get('TotalPoints'),softcorePoints=p.get('TotalSoftcorePoints'),truePoints=p.get('TotalTruePoints'),motto=p.get('Motto'),joinedAt=p.get('MemberSince'),profileUrl='https://retroachievements.org/user/'+urllib.parse.quote(params['u'],safe=''))
 def steam():
     key=os.environ['STEAM_API_KEY']; uid=os.environ['STEAM_USER_ID']
     base='https://api.steampowered.com/'
