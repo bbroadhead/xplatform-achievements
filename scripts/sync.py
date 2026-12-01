@@ -54,9 +54,25 @@ def get(url,params,headers=None):
             time.sleep(15*2**attempt)
 def date(t):
     return datetime.datetime.fromtimestamp(t,datetime.timezone.utc).isoformat() if t else None
+def sync_profile(name, loader):
+    try:
+        profile=loader()
+        if profile.get('displayName'):
+            data.setdefault('profiles',{})[name]=profile
+    except Exception as e:
+        print(name+' profile: '+type(e).__name__,flush=True)
+def steam_profile(base,key,uid):
+    p=get(base+'ISteamUser/GetPlayerSummaries/v2/',dict(key=key,steamids=uid))['response']['players'][0]
+    return dict(displayName=p.get('personaname'),avatar=p.get('avatarfull'),profileUrl=p.get('profileurl'))
+def ra_profile(params):
+    p=get('https://retroachievements.org/API/API_GetUserProfile.php',params)
+    avatar=p.get('UserPic') or ''
+    if avatar.startswith('/'): avatar='https://retroachievements.org'+avatar
+    return dict(displayName=p.get('User') or params['u'],avatar=avatar,points=p.get('TotalPoints'),profileUrl='https://retroachievements.org/user/'+urllib.parse.quote(params['u'],safe=''))
 def steam():
     key=os.environ['STEAM_API_KEY']; uid=os.environ['STEAM_USER_ID']
     base='https://api.steampowered.com/'
+    sync_profile('Steam',lambda:steam_profile(base,key,uid))
     library=get(base+'IPlayerService/GetOwnedGames/v1/',dict(key=key,steamid=uid,include_appinfo=1,include_played_free_games=1))['response']
     if 'game_count' not in library: raise ValueError()
     queue=[]
@@ -113,6 +129,7 @@ def steam():
     return 'partial' if failures or len(queue)>len(work) or remaining else 'connected'
 def ra():
     params=dict(y=os.environ['RA_API_KEY'],u=os.environ['RA_USERNAME'])
+    sync_profile('RetroAchievements',lambda:ra_profile(params))
     offset=0
     reconcile=not data.get('raReconciled') or now-data['raReconciled']>=86400 or not data.get('raDetailsComplete')
     if not reconcile:
