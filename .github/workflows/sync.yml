@@ -10,10 +10,16 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Record snapshot base
+        run: git rev-parse HEAD > "$RUNNER_TEMP/snapshot-base"
       - name: Incremental import
         env:
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
@@ -32,27 +38,33 @@ jobs:
           SC2_REALM_ID: ${{ secrets.SC2_REALM_ID }}
           SC2_PROFILE_ID: ${{ secrets.SC2_PROFILE_ID }}
         run: python3 scripts/sync_battlenet.py
+      - name: Save recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: achievement-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data.json
+          retention-days: 7
       - name: Save achievement checkpoint
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          if ! git diff --cached --quiet; then git commit -m "Checkpoint achievement import"; git pull --rebase; git push; fi
+          cp scripts/publish_snapshot.sh "$RUNNER_TEMP/publish_snapshot.sh"
+          bash "$RUNNER_TEMP/publish_snapshot.sh" "Checkpoint achievement import" "$(cat "$RUNNER_TEMP/snapshot-base")"
+          git rev-parse HEAD > "$RUNNER_TEMP/snapshot-base"
       - name: Cache artwork
         if: success()
         env:
           SGDB_API_KEY: ${{ secrets.SGDB_API_KEY }}
         run: python3 scripts/sync_artwork.py
-      - name: Save public snapshot
+      - name: Save final recovery snapshot
         if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Update achievement cache"
-          git pull --rebase
-          git push
+        uses: actions/upload-artifact@v4
+        with:
+          name: achievement-final-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data.json
+          retention-days: 7
+      - name: Save public snapshot
+        if: success()
+        run: bash "$RUNNER_TEMP/publish_snapshot.sh" "Update achievement cache" "$(cat "$RUNNER_TEMP/snapshot-base")"
   deploy:
     needs: sync
     uses: ./.github/workflows/pages.yml
