@@ -19,7 +19,7 @@ async function discover(provider,library=false){
  }
  const y=process.env.RA_API_KEY,u=process.env.RA_USERNAME;
  if(!y||!u)throw Error('configuration');
- const t=Math.floor(Date.now()/1000),f=t-86400;
+ const t=Math.floor(Date.now()/1000),f=t-7*86400;
  const d=await get('https://retroachievements.org/API/API_GetAchievementsEarnedBetween.php',{y,u,f,t});
  if(!Array.isArray(d))throw Error('response');
  return {windowStart:new Date(f*1000).toISOString(),windowEnd:new Date(t*1000).toISOString(),events:d.map(a=>({gameId:String(a.GameID),achievementId:String(a.AchievementID),date:a.Date,hardcore:Number(a.HardcoreMode)===1})),gameIds:[...new Set(d.map(a=>String(a.GameID)))]};
