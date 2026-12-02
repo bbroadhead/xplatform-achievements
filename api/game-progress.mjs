@@ -61,11 +61,12 @@ async function epic(id){
  if(!r.ok)throw Error('upstream');const d=await r.json();if(d.errors?.length||!d.data)throw Error('graphql');return d.data;
  }
  const sandboxId=game.namespace;
- const [schema,progress]=await Promise.all([
- gql('query Definitions($sandboxId:String!,$locale:String!){Achievement{productAchievementsRecordBySandbox(sandboxId:$sandboxId,locale:$locale){totalAchievements achievements{achievement{name hidden unlockedDisplayName lockedDisplayName unlockedDescription lockedDescription unlockedIconLink lockedIconLink XP tier rarity{percent}}}}}}',{sandboxId,locale:'en-US'}),
- gql('query PlayerAchievement($epicAccountId:String!,$sandboxId:String!){PlayerAchievement{playerAchievementGameRecordsBySandbox(epicAccountId:$epicAccountId,sandboxId:$sandboxId){records{totalUnlocked playerAchievements{playerAchievement{achievementName unlocked unlockDate}}}}}}',{sandboxId,epicAccountId:credentials.profile.id})
- ]);
- const s=schema.Achievement?.productAchievementsRecordBySandbox,p=progress.PlayerAchievement?.playerAchievementGameRecordsBySandbox;
+ const schema=await gql('query Definitions($sandboxId:String!,$locale:String!){Achievement{productAchievementsRecordBySandbox(sandboxId:$sandboxId,locale:$locale){totalAchievements achievements{achievement{name hidden unlockedDisplayName lockedDisplayName unlockedDescription lockedDescription unlockedIconLink lockedIconLink XP tier rarity{percent}}}}}}',{sandboxId,locale:'en-US'});
+ const s=schema.Achievement?.productAchievementsRecordBySandbox;
+ if(!s||!Number.isInteger(s.totalAchievements)||s.totalAchievements<0||!Array.isArray(s.achievements)||s.totalAchievements!==s.achievements.length)throw Error('incomplete');
+ if(s.totalAchievements===0)return {...game,platform:'Epic Games',achievementCatalogPending:false,achievementSupport:'none',achievements:[],total:0,unlocked:0};
+ const progress=await gql('query PlayerAchievement($epicAccountId:String!,$sandboxId:String!){PlayerAchievement{playerAchievementGameRecordsBySandbox(epicAccountId:$epicAccountId,sandboxId:$sandboxId){records{totalUnlocked playerAchievements{playerAchievement{achievementName unlocked unlockDate}}}}}}',{sandboxId,epicAccountId:credentials.profile.id});
+ const p=progress.PlayerAchievement?.playerAchievementGameRecordsBySandbox;
  if(!s||!Number.isInteger(s.totalAchievements)||!Array.isArray(s.achievements)||s.totalAchievements!==s.achievements.length||!p||!Object.hasOwn(p,'records'))throw Error('incomplete');
  const records=p.records===null?[]:p.records;if(!Array.isArray(records))throw Error('progress');
  const unlocked=new Map();
@@ -77,7 +78,7 @@ async function epic(id){
  return {id:a.name,name:(u?a.unlockedDisplayName:a.lockedDisplayName)||a.name,description:(u?a.unlockedDescription:a.lockedDescription)||'',icon:a.unlockedIconLink||'',lockedIcon:a.lockedIconLink||'',unlocked:!!u,date:u?.unlockDate||null,hidden:!!a.hidden,xp:a.XP,tier:a.tier,...(typeof rarity==='number'&&rarity>=0&&rarity<=100?{rarity}:{})};
  });
  if([...unlocked.keys()].some(k=>!ids.has(k)))throw Error('schema_mismatch');
- return {...game,platform:'Epic Games',achievementCatalogPending:false,achievements,total:achievements.length,unlocked:unlocked.size};
+ return {...game,platform:'Epic Games',achievementCatalogPending:false,achievementSupport:'supported',achievements,total:achievements.length,unlocked:unlocked.size};
 }
 export default {async fetch(request){
  const bearer=authorized(request);
@@ -87,14 +88,16 @@ export default {async fetch(request){
  try{
  const raw=await redis(['GET','xpa:owner:library:epic']),library=raw?JSON.parse(raw):{};
  const ids=[...new Set((library.games||[]).filter(g=>g.namespace).map(g=>String(g.id)))];
- const [success,attempts]=await Promise.all([redis(['ZRANGE','xpa:owner:epic:completed',0,-1,'WITHSCORES']),redis(['ZRANGE','xpa:owner:epic:attempts',0,-1,'WITHSCORES'])]);
+ const [success,attempts,unsupported]=await Promise.all([redis(['ZRANGE','xpa:owner:epic:completed',0,-1,'WITHSCORES']),redis(['ZRANGE','xpa:owner:epic:attempts',0,-1,'WITHSCORES']),redis(['SMEMBERS','xpa:owner:epic:no-achievements'])]);
  const scores=a=>{const m=new Map();for(let i=0;i<(a||[]).length;i+=2)m.set(a[i],Number(a[i+1]));return m};
  const done=scores(success),tried=scores(attempts),now=Math.floor(Date.now()/1000);
  const completed=ids.filter(id=>done.has(id)).length;
  const initialComplete=!!library.updated&&library.source==='epic-cloud'&&library.pending===0&&completed===ids.length;
  const eligible=ids.filter(id=>initialComplete?now-(done.get(id)||0)>=86400:!done.has(id)).filter(id=>now-(tried.get(id)||0)>=300);
  eligible.sort((a,b)=>(tried.get(a)||0)-(tried.get(b)||0));
- return json({initialComplete,completed,total:ids.length,metadataPending:library.pending??null,eligible:eligible.length,gameIds:eligible.slice(0,5)});
+ const noAchievements=ids.filter(id=>done.has(id)&&(unsupported||[]).includes(id)).length;
+ const retryPending=ids.filter(id=>!done.has(id)&&tried.has(id)).length;
+ return json({initialComplete,completed,noAchievements,retryPending,total:ids.length,metadataPending:library.pending??null,eligible:eligible.length,gameIds:eligible.slice(0,5)});
  }catch{return json({error:'queue_unavailable'},503)}
  }
  if(!['steam','ra','epic'].includes(provider)||!(provider==='epic'?/^[a-zA-Z0-9_-]{1,200}$/.test(id):/^\d{1,12}$/.test(id)))return json({error:'invalid_game'},400);
@@ -113,7 +116,7 @@ export default {async fetch(request){
  await redis(['SET',key,JSON.stringify(game)]);
  await redis(['ZADD','xpa:owner:progress:index',game.checked,provider+':'+id]);
  await redis(['SET','xpa:owner:last-game-sync:'+provider,String(game.checked)]);
- if(provider==='epic')await redis(['ZADD','xpa:owner:epic:completed',game.checked,id]);
+ if(provider==='epic')await redis(['EVAL',"redis.call('ZADD',KEYS[1],ARGV[1],ARGV[2]); if ARGV[3]=='none' then redis.call('SADD',KEYS[2],ARGV[2]) else redis.call('SREM',KEYS[2],ARGV[2]) end return 1",2,'xpa:owner:epic:completed','xpa:owner:epic:no-achievements',game.checked,id,game.achievementSupport]);
  if(provider==='ra')await redis(['EVAL',"local s=redis.call('ZSCORE',KEYS[1],ARGV[1]); if s and tonumber(s)<tonumber(ARGV[2]) then return redis.call('ZREM',KEYS[1],ARGV[1]) end return 0",1,'xpa:owner:ra:pending',id,started]);
  return json({game,cached:false});
  }catch{return json({error:'progress_unavailable',game:previous},502)}
