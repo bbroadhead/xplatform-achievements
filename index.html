@@ -152,6 +152,7 @@ document.addEventListener('click',async e=>{
 });
 function applyPrivateLibraries(){
  const games=publicSnapshot.games.map(g=>{const live=liveProgress.get(gameKey(g));const checked=g.platform==='RetroAchievements'?g.raChecked:g.checked;return live&&live.checked>Number(checked||0)?{...g,...live,raChecked:g.platform==='RetroAchievements'?live.checked:g.raChecked}:g});const keys=new Set(games.map(gameKey));
+ for(const [k,g] of liveProgress){if(!keys.has(k)&&g.name){games.push(g);keys.add(k)}}
  for(const p of ['epic','gog'])for(const g of privateLibraries[p]?.games||[]){const k=gameKey(g);if(!keys.has(k)){games.push(g);keys.add(k)}}
  data={...publicSnapshot,games};
 }
@@ -214,7 +215,8 @@ async function synchronizeRecent(){
  const platform=provider==='steam'?'Steam':'RetroAchievements';
  const ids=[...new Set(provider==='steam'?(activity.games||[]).map(g=>g.id):activity.gameIds||[])];
  const known=new Map(publicSnapshot.games.filter(g=>g.platform===platform).map(g=>[String(g.id),g]));
- const queue=ids.filter(id=>known.has(String(id))).sort((a,b)=>(liveProgress.get(platform+':'+a)?.checked||0)-(liveProgress.get(platform+':'+b)?.checked||0));
+ if(provider==='steam'){try{const library=await ownerRequest('recent-activity?provider=steam&scope=library');if(generation!==syncGeneration||ownerState!=='signed in')return;for(const g of library.games||[]){if(!known.has(String(g.id))&&!liveProgress.has(platform+':'+g.id)&&!ids.includes(g.id))ids.push(g.id)}}catch{failed++}}
+ const queue=ids.sort((a,b)=>(liveProgress.get(platform+':'+a)?.checked||0)-(liveProgress.get(platform+':'+b)?.checked||0));
  deferred+=ids.length-queue.length+Math.max(0,queue.length-5);
  for(const id of queue.slice(0,5)){
  if(generation!==syncGeneration||ownerState!=='signed in')return;
@@ -222,7 +224,10 @@ async function synchronizeRecent(){
  const result=await ownerRequest('game-progress?provider='+provider+'&id='+encodeURIComponent(id),{method:'POST'});
  if(generation!==syncGeneration||ownerState!=='signed in')return;
  if(!result.game||!Array.isArray(result.game.achievements))throw Error();
- liveProgress.set(platform+':'+id,result.game);updated++;
+ const metadata=provider==='steam'?(activity.games||[]).find(g=>String(g.id)===String(id)):null;
+ const old=known.get(String(id))||liveProgress.get(platform+':'+id)||{};
+ const game={...old,...result.game,...(metadata?.name?{name:metadata.name,playtime:metadata.playtime}:{})};
+ if(!game.name)throw Error('missing title');liveProgress.set(platform+':'+id,game);updated++;
  }catch{failed++}
  syncMessage='Updated '+updated+' games; '+failed+' failed';applyPrivateLibraries();render();
  if(provider==='ra')await new Promise(resolve=>setTimeout(resolve,1500));
