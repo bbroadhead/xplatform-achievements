@@ -37,6 +37,15 @@ async function ra(id){
  const d=await get('https://retroachievements.org/API/API_GetGameInfoAndUserProgress.php',{y,u,g:id});
  if(!d.Achievements||typeof d.Achievements!=='object')throw Error('progress');
  const achievements=Object.values(d.Achievements).map(a=>({id:String(a.ID),name:a.Title,description:a.Description||'',points:a.Points||0,unlocked:!!(a.DateEarned||a.DateEarnedHardcore),hardcore:!!a.DateEarnedHardcore,date:a.DateEarned||a.DateEarnedHardcore||null,hardcoreDate:a.DateEarnedHardcore||null,icon:a.BadgeName?'https://media.retroachievements.org/Badge/'+a.BadgeName+'.png':'',lockedIcon:a.BadgeName?'https://media.retroachievements.org/Badge/'+a.BadgeName+'_lock.png':''}));
+ const players=Number(d.NumDistinctPlayers),hardcorePlayers=Number(d.NumDistinctPlayersHardcore);
+ for(const a of Object.values(d.Achievements)){
+ const record=achievements.find(x=>x.id===String(a.ID));
+ if(!record)continue;
+ for(const [field,count,denominator] of [['rarity',a.NumAwarded,players],['hardcoreRarity',a.NumAwardedHardcore,hardcorePlayers]]){
+ if(count==null||count==='')continue;
+ const n=Number(count);if(Number.isFinite(n)&&denominator>0&&n>=0&&n<=denominator)record[field]=100*n/denominator;
+ }
+ }
  if(!d.Title||!Number.isInteger(Number(d.NumAchievements))||Number(d.NumAchievements)!==achievements.length)throw Error('incomplete');
  return {platform:'RetroAchievements',id,name:d.Title,console:d.ConsoleName||'',artwork:d.ImageIcon?.startsWith('/')?'https://media.retroachievements.org'+d.ImageIcon:'',achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length,hardcore:achievements.filter(a=>a.hardcore).length};
 }
@@ -57,6 +66,7 @@ export default {async fetch(request){
  const game={...await (provider==='steam'?steam(id,previous):ra(id)),checked:Math.floor(Date.now()/1000)};
  await redis(['SET',key,JSON.stringify(game)]);
  await redis(['ZADD','xpa:owner:progress:index',game.checked,provider+':'+id]);
+ await redis(['SET','xpa:owner:last-game-sync:'+provider,String(game.checked)]);
  return json({game,cached:false});
  }catch{return json({error:'progress_unavailable',game:previous},502)}
  }catch{return json({error:'cache_unavailable'},503)}
