@@ -36,7 +36,7 @@ test('cloud import preserves existing achievement progress',async t=>{
  const s=JSON.parse(f.store.get(key));assert.equal(s.games[0].unlocked,2);assert.equal(s.games[0].total,5);assert.equal(s.pending,0);
 });
 test('DLC is excluded and exclusion is reused on next import',async t=>{
- const f=fixture({catalog:{item:{...item,categories:[{path:'games/addons'}]}}});t.mock.method(globalThis,'fetch',f.fetcher);
+ const f=fixture({pages:[{records:[record],responseMetadata:{}},{records:[record],responseMetadata:{}}],catalog:{item:{...item,categories:[{path:'games/addons'}]}}});t.mock.method(globalThis,'fetch',f.fetcher);
  assert.equal((await endpoint.fetch(req())).status,200);assert.equal((await endpoint.fetch(req())).status,200);
  const s=JSON.parse(f.store.get(key));assert.equal(s.excluded,1);assert.equal(s.games.length,0);assert.equal(f.catalogCalls(),1);
 });
