@@ -8,7 +8,7 @@ process.env.KV_REST_API_URL='https://redis.example.test';
 process.env.KV_REST_API_TOKEN='test';
 const prefix='xpa:owner:';
 const request=(id='a',authorized=true)=>new Request('https://xplatform-achievements.vercel.app/api/game-progress?provider=epic&id='+id,{method:'POST',headers:authorized?{authorization:'Bearer '+process.env.XPA_OWNER_TOKEN}:{}});
-function fixture(schema){
+function fixture(schema,records=[]){
  const store=new Map();
  store.set(prefix+'library:epic',JSON.stringify({games:[{id:'a',name:'Test Game',namespace:'na'}]}));
  const key=prefix+'credentials:epic';
@@ -24,7 +24,7 @@ function fixture(schema){
  return Response.json({result});
  }
  if(String(url)==='https://launcher.store.epicgames.com/graphql'){
- upstream++;return Response.json({data:{Achievement:{productAchievementsRecordBySandbox:schema}}});
+ upstream++;const query=JSON.parse(options.body).query;if(query.includes('query PlayerAchievement'))return Response.json({data:{PlayerAchievement:{playerAchievementGameRecordsBySandbox:{records}}}});return Response.json({data:{Achievement:{productAchievementsRecordBySandbox:schema}}});
  }
  throw Error('Unexpected upstream');
  };
@@ -47,4 +47,33 @@ test('incomplete catalog records attempt but never completion',async t=>{
  assert.ok(f.commands.some(c=>c[0]==='ZADD'&&c[1]===prefix+'epic:attempts'));
  assert.equal(f.store.has(prefix+'progress:epic:a'),false);
  assert.equal(f.commands.some(c=>c[0]==='EVAL'&&c.includes(prefix+'epic:completed')),false);
+});
+
+const populated={totalAchievements:2,achievements:[{achievement:{name:'a1',unlockedDisplayName:'First',lockedDisplayName:'Locked first'}},{achievement:{name:'a2',lockedDisplayName:'Second'}}]};
+const earned=[{totalUnlocked:1,playerAchievements:[{playerAchievement:{achievementName:'a1',unlocked:true,unlockDate:'2026-01-01T00:00:00Z'}}]}];
+test('populated catalog merges unlocked and locked achievements',async t=>{
+ const f=fixture(populated,earned);t.mock.method(globalThis,'fetch',f.fetcher);
+ const response=await endpoint.fetch(request());assert.equal(response.status,200);
+ const {game}=await response.json();assert.equal(game.total,2);assert.equal(game.unlocked,1);
+ assert.equal(game.achievements[0].name,'First');assert.equal(game.achievements[1].unlocked,false);assert.equal(f.upstream(),2);
+});
+test('fresh cached definitions require only personal progress request',async t=>{
+ const f=fixture(populated,earned);t.mock.method(globalThis,'fetch',f.fetcher);
+ const now=Math.floor(Date.now()/1000);
+ f.store.set(prefix+'progress:epic:a',JSON.stringify({namespace:'na',checked:now-600,epicSchemaChecked:now-600,epicSchema:populated}));
+ const response=await endpoint.fetch(request());assert.equal(response.status,200);assert.equal(f.upstream(),1);
+});
+test('invalid upstream catalog preserves previous saved progress',async t=>{
+ const f=fixture(null);t.mock.method(globalThis,'fetch',f.fetcher);
+ const previous={id:'a',total:2,unlocked:1,checked:Math.floor(Date.now()/1000)-90000};
+ const key=prefix+'progress:epic:a';f.store.set(key,JSON.stringify(previous));
+ const response=await endpoint.fetch(request());assert.equal(response.status,502);
+ assert.deepEqual((await response.json()).game,previous);assert.deepEqual(JSON.parse(f.store.get(key)),previous);
+});
+test('fresh progress cache avoids all upstream calls',async t=>{
+ const f=fixture(null);t.mock.method(globalThis,'fetch',f.fetcher);
+ const previous={id:'a',total:2,unlocked:1,checked:Math.floor(Date.now()/1000)};
+ f.store.set(prefix+'progress:epic:a',JSON.stringify(previous));
+ const response=await endpoint.fetch(request());assert.equal(response.status,200);
+ assert.equal((await response.json()).cached,true);assert.equal(f.upstream(),0);
 });
