@@ -17,13 +17,15 @@ jobs:
         run: |
           node --input-type=module <<'JS'
           import fs from 'node:fs';
-          import vm from 'node:vm';
+          import {execFileSync} from 'node:child_process';
           const html=fs.readFileSync('index.html','utf8');
           let count=0;
           for(const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
             if(/\bsrc\s*=/.test(match[1]))continue;
             if(/type\s*=\s*["'](?:application\/json|application\/ld\+json)["']/i.test(match[1]))continue;
-            new vm.Script(match[2],{filename:'index-inline-'+(++count)+'.js'});
+            const module=/\btype\s*=\s*["']module["']/i.test(match[1]);
+            console.log('Checking inline script '+(++count)+' ('+(module?'module':'classic')+')');
+            execFileSync(process.execPath,['--input-type='+(module?'module':'commonjs'),'--check'],{input:match[2],stdio:['pipe','inherit','inherit']});
           }
           if(!count)throw Error('No inline application scripts found');
           JS
