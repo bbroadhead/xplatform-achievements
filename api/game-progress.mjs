@@ -12,10 +12,11 @@ const date=t=>Number(t)>0?new Date(Number(t)*1000).toISOString():null;
 async function steam(id,previous){
  const key=process.env.STEAM_API_KEY,steamid=process.env.STEAM_USER_ID;
  if(!key||!steamid)throw Error('configuration');
- let definitions=previous?.definitions,schemaChecked=previous?.schemaChecked;
+ let definitions=previous?.definitions,schemaChecked=previous?.schemaChecked,name=previous?.name;
  if(!Array.isArray(definitions)||Date.now()/1000-schemaChecked>86400){
  const s=await get('https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/',{key,appid:id,l:'english'});
  if(!s.game)throw Error('schema');
+ name=s.game.gameName||name;
  definitions=(s.game.availableGameStats?.achievements||[]).map(a=>({id:a.name,name:a.displayName||a.name,description:a.description||'',icon:a.icon||'',lockedIcon:a.icongray||''}));
  schemaChecked=Math.floor(Date.now()/1000);
  }
@@ -27,7 +28,7 @@ async function steam(id,previous){
  if(states.size!==definitions.length||definitions.some(a=>!states.has(a.id)))throw Error('schema_mismatch');
  achievements=definitions.map(a=>({...a,unlocked:Number(states.get(a.id).achieved)===1,date:date(states.get(a.id).unlocktime)}));
  }
- return {platform:'Steam',id,definitions,schemaChecked,achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length};
+ return {platform:'Steam',id,...(name?{name}:{}),artwork:'https://cdn.cloudflare.steamstatic.com/steam/apps/'+id+'/library_600x900.jpg',definitions,schemaChecked,achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length};
 }
 async function ra(id){
  const y=process.env.RA_API_KEY,u=process.env.RA_USERNAME;
