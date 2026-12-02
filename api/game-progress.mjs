@@ -83,6 +83,20 @@ export default {async fetch(request){
  const bearer=authorized(request);
  if(!bearer&&!sessionValid(request))return json({error:'unauthorized'},401);
  const url=new URL(request.url),provider=url.searchParams.get('provider'),id=url.searchParams.get('id')||'';
+ if(provider==='epic'&&url.searchParams.get('scope')==='queue'&&request.method==='GET'){
+ try{
+ const raw=await redis(['GET','xpa:owner:library:epic']),library=raw?JSON.parse(raw):{};
+ const ids=[...new Set((library.games||[]).filter(g=>g.namespace).map(g=>String(g.id)))];
+ const [success,attempts]=await Promise.all([redis(['ZRANGE','xpa:owner:epic:completed',0,-1,'WITHSCORES']),redis(['ZRANGE','xpa:owner:epic:attempts',0,-1,'WITHSCORES'])]);
+ const scores=a=>{const m=new Map();for(let i=0;i<(a||[]).length;i+=2)m.set(a[i],Number(a[i+1]));return m};
+ const done=scores(success),tried=scores(attempts),now=Math.floor(Date.now()/1000);
+ const completed=ids.filter(id=>done.has(id)).length;
+ const initialComplete=!!library.updated&&library.source==='epic-cloud'&&library.pending===0&&completed===ids.length;
+ const eligible=ids.filter(id=>initialComplete?now-(done.get(id)||0)>=86400:!done.has(id)).filter(id=>now-(tried.get(id)||0)>=300);
+ eligible.sort((a,b)=>(tried.get(a)||0)-(tried.get(b)||0));
+ return json({initialComplete,completed,total:ids.length,metadataPending:library.pending??null,eligible:eligible.length,gameIds:eligible.slice(0,5)});
+ }catch{return json({error:'queue_unavailable'},503)}
+ }
  if(!['steam','ra','epic'].includes(provider)||!(provider==='epic'?/^[a-zA-Z0-9_-]{1,200}$/.test(id):/^\d{1,12}$/.test(id)))return json({error:'invalid_game'},400);
  const key='xpa:owner:progress:'+provider+':'+id;
  try{
@@ -90,14 +104,16 @@ export default {async fetch(request){
  if(request.method==='GET')return json({game:previous});
  if(request.method!=='POST')return json({error:'method_not_allowed'},405);
  if(!bearer&&request.headers.get('origin')!=='https://xplatform-achievements.vercel.app')return json({error:'forbidden'},403);
- if(previous&&Date.now()/1000-previous.checked<300){await redis(['ZADD','xpa:owner:progress:index',previous.checked,provider+':'+id]);return json({game:previous,cached:true});}
+ if(previous&&Date.now()/1000-previous.checked<300){if(provider==='epic')await redis(['ZADD','xpa:owner:epic:completed',previous.checked,id]);await redis(['ZADD','xpa:owner:progress:index',previous.checked,provider+':'+id]);return json({game:previous,cached:true});}
  if(await redis(['SET',key+':cooldown','1','NX','EX',60])!=='OK')return json({error:'refresh_busy',game:previous},429);
  try{
  const started=Math.floor(Date.now()/1000);
+ if(provider==='epic')await redis(['ZADD','xpa:owner:epic:attempts',started,id]);
  const game={...await (provider==='steam'?steam(id,previous):provider==='epic'?epic(id):ra(id)),checked:started};
  await redis(['SET',key,JSON.stringify(game)]);
  await redis(['ZADD','xpa:owner:progress:index',game.checked,provider+':'+id]);
  await redis(['SET','xpa:owner:last-game-sync:'+provider,String(game.checked)]);
+ if(provider==='epic')await redis(['ZADD','xpa:owner:epic:completed',game.checked,id]);
  if(provider==='ra')await redis(['EVAL',"local s=redis.call('ZSCORE',KEYS[1],ARGV[1]); if s and tonumber(s)<tonumber(ARGV[2]) then return redis.call('ZREM',KEYS[1],ARGV[1]) end return 0",1,'xpa:owner:ra:pending',id,started]);
  return json({game,cached:false});
  }catch{return json({error:'progress_unavailable',game:previous},502)}
