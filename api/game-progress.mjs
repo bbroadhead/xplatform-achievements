@@ -63,10 +63,12 @@ export default {async fetch(request){
  if(previous&&Date.now()/1000-previous.checked<300){await redis(['ZADD','xpa:owner:progress:index',previous.checked,provider+':'+id]);return json({game:previous,cached:true});}
  if(await redis(['SET',key+':cooldown','1','NX','EX',60])!=='OK')return json({error:'refresh_busy',game:previous},429);
  try{
- const game={...await (provider==='steam'?steam(id,previous):ra(id)),checked:Math.floor(Date.now()/1000)};
+ const started=Math.floor(Date.now()/1000);
+ const game={...await (provider==='steam'?steam(id,previous):ra(id)),checked:started};
  await redis(['SET',key,JSON.stringify(game)]);
  await redis(['ZADD','xpa:owner:progress:index',game.checked,provider+':'+id]);
  await redis(['SET','xpa:owner:last-game-sync:'+provider,String(game.checked)]);
+ if(provider==='ra')await redis(['EVAL',"local s=redis.call('ZSCORE',KEYS[1],ARGV[1]); if s and tonumber(s)<tonumber(ARGV[2]) then return redis.call('ZREM',KEYS[1],ARGV[1]) end return 0",1,'xpa:owner:ra:pending',id,started]);
  return json({game,cached:false});
  }catch{return json({error:'progress_unavailable',game:previous},502)}
  }catch{return json({error:'cache_unavailable'},503)}
