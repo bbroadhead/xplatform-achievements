@@ -14,7 +14,7 @@ export default {async fetch(request){
  try{
  if(request.method==='GET'){
  const saved=await loadCredentials(provider);
- return json({configured:!!(id&&secret),loginUrl:id&&secret?(provider==='epic'?'https://www.epicgames.com/id/login?redirectUrl='+encodeURIComponent('https://www.epicgames.com/id/api/redirect?clientId='+encodeURIComponent(id)+'&responseType=code'):'https://auth.gog.com/auth?'+new URLSearchParams({client_id:id,redirect_uri:redirect,response_type:'code',layout:'client2'})):null,connected:!!saved,profile:saved?.profile||null});
+ return json({configured:!!(id&&secret),loginUrl:id&&secret?(provider==='epic'?'https://www.epicgames.com/id/login?redirectUrl='+encodeURIComponent('https://www.epicgames.com/id/api/redirect?clientId='+encodeURIComponent(id)+'&responseType=code'):'https://auth.gog.com/auth?'+new URLSearchParams({client_id:id,redirect_uri:redirect,response_type:'code',layout:'client2'})):null,connected:!!saved,refreshNeeded:!!saved&&saved.expiresAt<=Date.now()+300000,profile:saved?.profile||null});
  }
  if(request.headers.get('origin')!=='https://xplatform-achievements.vercel.app')return json({error:'forbidden'},403);
  return await withProviderLock(provider,async()=>{
@@ -32,7 +32,7 @@ export default {async fetch(request){
  if(provider==='gog'){form.set('client_id',id);form.set('client_secret',secret);form.set('redirect_uri',redirect);url+='?'+form.toString();options={method:'GET'}}
  else form.set('token_type','eg1');
  const response=await fetch(url,{...options,redirect:'error',signal:AbortSignal.timeout(15000)});
- if(!response.ok)return json({error:'provider_authorization_failed'},502);
+ if(!response.ok){const failure=await response.json().catch(()=>({}));if(refreshing&&failure.error==='invalid_grant')return json({error:'reauthorization_required'},409);return json({error:'provider_authorization_failed'},502);}
  const t=await response.json();if(!t.access_token||!(t.refresh_token||previous?.refreshToken))return json({error:'provider_token_missing'},502);
  const profile={id:String(t.account_id||t.user_id||previous?.profile?.id||''),displayName:t.displayName||previous?.profile?.displayName||null};
  await saveCredentials(provider,{accessToken:t.access_token,refreshToken:t.refresh_token||previous?.refreshToken,expiresAt:Date.now()+Number(t.expires_in||0)*1000,profile});
