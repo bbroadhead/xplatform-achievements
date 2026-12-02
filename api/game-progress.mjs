@@ -89,6 +89,29 @@ async function epic(id,previous){
  if([...unlocked.keys()].some(k=>!ids.has(k)))throw Error('schema_mismatch');
  return {...game,platform:'Epic Games',achievementCatalogPending:false,achievementSupport:'supported',epicSchema:s,epicSchemaChecked:schemaChecked,achievements,total:achievements.length,unlocked:unlocked.size};
 }
+export function parseGogAchievements(data){
+ if(!Array.isArray(data?.items)||data.next||data.nextPage||data.pagination?.next)throw Error('incomplete');
+ const ids=new Set();
+ return data.items.map(a=>{
+ const id=String(a.achievement_id??'');
+ if(!id||ids.has(id)||typeof a.name!=='string'||!Object.hasOwn(a,'date_unlocked')||(a.date_unlocked!==null&&(typeof a.date_unlocked!=='string'||!Number.isFinite(Date.parse(a.date_unlocked)))))throw Error('invalid achievement');
+ ids.add(id);
+ return {id,name:a.name,description:a.description||'',icon:a.image_url_unlocked||'',lockedIcon:a.image_url_locked||'',unlocked:a.date_unlocked!==null,date:a.date_unlocked,hidden:a.visible===false,...(typeof a.rarity==='number'&&a.rarity>=0&&a.rarity<=100?{rarity:a.rarity}:{})};
+ });
+}
+async function gog(id,previous){
+ const credentials=await loadCredentials('gog');
+ if(!credentials?.profile?.id||credentials.expiresAt<=Date.now())throw Error('authorization');
+ const raw=await redis(['GET','xpa:owner:library:gog']);
+ const game=raw?JSON.parse(raw).games.find(g=>String(g.id)===id):null;
+ if(!game)throw Error('unknown game');
+ const url='https://gameplay.gog.com/clients/'+encodeURIComponent(id)+'/users/'+encodeURIComponent(credentials.profile.id)+'/achievements';
+ const response=await fetch(url,{headers:{Authorization:'Bearer '+credentials.accessToken,'X-Gog-Lc':'en-US',Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(10000)});
+ if(!response.ok)throw Error('upstream');
+ const achievements=parseGogAchievements(await response.json());
+ if(!achievements.length&&(previous?.total>0||game.total>0))throw Error('empty regression');
+ return {...game,platform:'GOG',achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length,achievementCatalogPending:false,achievementSupport:achievements.length?'supported':'none'};
+}
 export function buildEpicQueue(library,done,tried,unsupported,activity,now){
  const ids=[...new Set((library.games||[]).filter(g=>g.namespace).map(g=>String(g.id)))];
  const completed=ids.filter(id=>done.has(id)).length;
@@ -128,7 +151,7 @@ export default {async fetch(request){
  return json(buildEpicQueue(library,done,tried,unsupported,activity,now));
  }catch{return json({error:'queue_unavailable'},503)}
  }
- if(!['steam','ra','epic'].includes(provider)||!(provider==='epic'?/^[a-zA-Z0-9_-]{1,200}$/.test(id):/^\d{1,12}$/.test(id)))return json({error:'invalid_game'},400);
+ if(!['steam','ra','epic','gog'].includes(provider)||!(provider==='epic'?/^[a-zA-Z0-9_-]{1,200}$/.test(id):/^\d{1,12}$/.test(id)))return json({error:'invalid_game'},400);
  const key='xpa:owner:progress:'+provider+':'+id;
  try{
  const raw=await redis(['GET',key]),previous=raw?JSON.parse(raw):null;
@@ -140,7 +163,7 @@ export default {async fetch(request){
  try{
  const started=Math.floor(Date.now()/1000);
  if(provider==='epic')await redis(['ZADD','xpa:owner:epic:attempts',started,id]);
- const game={...await (provider==='steam'?steam(id,previous):provider==='epic'?epic(id,previous):ra(id)),checked:started};
+ const game={...await (provider==='steam'?steam(id,previous):provider==='epic'?epic(id,previous):provider==='gog'?gog(id,previous):ra(id)),checked:started};
  await redis(['SET',key,JSON.stringify(game)]);
  await redis(['ZADD','xpa:owner:progress:index',game.checked,provider+':'+id]);
  await redis(['SET','xpa:owner:last-game-sync:'+provider,String(game.checked)]);
