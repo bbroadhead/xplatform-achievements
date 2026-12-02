@@ -30,5 +30,5 @@ jobs:
           if(!count)throw Error('No inline application scripts found');
           JS
 
-      - name: Run security tests
-        run: node --test tests/security.test.mjs
+      - name: Run cloud regression tests
+        run: node --test tests/*.test.mjs
