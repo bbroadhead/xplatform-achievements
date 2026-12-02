@@ -37,5 +37,7 @@ export default {async fetch(request){
  const entries=await Promise.all(Object.entries({steam,ra}).map(async ([name,fn])=>{
  try{return [name,await cached(name,fn)]}catch{return [name,{configured:true,connected:false,error:'profile_check_failed'}]}
  }));
- return json(Object.fromEntries(entries));
+ const result=Object.fromEntries(entries);
+ try{const times=await redis(['MGET','xpa:owner:last-game-sync:steam','xpa:owner:last-game-sync:ra']);for(const [i,p] of ['steam','ra'].entries()){const t=Number(times[i]);if(t>0)result[p].lastGameSync=new Date(t*1000).toISOString()}}catch{}
+ return json(result);
 }};
