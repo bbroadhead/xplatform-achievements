@@ -188,6 +188,7 @@ async function updateEpicPublic(method='GET',body){
 document.addEventListener('submit',e=>{if(e.target.id!=='epicPublicForm')return;e.preventDefault();const id=e.target.elements.accountId.value.trim();if(/^[a-f0-9]{32}$/i.test(id))updateEpicPublic('POST',{id})});
 document.addEventListener('click',e=>{const id=e.target.closest('button')?.id;if(id==='epicPublicRefresh')updateEpicPublic('POST',{action:'refresh'});if(id==='epicPublicDisconnect'&&confirm('Disconnect saved Epic public profile?'))updateEpicPublic('DELETE')});
 const liveProgress=new Map();
+let epicQueueStatus=null;
 const epicAttempts=new Map();
 let syncGeneration=0,syncBusy=false,syncMessage='',platformStatus={};
 async function restoreAccountProfiles(){if(ownerState!=='signed in')return;const generation=syncGeneration;await Promise.all([updateEpicPublic(),checkLivePlatforms(),(async()=>{try{const r=await ownerRequest('itch-profile');if(generation===syncGeneration&&ownerState==='signed in')itchProfile=r.profile}catch{}})()]);if(page==='Settings')render()}
@@ -210,7 +211,7 @@ async function restoreProgress(){
 document.addEventListener('change',e=>{if(e.target.id==='autoLiveSync'){autoLiveSync=e.target.checked;localStorage.setItem('xpa-auto-live-sync',autoLiveSync?'on':'off')}});
 function liveSyncPanel(){
  if(!backendAvailable||ownerState!=='signed in')return '';
- return '<div class="card"><h2>Live platform synchronization</h2><p>Refresh Steam and RetroAchievements activity and check Epic games in batches without waiting for GitHub.</p><label><input type="checkbox" id="autoLiveSync" '+(autoLiveSync?'checked':'')+'> Sync on launch and refresh</label><button id="liveSync" '+(syncBusy?'disabled':'')+'>Synchronize recent activity</button><button id="checkLivePlatforms">Check connections</button>'+['steam','ra'].map(p=>{const s=platformStatus[p];return '<section><h3>'+(p==='steam'?'Steam':'RetroAchievements')+'</h3><p>'+esc(s?(s.connected?'Connected · '+(s.profile?.name||''):s.configured?'Connection failed':'Not configured'):'Not checked')+'</p>'+(s?.checkedAt?'<small>Connection checked '+esc(new Date(s.checkedAt).toLocaleString())+'</small>':'')+(s?.lastGameSync?'<p>Last successful game update: '+esc(new Date(s.lastGameSync).toLocaleString())+'</p>':'')+'<button data-live-platform="'+p+'" '+(syncBusy?'disabled':'')+'>Sync '+(p==='steam'?'Steam':'RetroAchievements')+'</button></section>'}).join('')+'<section><h3>Epic Games</h3><p>Checks up to five owned games per pass.</p><button data-live-platform="epic" '+(syncBusy||!providerStates.epic?.connected?'disabled':'')+'>Sync Epic achievements</button></section><p role="status">'+esc(syncMessage||'Ready to synchronize')+'</p></div>';
+ return '<div class="card"><h2>Live platform synchronization</h2><p>Refresh Steam and RetroAchievements activity and check Epic games in batches without waiting for GitHub.</p><label><input type="checkbox" id="autoLiveSync" '+(autoLiveSync?'checked':'')+'> Sync on launch and refresh</label><button id="liveSync" '+(syncBusy?'disabled':'')+'>Synchronize recent activity</button><button id="checkLivePlatforms">Check connections</button>'+['steam','ra'].map(p=>{const s=platformStatus[p];return '<section><h3>'+(p==='steam'?'Steam':'RetroAchievements')+'</h3><p>'+esc(s?(s.connected?'Connected · '+(s.profile?.name||''):s.configured?'Connection failed':'Not configured'):'Not checked')+'</p>'+(s?.checkedAt?'<small>Connection checked '+esc(new Date(s.checkedAt).toLocaleString())+'</small>':'')+(s?.lastGameSync?'<p>Last successful game update: '+esc(new Date(s.lastGameSync).toLocaleString())+'</p>':'')+'<button data-live-platform="'+p+'" '+(syncBusy?'disabled':'')+'>Sync '+(p==='steam'?'Steam':'RetroAchievements')+'</button></section>'}).join('')+'<section><h3>Epic Games</h3><p>Checks up to five owned games per pass. '+esc(epicQueueStatus?epicQueueStatus.completed+' / '+epicQueueStatus.total+' games imported; '+(epicQueueStatus.initialComplete?'initial import complete':'initial import pending'):'Initial import status not checked')+'</p><button data-live-platform="epic" '+(syncBusy||!providerStates.epic?.connected?'disabled':'')+'>Import / sync Epic achievements</button></section><p role="status">'+esc(syncMessage||'Ready to synchronize')+'</p></div>';
 }
 async function synchronizeRecent(only=null){
  if(syncBusy||ownerState!=='signed in')return;
@@ -220,7 +221,7 @@ async function synchronizeRecent(only=null){
  for(const provider of (only?[only]:['steam','ra',...(providerStates.epic?.connected?['epic']:[])])){
  if(generation!==syncGeneration||ownerState!=='signed in')return;
  let activity;
- try{if(provider==='epic'){await refreshProviders();if(!providerStates.epic?.connected)throw Error('connection');activity={games:(privateLibraries.epic?.games||[]).filter(g=>g.namespace)}}else activity=await ownerRequest('recent-activity?provider='+provider)}catch{failed++;continue}
+ try{if(provider==='epic'){await refreshProviders();if(!providerStates.epic?.connected)throw Error('connection');epicQueueStatus=await ownerRequest('game-progress?provider=epic&scope=queue');if(!only&&!epicQueueStatus.initialComplete)continue;activity={games:epicQueueStatus.gameIds.map(id=>({id}))};deferred+=Math.max(0,epicQueueStatus.eligible-epicQueueStatus.gameIds.length)}else activity=await ownerRequest('recent-activity?provider='+provider)}catch{failed++;continue}
  const platform=provider==='steam'?'Steam':provider==='epic'?'Epic Games':'RetroAchievements';
  const ids=[...new Set(provider!=='ra'?(activity.games||[]).map(g=>g.id):activity.gameIds||[])];
  const known=new Map(publicSnapshot.games.filter(g=>g.platform===platform).map(g=>[String(g.id),g]));
@@ -243,7 +244,7 @@ async function synchronizeRecent(only=null){
  if(provider==='ra')await new Promise(resolve=>setTimeout(resolve,1500));
  }
  }
- }finally{syncBusy=false;if(generation===syncGeneration&&ownerState==='signed in'){syncMessage='Checked '+updated+' games · '+failed+' failures · '+deferred+' deferred';applyPrivateLibraries();render();void checkLivePlatforms()}else if(page==='Settings')render()}
+ }finally{if(generation===syncGeneration&&ownerState==='signed in'&&providerStates.epic?.connected){try{epicQueueStatus=await ownerRequest('game-progress?provider=epic&scope=queue')}catch{}}syncBusy=false;if(generation===syncGeneration&&ownerState==='signed in'){syncMessage='Checked '+updated+' games · '+failed+' failures · '+deferred+' deferred';applyPrivateLibraries();render();void checkLivePlatforms()}else if(page==='Settings')render()}
 }
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.id==='liveSync')synchronizeRecent();if(b?.id==='checkLivePlatforms')checkLivePlatforms();if(['steam','ra','epic'].includes(b?.dataset.livePlatform))synchronizeRecent(b.dataset.livePlatform)});
 const providerStates={};
