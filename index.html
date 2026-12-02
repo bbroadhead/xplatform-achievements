@@ -42,7 +42,7 @@ const hints={'Steam':'Requires Steam API key, Steam ID and accessible profile.',
 return '<div class="gamer-card gamer-expanded" style="--accent:'+c+'"><div class="gamer-heading"><div class="gamer-avatar">'+platformIcon(p)+image(avatar,'profile-photo')+'</div><div class="gamer-info"><div class="gamer-platform">'+platformIcon(p)+esc(p)+'</div><strong>'+(url&&name?'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(name)+'</a>':esc(name||'Profile unavailable'))+'</strong><small>'+esc(label)+'</small>'+(profile.motto?'<small>'+esc(profile.motto)+'</small>':'')+'</div></div>'+(!name?'<small class="profile-hint">'+esc(hints[p]||'Profile integration pending.')+'</small>':'')+(details.length?'<div class="gamer-details">'+details.map(([k,v])=>'<div><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join('')+'</div>':'')+'</div>'
 }
 function activityRows(games){return games.flatMap(g=>(g.achievements||[]).flatMap(a=>{const base={...a,game:g.name,platform:g.platform,gameId:gameKey(g)};const rows=a.unlocked&&a.date?[base]:[];if(a.hardcoreDate&&a.hardcoreDate!==a.date)rows.push({...base,date:a.hardcoreDate,name:a.name+' (Hardcore)'});return rows})).sort((a,b)=>String(b.date).localeCompare(String(a.date)))}
-function achievementRows(rows){return rows.length?rows.map(a=>'<div class="achievement-row '+(a.unlocked?'':'locked')+'">'+image(a.unlocked?a.icon:(a.lockedIcon||a.icon))+'<div class="info">'+(page==='Achievements'&&a.game?'<small style="display:block;color:var(--gold);margin-bottom:4px">'+esc(a.game)+'</small>':'')+'<strong>'+esc(a.name)+'</strong><br><small>'+esc(page==='Achievements'?'':a.game||'')+' '+esc(a.platform||'')+' '+esc(a.description||'')+'</small></div><small>'+ (a.unlocked?'Unlocked':'Locked')+' '+esc(a.date?String(a.date).slice(0,10):'')+'</small></div>').join(''):'<p>No matching achievement details available.</p>'}
+function achievementRows(rows){return rows.length?rows.map(a=>'<div class="achievement-row '+(a.unlocked?'':'locked')+'">'+image(a.unlocked?a.icon:(a.lockedIcon||a.icon))+'<div class="info">'+(page==='Achievements'&&a.game?'<small style="display:block;color:var(--gold);margin-bottom:4px">'+esc(a.game)+'</small>':'')+'<strong>'+esc(a.name)+'</strong><br><small>'+esc(page==='Achievements'?'':a.game||'')+' '+esc(a.platform||'')+' '+esc(a.description||'')+'</small>'+(Number.isFinite(a.rarity)?'<small style="display:block">Global unlock rate: '+a.rarity.toFixed(1)+'%</small>':'')+'</div><small>'+ (a.unlocked?'Unlocked':'Locked')+' '+esc(a.date?String(a.date).slice(0,10):'')+'</small></div>').join(''):'<p>No matching achievement details available.</p>'}
 let sc2Category='',sc2Page=0;
 function sc2CategoryName(id){return data.sc2Catalog?.categories?.[id]|| (id?'Category '+id:'Uncategorized')}
 function sc2Controls(g){const cats=[...new Set((g.achievements||[]).map(a=>String(a.category||'')))];return '<div class="toolbar"><select id="sc2Category" aria-label="SC2 category"><option value="">All categories</option>'+cats.map(k=>'<option value="'+esc(k||'__none')+'" '+(sc2Category===(k||'__none')?'selected':'')+'>'+esc(sc2CategoryName(k))+'</option>').join('')+'</select></div>'}
@@ -148,7 +148,7 @@ document.addEventListener('submit',async e=>{
 document.addEventListener('click',async e=>{
  const id=e.target.closest('button')?.id;if(!['ownerLogout','itchConnect'].includes(id)||ownerBusy)return;
  ownerBusy=true;ownerMessage='Working…';render();
- try{if(id==='ownerLogout'){await ownerRequest('session',{method:'DELETE'});ownerState='signed out';syncGeneration++;liveProgress.clear();syncMessage='';epicProfileResult=null;epicProfileMessage='';libraryEpoch++;privateLibraries={};applyPrivateLibraries();itchProfile=null;delete providerStates.epic;delete providerStates.gog;ownerMessage='Signed out'}else{itchProfile=(await ownerRequest('itch-profile')).profile;ownerMessage='itch.io profile retrieved'}}catch(err){ownerMessage=err.message}finally{ownerBusy=false;if(page==='Settings')render()}
+ try{if(id==='ownerLogout'){await ownerRequest('session',{method:'DELETE'});ownerState='signed out';platformStatus={};syncGeneration++;liveProgress.clear();syncMessage='';epicProfileResult=null;epicProfileMessage='';libraryEpoch++;privateLibraries={};applyPrivateLibraries();itchProfile=null;delete providerStates.epic;delete providerStates.gog;ownerMessage='Signed out'}else{itchProfile=(await ownerRequest('itch-profile')).profile;ownerMessage='itch.io profile retrieved'}}catch(err){ownerMessage=err.message}finally{ownerBusy=false;if(page==='Settings')render()}
 });
 function applyPrivateLibraries(){
  const games=publicSnapshot.games.map(g=>{const live=liveProgress.get(gameKey(g));const checked=g.platform==='RetroAchievements'?g.raChecked:g.checked;return live&&live.checked>Number(checked||0)?{...g,...live,raChecked:g.platform==='RetroAchievements'?live.checked:g.raChecked}:g});const keys=new Set(games.map(gameKey));
@@ -182,7 +182,8 @@ document.addEventListener('submit',async e=>{
  }catch(err){if(ownerState==='signed in'&&epoch===libraryEpoch)epicProfileMessage=err.message}finally{epicProfileBusy=false;if(page==='Settings')render()}
 });
 const liveProgress=new Map();
-let syncGeneration=0,syncBusy=false,syncMessage='';
+let syncGeneration=0,syncBusy=false,syncMessage='',platformStatus={};
+async function checkLivePlatforms(){const generation=syncGeneration;try{const result=await ownerRequest('platform-status');if(generation===syncGeneration&&ownerState==='signed in'){platformStatus=result;render()}}catch{if(generation===syncGeneration){platformStatus={};syncMessage='Connection check unavailable';render()}}}
 let autoLiveSync=localStorage.getItem('xpa-auto-live-sync')!=='off';
 async function restoreProgress(){
  if(!backendAvailable||ownerState!=='signed in')return;
@@ -201,14 +202,14 @@ async function restoreProgress(){
 document.addEventListener('change',e=>{if(e.target.id==='autoLiveSync'){autoLiveSync=e.target.checked;localStorage.setItem('xpa-auto-live-sync',autoLiveSync?'on':'off')}});
 function liveSyncPanel(){
  if(!backendAvailable||ownerState!=='signed in')return '';
- return '<div class="card"><h2>Live platform synchronization</h2><p>Refresh recent Steam and RetroAchievements progress without waiting for GitHub.</p><label><input type="checkbox" id="autoLiveSync" '+(autoLiveSync?'checked':'')+'> Sync on launch and refresh</label><button id="liveSync" '+(syncBusy?'disabled':'')+'>Synchronize recent activity</button><p role="status">'+esc(syncMessage||'Ready to synchronize')+'</p></div>';
+ return '<div class="card"><h2>Live platform synchronization</h2><p>Refresh recent Steam and RetroAchievements progress without waiting for GitHub.</p><label><input type="checkbox" id="autoLiveSync" '+(autoLiveSync?'checked':'')+'> Sync on launch and refresh</label><button id="liveSync" '+(syncBusy?'disabled':'')+'>Synchronize recent activity</button><button id="checkLivePlatforms">Check connections</button>'+['steam','ra'].map(p=>{const s=platformStatus[p];return '<section><h3>'+(p==='steam'?'Steam':'RetroAchievements')+'</h3><p>'+esc(s?(s.connected?'Connected · '+(s.profile?.name||''):s.configured?'Connection failed':'Not configured'):'Not checked')+'</p>'+(s?.checkedAt?'<small>Connection checked '+esc(new Date(s.checkedAt).toLocaleString())+'</small>':'')+'<button data-live-platform="'+p+'" '+(syncBusy?'disabled':'')+'>Sync '+(p==='steam'?'Steam':'RetroAchievements')+'</button></section>'}).join('')+'<p role="status">'+esc(syncMessage||'Ready to synchronize')+'</p></div>';
 }
-async function synchronizeRecent(){
+async function synchronizeRecent(only=null){
  if(syncBusy||ownerState!=='signed in')return;
  syncBusy=true;const generation=syncGeneration;let updated=0,failed=0,deferred=0;
  syncMessage='Discovering recent activity…';render();
  try{
- for(const provider of ['steam','ra']){
+ for(const provider of (only?[only]:['steam','ra'])){
  if(generation!==syncGeneration||ownerState!=='signed in')return;
  let activity;
  try{activity=await ownerRequest('recent-activity?provider='+provider)}catch{failed++;continue}
@@ -235,7 +236,7 @@ async function synchronizeRecent(){
  }
  }finally{syncBusy=false;if(generation===syncGeneration&&ownerState==='signed in'){syncMessage='Checked '+updated+' games · '+failed+' failures · '+deferred+' deferred';applyPrivateLibraries();render()}else if(page==='Settings')render()}
 }
-document.addEventListener('click',e=>{if(e.target.closest('button')?.id==='liveSync')synchronizeRecent()});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.id==='liveSync')synchronizeRecent();if(b?.id==='checkLivePlatforms')checkLivePlatforms();if(['steam','ra'].includes(b?.dataset.livePlatform))synchronizeRecent(b.dataset.livePlatform)});
 const providerStates={};
 function providerPanel(){
  if(!backendAvailable||ownerState!=='signed in')return '';
