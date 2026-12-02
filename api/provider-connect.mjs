@@ -1,0 +1,36 @@
+import {json} from '../lib/security.mjs';
+import {sessionValid} from './session.mjs';
+import {saveCredentials,loadCredentials,deleteCredentials} from '../lib/vault.mjs';
+const redirect='https://embed.gog.com/on_login_success?origin=client';
+const providers={
+ epic:{url:'https://account-public-service-prod03.ol.epicgames.com/account/api/oauth/token',id:'EPIC_CLIENT_ID',secret:'EPIC_CLIENT_SECRET'},
+ gog:{url:'https://auth.gog.com/token',id:'GOG_CLIENT_ID',secret:'GOG_CLIENT_SECRET'}
+};
+export default {async fetch(request){
+ if(!sessionValid(request))return json({error:'unauthorized'},401);
+ const provider=new URL(request.url).searchParams.get('provider');
+ if(!Object.hasOwn(providers,provider))return json({error:'invalid_provider'},400);
+ const p=providers[provider],id=process.env[p.id],secret=process.env[p.secret];
+ try{
+ if(request.method==='GET'){
+ const saved=await loadCredentials(provider);
+ return json({configured:!!(id&&secret),connected:!!saved,profile:saved?.profile||null});
+ }
+ if(request.headers.get('origin')!=='https://xplatform-achievements.vercel.app')return json({error:'forbidden'},403);
+ if(request.method==='DELETE'){await deleteCredentials(provider);return json({connected:false})}
+ if(request.method!=='POST')return json({error:'method_not_allowed'},405);
+ if(!id||!secret)return json({error:'provider_not_configured'},503);
+ const body=await request.json(),code=body.code;
+ if(typeof code!=='string'||!code.trim()||code.length>4096)return json({error:'invalid_code'},400);
+ const form=new URLSearchParams({grant_type:'authorization_code',code:code.trim()});
+ let url=p.url,options={method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded',Authorization:'Basic '+Buffer.from(id+':'+secret).toString('base64')},body:form};
+ if(provider==='gog'){form.set('client_id',id);form.set('client_secret',secret);form.set('redirect_uri',redirect);url+='?'+form.toString();options={method:'GET'}}
+ else form.set('token_type','eg1');
+ const response=await fetch(url,{...options,redirect:'error',signal:AbortSignal.timeout(15000)});
+ if(!response.ok)return json({error:'provider_authorization_failed'},502);
+ const t=await response.json();if(!t.access_token||!t.refresh_token)return json({error:'provider_token_missing'},502);
+ const profile={id:String(t.account_id||t.user_id||''),displayName:t.displayName||null};
+ await saveCredentials(provider,{accessToken:t.access_token,refreshToken:t.refresh_token,expiresAt:Date.now()+Number(t.expires_in||0)*1000,profile});
+ return json({connected:true,profile});
+ }catch{return json({error:'connection_unavailable'},503)}
+}};
