@@ -14,7 +14,7 @@ export default {async fetch(request){
  try{
  if(request.method==='GET'){
  const saved=await loadCredentials(provider);
- return json({configured:!!(id&&secret),connected:!!saved,profile:saved?.profile||null});
+ return json({configured:!!(id&&secret),loginUrl:id&&secret?(provider==='epic'?'https://www.epicgames.com/id/login?redirectUrl='+encodeURIComponent('https://www.epicgames.com/id/api/redirect?clientId='+encodeURIComponent(id)+'&responseType=code'):'https://auth.gog.com/auth?'+new URLSearchParams({client_id:id,redirect_uri:redirect,response_type:'code',layout:'client2'})):null,connected:!!saved,profile:saved?.profile||null});
  }
  if(request.headers.get('origin')!=='https://xplatform-achievements.vercel.app')return json({error:'forbidden'},403);
  if(request.method==='DELETE'){await deleteCredentials(provider);return json({connected:false})}
