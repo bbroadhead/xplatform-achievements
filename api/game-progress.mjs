@@ -89,6 +89,17 @@ async function epic(id,previous){
  if([...unlocked.keys()].some(k=>!ids.has(k)))throw Error('schema_mismatch');
  return {...game,platform:'Epic Games',achievementCatalogPending:false,achievementSupport:'supported',epicSchema:s,epicSchemaChecked:schemaChecked,achievements,total:achievements.length,unlocked:unlocked.size};
 }
+export function buildEpicQueue(library,done,tried,unsupported,activity,now){
+ const ids=[...new Set((library.games||[]).filter(g=>g.namespace).map(g=>String(g.id)))];
+ const completed=ids.filter(id=>done.has(id)).length;
+ const initialComplete=!!library.updated&&library.source==='epic-cloud'&&library.pending===0&&completed===ids.length;
+ const priority=new Set((library.games||[]).filter(g=>(activity.get(g.namespace)||0)>(done.get(g.id)||0)).map(g=>g.id));
+ const eligible=ids.filter(id=>initialComplete?priority.has(id)||now-(done.get(id)||0)>=86400:!done.has(id)).filter(id=>now-(tried.get(id)||0)>=300);
+ eligible.sort((a,b)=>Number(priority.has(b))-Number(priority.has(a))||(tried.get(a)||0)-(tried.get(b)||0));
+ const noAchievements=ids.filter(id=>done.has(id)&&(unsupported||[]).includes(id)).length;
+ const retryPending=ids.filter(id=>!done.has(id)&&tried.has(id)).length;
+ return {initialComplete,completed,noAchievements,retryPending,total:ids.length,metadataPending:library.pending??null,eligible:eligible.length,gameIds:eligible.slice(0,5)};
+}
 export default {async fetch(request){
  const bearer=authorized(request);
  if(!bearer&&!sessionValid(request))return json({error:'unauthorized'},401);
@@ -114,12 +125,7 @@ export default {async fetch(request){
  }
  }
  }catch{}
- const priority=new Set((library.games||[]).filter(g=>(activity.get(g.namespace)||0)>(done.get(g.id)||0)).map(g=>g.id));
- const eligible=ids.filter(id=>initialComplete?priority.has(id)||now-(done.get(id)||0)>=86400:!done.has(id)).filter(id=>now-(tried.get(id)||0)>=300);
- eligible.sort((a,b)=>Number(priority.has(b))-Number(priority.has(a))||(tried.get(a)||0)-(tried.get(b)||0));
- const noAchievements=ids.filter(id=>done.has(id)&&(unsupported||[]).includes(id)).length;
- const retryPending=ids.filter(id=>!done.has(id)&&tried.has(id)).length;
- return json({initialComplete,completed,noAchievements,retryPending,total:ids.length,metadataPending:library.pending??null,eligible:eligible.length,gameIds:eligible.slice(0,5)});
+ return json(buildEpicQueue(library,done,tried,unsupported,activity,now));
  }catch{return json({error:'queue_unavailable'},503)}
  }
  if(!['steam','ra','epic'].includes(provider)||!(provider==='epic'?/^[a-zA-Z0-9_-]{1,200}$/.test(id):/^\d{1,12}$/.test(id)))return json({error:'invalid_game'},400);
