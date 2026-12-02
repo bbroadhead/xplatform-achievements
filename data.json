@@ -236922,8 +236922,8 @@
           "description": "Explore the known universe.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/977400/c3ae9c5b4c362ef25fce57cee5015ee5ab9d62b0.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/977400/443d98221d6ccb6172210d49f698d632d4b35c9b.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T03:20:31+00:00"
         },
         {
           "id": "ab_end",
@@ -236945,10 +236945,10 @@
         }
       ],
       "total": 43,
-      "unlocked": 41,
+      "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25028,
-      "lastPlayed": 1796079773,
+      "playtime": 25076,
+      "lastPlayed": 1796183083,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -237254,9 +237254,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796141751,
-      "syncedPlaytime": 25028,
-      "syncedLastPlayed": 1796079773,
+      "checked": 1796224269,
+      "syncedPlaytime": 25076,
+      "syncedLastPlayed": 1796183083,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -385853,8 +385853,8 @@
       "playtime": 0,
       "lastPlayed": 0,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3681610/library_600x900.jpg",
-      "errors": 2,
-      "retryAfter": 1796174108
+      "errors": 3,
+      "retryAfter": 1796253069
     },
     {
       "platform": "Steam",
@@ -614470,8 +614470,8 @@
         }
       ],
       "schemaChecked": 1796065658,
-      "errors": 3,
-      "retryAfter": 1796188508
+      "errors": 4,
+      "retryAfter": 1796281869
     },
     {
       "platform": "Steam",
@@ -922667,8 +922667,8 @@
       "total": 50,
       "unlocked": 8,
       "name": "Orb of Creation",
-      "playtime": 10358,
-      "lastPlayed": 1796091643,
+      "playtime": 10529,
+      "lastPlayed": 1796190687,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -923023,9 +923023,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796141751,
-      "syncedPlaytime": 10358,
-      "syncedLastPlayed": 1796091643,
+      "checked": 1796224269,
+      "syncedPlaytime": 10529,
+      "syncedLastPlayed": 1796190687,
       "retryAfter": 0,
       "errors": 0
     },
@@ -1015410,8 +1015410,8 @@
           "description": "Reach 1e16+ of all golden tarot resources",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/8c2d577cef3737d73a85adf32612aa72f8b1cd48.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/6ae62459c5f16d02a7ef209970d20d245d055ab2.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:28:16+00:00"
         },
         {
           "id": "ACH_608",
@@ -1015437,8 +1015437,8 @@
           "description": "Reach 1e100+ Total Tarot Card Levels",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/eca83154f56610f165e7ab56cd603db4eff11119.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/b8b9198776d7869f83a141ad944c1e9797e08847.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:25:23+00:00"
         },
         {
           "id": "ACH_611",
@@ -1015446,8 +1015446,8 @@
           "description": "Max out Pentacle-10",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/220801a28b8819275989f136b7d1b00a43541ca8.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/e028c7c44febfd89668929d5b346d443912bdcbc.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:27:34+00:00"
         },
         {
           "id": "ACH_612",
@@ -1015455,8 +1015455,8 @@
           "description": "Upgrade Pentacle-11 to Level 2+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/a4326c1f016f8264346baa2d7dfe75600445d31b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/125597a2929817ca62ac5297b1e20538caa4e461.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:27:34+00:00"
         },
         {
           "id": "ACH_613",
@@ -1015473,8 +1015473,8 @@
           "description": "Complete the Elementary Master Progression Milestone",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/e11e7700c37fa20233fd9423f62ff6e13ecb69fa.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/8c51f3c3ffa7a97ce50da363d06861d72d29377e.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:25:23+00:00"
         },
         {
           "id": "ACH_615",
@@ -1015491,8 +1015491,8 @@
           "description": "Complete the Viral Ascension Progression Milestone",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/2393f3a6524646e7f7447c04df57e0bb53b1492f.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/23d8eb55f1ccafe0998535655b31bc86f05aec35.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:26:48+00:00"
         },
         {
           "id": "ACH_617",
@@ -1015500,8 +1015500,8 @@
           "description": "Reach 1,4e154+ Atoms",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/38374f6da9db752cec0ca84431c6561da970741c.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/66a1e63877913b33610b2e747aa50c1175f51b16.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:21:32+00:00"
         },
         {
           "id": "ACH_618",
@@ -1015509,8 +1015509,8 @@
           "description": "Have all sacrificed Special Minerals at Level 77+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/34f33a4781df1a22de65af06bca6ab331a83ed1b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/f8284089a78a86c0707dfe3f64c5471d46491a72.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:27:10+00:00"
         },
         {
           "id": "ACH_619",
@@ -1015518,8 +1015518,8 @@
           "description": "Have 2+ Singularities",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/fa917daf80c9411419bfc4d0521aaf2727005388.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/e9bb8c6d4866d833927faa1bfb718b71d5fb885f.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T04:34:53+00:00"
         },
         {
           "id": "ACH_620",
@@ -1015527,8 +1015527,8 @@
           "description": "Reach 8e9+ Infected in the Universe",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/18062e958a34c701c9903e3cb4f77ec869c44ca2.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/23acd6648a17c78f95f23ede133594a301295684.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T02:51:31+00:00"
         },
         {
           "id": "ACH_621",
@@ -1015554,8 +1015554,8 @@
           "description": "Obtain a Prime+67 Zodiac or better",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/f78431a1161882b2883822e616eb30b0fbfe6ba0.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/2a5855f68ccc1c70dd4a9d34d03ca598ce813738.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-02T04:31:53+00:00"
         },
         {
           "id": "ACH_624",
@@ -1016873,10 +1016873,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 610,
+      "unlocked": 621,
       "name": "Revolution Idle",
-      "playtime": 68068,
-      "lastPlayed": 1796077664,
+      "playtime": 68387,
+      "lastPlayed": 1796196846,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1022271,9 +1022271,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796141751,
-      "syncedPlaytime": 68068,
-      "syncedLastPlayed": 1796077664,
+      "checked": 1796224269,
+      "syncedPlaytime": 68387,
+      "syncedLastPlayed": 1796196846,
       "retryAfter": 0,
       "errors": 0
     },
@@ -1498017,13 +1498017,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-01T21:15:08+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-02T15:11:09+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 5,
-      "checkedAt": "2026-12-01T21:15:08+00:00"
+      "requests": 8,
+      "checkedAt": "2026-12-02T15:11:09+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1498035,10 +1498035,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-01T21:15:08+00:00",
+  "updated": "2026-12-02T15:11:09+00:00",
   "initialImportComplete": false,
   "raReconciled": 1796159708,
-  "raCursor": 1796159708,
+  "raCursor": 1796224269,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1498052,8 +1498052,8 @@
     "games": 1793,
     "imported": 1791,
     "remaining": 2,
-    "queued": 2,
-    "processed": 0,
+    "queued": 5,
+    "processed": 3,
     "failed": 2,
     "deferred": 2
   },
