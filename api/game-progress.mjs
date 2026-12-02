@@ -1,4 +1,4 @@
-import {authorized,json} from '../lib/security.mjs';
+import {authorized,json,unseal} from '../lib/security.mjs';
 import {loadCredentials} from '../lib/vault.mjs';
 import {sessionValid} from './session.mjs';
 async function get(url,params){
@@ -97,8 +97,21 @@ export default {async fetch(request){
  const done=scores(success),tried=scores(attempts),now=Math.floor(Date.now()/1000);
  const completed=ids.filter(id=>done.has(id)).length;
  const initialComplete=!!library.updated&&library.source==='epic-cloud'&&library.pending===0&&completed===ids.length;
- const eligible=ids.filter(id=>initialComplete?now-(done.get(id)||0)>=86400:!done.has(id)).filter(id=>now-(tried.get(id)||0)>=300);
- eligible.sort((a,b)=>(tried.get(a)||0)-(tried.get(b)||0));
+ // Public activity is an optional hint, never a complete unlock ledger.
+ const activity=new Map();
+ if(initialComplete)try{
+ const storageKey='xpa:owner:epic-public-profile',savedRaw=await redis(['GET',storageKey]);
+ const saved=savedRaw?unseal(savedRaw,storageKey):null,credentials=await loadCredentials('epic');
+ if(saved?.id&&credentials?.profile?.id&&saved.id.toLowerCase()===credentials.profile.id.toLowerCase()){
+ for(const event of saved.profile?.recentActivity||[]){
+ const t=Date.parse(event.occurredAt)/1000;
+ if(typeof event.sandboxId==='string'&&Number.isFinite(t)&&t<=now&&t>=now-7*86400)activity.set(event.sandboxId,Math.max(activity.get(event.sandboxId)||0,t));
+ }
+ }
+ }catch{}
+ const priority=new Set((library.games||[]).filter(g=>(activity.get(g.namespace)||0)>(done.get(g.id)||0)).map(g=>g.id));
+ const eligible=ids.filter(id=>initialComplete?priority.has(id)||now-(done.get(id)||0)>=86400:!done.has(id)).filter(id=>now-(tried.get(id)||0)>=300);
+ eligible.sort((a,b)=>Number(priority.has(b))-Number(priority.has(a))||(tried.get(a)||0)-(tried.get(b)||0));
  const noAchievements=ids.filter(id=>done.has(id)&&(unsupported||[]).includes(id)).length;
  const retryPending=ids.filter(id=>!done.has(id)&&tried.has(id)).length;
  return json({initialComplete,completed,noAchievements,retryPending,total:ids.length,metadataPending:library.pending??null,eligible:eligible.length,gameIds:eligible.slice(0,5)});
