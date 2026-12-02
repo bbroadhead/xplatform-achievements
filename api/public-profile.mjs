@@ -1,0 +1,25 @@
+import {json,authorized} from '../lib/security.mjs';
+import {sessionValid} from './session.mjs';
+const query=`query Profile($id: ID!) {
+ profile(id:$id) {
+ accountId displayName
+ highlights { level totalXP totalGames totalAchievements totalPlatinums }
+ featuredGames(limit:6) { sandboxId title completionPercent earnedXP totalXP hasPlatinum }
+ recentActivity(limit:8) { type sandboxId gameTitle occurredAt }
+ }
+}`;
+export default {async fetch(request){
+ if(!authorized(request)&&!sessionValid(request))return json({error:'unauthorized'},401);
+ if(request.method!=='GET')return json({error:'method_not_allowed'},405);
+ const id=new URL(request.url).searchParams.get('id')||process.env.EPIC_ACCOUNT_ID||'';
+ if(!/^[a-f0-9]{32}$/i.test(id))return json({error:'invalid_account_id'},400);
+ try{
+ const url='https://api.egdata.app/graphql?'+new URLSearchParams({query,variables:JSON.stringify({id})});
+ const r=await fetch(url,{headers:{Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(15000)});
+ if(!r.ok)return json({error:'upstream_failed',status:r.status},502);
+ const d=await r.json();
+ if(d.errors?.length)return json({error:'upstream_graphql_error'},502);
+ if(!d.data?.profile)return json({error:'profile_unavailable'},404);
+ return json({source:'egdata',profile:d.data.profile});
+ }catch{return json({error:'profile_request_failed'},503)}
+}};
