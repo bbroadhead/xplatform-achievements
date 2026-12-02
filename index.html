@@ -190,7 +190,7 @@ document.addEventListener('click',e=>{const id=e.target.closest('button')?.id;if
 const liveProgress=new Map();
 let epicQueueStatus=null,epicContinuous=false,epicStop=false;
 async function runEpicImport(){
- if(syncBusy||epicContinuous||ownerState!=='signed in')return;
+ if(syncBusy||epicContinuous||epicImportBusy||ownerState!=='signed in')return;
  const generation=syncGeneration;epicContinuous=true;epicStop=false;render();
  try{
  while(!epicStop&&generation===syncGeneration&&ownerState==='signed in'){
@@ -263,26 +263,38 @@ async function synchronizeRecent(only=null){
  }
  }finally{if(generation===syncGeneration&&ownerState==='signed in'&&providerStates.epic?.connected){try{epicQueueStatus=await ownerRequest('game-progress?provider=epic&scope=queue')}catch{}}syncBusy=false;if(generation===syncGeneration&&ownerState==='signed in'){syncMessage='Checked '+updated+' games · '+failed+' failures · '+deferred+' deferred';applyPrivateLibraries();render();void checkLivePlatforms()}else if(page==='Settings')render()}
 }
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.id==='liveSync'&&!epicContinuous)synchronizeRecent();if(b?.id==='checkLivePlatforms')checkLivePlatforms();if(b?.id==='epicStopImport'){epicStop=true;syncMessage='Stopping Epic import…';render()}if(b?.dataset.livePlatform==='epic')void runEpicImport();else if(['steam','ra'].includes(b?.dataset.livePlatform)&&!epicContinuous)synchronizeRecent(b.dataset.livePlatform)});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.id==='liveSync'&&!epicContinuous&&!epicImportBusy)synchronizeRecent();if(b?.id==='checkLivePlatforms')checkLivePlatforms();if(b?.id==='epicStopImport'){epicStop=true;syncMessage='Stopping Epic import…';render()}if(b?.dataset.livePlatform==='epic')void runEpicImport();else if(['steam','ra'].includes(b?.dataset.livePlatform)&&!epicContinuous&&!epicImportBusy)synchronizeRecent(b.dataset.livePlatform)});
 const providerStates={};
 let epicImportBusy=false,epicImportMessage='';
 async function importEpicCloud(){
- if(epicImportBusy||ownerState!=='signed in')return;
- const generation=syncGeneration;epicImportBusy=true;epicImportMessage='Retrieving Epic library…';render();
+ if(epicImportBusy||epicContinuous||syncBusy||ownerState!=='signed in')return;
+ const generation=syncGeneration;epicImportBusy=true;epicStop=false;epicImportMessage='Retrieving Epic library…';render();
+ let ready=false;
  try{
  await refreshProviders();
+ let stagnant=0,lastPending=null;
+ for(let batch=0;batch<40&&!epicStop;batch++){
  if(generation!==syncGeneration||ownerState!=='signed in')return;
  const result=await ownerRequest('library-import?provider=epic',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'cloud-import'})});
  if(generation!==syncGeneration||ownerState!=='signed in')return;
  await refreshPrivateLibraries();
- epicImportMessage='Processed '+result.imported+' records · '+result.total+' saved games · '+result.excluded+' excluded records · '+result.pending+' catalog records pending. Achievement details pending.';
- }catch(e){if(generation===syncGeneration)epicImportMessage=({not_connected:'Connect Epic first.',renewal_required:'Epic authorization needs renewal.',library_metadata_unrecognized:'Epic returned records without recognizable titles.',incomplete_library:'Import incomplete; previous library retained.'})[e.code]||'Epic import failed; previous library retained.'}
+ if(generation!==syncGeneration||ownerState!=='signed in')return;
+ epicImportMessage='Catalog batch '+(batch+1)+' · '+result.total+' saved games · '+result.excluded+' excluded records · '+result.pending+' catalog records pending.';
+ render();
+ if(result.pending===0){ready=true;break}
+ stagnant=lastPending!==null&&result.pending>=lastPending?stagnant+1:0;lastPending=result.pending;
+ if(stagnant>=3)break;
+ await new Promise(resolve=>setTimeout(resolve,1000));
+ }
+ if(!ready||epicStop)epicImportMessage+=' Import paused; resume to continue.';
+ }catch(e){if(generation===syncGeneration)epicImportMessage='Epic catalog import paused: '+(e.code||'request failed')+'. Saved progress retained.'}
  finally{epicImportBusy=false;if(page==='Settings')render()}
+ if(ready&&!epicStop&&generation===syncGeneration&&ownerState==='signed in'){epicImportMessage='Catalog complete. Importing achievements…';await runEpicImport();if(generation===syncGeneration){epicImportMessage=epicQueueStatus?.initialComplete?'Epic initial import complete.':'Catalog complete; achievement import can be resumed.';render()}}
 }
 document.addEventListener('click',e=>{if(e.target.closest('button')?.id==='epicCloudImport')void importEpicCloud()});
 function providerPanel(){
  if(!backendAvailable||ownerState!=='signed in')return '';
- return '<div class="card"><h2>Platform connections</h2>'+['epic','gog'].map(p=>{const s=providerStates[p]||{};return '<section><h3>'+(p==='epic'?'Epic Games':'GOG')+'</h3><p role="status">'+esc(s.message||(s.connected?'Connected':s.configured?'Not connected':'Client configuration pending'))+'</p>'+(s.connected?'<button data-provider-disconnect="'+p+'">Disconnect</button>':s.loginUrl?'<a target="_blank" rel="noopener noreferrer" href="'+esc(s.loginUrl)+'">Open official login</a><form data-provider-login="'+p+'"><label>Authorization code or redirect URL<input type="password" name="code" required autocomplete="off"></label><button type="submit">Connect</button></form>':'')+(p==='epic'?'<button id="epicCloudImport" '+(!s.connected||epicImportBusy?'disabled':'')+'>Import Epic library from cloud</button><p role="status">'+esc(epicImportMessage)+'</p>':'')+'</section>'}).join('')+'<button id="providerRefresh">Refresh connection status</button> <button id="privateLibraryRefresh">Refresh imported libraries</button><p>'+['epic','gog'].map(p=>esc((p==='epic'?'Epic Games':'GOG')+': '+(privateLibraries[p]?.message||'No private snapshot loaded'))).join(' · ')+'</p></div>';
+ return '<div class="card"><h2>Platform connections</h2>'+['epic','gog'].map(p=>{const s=providerStates[p]||{};return '<section><h3>'+(p==='epic'?'Epic Games':'GOG')+'</h3><p role="status">'+esc(s.message||(s.connected?'Connected':s.configured?'Not connected':'Client configuration pending'))+'</p>'+(s.connected?'<button data-provider-disconnect="'+p+'">Disconnect</button>':s.loginUrl?'<a target="_blank" rel="noopener noreferrer" href="'+esc(s.loginUrl)+'">Open official login</a><form data-provider-login="'+p+'"><label>Authorization code or redirect URL<input type="password" name="code" required autocomplete="off"></label><button type="submit">Connect</button></form>':'')+(p==='epic'?'<button id="epicCloudImport" '+(!s.connected||epicImportBusy||epicContinuous||syncBusy?'disabled':'')+'>Import / resume Epic library and achievements</button>'+(epicImportBusy?'<button id="epicStopImport">Stop after current request</button>':'')+'<p role="status">'+esc(epicImportMessage)+'</p>':'')+'</section>'}).join('')+'<button id="providerRefresh">Refresh connection status</button> <button id="privateLibraryRefresh">Refresh imported libraries</button><p>'+['epic','gog'].map(p=>esc((p==='epic'?'Epic Games':'GOG')+': '+(privateLibraries[p]?.message||'No private snapshot loaded'))).join(' · ')+'</p></div>';
 }
 async function refreshProviders(){if(ownerState!=='signed in')return;const generation=syncGeneration;await Promise.all(['epic','gog'].map(async p=>{let state;try{state=await ownerRequest('provider-connect?provider='+p);if(state.connected&&state.refreshNeeded&&state.configured){try{await ownerRequest('provider-connect?provider='+p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'refresh'})});state=await ownerRequest('provider-connect?provider='+p)}catch(e){state.message=e.code==='reauthorization_required'?'Saved account requires reauthorization':'Account saved; automatic renewal temporarily unavailable';if(e.code==='reauthorization_required')state.connected=false}}}catch{state={...providerStates[p],message:'Connection status temporarily unavailable'}}if(generation===syncGeneration&&ownerState==='signed in')providerStates[p]=state}));if(page==='Settings')render()}
 document.addEventListener('submit',async e=>{const p=e.target.dataset.providerLogin;if(!['epic','gog'].includes(p))return;e.preventDefault();const field=e.target.elements.code;let code=field.value.trim();field.value='';try{if(code.startsWith('{'))code=JSON.parse(code).authorizationCode;else if(code.startsWith('https://')){const u=new URL(code);if(p!=='gog'||u.origin!=='https://embed.gog.com'||u.pathname!=='/on_login_success')throw Error();code=u.searchParams.get('code')}if(typeof code!=='string'||!code)throw Error();await ownerRequest('provider-connect?provider='+p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code})});await refreshProviders()}catch{providerStates[p]={...providerStates[p],message:'Connection failed. Obtain a fresh authorization code and retry.'};if(page==='Settings')render()}});
