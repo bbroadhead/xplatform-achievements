@@ -1,0 +1,60 @@
+import {authorized,json} from '../lib/security.mjs';
+import {sessionValid} from './session.mjs';
+async function get(url,params){
+ const r=await fetch(url+'?'+new URLSearchParams(params),{redirect:'error',signal:AbortSignal.timeout(10000),headers:{Accept:'application/json'}});
+ if(!r.ok)throw Error('upstream');return r.json();
+}
+async function redis(command){
+ const r=await fetch(process.env.KV_REST_API_URL,{method:'POST',headers:{Authorization:'Bearer '+process.env.KV_REST_API_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(command),redirect:'error',signal:AbortSignal.timeout(5000)});
+ if(!r.ok)throw Error('cache');const d=await r.json();if(d.error)throw Error('cache');return d.result;
+}
+const date=t=>Number(t)>0?new Date(Number(t)*1000).toISOString():null;
+async function steam(id,previous){
+ const key=process.env.STEAM_API_KEY,steamid=process.env.STEAM_USER_ID;
+ if(!key||!steamid)throw Error('configuration');
+ let definitions=previous?.definitions,schemaChecked=previous?.schemaChecked;
+ if(!Array.isArray(definitions)||Date.now()/1000-schemaChecked>86400){
+ const s=await get('https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/',{key,appid:id,l:'english'});
+ if(!s.game)throw Error('schema');
+ definitions=(s.game.availableGameStats?.achievements||[]).map(a=>({id:a.name,name:a.displayName||a.name,description:a.description||'',icon:a.icon||'',lockedIcon:a.icongray||''}));
+ schemaChecked=Math.floor(Date.now()/1000);
+ }
+ let achievements=[];
+ if(definitions.length){
+ const d=await get('https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v1/',{key,steamid,appid:id,l:'english'});
+ if(!d.playerstats?.success||!Array.isArray(d.playerstats.achievements))throw Error('progress');
+ const states=new Map(d.playerstats.achievements.map(a=>[a.apiname,a]));
+ if(states.size!==definitions.length||definitions.some(a=>!states.has(a.id)))throw Error('schema_mismatch');
+ achievements=definitions.map(a=>({...a,unlocked:Number(states.get(a.id).achieved)===1,date:date(states.get(a.id).unlocktime)}));
+ }
+ return {platform:'Steam',id,definitions,schemaChecked,achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length};
+}
+async function ra(id){
+ const y=process.env.RA_API_KEY,u=process.env.RA_USERNAME;
+ if(!y||!u)throw Error('configuration');
+ const d=await get('https://retroachievements.org/API/API_GetGameInfoAndUserProgress.php',{y,u,g:id});
+ if(!d.Achievements||typeof d.Achievements!=='object')throw Error('progress');
+ const achievements=Object.values(d.Achievements).map(a=>({id:String(a.ID),name:a.Title,description:a.Description||'',points:a.Points||0,unlocked:!!(a.DateEarned||a.DateEarnedHardcore),hardcore:!!a.DateEarnedHardcore,date:a.DateEarned||a.DateEarnedHardcore||null,hardcoreDate:a.DateEarnedHardcore||null,icon:a.BadgeName?'https://media.retroachievements.org/Badge/'+a.BadgeName+'.png':'',lockedIcon:a.BadgeName?'https://media.retroachievements.org/Badge/'+a.BadgeName+'_lock.png':''}));
+ if(!d.Title||!Number.isInteger(Number(d.NumAchievements))||Number(d.NumAchievements)!==achievements.length)throw Error('incomplete');
+ return {platform:'RetroAchievements',id,name:d.Title,achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length,hardcore:achievements.filter(a=>a.hardcore).length};
+}
+export default {async fetch(request){
+ const bearer=authorized(request);
+ if(!bearer&&!sessionValid(request))return json({error:'unauthorized'},401);
+ const url=new URL(request.url),provider=url.searchParams.get('provider'),id=url.searchParams.get('id')||'';
+ if(!['steam','ra'].includes(provider)||!/^\d{1,12}$/.test(id))return json({error:'invalid_game'},400);
+ const key='xpa:owner:progress:'+provider+':'+id;
+ try{
+ const raw=await redis(['GET',key]),previous=raw?JSON.parse(raw):null;
+ if(request.method==='GET')return json({game:previous});
+ if(request.method!=='POST')return json({error:'method_not_allowed'},405);
+ if(!bearer&&request.headers.get('origin')!=='https://xplatform-achievements.vercel.app')return json({error:'forbidden'},403);
+ if(previous&&Date.now()/1000-previous.checked<300)return json({game:previous,cached:true});
+ if(await redis(['SET',key+':cooldown','1','NX','EX',60])!=='OK')return json({error:'refresh_busy',game:previous},429);
+ try{
+ const game={...await (provider==='steam'?steam(id,previous):ra(id)),checked:Math.floor(Date.now()/1000)};
+ await redis(['SET',key,JSON.stringify(game)]);
+ return json({game,cached:false});
+ }catch{return json({error:'progress_unavailable',game:previous},502)}
+ }catch{return json({error:'cache_unavailable'},503)}
+}};
