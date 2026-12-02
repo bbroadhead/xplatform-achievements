@@ -54,6 +54,7 @@ export default {async fetch(request){
  try{
  const game={...await (provider==='steam'?steam(id,previous):ra(id)),checked:Math.floor(Date.now()/1000)};
  await redis(['SET',key,JSON.stringify(game)]);
+ await redis(['ZADD','xpa:owner:progress:index',game.checked,provider+':'+id]);
  return json({game,cached:false});
  }catch{return json({error:'progress_unavailable',game:previous},502)}
  }catch{return json({error:'cache_unavailable'},503)}
