@@ -1,4 +1,5 @@
 import {authorized,json} from '../lib/security.mjs';
+import {loadCredentials} from '../lib/vault.mjs';
 import {sessionValid} from './session.mjs';
 async function get(url,params){
  const r=await fetch(url+'?'+new URLSearchParams(params),{redirect:'error',signal:AbortSignal.timeout(10000),headers:{Accept:'application/json'}});
@@ -49,11 +50,40 @@ async function ra(id){
  if(!d.Title||!Number.isInteger(Number(d.NumAchievements))||Number(d.NumAchievements)!==achievements.length)throw Error('incomplete');
  return {platform:'RetroAchievements',id,name:d.Title,console:d.ConsoleName||'',artwork:d.ImageIcon?.startsWith('/')?'https://media.retroachievements.org'+d.ImageIcon:'',achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length,hardcore:achievements.filter(a=>a.hardcore).length};
 }
+async function epic(id){
+ const credentials=await loadCredentials('epic');
+ if(!credentials||credentials.expiresAt<=Date.now()||!credentials.profile?.id)throw Error('authorization');
+ const raw=await redis(['GET','xpa:owner:library:epic']),library=raw?JSON.parse(raw):{};
+ const game=library.games?.find(g=>g.id===id);
+ if(!game?.namespace)throw Error('missing_namespace');
+ async function gql(query,variables){
+ const r=await fetch('https://launcher.store.epicgames.com/graphql',{method:'POST',headers:{Authorization:'Bearer '+credentials.accessToken,'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({query,variables}),redirect:'error',signal:AbortSignal.timeout(10000)});
+ if(!r.ok)throw Error('upstream');const d=await r.json();if(d.errors?.length||!d.data)throw Error('graphql');return d.data;
+ }
+ const sandboxId=game.namespace;
+ const [schema,progress]=await Promise.all([
+ gql('query Definitions($sandboxId:String!,$locale:String!){Achievement{productAchievementsRecordBySandbox(sandboxId:$sandboxId,locale:$locale){totalAchievements achievements{achievement{name hidden unlockedDisplayName lockedDisplayName unlockedDescription lockedDescription unlockedIconLink lockedIconLink XP tier rarity{percent}}}}}}',{sandboxId,locale:'en-US'}),
+ gql('query PlayerAchievement($epicAccountId:String!,$sandboxId:String!){PlayerAchievement{playerAchievementGameRecordsBySandbox(epicAccountId:$epicAccountId,sandboxId:$sandboxId){records{totalUnlocked playerAchievements{playerAchievement{achievementName unlocked unlockDate}}}}}}',{sandboxId,epicAccountId:credentials.profile.id})
+ ]);
+ const s=schema.Achievement?.productAchievementsRecordBySandbox,p=progress.PlayerAchievement?.playerAchievementGameRecordsBySandbox;
+ if(!s||!Number.isInteger(s.totalAchievements)||!Array.isArray(s.achievements)||s.totalAchievements!==s.achievements.length||!p||!Object.hasOwn(p,'records'))throw Error('incomplete');
+ const records=p.records===null?[]:p.records;if(!Array.isArray(records))throw Error('progress');
+ const unlocked=new Map();
+ for(const rec of records){if(!Array.isArray(rec.playerAchievements)||!Number.isInteger(rec.totalUnlocked))throw Error('progress');const rows=rec.playerAchievements.map(x=>x.playerAchievement);if(rows.some(a=>!a?.achievementName)||rows.filter(a=>a.unlocked===true).length!==rec.totalUnlocked)throw Error('progress');for(const a of rows)if(a.unlocked===true)unlocked.set(a.achievementName,a)}
+ const ids=new Set();
+ const achievements=s.achievements.map(({achievement:a})=>{
+ if(!a?.name||ids.has(a.name))throw Error('schema');ids.add(a.name);
+ const u=unlocked.get(a.name),rarity=a.rarity?.percent;
+ return {id:a.name,name:(u?a.unlockedDisplayName:a.lockedDisplayName)||a.name,description:(u?a.unlockedDescription:a.lockedDescription)||'',icon:a.unlockedIconLink||'',lockedIcon:a.lockedIconLink||'',unlocked:!!u,date:u?.unlockDate||null,hidden:!!a.hidden,xp:a.XP,tier:a.tier,...(typeof rarity==='number'&&rarity>=0&&rarity<=100?{rarity}:{})};
+ });
+ if([...unlocked.keys()].some(k=>!ids.has(k)))throw Error('schema_mismatch');
+ return {...game,platform:'Epic Games',achievementCatalogPending:false,achievements,total:achievements.length,unlocked:unlocked.size};
+}
 export default {async fetch(request){
  const bearer=authorized(request);
  if(!bearer&&!sessionValid(request))return json({error:'unauthorized'},401);
  const url=new URL(request.url),provider=url.searchParams.get('provider'),id=url.searchParams.get('id')||'';
- if(!['steam','ra'].includes(provider)||!/^\d{1,12}$/.test(id))return json({error:'invalid_game'},400);
+ if(!['steam','ra','epic'].includes(provider)||!(provider==='epic'?/^[a-zA-Z0-9_-]{1,200}$/.test(id):/^\d{1,12}$/.test(id)))return json({error:'invalid_game'},400);
  const key='xpa:owner:progress:'+provider+':'+id;
  try{
  const raw=await redis(['GET',key]),previous=raw?JSON.parse(raw):null;
@@ -64,7 +94,7 @@ export default {async fetch(request){
  if(await redis(['SET',key+':cooldown','1','NX','EX',60])!=='OK')return json({error:'refresh_busy',game:previous},429);
  try{
  const started=Math.floor(Date.now()/1000);
- const game={...await (provider==='steam'?steam(id,previous):ra(id)),checked:started};
+ const game={...await (provider==='steam'?steam(id,previous):provider==='epic'?epic(id):ra(id)),checked:started};
  await redis(['SET',key,JSON.stringify(game)]);
  await redis(['ZADD','xpa:owner:progress:index',game.checked,provider+':'+id]);
  await redis(['SET','xpa:owner:last-game-sync:'+provider,String(game.checked)]);
