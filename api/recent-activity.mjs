@@ -19,10 +19,18 @@ async function discover(provider,library=false){
  }
  const y=process.env.RA_API_KEY,u=process.env.RA_USERNAME;
  if(!y||!u)throw Error('configuration');
- const t=Math.floor(Date.now()/1000),f=t-7*86400;
+ const now=Math.floor(Date.now()/1000);
+ const cursor=Number(await redis(['GET','xpa:owner:ra:discovery-cursor']))||now-7*86400;
+ const f=Math.max(0,Math.min(cursor,now)-300),t=Math.min(now,f+7*86400);
  const d=await get('https://retroachievements.org/API/API_GetAchievementsEarnedBetween.php',{y,u,f,t});
  if(!Array.isArray(d))throw Error('response');
- return {windowStart:new Date(f*1000).toISOString(),windowEnd:new Date(t*1000).toISOString(),events:d.map(a=>({gameId:String(a.GameID),achievementId:String(a.AchievementID),date:a.Date,hardcore:Number(a.HardcoreMode)===1})),gameIds:[...new Set(d.map(a=>String(a.GameID)))]};
+ const ids=[...new Set(d.map(a=>String(a.GameID)))];
+ if(ids.some(id=>!/^\d{1,12}$/.test(id)))throw Error('invalid event');
+ // Persist work before advancing discovery cursor. Repeated discovery is safe.
+ if(ids.length)await redis(['ZADD','xpa:owner:ra:pending','NX',...ids.flatMap(id=>[t,id])]);
+ await redis(['SET','xpa:owner:ra:discovery-cursor',String(t)]);
+ const pending=await redis(['ZRANGE','xpa:owner:ra:pending',0,99]);
+ return {catchingUp:t<now,windowStart:new Date(f*1000).toISOString(),windowEnd:new Date(t*1000).toISOString(),events:d.map(a=>({gameId:String(a.GameID),achievementId:String(a.AchievementID),date:a.Date,hardcore:Number(a.HardcoreMode)===1})),gameIds:pending};
 }
 export default {async fetch(request){
  if(!authorized(request)&&!sessionValid(request))return json({error:'unauthorized'},401);
