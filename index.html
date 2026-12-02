@@ -105,7 +105,8 @@ async function refreshData(show=false){
   if(!r.ok)throw Error('HTTP '+r.status);
   const d=await r.json();if(!Array.isArray(d.games))throw Error('Invalid data');
   publicSnapshot=d;applyPrivateLibraries();render();
-  if(show)refreshMessage('Up to date');
+  if(show&&ownerState==='signed in'){await restoreProgress();if(autoLiveSync)await synchronizeRecent();}
+  if(show)refreshMessage('Snapshot refreshed');
  }catch(e){if(show)refreshMessage('Refresh failed — try again')}
  finally{refreshing=false;if(show)refreshTimer=setTimeout(()=>refreshMessage('',false),1500)}
 }
@@ -142,7 +143,7 @@ async function checkOwner(){if(!backendAvailable)return;try{ownerState=(await ow
 document.addEventListener('submit',async e=>{
  if(e.target.id!=='ownerLogin')return;e.preventDefault();if(ownerBusy)return;
  const field=e.target.querySelector('#ownerToken');const token=field.value.trim();field.value='';ownerBusy=true;ownerMessage='Signing in…';render();
- try{await ownerRequest('session',{method:'POST',headers:{Authorization:'Bearer '+token}});ownerState='signed in';ownerMessage='Signed in securely';await refreshProviders();await refreshPrivateLibraries()}catch(err){ownerMessage=err.message}finally{ownerBusy=false;if(page==='Settings')render()}
+ try{await ownerRequest('session',{method:'POST',headers:{Authorization:'Bearer '+token}});ownerState='signed in';ownerMessage='Signed in securely';await refreshProviders();await refreshPrivateLibraries();await restoreProgress();if(autoLiveSync)await synchronizeRecent()}catch(err){ownerMessage=err.message}finally{ownerBusy=false;if(page==='Settings')render()}
 });
 document.addEventListener('click',async e=>{
  const id=e.target.closest('button')?.id;if(!['ownerLogout','itchConnect'].includes(id)||ownerBusy)return;
@@ -181,9 +182,25 @@ document.addEventListener('submit',async e=>{
 });
 const liveProgress=new Map();
 let syncGeneration=0,syncBusy=false,syncMessage='';
+let autoLiveSync=localStorage.getItem('xpa-auto-live-sync')!=='off';
+async function restoreProgress(){
+ if(!backendAvailable||ownerState!=='signed in')return;
+ const generation=syncGeneration;
+ let offset=0;
+ try{
+ for(let i=0;i<10;i++){
+ const result=await ownerRequest('progress-cache?offset='+offset);
+ if(generation!==syncGeneration||ownerState!=='signed in')return;
+ for(const g of result.games||[]){const k=gameKey(g);if(Number(g.checked)>Number(liveProgress.get(k)?.checked||0))liveProgress.set(k,g)}
+ if(result.nextOffset==null)break;offset=result.nextOffset;
+ }
+ }catch{if(generation===syncGeneration)syncMessage='Cached progress restoration incomplete'}
+ if(generation===syncGeneration&&ownerState==='signed in'){applyPrivateLibraries();render()}
+}
+document.addEventListener('change',e=>{if(e.target.id==='autoLiveSync'){autoLiveSync=e.target.checked;localStorage.setItem('xpa-auto-live-sync',autoLiveSync?'on':'off')}});
 function liveSyncPanel(){
  if(!backendAvailable||ownerState!=='signed in')return '';
- return '<div class="card"><h2>Live platform synchronization</h2><p>Refresh recent Steam and RetroAchievements progress without waiting for GitHub.</p><button id="liveSync" '+(syncBusy?'disabled':'')+'>Synchronize recent activity</button><p role="status">'+esc(syncMessage||'Ready to synchronize')+'</p></div>';
+ return '<div class="card"><h2>Live platform synchronization</h2><p>Refresh recent Steam and RetroAchievements progress without waiting for GitHub.</p><label><input type="checkbox" id="autoLiveSync" '+(autoLiveSync?'checked':'')+'> Sync on launch and refresh</label><button id="liveSync" '+(syncBusy?'disabled':'')+'>Synchronize recent activity</button><p role="status">'+esc(syncMessage||'Ready to synchronize')+'</p></div>';
 }
 async function synchronizeRecent(){
  if(syncBusy||ownerState!=='signed in')return;
@@ -222,5 +239,5 @@ function providerPanel(){
 async function refreshProviders(){if(ownerState!=='signed in')return;await Promise.all(['epic','gog'].map(async p=>{try{providerStates[p]=await ownerRequest('provider-connect?provider='+p)}catch{providerStates[p]={message:'Connection status unavailable'}}}));if(page==='Settings')render()}
 document.addEventListener('submit',async e=>{const p=e.target.dataset.providerLogin;if(!['epic','gog'].includes(p))return;e.preventDefault();const field=e.target.elements.code;let code=field.value.trim();field.value='';try{if(code.startsWith('{'))code=JSON.parse(code).authorizationCode;else if(code.startsWith('https://')){const u=new URL(code);if(p!=='gog'||u.origin!=='https://embed.gog.com'||u.pathname!=='/on_login_success')throw Error();code=u.searchParams.get('code')}if(typeof code!=='string'||!code)throw Error();await ownerRequest('provider-connect?provider='+p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code})});await refreshProviders()}catch{providerStates[p]={...providerStates[p],message:'Connection failed. Obtain a fresh authorization code and retry.'};if(page==='Settings')render()}});
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='providerRefresh'){await refreshProviders();return}const p=b.dataset.providerDisconnect;if(!['epic','gog'].includes(p)||!confirm('Disconnect this account?'))return;try{await ownerRequest('provider-connect?provider='+p,{method:'DELETE'});await refreshProviders()}catch{providerStates[p]={...providerStates[p],message:'Disconnect failed'};if(page==='Settings')render()}});
-render();await refreshData();await checkOwner();await refreshProviders();await refreshPrivateLibraries();
+render();await refreshData();await checkOwner();await refreshProviders();await refreshPrivateLibraries();await restoreProgress();if(autoLiveSync)await synchronizeRecent();
 </script></body></html>
