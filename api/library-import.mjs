@@ -18,6 +18,33 @@ export default {async fetch(request){
  if(!bearer&&request.headers.get('origin')!=='https://xplatform-achievements.vercel.app')return json({error:'forbidden'},403);
  const raw=await request.text();if(raw.length>2000000)return json({error:'snapshot_too_large'},413);
  const body=JSON.parse(raw);
+ if(platform==='gog'&&body.action==='cloud-import')return await withProviderLock('gog',async()=>{
+ const credentials=await loadCredentials('gog');
+ if(!credentials)return json({error:'not_connected'},409);
+ if(credentials.expiresAt<=Date.now())return json({error:'renewal_required'},409);
+ const games=new Map();let expected=null;
+ const old=await redis(['GET',key]),previous=new Map((old?JSON.parse(old).games:[]).map(g=>[String(g.id),g]));
+ for(let page=1;page<=20;page++){
+ const url=new URL('https://embed.gog.com/account/getFilteredProducts');
+ url.search=new URLSearchParams({mediaType:'1',page:String(page),sortBy:'title'}).toString();
+ const response=await fetch(url,{headers:{Authorization:'Bearer '+credentials.accessToken,Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(4000)});
+ if(!response.ok)return json({error:'gog_library_unavailable'},502);
+ const d=await response.json(),pages=Number(d.totalPages),count=Number(d.totalProducts);
+ if(!Array.isArray(d.products)||Number(d.page)!==page||!Number.isInteger(pages)||pages<0||pages>20||!Number.isInteger(count)||count<0||d.totalProducts==null||d.totalPages==null)return json({error:'unexpected_library_response'},502);
+ if(expected===null)expected=count;if(expected!==count)return json({error:'incomplete_library'},502);
+ for(const product of d.products){
+ const id=String(product.id??''),name=product.title;
+ if(!/^\d{1,20}$/.test(id)||typeof name!=='string'||!name.trim()||name.length>500||games.has(id))return json({error:'unexpected_library_response'},502);
+ let artwork;try{const u=new URL(String(product.image||'').replace(/^\/\//,'https://'));if(u.protocol==='https:'&&(u.hostname==='gog.com'||u.hostname.endsWith('.gog.com')))artwork=u.href}catch{}
+ games.set(id,{total:null,unlocked:null,achievementCatalogPending:true,...previous.get(id),id,name,platform:'GOG',...(artwork?{artwork}:{})});
+ }
+ if(page>=pages)break;
+ }
+ if(games.size!==expected)return json({error:'incomplete_library'},502);
+ const snapshot={games:[...games.values()],updated:new Date().toISOString(),source:'gog-cloud'};
+ await redis(['SET',key,JSON.stringify(snapshot)]);
+ return json({imported:games.size,total:games.size,updated:snapshot.updated});
+ });
  if(platform==='epic'&&body.action==='cloud-import')return await withProviderLock('epic',async()=>{
  const credentials=await loadCredentials('epic');
  if(!credentials)return json({error:'not_connected'},409);
