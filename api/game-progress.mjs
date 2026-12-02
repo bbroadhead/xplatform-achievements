@@ -28,6 +28,7 @@ async function steam(id,previous){
  if(states.size!==definitions.length||definitions.some(a=>!states.has(a.id)))throw Error('schema_mismatch');
  achievements=definitions.map(a=>({...a,unlocked:Number(states.get(a.id).achieved)===1,date:date(states.get(a.id).unlocktime)}));
  }
+ try{const rarity=await get('https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/',{gameid:id});const rates=new Map((rarity.achievementpercentages?.achievements||[]).map(a=>[a.name,Number(a.percent)]));for(const a of achievements){const p=rates.get(a.id);if(Number.isFinite(p)&&p>=0&&p<=100)a.rarity=p;}}catch{}
  return {platform:'Steam',id,...(name?{name}:{}),artwork:'https://cdn.cloudflare.steamstatic.com/steam/apps/'+id+'/library_600x900.jpg',definitions,schemaChecked,achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length};
 }
 async function ra(id){
