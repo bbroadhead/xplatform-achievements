@@ -50,6 +50,12 @@ async function ra(id){
  if(!d.Title||!Number.isInteger(Number(d.NumAchievements))||Number(d.NumAchievements)!==achievements.length)throw Error('incomplete');
  return {platform:'RetroAchievements',id,name:d.Title,console:d.ConsoleName||'',artwork:d.ImageIcon?.startsWith('/')?'https://media.retroachievements.org'+d.ImageIcon:'',achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length,hardcore:achievements.filter(a=>a.hardcore).length};
 }
+export function classifyEpicCatalog(s){
+ if(!s||!Number.isInteger(s.totalAchievements)||s.totalAchievements<0||!Array.isArray(s.achievements)||s.totalAchievements!==s.achievements.length)throw Error('incomplete');
+ const ids=s.achievements.map(x=>x?.achievement?.name);
+ if(ids.some(id=>typeof id!=='string'||!id)||new Set(ids).size!==ids.length)throw Error('schema');
+ return s.totalAchievements===0?'none':'supported';
+}
 async function epic(id,previous){
  const credentials=await loadCredentials('epic');
  if(!credentials||credentials.expiresAt<=Date.now()||!credentials.profile?.id)throw Error('authorization');
@@ -66,8 +72,7 @@ async function epic(id,previous){
  const now=Math.floor(Date.now()/1000);let schemaChecked=previous?.epicSchemaChecked||0;
  let s=previous?.namespace===sandboxId&&now-schemaChecked<86400?previous.epicSchema:null;
  if(!s){s=await fetchSchema();schemaChecked=now}
- if(!s||!Number.isInteger(s.totalAchievements)||s.totalAchievements<0||!Array.isArray(s.achievements)||s.totalAchievements!==s.achievements.length)throw Error('incomplete');
- if(s.totalAchievements===0)return {...game,platform:'Epic Games',achievementCatalogPending:false,achievementSupport:'none',epicSchema:s,epicSchemaChecked:schemaChecked,achievements:[],total:0,unlocked:0};
+ if(classifyEpicCatalog(s)==='none')return {...game,platform:'Epic Games',achievementCatalogPending:false,achievementSupport:'none',epicSchema:s,epicSchemaChecked:schemaChecked,achievements:[],total:0,unlocked:0};
  const progress=await gql('query PlayerAchievement($epicAccountId:String!,$sandboxId:String!){PlayerAchievement{playerAchievementGameRecordsBySandbox(epicAccountId:$epicAccountId,sandboxId:$sandboxId){records{totalUnlocked playerAchievements{playerAchievement{achievementName unlocked unlockDate}}}}}}',{sandboxId,epicAccountId:credentials.profile.id});
  const p=progress.PlayerAchievement?.playerAchievementGameRecordsBySandbox;
  if(!s||!Number.isInteger(s.totalAchievements)||!Array.isArray(s.achievements)||s.totalAchievements!==s.achievements.length||!p||!Object.hasOwn(p,'records'))throw Error('incomplete');
