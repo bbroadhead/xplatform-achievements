@@ -165,25 +165,27 @@ async function refreshPrivateLibraries(){
 }
 document.addEventListener('click',e=>{if(e.target.closest('button')?.id==='privateLibraryRefresh')refreshPrivateLibraries()});
 let epicProfileResult=null,epicProfileMessage='',epicProfileBusy=false;
+let epicPublicChecked='';
 function publicProfilePanel(){
  if(!backendAvailable||ownerState!=='signed in')return '';
- const p=epicProfileResult,h=p?.highlights||{};
- return '<div class="card"><h2>Epic public profile</h2><p>Test public achievement data using your Epic account ID. No Epic password required.</p><form id="epicPublicForm"><label>Epic account ID<input name="accountId" required pattern="[a-fA-F0-9]{32}" maxlength="32" autocomplete="off" autocapitalize="none"></label><button type="submit" '+(epicProfileBusy?'disabled':'')+'>Test public profile</button></form><p role="status">'+esc(epicProfileMessage)+'</p>'+(p?'<h3>'+esc(p.displayName||'Epic profile')+'</h3><p>'+esc('Games: '+(h.totalGames??'Unknown')+' · Achievements: '+(h.totalAchievements??'Unknown')+' · XP: '+(h.totalXP??'Unknown'))+'</p>':'')+'</div>';
+ const p=epicProfileResult,h=p?.highlights||{},hasData=Number(h.totalGames)>0||Number(h.totalAchievements)>0||Number(h.totalXP)>0;
+ return '<div class="card"><h2>Epic Games public connection</h2><p>Public profile access only. Full library authorization is separate.</p>'+(p?'<h3>'+esc(p.displayName||'Epic profile')+'</h3><p>Saved public profile</p><p>'+esc(hasData?'Games: '+(h.totalGames??'Unknown')+' · Achievements: '+(h.totalAchievements??'Unknown')+' · XP: '+(h.totalXP??'Unknown'):'No achievement activity returned by the public data source.')+'</p><p>Last checked: '+esc(epicPublicChecked?new Date(epicPublicChecked).toLocaleString():'Unknown')+'</p><button id="epicPublicRefresh" '+(epicProfileBusy?'disabled':'')+'>Refresh profile</button> <button id="epicPublicDisconnect" '+(epicProfileBusy?'disabled':'')+'>Disconnect public profile</button>':'<form id="epicPublicForm"><label>Epic account ID<input name="accountId" required pattern="[a-fA-F0-9]{32}" maxlength="32" autocomplete="off" autocapitalize="none"></label><button type="submit" '+(epicProfileBusy?'disabled':'')+'>Connect public profile</button></form>')+'<p role="status">'+esc(epicProfileMessage)+'</p></div>';
 }
-document.addEventListener('submit',async e=>{
- if(e.target.id!=='epicPublicForm')return;e.preventDefault();if(epicProfileBusy)return;
- const id=e.target.elements.accountId.value.trim();if(!/^[a-f0-9]{32}$/i.test(id))return;
- const epoch=libraryEpoch;epicProfileBusy=true;epicProfileResult=null;epicProfileMessage='Checking profile…';render();
+async function updateEpicPublic(method='GET',body){
+ if(ownerState!=='signed in'||epicProfileBusy)return;
+ const generation=syncGeneration;epicProfileBusy=true;epicProfileMessage='Checking profile…';if(page==='Settings')render();
  try{
- const response=await fetch('/api/public-profile?id='+encodeURIComponent(id),{credentials:'same-origin',cache:'no-store'});
- const d=await response.json();if(ownerState!=='signed in'||epoch!==libraryEpoch)return;
- if(!response.ok)throw Error(d.error==='profile_unavailable'?'Public profile not found or not indexed':'Profile request failed ('+response.status+')');
- epicProfileResult=d.profile;epicProfileMessage='Public profile retrieved';
- }catch(err){if(ownerState==='signed in'&&epoch===libraryEpoch)epicProfileMessage=err.message}finally{epicProfileBusy=false;if(page==='Settings')render()}
-});
+ const d=await ownerRequest('public-profile',{method,...(body?{headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{})});
+ if(generation!==syncGeneration||ownerState!=='signed in')return;
+ epicProfileResult=d.connected?d.profile:null;epicPublicChecked=d.checkedAt||'';epicProfileMessage=d.connected?'Public profile saved':'No saved public profile';
+ }catch{if(generation===syncGeneration)epicProfileMessage='Public profile request failed. Saved connection retained.'}
+ finally{epicProfileBusy=false;if(page==='Settings')render()}
+}
+document.addEventListener('submit',e=>{if(e.target.id!=='epicPublicForm')return;e.preventDefault();const id=e.target.elements.accountId.value.trim();if(/^[a-f0-9]{32}$/i.test(id))updateEpicPublic('POST',{id})});
+document.addEventListener('click',e=>{const id=e.target.closest('button')?.id;if(id==='epicPublicRefresh')updateEpicPublic('POST',{action:'refresh'});if(id==='epicPublicDisconnect'&&confirm('Disconnect saved Epic public profile?'))updateEpicPublic('DELETE')});
 const liveProgress=new Map();
 let syncGeneration=0,syncBusy=false,syncMessage='',platformStatus={};
-async function restoreAccountProfiles(){if(ownerState!=='signed in')return;const generation=syncGeneration;await Promise.all([checkLivePlatforms(),(async()=>{try{const r=await ownerRequest('itch-profile');if(generation===syncGeneration&&ownerState==='signed in')itchProfile=r.profile}catch{}})()]);if(page==='Settings')render()}
+async function restoreAccountProfiles(){if(ownerState!=='signed in')return;const generation=syncGeneration;await Promise.all([updateEpicPublic(),checkLivePlatforms(),(async()=>{try{const r=await ownerRequest('itch-profile');if(generation===syncGeneration&&ownerState==='signed in')itchProfile=r.profile}catch{}})()]);if(page==='Settings')render()}
 async function checkLivePlatforms(){const generation=syncGeneration;try{const result=await ownerRequest('platform-status');if(generation===syncGeneration&&ownerState==='signed in'){platformStatus=result;render()}}catch{if(generation===syncGeneration){platformStatus={};syncMessage='Connection check unavailable';render()}}}
 let autoLiveSync=localStorage.getItem('xpa-auto-live-sync')!=='off';
 async function restoreProgress(){
