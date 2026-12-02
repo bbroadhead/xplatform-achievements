@@ -5,6 +5,17 @@ async function get(url,params){
  if(!r.ok)throw Error('upstream');
  return r.json();
 }
+async function redis(command){
+ const r=await fetch(process.env.KV_REST_API_URL,{method:'POST',headers:{Authorization:'Bearer '+process.env.KV_REST_API_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(command),redirect:'error',signal:AbortSignal.timeout(5000)});
+ if(!r.ok)throw Error('cache');const d=await r.json();if(d.error)throw Error('cache');return d.result;
+}
+async function cached(name,fn){
+ const key='xpa:owner:platform-status:'+name;
+ try{const v=await redis(['GET',key]);if(v)return {...JSON.parse(v),cached:true}}catch{}
+ const result=await fn();
+ if(result.connected)try{await redis(['SET',key,JSON.stringify(result),'EX',300])}catch{}
+ return {...result,cached:false};
+}
 async function steam(){
  const key=process.env.STEAM_API_KEY,steamid=process.env.STEAM_USER_ID;
  if(!key||!steamid)return {configured:false,connected:false};
@@ -24,7 +35,7 @@ export default {async fetch(request){
  if(!authorized(request)&&!sessionValid(request))return json({error:'unauthorized'},401);
  if(request.method!=='GET')return json({error:'method_not_allowed'},405);
  const entries=await Promise.all(Object.entries({steam,ra}).map(async ([name,fn])=>{
- try{return [name,await fn()]}catch{return [name,{configured:true,connected:false,error:'profile_check_failed'}]}
+ try{return [name,await cached(name,fn)]}catch{return [name,{configured:true,connected:false,error:'profile_check_failed'}]}
  }));
  return json(Object.fromEntries(entries));
 }};
