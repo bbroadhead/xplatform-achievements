@@ -36,7 +36,7 @@ async function ra(id){
  if(!d.Achievements||typeof d.Achievements!=='object')throw Error('progress');
  const achievements=Object.values(d.Achievements).map(a=>({id:String(a.ID),name:a.Title,description:a.Description||'',points:a.Points||0,unlocked:!!(a.DateEarned||a.DateEarnedHardcore),hardcore:!!a.DateEarnedHardcore,date:a.DateEarned||a.DateEarnedHardcore||null,hardcoreDate:a.DateEarnedHardcore||null,icon:a.BadgeName?'https://media.retroachievements.org/Badge/'+a.BadgeName+'.png':'',lockedIcon:a.BadgeName?'https://media.retroachievements.org/Badge/'+a.BadgeName+'_lock.png':''}));
  if(!d.Title||!Number.isInteger(Number(d.NumAchievements))||Number(d.NumAchievements)!==achievements.length)throw Error('incomplete');
- return {platform:'RetroAchievements',id,name:d.Title,achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length,hardcore:achievements.filter(a=>a.hardcore).length};
+ return {platform:'RetroAchievements',id,name:d.Title,console:d.ConsoleName||'',artwork:d.ImageIcon?.startsWith('/')?'https://media.retroachievements.org'+d.ImageIcon:'',achievements,total:achievements.length,unlocked:achievements.filter(a=>a.unlocked).length,hardcore:achievements.filter(a=>a.hardcore).length};
 }
 export default {async fetch(request){
  const bearer=authorized(request);
@@ -49,7 +49,7 @@ export default {async fetch(request){
  if(request.method==='GET')return json({game:previous});
  if(request.method!=='POST')return json({error:'method_not_allowed'},405);
  if(!bearer&&request.headers.get('origin')!=='https://xplatform-achievements.vercel.app')return json({error:'forbidden'},403);
- if(previous&&Date.now()/1000-previous.checked<300)return json({game:previous,cached:true});
+ if(previous&&Date.now()/1000-previous.checked<300){await redis(['ZADD','xpa:owner:progress:index',previous.checked,provider+':'+id]);return json({game:previous,cached:true});}
  if(await redis(['SET',key+':cooldown','1','NX','EX',60])!=='OK')return json({error:'refresh_busy',game:previous},429);
  try{
  const game={...await (provider==='steam'?steam(id,previous):ra(id)),checked:Math.floor(Date.now()/1000)};
