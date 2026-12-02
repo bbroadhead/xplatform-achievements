@@ -33,15 +33,47 @@ export default {async fetch(request){
  if(!cursor)break;if(seen.has(cursor)||page===19)return json({error:'incomplete_library'},502);seen.add(cursor);
  }
  const old=await redis(['GET',key]),previous=old?JSON.parse(old):{games:[]};
- const games=new Map(previous.games.map(g=>[g.id,g]));let recognized=0;
- for(const record of records){
- const id=record.appName, name=record.metadata?.title||record.title;
- if(typeof id!=='string'||!id||id.length>200||typeof name!=='string'||!name||name.length>500)continue;
- recognized++;if(!games.has(id))games.set(id,{id,name,platform:'Epic Games',namespace:record.namespace||null,total:null,unlocked:null,achievementCatalogPending:true});
+ const games=new Map(previous.games.map(g=>[g.id,g]));let recognized=0,excluded=0,pending=0;
+ const groups=new Map(),metadata=new Map();
+ const valid=v=>typeof v==='string'&&/^[a-zA-Z0-9_-]{1,200}$/.test(v);
+ for(const rec of records){
+ if(!valid(rec.namespace)||!valid(rec.catalogItemId)||!valid(rec.appName)||rec.namespace==='ue'||rec.sandboxType==='PRIVATE')continue;
+ const k=rec.namespace+':'+rec.catalogItemId,oldGame=games.get(rec.appName);
+ if(oldGame?.catalogItemId===rec.catalogItemId&&Date.now()-Number(oldGame.catalogChecked)<7*86400000){metadata.set(k,{cached:oldGame});continue}
+ if(!groups.has(rec.namespace))groups.set(rec.namespace,new Set());groups.get(rec.namespace).add(rec.catalogItemId);
  }
- if(records.length&&!recognized)return json({error:'library_metadata_unrecognized',records:records.length},502);
- const snapshot={games:[...games.values()],updated:new Date().toISOString(),source:'epic-cloud',records:records.length,recognized};
- await redis(['SET',key,JSON.stringify(snapshot)]);return json({imported:recognized,updated:snapshot.updated,records:records.length,total:snapshot.games.length});
+ const batches=[];for(const [ns,set] of groups){const ids=[...set];for(let i=0;i<ids.length;i+=20)batches.push([ns,ids.slice(i,i+20)])}
+ // Bound each request; subsequent imports reuse checked metadata and process remaining batches.
+ const selected=batches.slice(0,24);
+ for(let i=0;i<selected.length;i+=6)await Promise.all(selected.slice(i,i+6).map(async ([ns,ids])=>{
+ try{
+ const url=new URL('https://catalog-public-service-prod06.ol.epicgames.com/catalog/api/shared/namespace/'+encodeURIComponent(ns)+'/bulk/items');
+ for(const id of ids)url.searchParams.append('id',id);
+ for(const [k,v] of Object.entries({includeDLCDetails:'true',includeMainGameDetails:'true',country:'US',locale:'en-US'}))url.searchParams.set(k,v);
+ const res=await fetch(url,{headers:{Authorization:'Bearer '+credentials.accessToken,Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(4000)});
+ if(!res.ok)return;const data=await res.json();
+ for(const id of ids)if(data[id]?.id===id)metadata.set(ns+':'+id,data[id]);
+ }catch{}
+ }));
+ for(const record of records){
+ const id=record.appName;if(!valid(id))continue;
+ if(record.namespace==='ue'||record.sandboxType==='PRIVATE'){excluded++;continue}
+ const item=metadata.get(record.namespace+':'+record.catalogItemId);
+ if(item?.cached){recognized++;continue}
+ if(!item){pending++;continue}
+ const categories=Array.isArray(item.categories)?item.categories.map(x=>String(x.path||'').toLowerCase()):[];
+ if(item.mainGameItem?.id||(Array.isArray(item.mainGameItemList)&&item.mainGameItemList.length)||categories.some(x=>/^(dlc|addons|add-ons|games\/addons|games\/dlc)(\/|$)/.test(x))){
+ excluded++;if(games.get(id)?.catalogItemId===record.catalogItemId&&games.get(id)?.achievementCatalogPending===true)games.delete(id);continue;
+ }
+ const name=item.title;if(typeof name!=='string'||!name.trim()||name.length>500){pending++;continue}
+ if(!categories.includes('games')&&!categories.some(x=>x.startsWith('games/'))&&item.entitlementType!=='EXECUTABLE'){pending++;continue}
+ const imgs=Array.isArray(item.keyImages)?item.keyImages:[];let artwork;
+ for(const type of ['DieselGameBoxTall','DieselGameBox','Thumbnail']){const u=imgs.find(x=>x.type===type)?.url;try{const x=new URL(u);if(x.protocol==='https:'&&(x.hostname==='epicgames.com'||x.hostname.endsWith('.epicgames.com'))){artwork=u;break}}catch{}}
+ recognized++;games.set(id,{total:null,unlocked:null,achievementCatalogPending:true,...games.get(id),id,name,platform:'Epic Games',namespace:record.namespace,catalogItemId:record.catalogItemId,catalogChecked:Date.now(),...(artwork?{artwork}:{})});
+ }
+ if(records.length&&!recognized&&pending)return json({error:'library_metadata_unrecognized',records:records.length,pending},502);
+ const snapshot={games:[...games.values()],updated:new Date().toISOString(),source:'epic-cloud',records:records.length,recognized,excluded,pending};
+ await redis(['SET',key,JSON.stringify(snapshot)]);return json({imported:recognized,updated:snapshot.updated,records:records.length,total:snapshot.games.length,excluded,pending});
  });
  if(!Array.isArray(body.games)||body.games.length>10000)return json({error:'invalid_snapshot'},400);
  const ids=new Set(),games=[];
