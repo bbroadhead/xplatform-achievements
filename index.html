@@ -78,7 +78,7 @@ let count=rows.length, max=Math.max(1,Math.ceil(count/50));activityPage=Math.min
 html+='<div class="card"><h2>'+page+' · '+count.toLocaleString()+'</h2>'+(page==='Achievements'?achievementFilter():'<p>Most recent dated unlocks, including hardcore upgrades.</p>')+achievementRows(rows.slice(activityPage*50,(activityPage+1)*50))+'<div class="pager"><button data-activity="-1" '+(!activityPage?'disabled':'')+'>Previous</button><small>'+(activityPage+1)+' / '+max+'</small><button data-activity="1" '+(activityPage+1>=max?'disabled':'')+'>Next</button></div></div>';
 }
 if(page==='Collections')html=collectionView();
-if(page==='Settings')html+=ownerPanel()+providerPanel();
+if(page==='Settings')html+=ownerPanel()+providerPanel()+publicProfilePanel();
 if(page==='Settings')html+='<div class="card"><h2>Platforms</h2><p>Choose which platforms appear in the app. Hidden platforms retain their data and collection memberships. Synchronization is unaffected.</p>'+platforms.map(([p])=>'<label class="platform-toggle">'+platformIcon(p)+'<span class="toggle-name">'+esc(p)+'</span><input type="checkbox" role="switch" aria-label="Enable '+esc(p)+'" data-platform-toggle="'+esc(p)+'" '+(platformEnabled(p)?'checked':'')+'></label>').join('')+'</div><div class="card"><h2>Integrations</h2>'+platforms.map(([p])=>'<div class="line"><strong>'+p+'</strong><small>'+esc(data.providers[p]?.status||'Not synchronized')+' · '+esc(data.providers[p]?.requests??'—')+' requests'+'</small></div>').join('')+'<p>RA last reconciliation: '+esc(data.raReconciled?new Date(data.raReconciled*1000).toLocaleString():'Never')+'</p><p>RA last unlock checkpoint: '+esc(data.raCursor?new Date(data.raCursor*1000).toLocaleString():'Never')+'</p><p>Last sync: '+esc(data.updated||'Never')+'</p><p>Credentials remain server-side. Battle.net OAuth and other provider integrations are planned.</p><a href="https://github.com/bbroadhead/xplatform-achievements/actions">GitHub Actions</a></div>';
 app.innerHTML=html;}
 function completionOptions(){return [['all','All games'],['complete','All achievements unlocked'],['mastered','Mastered'],['beaten-hardcore','Beaten (hardcore)'],['beaten-softcore','Beaten (softcore)'],['perfected','Perfect'],['started','In progress'],['unstarted','Not started'],['unknown','No achievement data']].filter(([v])=>filter==='All'||(v==='complete'?!['Steam','RetroAchievements'].includes(filter):v==='perfected'?filter==='Steam':['mastered','ra-completed','beaten-hardcore','beaten-softcore'].includes(v)?filter==='RetroAchievements':true))}
@@ -147,7 +147,7 @@ document.addEventListener('submit',async e=>{
 document.addEventListener('click',async e=>{
  const id=e.target.closest('button')?.id;if(!['ownerLogout','itchConnect'].includes(id)||ownerBusy)return;
  ownerBusy=true;ownerMessage='Working…';render();
- try{if(id==='ownerLogout'){await ownerRequest('session',{method:'DELETE'});ownerState='signed out';libraryEpoch++;privateLibraries={};applyPrivateLibraries();itchProfile=null;delete providerStates.epic;delete providerStates.gog;ownerMessage='Signed out'}else{itchProfile=(await ownerRequest('itch-profile')).profile;ownerMessage='itch.io profile retrieved'}}catch(err){ownerMessage=err.message}finally{ownerBusy=false;if(page==='Settings')render()}
+ try{if(id==='ownerLogout'){await ownerRequest('session',{method:'DELETE'});ownerState='signed out';epicProfileResult=null;epicProfileMessage='';libraryEpoch++;privateLibraries={};applyPrivateLibraries();itchProfile=null;delete providerStates.epic;delete providerStates.gog;ownerMessage='Signed out'}else{itchProfile=(await ownerRequest('itch-profile')).profile;ownerMessage='itch.io profile retrieved'}}catch(err){ownerMessage=err.message}finally{ownerBusy=false;if(page==='Settings')render()}
 });
 function applyPrivateLibraries(){
  const games=[...publicSnapshot.games],keys=new Set(games.map(gameKey));
@@ -162,6 +162,23 @@ async function refreshPrivateLibraries(){
  privateLibraries=Object.fromEntries(results);applyPrivateLibraries();render();
 }
 document.addEventListener('click',e=>{if(e.target.closest('button')?.id==='privateLibraryRefresh')refreshPrivateLibraries()});
+let epicProfileResult=null,epicProfileMessage='',epicProfileBusy=false;
+function publicProfilePanel(){
+ if(!backendAvailable||ownerState!=='signed in')return '';
+ const p=epicProfileResult,h=p?.highlights||{};
+ return '<div class="card"><h2>Epic public profile</h2><p>Test public achievement data using your Epic account ID. No Epic password required.</p><form id="epicPublicForm"><label>Epic account ID<input name="accountId" required pattern="[a-fA-F0-9]{32}" maxlength="32" autocomplete="off" autocapitalize="none"></label><button type="submit" '+(epicProfileBusy?'disabled':'')+'>Test public profile</button></form><p role="status">'+esc(epicProfileMessage)+'</p>'+(p?'<h3>'+esc(p.displayName||'Epic profile')+'</h3><p>'+esc('Games: '+(h.totalGames??'Unknown')+' · Achievements: '+(h.totalAchievements??'Unknown')+' · XP: '+(h.totalXP??'Unknown'))+'</p>':'')+'</div>';
+}
+document.addEventListener('submit',async e=>{
+ if(e.target.id!=='epicPublicForm')return;e.preventDefault();if(epicProfileBusy)return;
+ const id=e.target.elements.accountId.value.trim();if(!/^[a-f0-9]{32}$/i.test(id))return;
+ const epoch=libraryEpoch;epicProfileBusy=true;epicProfileResult=null;epicProfileMessage='Checking profile…';render();
+ try{
+ const response=await fetch('/api/public-profile?id='+encodeURIComponent(id),{credentials:'same-origin',cache:'no-store'});
+ const d=await response.json();if(ownerState!=='signed in'||epoch!==libraryEpoch)return;
+ if(!response.ok)throw Error(d.error==='profile_unavailable'?'Public profile not found or not indexed':'Profile request failed ('+response.status+')');
+ epicProfileResult=d.profile;epicProfileMessage='Public profile retrieved';
+ }catch(err){if(ownerState==='signed in'&&epoch===libraryEpoch)epicProfileMessage=err.message}finally{epicProfileBusy=false;if(page==='Settings')render()}
+});
 const providerStates={};
 function providerPanel(){
  if(!backendAvailable||ownerState!=='signed in')return '';
