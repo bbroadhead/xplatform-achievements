@@ -385999,8 +385999,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/5d583d3d6bd2f58a807af7fbe26dd1a6d46c510b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/4d57f7d5c4b12739fe578b3ae2ee9eeb68ff7bd2.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-03T23:36:52+00:00"
         },
         {
           "id": "ACH_SAW_B001A04_CS03",
@@ -386008,8 +386008,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/c88b9428650e0c14cbc2b4d917396fb14b973fa8.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/7a934cd15e43ee8627e81c73e21db3ff253e1347.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T01:53:51+00:00"
         },
         {
           "id": "ACH_SAW_B001A07_CS06",
@@ -386098,8 +386098,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/b3105e0675be00138b8dac2976d021a3c20c77e5.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/1e76d5251f4ac2fa87f231fdfe7708c90b9610d8.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T00:59:32+00:00"
         },
         {
           "id": "ACH_FIRST_FIELD_SCOUT",
@@ -386107,8 +386107,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/f4d9c27c7b1ff7e35a9b619eb12ef9b66d997e6e.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/a5d11fcab8235523683a4d0900ebb696ad791273.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T02:25:06+00:00"
         },
         {
           "id": "ACH_FIRST_SCOUT",
@@ -386116,8 +386116,8 @@
           "description": "Awarded for successfully scouting a monster for the first time.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/54ce43b5ce0bcd2a0be07c92c409a19f78409dec.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/d2bda27a2116ef96035fab9926548f112446fa49.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-03T23:37:03+00:00"
         },
         {
           "id": "ACH_FIRST_MIXTURE",
@@ -386125,8 +386125,8 @@
           "description": "Awarded for performing synthesis for the first time.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/8179ff3b4329d3e2f920fbc2394c451c11579f55.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/155d1fd674e786ab6de3e62bdebb26dbb0dd8af4.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T02:04:21+00:00"
         },
         {
           "id": "ACH_FIRST_ENHANCE_ACCESSORIE",
@@ -386143,8 +386143,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/08c8597fa53bd15bd224779ed5e26cfab6cf38b5.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/57f6c567bfcdb7a8ac4f10316ef8e41010394c6c.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T00:11:18+00:00"
         },
         {
           "id": "ACH_FIRST_FLOWER_RELEASE",
@@ -386152,8 +386152,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/c5708948c9941e30e8fa91aface6d4385b05d40f.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/13afeb80feb5256ba207239d7f60300aeeeb5d51.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T00:17:56+00:00"
         },
         {
           "id": "ACH_MONSTER_GET_100",
@@ -386341,8 +386341,8 @@
           "description": "Awarded for discovering 30% of spells and abilities.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/6577b2a186ce6097317232fef78c97f605003147.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/10e5f3eb58655cff2b33291a9776fa410a1e5afc.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T00:47:36+00:00"
         },
         {
           "id": "ACH_TOKUSEI_GET_30PERCENT",
@@ -386350,8 +386350,8 @@
           "description": "Awarded for discovering 30% of traits.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/08653fc16e3f36a690de68c1e22f8bd95284f7b1.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/dfe24a369224ea424b5e6d664a76df606fdccebb.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T01:14:44+00:00"
         },
         {
           "id": "ACH_SMALL_MEDAL_GET_40",
@@ -386386,8 +386386,8 @@
           "description": "Awarded for viewing your personal Player Card for the first time.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/fe84211d552fe271d1e721027ae373777f461301.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3681610/01c60676b821cb4d99a8862271cfd892277d5606.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-04T03:11:17+00:00"
         },
         {
           "id": "ACH_AFTER_CONTENT_CLEAR",
@@ -386400,10 +386400,10 @@
         }
       ],
       "total": 46,
-      "unlocked": 0,
+      "unlocked": 11,
       "name": "DRAGON QUEST MONSTERS: The Withered World",
-      "playtime": 0,
-      "lastPlayed": 0,
+      "playtime": 343,
+      "lastPlayed": 1796360740,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3681610/library_600x900.jpg",
       "errors": 0,
       "retryAfter": 0,
@@ -386732,9 +386732,9 @@
         }
       ],
       "schemaChecked": 1796326752,
-      "checked": 1796326752,
-      "syncedPlaytime": 0,
-      "syncedLastPlayed": 0
+      "checked": 1796390890,
+      "syncedPlaytime": 343,
+      "syncedLastPlayed": 1796360740
     },
     {
       "platform": "Steam",
@@ -1499147,13 +1499147,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-03T19:39:12+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-04T13:28:09+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 9,
-      "checkedAt": "2026-12-03T19:39:12+00:00"
+      "requests": 4,
+      "checkedAt": "2026-12-04T13:28:10+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1499165,10 +1499165,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-03T19:39:12+00:00",
+  "updated": "2026-12-04T13:28:10+00:00",
   "initialImportComplete": false,
   "raReconciled": 1796326752,
-  "raCursor": 1796326752,
+  "raCursor": 1796390889,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1499182,9 +1499182,9 @@
     "games": 1793,
     "imported": 1792,
     "remaining": 1,
-    "queued": 5,
-    "processed": 4,
-    "failed": 1,
+    "queued": 1,
+    "processed": 1,
+    "failed": 0,
     "deferred": 1
   },
   "raSyncStats": {
