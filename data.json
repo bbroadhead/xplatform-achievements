@@ -1499332,43 +1499332,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-04T13:28:09+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-05T01:04:01+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 4,
-      "checkedAt": "2026-12-04T13:28:10+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-05T01:04:01+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1796326766,
+      "attemptedAt": 1796432652,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-04T13:28:10+00:00",
+  "updated": "2026-12-05T01:04:01+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1796326752,
-  "raCursor": 1796390889,
+  "raReconciled": 1796432641,
+  "raCursor": 1796432641,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1796326752,
+  "raAwardsChecked": 1796432641,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1793,
     "imported": 1792,
     "remaining": 1,
-    "queued": 1,
-    "processed": 1,
+    "queued": 0,
+    "processed": 0,
     "failed": 0,
     "deferred": 1
   },
@@ -1499383,7 +1499383,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-03T19:39:30.916287+00:00",
+    "updated": "2026-12-05T01:04:18.156291+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
