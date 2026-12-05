@@ -615698,8 +615698,8 @@
         }
       ],
       "schemaChecked": 1796065658,
-      "errors": 5,
-      "retryAfter": 1796441952
+      "errors": 6,
+      "retryAfter": 1796715963
     },
     {
       "platform": "Steam",
@@ -924173,8 +924173,8 @@
       "total": 50,
       "unlocked": 8,
       "name": "Orb of Creation",
-      "playtime": 10628,
-      "lastPlayed": 1796259050,
+      "playtime": 10659,
+      "lastPlayed": 1796456845,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -924529,9 +924529,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796326752,
-      "syncedPlaytime": 10628,
-      "syncedLastPlayed": 1796259050,
+      "checked": 1796485563,
+      "syncedPlaytime": 10659,
+      "syncedLastPlayed": 1796456845,
       "retryAfter": 0,
       "errors": 0
     },
@@ -1017132,8 +1017132,8 @@
           "description": "Reach a Singularity Multiplier of x2+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/c6b86898c6af762190852b154c950f80b3f479e4.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/d3dff2ab1974f69bf03a6a712271d6cc8b423e45.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-05T07:15:07+00:00"
         },
         {
           "id": "ACH_632",
@@ -1017150,8 +1017150,8 @@
           "description": "Upgrade Singularity Tree Node 2 to Lv.1+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/fa683fd4ab93fe85371ea13c2bb5dac25ee356d1.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/1d09ba350b8e7f68544c6dc5686a18e878e471fd.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-05T06:51:44+00:00"
         },
         {
           "id": "ACH_634",
@@ -1017159,8 +1017159,8 @@
           "description": "Sacrifice Relic 60",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/4ee70334374d93cf90ed39138c0ee0168885f96e.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/9c46fe824700b2291f2793c28d91f2b290a7872d.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-05T06:46:35+00:00"
         },
         {
           "id": "ACH_635",
@@ -1017186,8 +1017186,8 @@
           "description": "Reach 1e20+ of all golden tarot resources",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/16c27a83bf6a19520a89777ddb672d27d55f6821.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/6b81baf222c5620b4c6a9279e05822aca26e7209.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-05T06:46:35+00:00"
         },
         {
           "id": "ACH_638",
@@ -1017195,8 +1017195,8 @@
           "description": "Buy Relic 69",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/890b1c04cdbd5cd59958e08ee0bb799be612637a.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/5536fbc6e1767caafef0c042880657e111115fba.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-05T07:05:13+00:00"
         },
         {
           "id": "ACH_639",
@@ -1017267,8 +1017267,8 @@
           "description": "Have all sacrificed Special Minerals at Level 82+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/ea9f184149f57143704652028ce25a4e0eabc0de.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/5d142335f0cad05cc227dfea20c7913cbc889647.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-05T07:05:33+00:00"
         },
         {
           "id": "ACH_648",
@@ -1018379,10 +1018379,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 630,
+      "unlocked": 636,
       "name": "Revolution Idle",
-      "playtime": 68591,
-      "lastPlayed": 1796285251,
+      "playtime": 68730,
+      "lastPlayed": 1796461531,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1023777,9 +1023777,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796326752,
-      "syncedPlaytime": 68591,
-      "syncedLastPlayed": 1796285251,
+      "checked": 1796485563,
+      "syncedPlaytime": 68730,
+      "syncedLastPlayed": 1796461531,
       "retryAfter": 0,
       "errors": 0
     },
@@ -1499523,13 +1499523,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-05T01:04:01+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-05T15:46:03+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 3,
-      "checkedAt": "2026-12-05T01:04:01+00:00"
+      "requests": 6,
+      "checkedAt": "2026-12-05T15:46:03+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1499541,10 +1499541,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-05T01:04:01+00:00",
+  "updated": "2026-12-05T15:46:03+00:00",
   "initialImportComplete": false,
   "raReconciled": 1796432641,
-  "raCursor": 1796432641,
+  "raCursor": 1796485563,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1499558,9 +1499558,9 @@
     "games": 1793,
     "imported": 1792,
     "remaining": 1,
-    "queued": 0,
-    "processed": 0,
-    "failed": 0,
+    "queued": 3,
+    "processed": 2,
+    "failed": 1,
     "deferred": 1
   },
   "raSyncStats": {
