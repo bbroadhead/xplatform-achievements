@@ -236947,8 +236947,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25107,
-      "lastPlayed": 1796251893,
+      "playtime": 25134,
+      "lastPlayed": 1796531469,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -237254,9 +237254,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796326752,
-      "syncedPlaytime": 25107,
-      "syncedLastPlayed": 1796251893,
+      "checked": 1796543272,
+      "syncedPlaytime": 25134,
+      "syncedLastPlayed": 1796531469,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -924406,8 +924406,8 @@
       "total": 50,
       "unlocked": 8,
       "name": "Orb of Creation",
-      "playtime": 10659,
-      "lastPlayed": 1796456845,
+      "playtime": 10765,
+      "lastPlayed": 1796541767,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -924762,9 +924762,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796485563,
-      "syncedPlaytime": 10659,
-      "syncedLastPlayed": 1796456845,
+      "checked": 1796543272,
+      "syncedPlaytime": 10765,
+      "syncedLastPlayed": 1796541767,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1017598,8 +1017598,8 @@
           "description": "Upgrade Singularity Tree Nodes 3-1 and 3-2 to Level 1+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/e580dfa6f7de02f620c4fe2667a8f751a2054a58.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/3f669c268f0ed198e986ab5b3f449bb11cca9c6c.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-06T03:43:47+00:00"
         },
         {
           "id": "ACH_641",
@@ -1017616,8 +1017616,8 @@
           "description": "Craft a Level 60+ Endoplasmic Reticulum",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/1c1b2b4a6441d9e2f12a754ebdd5dbaf1c12e180.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/ca8699753ff2c4616c377d05efa5a7c38cfe04b1.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-06T03:43:10+00:00"
         },
         {
           "id": "ACH_643",
@@ -1018764,10 +1018764,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 636,
+      "unlocked": 638,
       "name": "Revolution Idle",
-      "playtime": 68730,
-      "lastPlayed": 1796461531,
+      "playtime": 68757,
+      "lastPlayed": 1796529821,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1024162,9 +1024162,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796485563,
-      "syncedPlaytime": 68730,
-      "syncedLastPlayed": 1796461531,
+      "checked": 1796543272,
+      "syncedPlaytime": 68757,
+      "syncedLastPlayed": 1796529821,
       "retryAfter": 0,
       "errors": 0
     },
@@ -1499908,43 +1499908,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-06T00:14:32+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-06T07:47:52+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 3,
-      "checkedAt": "2026-12-06T00:14:32+00:00"
+      "requests": 6,
+      "checkedAt": "2026-12-06T07:47:52+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1796432652,
+      "attemptedAt": 1796543283,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-06T00:14:32+00:00",
+  "updated": "2026-12-06T07:47:52+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1796432641,
-  "raCursor": 1796516072,
+  "raReconciled": 1796543272,
+  "raCursor": 1796543272,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1796432641,
+  "raAwardsChecked": 1796543272,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1793,
     "imported": 1792,
     "remaining": 1,
-    "queued": 0,
-    "processed": 0,
+    "queued": 3,
+    "processed": 3,
     "failed": 0,
     "deferred": 1
   },
@@ -1499959,7 +1499959,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-05T01:04:18.156291+00:00",
+    "updated": "2026-12-06T07:48:05.845633+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
