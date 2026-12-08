@@ -237017,7 +237017,7 @@
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
       "playtime": 25218,
-      "lastPlayed": 1796669279,
+      "lastPlayed": 1796754066,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -237323,9 +237323,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796696205,
+      "checked": 1796755522,
       "syncedPlaytime": 25218,
-      "syncedLastPlayed": 1796669279,
+      "syncedLastPlayed": 1796754066,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -615767,8 +615767,8 @@
         }
       ],
       "schemaChecked": 1796065658,
-      "errors": 6,
-      "retryAfter": 1796715963
+      "errors": 7,
+      "retryAfter": 1797216322
     },
     {
       "platform": "Steam",
@@ -924475,8 +924475,8 @@
       "total": 50,
       "unlocked": 8,
       "name": "Orb of Creation",
-      "playtime": 10765,
-      "lastPlayed": 1796541767,
+      "playtime": 10924,
+      "lastPlayed": 1796715907,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -924831,9 +924831,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796543272,
-      "syncedPlaytime": 10765,
-      "syncedLastPlayed": 1796541767,
+      "checked": 1796755522,
+      "syncedPlaytime": 10924,
+      "syncedLastPlayed": 1796715907,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1017597,8 +1017597,8 @@
           "description": "Ascend Singularity Tree Node 1 to Ascension 1+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/79746d2d2b0031c6d88c7e5f8f79a50f5a71dc71.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/dff72bfcf720d0960e2d74c00afa766eb718f8d8.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-08T18:01:21+00:00"
         },
         {
           "id": "ACH_631",
@@ -1017642,8 +1017642,8 @@
           "description": "Have 20+ Singularities",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/6f64e249c975673b6d54bf4b84c5351372d8d308.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/96d738c156355399bc573b7d9a3ef6493e9f8d4f.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-08T18:04:31+00:00"
         },
         {
           "id": "ACH_636",
@@ -1017678,8 +1017678,8 @@
           "description": "Reach a Singularity Multiplier of x5+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/dbc1289c99bb238fe24d922f7e5c15eb5010b031.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/3565d3fa34eb26aac5986719804cb73f45e6ac22.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-08T18:04:31+00:00"
         },
         {
           "id": "ACH_640",
@@ -1017723,8 +1017723,8 @@
           "description": "Reach 1e5,000+ Refine Points",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/559e7f67464497818c0274097c425cc933d20531.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/077a4e32381014cf805edeb36d42a0f33fa590cd.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-08T17:56:32+00:00"
         },
         {
           "id": "ACH_645",
@@ -1018853,10 +1018853,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 641,
+      "unlocked": 645,
       "name": "Revolution Idle",
-      "playtime": 68834,
-      "lastPlayed": 1796669456,
+      "playtime": 68906,
+      "lastPlayed": 1796754017,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1024251,9 +1024251,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796696205,
-      "syncedPlaytime": 68834,
-      "syncedLastPlayed": 1796669456,
+      "checked": 1796755522,
+      "syncedPlaytime": 68906,
+      "syncedLastPlayed": 1796754017,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1500682,44 +1500682,44 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-08T02:16:46+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-08T18:45:22+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 5,
-      "checkedAt": "2026-12-08T02:16:45+00:00"
+      "requests": 7,
+      "checkedAt": "2026-12-08T18:45:22+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1796632337,
+      "attemptedAt": 1796755535,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-08T02:16:46+00:00",
+  "updated": "2026-12-08T18:45:22+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1796632322,
-  "raCursor": 1796696206,
+  "raReconciled": 1796755522,
+  "raCursor": 1796755522,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1796632322,
+  "raAwardsChecked": 1796755522,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1793,
     "imported": 1792,
     "remaining": 1,
-    "queued": 2,
-    "processed": 2,
-    "failed": 0,
+    "queued": 4,
+    "processed": 3,
+    "failed": 1,
     "deferred": 1
   },
   "raSyncStats": {
@@ -1500733,7 +1500733,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-07T08:32:21.268063+00:00",
+    "updated": "2026-12-08T18:45:40.375959+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
