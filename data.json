@@ -105390,15 +105390,15 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4247760/f4a0d4dac91cbc525065adc32a1129e7c5d9b0bd.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4247760/f6ab0f63e502eaf7075ab3076ed1fb12bd2310d0.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T01:21:46+00:00"
         }
       ],
       "total": 12,
-      "unlocked": 11,
+      "unlocked": 12,
       "name": "Angel Clicker",
-      "playtime": 258,
-      "lastPlayed": 1796813572,
+      "playtime": 366,
+      "lastPlayed": 1796865864,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/4247760/library_600x900.jpg",
       "definitions": [
         {
@@ -105487,9 +105487,9 @@
         }
       ],
       "schemaChecked": 1796816459,
-      "checked": 1796816459,
-      "syncedPlaytime": 258,
-      "syncedLastPlayed": 1796813572,
+      "checked": 1796872769,
+      "syncedPlaytime": 366,
+      "syncedLastPlayed": 1796865864,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5512310,
@@ -237618,8 +237618,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25257,
-      "lastPlayed": 1796756387,
+      "playtime": 25270,
+      "lastPlayed": 1796867741,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -237925,9 +237925,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796816459,
-      "syncedPlaytime": 25257,
-      "syncedLastPlayed": 1796756387,
+      "checked": 1796872769,
+      "syncedPlaytime": 25270,
+      "syncedLastPlayed": 1796867741,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -779261,8 +779261,8 @@
           "description": "Trigger a long chain reaction",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/58b0236d6c13fd87bdf963903eced1466a565b59.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/4c14def9aa79373f28eeb98cfb312ab91e7e61d7.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T02:27:59+00:00"
         },
         {
           "id": "AUTOPILOT",
@@ -779270,8 +779270,8 @@
           "description": "Fill progress bar while on auto-run",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/4fc16f940cde6429d909bd0424c98114234265aa.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/d61e0e8501a70e704eb39a54d92c0f750d8c948c.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T02:37:48+00:00"
         },
         {
           "id": "FRIEND",
@@ -779279,8 +779279,8 @@
           "description": "Spawn a friend to help you",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/62937b62cd4098ca83ada85b5bbb30a909037c5b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/e341b46ec6b3b7a8b042fe7e7f8f39a42fe8dc6b.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T02:43:02+00:00"
         },
         {
           "id": "WINTER",
@@ -779329,10 +779329,10 @@
         }
       ],
       "total": 12,
-      "unlocked": 4,
+      "unlocked": 7,
       "name": "Lyca",
-      "playtime": 54,
-      "lastPlayed": 1796100235,
+      "playtime": 114,
+      "lastPlayed": 1796871637,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3421300/library_600x900.jpg",
       "definitions": [
         {
@@ -779421,9 +779421,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796141751,
-      "syncedPlaytime": 54,
-      "syncedLastPlayed": 1796100235,
+      "checked": 1796872769,
+      "syncedPlaytime": 114,
+      "syncedLastPlayed": 1796871637,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5475482,
@@ -927446,7 +927446,7 @@
       "unlocked": 8,
       "name": "Orb of Creation",
       "playtime": 11117,
-      "lastPlayed": 1796767965,
+      "lastPlayed": 1796872029,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -927801,9 +927801,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796816459,
+      "checked": 1796872769,
       "syncedPlaytime": 11117,
-      "syncedLastPlayed": 1796767965,
+      "syncedLastPlayed": 1796872029,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1021327,8 +1021327,8 @@
           "description": "Reach 1e1,000+ Atoms",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/4429c3135b0fc6f8b8969c406118f04a028f7723.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/43845eb5f1223813ea1ac789dec76b3040757721.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T01:26:11+00:00"
         },
         {
           "id": "ACH_652",
@@ -1022403,10 +1022403,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 645,
+      "unlocked": 646,
       "name": "Revolution Idle",
-      "playtime": 68906,
-      "lastPlayed": 1796754017,
+      "playtime": 68939,
+      "lastPlayed": 1796867939,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1027801,9 +1027801,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796755522,
-      "syncedPlaytime": 68906,
-      "syncedLastPlayed": 1796754017,
+      "checked": 1796872769,
+      "syncedPlaytime": 68939,
+      "syncedLastPlayed": 1796867939,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1505792,43 +1505792,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-09T11:40:59+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-10T03:19:29+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 22,
-      "checkedAt": "2026-12-09T11:40:59+00:00"
+      "requests": 8,
+      "checkedAt": "2026-12-10T03:19:29+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1796755535,
+      "attemptedAt": 1796872783,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-09T11:40:59+00:00",
+  "updated": "2026-12-10T03:19:29+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1796755522,
-  "raCursor": 1796816459,
+  "raReconciled": 1796872769,
+  "raCursor": 1796872769,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1796755522,
+  "raAwardsChecked": 1796872769,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1801,
     "imported": 1800,
     "remaining": 1,
-    "queued": 11,
-    "processed": 11,
+    "queued": 5,
+    "processed": 5,
     "failed": 0,
     "deferred": 1
   },
@@ -1505843,7 +1505843,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-08T18:45:40.375959+00:00",
+    "updated": "2026-12-10T03:19:46.570996+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
