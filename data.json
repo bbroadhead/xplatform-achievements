@@ -237767,8 +237767,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25270,
-      "lastPlayed": 1796867741,
+      "playtime": 25495,
+      "lastPlayed": 1796939239,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -238074,9 +238074,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796872769,
-      "syncedPlaytime": 25270,
-      "syncedLastPlayed": 1796867741,
+      "checked": 1796943894,
+      "syncedPlaytime": 25495,
+      "syncedLastPlayed": 1796939239,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -779484,8 +779484,8 @@
           "description": "Fill the field with snow",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/12e876d536faae737e23a49e723238210cfbe2be.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/aa785f4dcbc3fa57e7c5892730a0849019ac4c0f.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T03:54:20+00:00"
         },
         {
           "id": "TIRELESS",
@@ -779493,8 +779493,8 @@
           "description": "Exceed 30,000 energy",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/898c036a7c82a8423de59f6628d3114cecd1767b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/0f6f39bb9aa373bd69924656103f1ac68de348bc.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T03:38:19+00:00"
         },
         {
           "id": "MONSOON",
@@ -779502,8 +779502,8 @@
           "description": "Make it rain for the first time",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/c4cb94e0f4d806ecf38d6267a41a22b8e2253e3e.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/07f0655e097503986e3eb58f422ef0fc051fc911.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T04:16:23+00:00"
         },
         {
           "id": "ETERNAL",
@@ -779525,10 +779525,10 @@
         }
       ],
       "total": 12,
-      "unlocked": 7,
+      "unlocked": 10,
       "name": "Lyca",
-      "playtime": 114,
-      "lastPlayed": 1796871637,
+      "playtime": 427,
+      "lastPlayed": 1796890454,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3421300/library_600x900.jpg",
       "definitions": [
         {
@@ -779617,9 +779617,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796872769,
-      "syncedPlaytime": 114,
-      "syncedLastPlayed": 1796871637,
+      "checked": 1796943894,
+      "syncedPlaytime": 427,
+      "syncedLastPlayed": 1796890454,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5475482,
@@ -927625,8 +927625,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/2f27c04658c830cebb90e0d8b9463a7d5f9c57b9.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/b20fd03f16552cf8723d00ae90158e3cdafe1382.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-10T18:33:57+00:00"
         },
         {
           "id": "ORB_MINIMALISM",
@@ -927639,10 +927639,10 @@
         }
       ],
       "total": 50,
-      "unlocked": 8,
+      "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 11117,
-      "lastPlayed": 1796872029,
+      "playtime": 11696,
+      "lastPlayed": 1796941545,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -927997,9 +927997,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796872769,
-      "syncedPlaytime": 11117,
-      "syncedLastPlayed": 1796872029,
+      "checked": 1796943894,
+      "syncedPlaytime": 11696,
+      "syncedLastPlayed": 1796941545,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1022601,8 +1022601,8 @@
       "total": 770,
       "unlocked": 646,
       "name": "Revolution Idle",
-      "playtime": 68939,
-      "lastPlayed": 1796867939,
+      "playtime": 69179,
+      "lastPlayed": 1796940131,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1027997,9 +1027997,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796872769,
-      "syncedPlaytime": 68939,
-      "syncedLastPlayed": 1796867939,
+      "checked": 1796943894,
+      "syncedPlaytime": 69179,
+      "syncedLastPlayed": 1796940131,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1505988,13 +1505988,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-10T03:19:29+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-10T23:04:54+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 8,
-      "checkedAt": "2026-12-10T03:19:29+00:00"
+      "requests": 7,
+      "checkedAt": "2026-12-10T23:04:54+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1506006,10 +1506006,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-10T03:19:29+00:00",
+  "updated": "2026-12-10T23:04:54+00:00",
   "initialImportComplete": false,
   "raReconciled": 1796872769,
-  "raCursor": 1796872769,
+  "raCursor": 1796943894,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1506023,8 +1506023,8 @@
     "games": 1801,
     "imported": 1800,
     "remaining": 1,
-    "queued": 5,
-    "processed": 5,
+    "queued": 4,
+    "processed": 4,
     "failed": 0,
     "deferred": 1
   },
