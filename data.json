@@ -478991,6 +478991,2138 @@
     },
     {
       "platform": "Steam",
+      "id": "4098230",
+      "achievements": [
+        {
+          "id": "100",
+          "name": "100%",
+          "description": "Finish the game",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4d677d03ba679891646b2810f8d421dd8a1c48b3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:30:43+00:00"
+        },
+        {
+          "id": "A",
+          "name": "A is for Angora",
+          "description": "Find all cats in Normal Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/630e988e281fa087a9bfaa008058543dc2d87af8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:29:18+00:00"
+        },
+        {
+          "id": "B",
+          "name": "B is for Bobcat",
+          "description": "Find all hidden cats in Normal Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8dd6bf5840b5d5e7f71dbe9494438481c0e8897b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:30:01+00:00"
+        },
+        {
+          "id": "C",
+          "name": "C is for Cattitude",
+          "description": "Find all cats in Expert Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9236908e1285f734eba404b4baa84d1358d1cb03.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:58:12+00:00"
+        },
+        {
+          "id": "D",
+          "name": "D is for Domestic",
+          "description": "Find all items in Expert Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e838d3baaeeaccf9313e64952dbad9f811bb8751.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:57:52+00:00"
+        },
+        {
+          "id": "E",
+          "name": "E is for Exotic",
+          "description": "Find all cats in Normal Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d41980fff8e36e86421a97d4b09876c0195504e8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:35:13+00:00"
+        },
+        {
+          "id": "F",
+          "name": "F is for Feline",
+          "description": "Find all hidden cats in Normal Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cb1a9a59f279c653ff314110ad6f729ad7591b4b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:35:58+00:00"
+        },
+        {
+          "id": "G",
+          "name": "G is for Ginger",
+          "description": "Find all cats in Expert Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7bb6521ccfcf6f03be21b41b7940dd21e1e150e0.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:56:58+00:00"
+        },
+        {
+          "id": "H",
+          "name": "H is for Hairball",
+          "description": "Find all items in Expert Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/855f794cf40cae0861cfcc53daf50af811bb5300.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:55:12+00:00"
+        },
+        {
+          "id": "I",
+          "name": "I is for Instinct",
+          "description": "Find all cats in Normal Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2037b7de0217d9025ca1291f68b9bcaa645b5520.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T04:00:58+00:00"
+        },
+        {
+          "id": "J",
+          "name": "J is for Jaguar",
+          "description": "Find all hidden cats in Normal Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a9eee5d19606b14d1a7194c01e59e33450312ab2.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:32:21+00:00"
+        },
+        {
+          "id": "K",
+          "name": "K is for Kitten",
+          "description": "Find all cats in Expert Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/52e0f0238800b78a39a5e502414e538c6add0608.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:53:58+00:00"
+        },
+        {
+          "id": "L",
+          "name": "L is for Lynx",
+          "description": "Find all items in Expert Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/690343c9f095805bfe600e9fca9bb0c286d3568c.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:51:14+00:00"
+        },
+        {
+          "id": "M",
+          "name": "M is for Meow",
+          "description": "Find all cats in Normal Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/814678172e069f9fd55f517dcd013fc3ecf34d44.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:46:15+00:00"
+        },
+        {
+          "id": "N",
+          "name": "N is for Neko",
+          "description": "Find all hidden cats in Normal Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9b2b4b39e4735e5b8b8471c1436c99bd2e82855d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:45:32+00:00"
+        },
+        {
+          "id": "O",
+          "name": "O is for Ocelot",
+          "description": "Find all cats in Expert Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/47831e3d15a9d3b1a7a737bbb4769f147b374a61.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:08:48+00:00"
+        },
+        {
+          "id": "P",
+          "name": "P is for Purr",
+          "description": "Find all items in Expert Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/dc0f8e665683683ef3504347ab5aa42f722edb5d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:07:54+00:00"
+        },
+        {
+          "id": "Q",
+          "name": "Q is for Quiet",
+          "description": "Find all cats in Normal Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/bbc30c0980f35c608a695d0d92634f5e0c815d9e.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:44:27+00:00"
+        },
+        {
+          "id": "R",
+          "name": "R is for Ragdoll",
+          "description": "Find all hidden cats in Normal Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9f95c9150346ce86b5416e5f125b2342fa7d70ad.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:45:08+00:00"
+        },
+        {
+          "id": "S",
+          "name": "S is for Stray",
+          "description": "Find all cats in Expert Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ac13be9e0c593b17b3680396625cdf96bdfedb66.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:06:21+00:00"
+        },
+        {
+          "id": "T",
+          "name": "T is for Tabby",
+          "description": "Find all items in Expert Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7ac3f33ff5456b30ba25a74ff0b5ae59fbfcd917.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:04:25+00:00"
+        },
+        {
+          "id": "U",
+          "name": "U is for Unique",
+          "description": "Find all cats in Normal Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4e4c70cde13c578389db7a1ec5676f555a132029.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:41:57+00:00"
+        },
+        {
+          "id": "V",
+          "name": "V is for Vet",
+          "description": "Find all hidden cats in Normal Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d6133928d719201400c109902c1a71f3210f5120.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:42:40+00:00"
+        },
+        {
+          "id": "W",
+          "name": "W is for Whisker",
+          "description": "Find all cats in Expert Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a949e0d79d003f1a85aa549fc4d9438a23a3ce61.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:02:55+00:00"
+        },
+        {
+          "id": "X",
+          "name": "X is for Xaninho",
+          "description": "Find all items in Expert Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/da6a0475f160436ac0ea43e80f9cdcda885de0b7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:02:43+00:00"
+        },
+        {
+          "id": "Y",
+          "name": "Y is for Yarn",
+          "description": "Find all cats in Normal Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/31b9582d8ae0478260679419654a8af3dc7e1fb4.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:48:09+00:00"
+        },
+        {
+          "id": "Z",
+          "name": "Z is for Zoomies",
+          "description": "Find all hidden cats in Normal Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/138972c37ead8c8f5ab8abd11860d11c4cc675d5.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:47:38+00:00"
+        },
+        {
+          "id": "exclamation",
+          "name": "Exclamation",
+          "description": "Find all cats in Expert Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d3585adce7bcb4416912893835f9edcba567e8d5.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:30:09+00:00"
+        },
+        {
+          "id": "question",
+          "name": "Question",
+          "description": "Find all items in Expert Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/186b7925572cd1530600313373862e962cb8a7c0.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:28:19+00:00"
+        },
+        {
+          "id": "paw",
+          "name": "Paw",
+          "description": "Find all cats in Normal Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a7a7563d57c4f76987470c784fe323584a45ee6c.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T03:50:32+00:00"
+        },
+        {
+          "id": "paleoquest",
+          "name": "True Paleontologist",
+          "description": "Find all the Paleontologist Items in Normal Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/75b4deb219e26c61a248c2ed9309013313561340.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:36:04+00:00"
+        },
+        {
+          "id": "policequest",
+          "name": "True Policeman",
+          "description": "Find all the Policeman Items in Normal Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4227f6c1569d66a4928c31f3bb99010a10d2940a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:46:20+00:00"
+        },
+        {
+          "id": "sciencequest",
+          "name": "True Scientist",
+          "description": "Find all the Scientist Items in Normal Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/254e15da1aa6c29cf982a589fe59484e2f315611.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T05:48:18+00:00"
+        },
+        {
+          "id": "timeattack",
+          "name": "Fast Kitty",
+          "description": "Enter Time Attack Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/409e54bf804ad458a5105b8c4a283204eaba334c.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:30:43+00:00"
+        },
+        {
+          "id": "welcome",
+          "name": "Welcome",
+          "description": "Welcome to Flats Full of Cats",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c612d878dab3cd3209bdbc528b913b9d548350e7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T03:41:22+00:00"
+        },
+        {
+          "id": "heart",
+          "name": "Love",
+          "description": "Find all hidden cats in Normal Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b6465d9f8ddfcbc6d2dbc5d1d38d440dea157d3a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T03:51:57+00:00"
+        },
+        {
+          "id": "e1",
+          "name": "Cat",
+          "description": "Find all cats in Expert Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b8113c16e7812e683861a3915218045527857642.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:23:04+00:00"
+        },
+        {
+          "id": "e2",
+          "name": "Bracket",
+          "description": "Find all items in Expert Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/df53c161ad6a9bc7f22ab63d895030699e1fe283.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:26:04+00:00"
+        },
+        {
+          "id": "e3",
+          "name": "Brace",
+          "description": "Find all cats in Normal Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5ea0967e722ac3fa5c46675b51ab8f3f73ef2120.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T03:45:48+00:00"
+        },
+        {
+          "id": "e4",
+          "name": "Crown",
+          "description": "Find all hidden cats in Normal Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/941755e6f7e921d4d3efee202ea91247fac35d22.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T03:56:31+00:00"
+        },
+        {
+          "id": "e5",
+          "name": "Home",
+          "description": "Find all cats in Expert Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cc20586bf8d2e1f79be19e6e1b66d5ef46a5814d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:16:26+00:00"
+        },
+        {
+          "id": "e6",
+          "name": "Star",
+          "description": "Find all items in Expert Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8566c8d1dad73f26951b840288e87ea39932f507.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg",
+          "unlocked": true,
+          "date": "2026-12-11T06:20:11+00:00"
+        },
+        {
+          "id": "monst1_swamphidden",
+          "name": "Dark Forest",
+          "description": "Find all hidden cats in Normal Mode (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9cc4678dbbf93b7d009c7e623359bc49264f1a1d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/92896f9e93038d9ec535e409c3c521d2e2030fad.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_swamp",
+          "name": "Moss",
+          "description": "Find all cats in Normal Mode (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d16d657537507415d0afbada51e745f3f787a71a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cb1a43b7e72320d04360e3918a9790f757d3e5ee.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_mummyhidden",
+          "name": "Obelisk",
+          "description": "Find all hidden cats in Normal Mode (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9f8d0f0931db79e0484d16d1c0c03a77f007e5fb.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6140a4a34cdf110402bd4152af37ff4c2971cfe5.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_mummy",
+          "name": "Rags",
+          "description": "Find all cats in Normal Mode (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d6f4ce0df814d862183cf0e121bffeee87bd6566.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/81b47ebb932d98ddfde8375a13dd0d297699042c.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_items",
+          "name": "Parts & Symbols",
+          "description": "Find all quest items (Bugs & Bolts)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/00175d7369e2201df6d22df17aa264c1447770c8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f4b2e0fb63910dda126a64c088b3828e8159bc04.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_frankhidden",
+          "name": "Fuse",
+          "description": "Find all hidden cats in Normal Mode (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/089a49c8ccee95f7b18036c5e635d0c42a6c27f9.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a57efe7e55637372c6263b79a6a847e307eeb5a1.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_frank",
+          "name": "Stitched",
+          "description": "Find all cats in Normal Mode (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/02109153c9f5cf91e3ddff11185b3275406708ea.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4cb0e8fc90a010c706dcf3f57e96866553f29eea.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_100hard",
+          "name": "Lino is not Scared",
+          "description": "Complete Expert Mode (Bugs & Bolts)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/593d92ca35208b19c18c11823c7297d781be4baf.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c99eae350ee06e4ddd2654fee35ca3c473be5e6c.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_swamphard",
+          "name": "L (Gold)",
+          "description": "Find all cats in Expert Mode (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1030fde3fcff5192ef1be770208b4532c0616c1b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/495b9375b0a9bbf838465f73dc7e4427b8f7bcda.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_mummyhard",
+          "name": "K (Gold)",
+          "description": "Find all cats in Expert Mode (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5cd682ccc5f59ce725a12267815e4fd2d215f609.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/788d9cdb1e1f1a009d0db5b245d564daa3cc31d4.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_frankhard",
+          "name": "J (Gold)",
+          "description": "Find all cats in Expert Mode (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a067d8b0f87403b818f91f65850f931ccf08d189.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/68852990673aadeaff4438aa20ad52dbefa8c761.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_swamphard_item",
+          "name": "I (Gold)",
+          "description": "Find all items (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d8ff8785c2bdcd29d30ab87eff836846b1eb4495.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9c93f4f8d24b32c835dbf1d505609dde23ad2d95.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_mummyhard_item",
+          "name": "H (Gold)",
+          "description": "Find all items (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d3e83b514132cda949b012016e93d1c10ae75325.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/73d0e531177ee8ce89e9315e93c068d496c8672c.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_frankhard_item",
+          "name": "G (Gold)",
+          "description": "Find all items (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c37cc9a61c7d622efb255357080821538320da6f.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/58adca1c31f3d7363d8d188f875714943ed647b5.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_redhidden",
+          "name": "Basket",
+          "description": "Find all hidden cats in Normal Mode (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a52a5be5b75a8bc0501bfec5c9ef33004fd191f7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e59bb0e5ed82dd52a87a743ca0ffd9a65e1278fb.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_red",
+          "name": "Riding Hood",
+          "description": "Find all cats in Normal Mode (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ea4b01bbc1b974d572a1b04d2f442eb81216d636.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/24414bd8da1544b36b9335173b50637f607bef2a.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_pigshidden",
+          "name": "Architect",
+          "description": "Find all hidden cats in Normal Mode (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f6da711713fa48c506ec0225abf6a98891d5b3ed.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/af97401fe7d9a78434f6947462ec3c2103e7e136.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_pigs",
+          "name": "Hammer",
+          "description": "Find all cats in Normal Mode (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/12da89bc6832800c51993ee8b9c349a4f071a083.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d1c7114ce69365c209f67960982838a94effce45.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_items",
+          "name": "Souvenirs & Hats",
+          "description": "Find all quest items (Capes & Curses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d42d190491038aab07d83c7679c1b8dcda270a54.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e8dd6bf7e1fcc9c41a9e5a384f7d69e944abacc3.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_beautyhidden",
+          "name": "Rose",
+          "description": "Find all hidden cats in Normal Mode (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2d26d88f387df8ebc71575e7048f4aa52dd5c41b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6c7dc42eb27845cfa54a05e71a8baf4140942d5a.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_beauty",
+          "name": "Glass",
+          "description": "Find all cats in Normal Mode (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c420a5229d33041ad461c66de7fa1ddd42ae2534.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b5c05a92d95dc1dd02ab9aceee70dd4c64645b6c.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_100story",
+          "name": "Capes & Curses",
+          "description": "Complete Normal Mode (Capes & Curses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8d449d5fe17073c1b633bff6652dae89ffa03b67.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/56600186cd29f4d0f2fddd3d7d3a150f51e03178.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_100hard",
+          "name": "Grandma Judy",
+          "description": "Complete Expert Mode (Capes & Curses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f15f29cec3679f05fb5b1688efdb371e9a6a5ebc.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9d7db003fdae0064a7515dd2b706f27230998804.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_redhard",
+          "name": "S (Gold)",
+          "description": "Find all cats in Expert Mode (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/71c3edac93938a10694ea09a2589961d69a338d6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/10ee43838494e1819895afabd54b70363ce9d8ae.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_pigshard",
+          "name": "X (Gold)",
+          "description": "Find all cats in Expert Mode (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9686f0aade2c8fffa736a03e4af405223e128391.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1730ab6d407eb121a7a44b86137dbb3e307456ee.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_beautyhard",
+          "name": "W (Gold)",
+          "description": "Find all cats in Expert Mode (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/55e6e673ec9727661a5812759653f6277f01c19b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8a05ca535b6dd1a5098efd74df0d6cd258ef3dbe.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_redhard_item",
+          "name": "V (Gold)",
+          "description": "Find all items (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/21310c6773d501fcd673acf9586a81c26eb374bc.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a27dc1a0d589c6606860da1aeda2e15c08d8ba03.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_pigshard_item",
+          "name": "U (Gold)",
+          "description": "Find all items (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a95c65edbf4719f5e9dc74c4be24a919f7d6389f.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f3564aaf98bc5d6020ba5098c2eac6e5a4952187.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "tales1_beautyhard_item",
+          "name": "T (Gold)",
+          "description": "Find all items (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a0f71dfcbb11eea5e93082c5ea16dc67ac755fb3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ae3cf739daa84ba78c659ed5eb9e801051fc9364.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst1_100story",
+          "name": "Bugs & Bolts",
+          "description": "Complete Normal Mode (Bugs & Bolts)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/29ca3a36479d73dd5c22422a2f77cf04c0177301.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f0ce4b2103986190705ac3e582eb4624b9e2bf19.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_peasanthidden",
+          "name": "Straw",
+          "description": "Find all hidden cats in Normal Mode (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/168c0edd09531aa90778c4afaed0fa8f21cf0b46.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6c8c6eb6aee5f67a63fc8bc12d3db3860637b801.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_peasant",
+          "name": "Home",
+          "description": "Find all cats in Normal Mode (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8c129a5c3d9e6aa0810691121df0418625a3379a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0b074a6451519e7a656b22d2f7205c1f4bebcd42.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_kinghidden",
+          "name": "Sword",
+          "description": "Find all hidden cats in Normal Mode (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fe608322b60ffc828960dd1d137eca13f77a9d98.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/70caa8e43648204f811b2589637282ff18aa5f7b.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_king",
+          "name": "Crown",
+          "description": "Find all cats in Normal Mode (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9f3f97d43b9674071273c1fdf7b761c57124ecf7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8286d679ee1379a5e39c280f6b4ce631a4586abc.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_items",
+          "name": "Relics & Cards",
+          "description": "Find all quest items (Gold & Candles)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e981b0fe408f2c427758a322dcbeabcb3ffa8c89.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/29a817c1a46d13c8347c5da040ab416d136f15c7.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_churchhidden",
+          "name": "Cleric",
+          "description": "Find all hidden cats in Normal Mode (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/67feef6ab8bb7774df6905716c28a406acc68700.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/09384e85ba0e4aed196d791d5272f9a98488f8a1.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_church",
+          "name": "Father",
+          "description": "Find all cats in Normal Mode (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/69cd46b448f0e437d03e49b0cfaa387e67645b30.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cf54698557cb3cd4a98cbddae8b3dc01093a48d6.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_100story",
+          "name": "Gold & Candles",
+          "description": "Complete Normal Mode (Gold & Candles)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4c2a1747eb6de1bf3ef124c9d233a3a9a2ba5747.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c5135a9b13fe50bd19acd6da13cdf3cac87557dd.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_100hard",
+          "name": "Sir Giovani",
+          "description": "Complete Expert Mode (Gold & Candles)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/668aeb2e89130235f0c8098ece4d4308b31f74fd.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fb356b1270505c170b30f88fb8943dc2bc9236c4.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_peasanthard",
+          "name": "F (Gold)",
+          "description": "Find all cats in Expert Mode (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/52b19b21741af4447b5ade04f99811adcdd85fbe.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fd5042b0b52b59c9951a5bccdaa5d0f8c6be96fd.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_kinghard",
+          "name": "E (Gold)",
+          "description": "Find all cats in Expert Mode (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/87b2b0d45c9ccbeee93c58ab6f19a16ab5fbdbee.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8be3ea993980a3836dba0194e457e06254fe1786.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_churchhard",
+          "name": "D (Gold)",
+          "description": "Find all cats in Expert Mode (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/abde7b8ee3e4bc24df5a4768f5d945fe5a28844d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/93217c73302bfc48c3ee0b44f04d2c2a3873c5ae.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_peasanthard_item",
+          "name": "C (Gold)",
+          "description": "Find all items (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/caa1ecb72df64ac626cc1cbfa370d50d13528784.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/85a0686627b969b848814b518bb7f157cad7429f.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_kinghard_item",
+          "name": "B (Gold)",
+          "description": "Find all items (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a927a09acb5459277152ad0a614bc84474886108.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/da10bc99ccf9abc0f69a1747b15bbb95523afb89.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist1_churchhard_item",
+          "name": "A (Gold)",
+          "description": "Find all items (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/56d25b3cc3a76e05bea02e0922e0a27eead5b2d3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2bfaf0096545c9bfc4643294f1d83f8442d844d4.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_witchhidden",
+          "name": "Cauldron",
+          "description": "Find all hidden cats in Normal Mode (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/61b27b77e21b1ba40a90951034398ec1208f39f6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/31d2ebcdb57dfac166315564c6e810e83888b92a.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_witch",
+          "name": "Magical",
+          "description": "Find all cats in Normal Mode (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7f29b0d8c87d07b69063d09c556d5d42a35d8696.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f402d2ecb66844fda607ff63abb20efb2c7d232f.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_onihidden",
+          "name": "Lucille",
+          "description": "Find all hidden cats in Normal Mode (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8065e4ddabdadfd83a5f7f3feb4447a7c389bb29.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f66519831ec464abfd636379db3db1b2d746bc86.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_oni",
+          "name": "Horns",
+          "description": "Find all cats in Normal Mode (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0787fb7691ba948f53f6734cf86c2c152354540b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cf81a824bfc80c85bd23498ed52ec7caf4e48dc6.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_items",
+          "name": "Food & Gadjets",
+          "description": "Find all quest items (Potions & Masks)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/01c670f3002892cdf980ab01cb13c1092327ad5a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c68c45f855d9786868bbbba35a4e3e4eb6de5256.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_alienhidden",
+          "name": "Extraterrestrial",
+          "description": "Find all hidden cats in Normal Mode (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/402d4113ef51fb1b81396f65175ee072de152880.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e992f9ede1384fea65944b1b5567d8c8f442c48d.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_alien",
+          "name": "Green Cat",
+          "description": "Find all cats in Normal Mode (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4fea144cd681e17af077e68fde66a3806c731c8b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fdf4478e74486aa13598acad62789ebeaea9e8fc.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_100story",
+          "name": "Potions & Masks",
+          "description": "Complete Normal Mode (Potions & Masks)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/82039084713b1de55559d964f44467ad717d3b83.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6ae209737b8f9e2d31d0e96c48a88c49e3c4a4c2.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_100hard",
+          "name": "Cath's Magic",
+          "description": "Complete Expert Mode (Potions & Masks)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8035251d07e88bd009b1c5a20096f94a2b681da3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ce463f69fc6381ffa5261537294864c3c7a5d19f.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_witchhard",
+          "name": "5 (Gold)",
+          "description": "Find all cats in Expert Mode (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9e8c77e3c6b6ff2b67eb9a372b4d9ea489243080.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7dd8a618d15f5e35dc9e2409681b1fb8f7b82eae.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_onihard",
+          "name": "4 (Gold)",
+          "description": "Find all cats in Expert Mode (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/136672857143d87566044c23d94df1a8f8278280.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6873b3f7c13bef339b71276eb4fe922e921c1422.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_alienhard",
+          "name": "3 (Gold)",
+          "description": "Find all cats in Expert Mode (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/77a414a1e94e42459ed21a06050538ff82ccce17.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9cd41019767f8c0196adfdec02fd1c648a6b20b5.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_witchhard_item",
+          "name": "2 (Gold)",
+          "description": "Find all items (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ab215ba2e855e66e1dbcdf3e24296a3e386c7927.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/bacb57e73c3df65da6aac37151dd542cfd3fc246.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_onihard_item",
+          "name": "1 (Gold)",
+          "description": "Find all items (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b5f6389b68608fa483f406af2e6bc1ff7c66c7ad.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/957a4d3b48cfbc36d4e0a2cb5f430e1501d91b99.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "monst2_alienhard_item",
+          "name": "0 (Gold)",
+          "description": "Find all items (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/25fb392e7bb38232f73284ea6d4c9688c32adfa1.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1417af9de66694c17eab822b2c8b63160eb809e1.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_stonehidden",
+          "name": "Club",
+          "description": "Find all hidden cats in Normal Mode (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/96f8457577a497d10d7dbb053ec19b3b1226cb09.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4586d696521834ce259218298fdd6efc29d560f3.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_stone",
+          "name": "Leather",
+          "description": "Find all cats in Normal Mode (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/420e3e08e519eac3146299b05e2d7ddb9ed80a62.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/3ce6984873a87bf50e6e1404d84063e583e53ae6.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_junglehidden",
+          "name": "Life Finds a Way",
+          "description": "Find all hidden cats in Normal Mode (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0a22624eb4c3d6502ef3cfaee2a4a1f91e0a8100.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ece8762b55b45c304ff5eabbd42bd4d8ffc7082d.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_jungle",
+          "name": "Cotton",
+          "description": "Find all cats in Normal Mode (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/abe886f740e9030099c5918632d8959e0d8b6545.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5932430331788fd778bc961002efcdf82cdd75f5.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_items",
+          "name": "Flies & Insects",
+          "description": "Find all quest items (Spines & Stones)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d00f2d9540c8efb2dbf162a5910c54c9f9971a63.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0b42c6fd2a0485412ddca11824d53f2dd4b8ee4d.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_icehidden",
+          "name": "Spear",
+          "description": "Find all hidden cats in Normal Mode (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2948901b41844974ca9a046a2974ab66a8861d86.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5da68001da39c5ff41ec7649853329a4b588c2dc.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_ice",
+          "name": "Fur",
+          "description": "Find all cats in Normal Mode (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a50c0efe0035c20f6038ee086b621523c90f25f4.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/842217db196744584261390872e77b4f953b9410.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_100story",
+          "name": "Spines & Stones",
+          "description": "Complete Normal Mode (Spines & Stones)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8e0cc419bc0dbbde674ca3a8850ce3a6156eaf17.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ea1eb68ab84ac18adf7c4df36274ed98acd043e0.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_100hard",
+          "name": "Smilodon Fofiño",
+          "description": "Complete Expert Mode (Spines & Stones)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/eae24fa81f2f235a4fa584e85c2063dece42cf43.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ef966294dea2e104ce801b4772d2eb2617776f4d.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_stonehard",
+          "name": "Z (Gold)",
+          "description": "Find all cats in Expert Mode (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a68e6d4a63b9c5a8c0f48031e4a648da089e12e8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4cf96ce04d6528fd0cce4b5af5160963f4b3e594.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_junglehard",
+          "name": "Y (Gold)",
+          "description": "Find all cats in Expert Mode (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/780f7d657f01bca26037d2c2b53ca95a1538e307.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/366cd003495a9d9935a8b6a568a1f22ec488d06a.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_icehard",
+          "name": "9 (Gold)",
+          "description": "Find all cats in Expert Mode (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/da3e49b22017eb2d7929906cabcfb8439f42d6c1.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e2b10e7c230424909a86d4bf51357f5e6dadef9f.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_stonehard_item",
+          "name": "8 (Gold)",
+          "description": "Find all items (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/234a95ba95e57e886dd79f445debe9616bb16882.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/dbb6d4942697566868dc784e3f694b1924da7f86.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_junglehard_item",
+          "name": "7 (Gold)",
+          "description": "Find all items (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/aae466d958758b48055a25f756d15323082fd4e8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1bfcb53ea15635ecf2b663be2f00c8731832cf1a.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "hist2_icehard_item",
+          "name": "6 (Gold)",
+          "description": "Find all items (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2aeb80c2b9e288f6ba9c077c60edace66b784e24.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/64c81ed11b96b0dd5037e26f8dc326f7f832c47d.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_chef",
+          "name": "Plate",
+          "description": "Find all cats in Normal Mode (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fc2b0c4415130e3d3cea349317bfc02e6943e727.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/27bc63c603b7446b83f1db819b53b45ba2acd746.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_chefhidden",
+          "name": "Spoon",
+          "description": "Find all hidden cats in Normal Mode (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/303574fb99d56ad38880f8179f389843bf7588fa.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/76b0fc864d9cf18403d498321e59f2e98ad4cb4c.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_fish",
+          "name": "Fishing Rod",
+          "description": "Find all cats in Normal Mode (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2eaa155b545341c248e5ebc5ff6877208df823ef.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6ca29710c1b9057656aa41742c13e4f16663a2f8.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_fishhidden",
+          "name": "Tuna",
+          "description": "Find all hidden cats in Normal Mode (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ccc87ff2cb3d0b921d955881002c2378803f0475.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a2e0903939d5860e69c26d766db9cfd39cc1739b.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_astro",
+          "name": "Jumpsuit",
+          "description": "Find all cats in Normal Mode (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c26ebd7f55ae761cb4e3688266c33e1d4990d92f.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a775be45fd21b0c90dcb7024592df16ea5e6ae53.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_astrohidden",
+          "name": "Zero Gravity",
+          "description": "Find all hidden cats in Normal Mode (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b122eca0d416e1865c09a209857dedb0934614f6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2b98f40385dd4a9ae58760b1717c78101cde09be.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_100story",
+          "name": "Stars & Oysters",
+          "description": "Complete Normal Mode (Stars & Oysters)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/58fe082b98ba1235002c3e9315185d3515ca0b11.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/407a709ed64de74ad8ff16ca5ccae115a17d8001.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_100hard",
+          "name": "Lily in Space",
+          "description": "Complete Expert Mode (Stars & Oysters)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/3df21e3b98eaadc31bc4eefdf67187a749c3499e.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7c45c97c58b60a83f0f0a70429752177e34db266.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_items",
+          "name": "Tools & Desserts",
+          "description": "Find all quest items (Stars & Oysters)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/23b0ee7b9fc6eb65fb519041502204cdebf7d369.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8fcd8c3f38506541e74e6e9a06cef766452ab22d.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_chefhard",
+          "name": "M (Gold)",
+          "description": "Find all cats in Expert Mode (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fd04e1696e1701dcb20c0bece754615cd5656314.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a4d41cdf889879432f6a8b5987dae1c6d4f64819.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_fishhard",
+          "name": "N (Gold)",
+          "description": "Find all cats in Expert Mode (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/68856f605f07a80fd6e69d0677b9b854aec82a03.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9a3c6bd3c970c69d59e3ffecb87135086266bade.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_astrohard",
+          "name": "O (Gold)",
+          "description": "Find all cats in Expert Mode (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8be52f451c08c0dab283400ee516647e065f64c6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5e8573fd1548840c6e4ea18ac0c7a6547c6d451c.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_chefhard_item",
+          "name": "P (Gold)",
+          "description": "Find all items (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ea6cacc0ac74b971ae1cf03312c0e27fc798dee0.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/30b12319b22fb93204a026de2ee15944db202a3b.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_fishhard_item",
+          "name": "Q (Gold)",
+          "description": "Find all items (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f2ee5c7a61a58e433f75460c8f3454d2ae29dfa2.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9b53b78b3ef3cc3ab1986269bef996c0902e98cb.jpg",
+          "unlocked": false,
+          "date": null
+        },
+        {
+          "id": "prof1_astrohard_item",
+          "name": "R (Gold)",
+          "description": "Find all items (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2e0fee5d3660159ac87dff6675cc84d70fad2662.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cdbcd858e0aaa80eec602bf2721e545811da805f.jpg",
+          "unlocked": false,
+          "date": null
+        }
+      ],
+      "total": 132,
+      "unlocked": 42,
+      "name": "Flats Full of Cats",
+      "playtime": 171,
+      "lastPlayed": 1796970676,
+      "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/4098230/library_600x900.jpg",
+      "definitions": [
+        {
+          "id": "100",
+          "name": "100%",
+          "description": "Finish the game",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4d677d03ba679891646b2810f8d421dd8a1c48b3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "A",
+          "name": "A is for Angora",
+          "description": "Find all cats in Normal Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/630e988e281fa087a9bfaa008058543dc2d87af8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "B",
+          "name": "B is for Bobcat",
+          "description": "Find all hidden cats in Normal Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8dd6bf5840b5d5e7f71dbe9494438481c0e8897b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "C",
+          "name": "C is for Cattitude",
+          "description": "Find all cats in Expert Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9236908e1285f734eba404b4baa84d1358d1cb03.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "D",
+          "name": "D is for Domestic",
+          "description": "Find all items in Expert Mode (Paleontologist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e838d3baaeeaccf9313e64952dbad9f811bb8751.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "E",
+          "name": "E is for Exotic",
+          "description": "Find all cats in Normal Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d41980fff8e36e86421a97d4b09876c0195504e8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "F",
+          "name": "F is for Feline",
+          "description": "Find all hidden cats in Normal Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cb1a9a59f279c653ff314110ad6f729ad7591b4b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "G",
+          "name": "G is for Ginger",
+          "description": "Find all cats in Expert Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7bb6521ccfcf6f03be21b41b7940dd21e1e150e0.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "H",
+          "name": "H is for Hairball",
+          "description": "Find all items in Expert Mode (Paleontologist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/855f794cf40cae0861cfcc53daf50af811bb5300.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "I",
+          "name": "I is for Instinct",
+          "description": "Find all cats in Normal Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2037b7de0217d9025ca1291f68b9bcaa645b5520.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "J",
+          "name": "J is for Jaguar",
+          "description": "Find all hidden cats in Normal Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a9eee5d19606b14d1a7194c01e59e33450312ab2.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "K",
+          "name": "K is for Kitten",
+          "description": "Find all cats in Expert Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/52e0f0238800b78a39a5e502414e538c6add0608.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "L",
+          "name": "L is for Lynx",
+          "description": "Find all items in Expert Mode (Paleontologist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/690343c9f095805bfe600e9fca9bb0c286d3568c.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "M",
+          "name": "M is for Meow",
+          "description": "Find all cats in Normal Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/814678172e069f9fd55f517dcd013fc3ecf34d44.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "N",
+          "name": "N is for Neko",
+          "description": "Find all hidden cats in Normal Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9b2b4b39e4735e5b8b8471c1436c99bd2e82855d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "O",
+          "name": "O is for Ocelot",
+          "description": "Find all cats in Expert Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/47831e3d15a9d3b1a7a737bbb4769f147b374a61.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "P",
+          "name": "P is for Purr",
+          "description": "Find all items in Expert Mode (Policeman Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/dc0f8e665683683ef3504347ab5aa42f722edb5d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "Q",
+          "name": "Q is for Quiet",
+          "description": "Find all cats in Normal Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/bbc30c0980f35c608a695d0d92634f5e0c815d9e.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "R",
+          "name": "R is for Ragdoll",
+          "description": "Find all hidden cats in Normal Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9f95c9150346ce86b5416e5f125b2342fa7d70ad.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "S",
+          "name": "S is for Stray",
+          "description": "Find all cats in Expert Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ac13be9e0c593b17b3680396625cdf96bdfedb66.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "T",
+          "name": "T is for Tabby",
+          "description": "Find all items in Expert Mode (Policeman Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7ac3f33ff5456b30ba25a74ff0b5ae59fbfcd917.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "U",
+          "name": "U is for Unique",
+          "description": "Find all cats in Normal Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4e4c70cde13c578389db7a1ec5676f555a132029.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "V",
+          "name": "V is for Vet",
+          "description": "Find all hidden cats in Normal Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d6133928d719201400c109902c1a71f3210f5120.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "W",
+          "name": "W is for Whisker",
+          "description": "Find all cats in Expert Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a949e0d79d003f1a85aa549fc4d9438a23a3ce61.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "X",
+          "name": "X is for Xaninho",
+          "description": "Find all items in Expert Mode (Policeman Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/da6a0475f160436ac0ea43e80f9cdcda885de0b7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "Y",
+          "name": "Y is for Yarn",
+          "description": "Find all cats in Normal Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/31b9582d8ae0478260679419654a8af3dc7e1fb4.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "Z",
+          "name": "Z is for Zoomies",
+          "description": "Find all hidden cats in Normal Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/138972c37ead8c8f5ab8abd11860d11c4cc675d5.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "exclamation",
+          "name": "Exclamation",
+          "description": "Find all cats in Expert Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d3585adce7bcb4416912893835f9edcba567e8d5.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "question",
+          "name": "Question",
+          "description": "Find all items in Expert Mode (Scientist Bathroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/186b7925572cd1530600313373862e962cb8a7c0.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "paw",
+          "name": "Paw",
+          "description": "Find all cats in Normal Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a7a7563d57c4f76987470c784fe323584a45ee6c.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "paleoquest",
+          "name": "True Paleontologist",
+          "description": "Find all the Paleontologist Items in Normal Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/75b4deb219e26c61a248c2ed9309013313561340.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "policequest",
+          "name": "True Policeman",
+          "description": "Find all the Policeman Items in Normal Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4227f6c1569d66a4928c31f3bb99010a10d2940a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "sciencequest",
+          "name": "True Scientist",
+          "description": "Find all the Scientist Items in Normal Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/254e15da1aa6c29cf982a589fe59484e2f315611.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "timeattack",
+          "name": "Fast Kitty",
+          "description": "Enter Time Attack Mode",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/409e54bf804ad458a5105b8c4a283204eaba334c.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "welcome",
+          "name": "Welcome",
+          "description": "Welcome to Flats Full of Cats",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c612d878dab3cd3209bdbc528b913b9d548350e7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "heart",
+          "name": "Love",
+          "description": "Find all hidden cats in Normal Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b6465d9f8ddfcbc6d2dbc5d1d38d440dea157d3a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "e1",
+          "name": "Cat",
+          "description": "Find all cats in Expert Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b8113c16e7812e683861a3915218045527857642.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "e2",
+          "name": "Bracket",
+          "description": "Find all items in Expert Mode (Scientist Bedroom)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/df53c161ad6a9bc7f22ab63d895030699e1fe283.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "e3",
+          "name": "Brace",
+          "description": "Find all cats in Normal Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5ea0967e722ac3fa5c46675b51ab8f3f73ef2120.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "e4",
+          "name": "Crown",
+          "description": "Find all hidden cats in Normal Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/941755e6f7e921d4d3efee202ea91247fac35d22.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "e5",
+          "name": "Home",
+          "description": "Find all cats in Expert Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cc20586bf8d2e1f79be19e6e1b66d5ef46a5814d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "e6",
+          "name": "Star",
+          "description": "Find all items in Expert Mode (Scientist Living Room)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8566c8d1dad73f26951b840288e87ea39932f507.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8f07286d97508347fea82b6c74f17cf9137458dc.jpg"
+        },
+        {
+          "id": "monst1_swamphidden",
+          "name": "Dark Forest",
+          "description": "Find all hidden cats in Normal Mode (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9cc4678dbbf93b7d009c7e623359bc49264f1a1d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/92896f9e93038d9ec535e409c3c521d2e2030fad.jpg"
+        },
+        {
+          "id": "monst1_swamp",
+          "name": "Moss",
+          "description": "Find all cats in Normal Mode (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d16d657537507415d0afbada51e745f3f787a71a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cb1a43b7e72320d04360e3918a9790f757d3e5ee.jpg"
+        },
+        {
+          "id": "monst1_mummyhidden",
+          "name": "Obelisk",
+          "description": "Find all hidden cats in Normal Mode (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9f8d0f0931db79e0484d16d1c0c03a77f007e5fb.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6140a4a34cdf110402bd4152af37ff4c2971cfe5.jpg"
+        },
+        {
+          "id": "monst1_mummy",
+          "name": "Rags",
+          "description": "Find all cats in Normal Mode (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d6f4ce0df814d862183cf0e121bffeee87bd6566.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/81b47ebb932d98ddfde8375a13dd0d297699042c.jpg"
+        },
+        {
+          "id": "monst1_items",
+          "name": "Parts & Symbols",
+          "description": "Find all quest items (Bugs & Bolts)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/00175d7369e2201df6d22df17aa264c1447770c8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f4b2e0fb63910dda126a64c088b3828e8159bc04.jpg"
+        },
+        {
+          "id": "monst1_frankhidden",
+          "name": "Fuse",
+          "description": "Find all hidden cats in Normal Mode (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/089a49c8ccee95f7b18036c5e635d0c42a6c27f9.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a57efe7e55637372c6263b79a6a847e307eeb5a1.jpg"
+        },
+        {
+          "id": "monst1_frank",
+          "name": "Stitched",
+          "description": "Find all cats in Normal Mode (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/02109153c9f5cf91e3ddff11185b3275406708ea.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4cb0e8fc90a010c706dcf3f57e96866553f29eea.jpg"
+        },
+        {
+          "id": "monst1_100hard",
+          "name": "Lino is not Scared",
+          "description": "Complete Expert Mode (Bugs & Bolts)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/593d92ca35208b19c18c11823c7297d781be4baf.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c99eae350ee06e4ddd2654fee35ca3c473be5e6c.jpg"
+        },
+        {
+          "id": "monst1_swamphard",
+          "name": "L (Gold)",
+          "description": "Find all cats in Expert Mode (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1030fde3fcff5192ef1be770208b4532c0616c1b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/495b9375b0a9bbf838465f73dc7e4427b8f7bcda.jpg"
+        },
+        {
+          "id": "monst1_mummyhard",
+          "name": "K (Gold)",
+          "description": "Find all cats in Expert Mode (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5cd682ccc5f59ce725a12267815e4fd2d215f609.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/788d9cdb1e1f1a009d0db5b245d564daa3cc31d4.jpg"
+        },
+        {
+          "id": "monst1_frankhard",
+          "name": "J (Gold)",
+          "description": "Find all cats in Expert Mode (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a067d8b0f87403b818f91f65850f931ccf08d189.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/68852990673aadeaff4438aa20ad52dbefa8c761.jpg"
+        },
+        {
+          "id": "monst1_swamphard_item",
+          "name": "I (Gold)",
+          "description": "Find all items (Swamp)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d8ff8785c2bdcd29d30ab87eff836846b1eb4495.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9c93f4f8d24b32c835dbf1d505609dde23ad2d95.jpg"
+        },
+        {
+          "id": "monst1_mummyhard_item",
+          "name": "H (Gold)",
+          "description": "Find all items (Mummy)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d3e83b514132cda949b012016e93d1c10ae75325.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/73d0e531177ee8ce89e9315e93c068d496c8672c.jpg"
+        },
+        {
+          "id": "monst1_frankhard_item",
+          "name": "G (Gold)",
+          "description": "Find all items (Creature)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c37cc9a61c7d622efb255357080821538320da6f.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/58adca1c31f3d7363d8d188f875714943ed647b5.jpg"
+        },
+        {
+          "id": "tales1_redhidden",
+          "name": "Basket",
+          "description": "Find all hidden cats in Normal Mode (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a52a5be5b75a8bc0501bfec5c9ef33004fd191f7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e59bb0e5ed82dd52a87a743ca0ffd9a65e1278fb.jpg"
+        },
+        {
+          "id": "tales1_red",
+          "name": "Riding Hood",
+          "description": "Find all cats in Normal Mode (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ea4b01bbc1b974d572a1b04d2f442eb81216d636.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/24414bd8da1544b36b9335173b50637f607bef2a.jpg"
+        },
+        {
+          "id": "tales1_pigshidden",
+          "name": "Architect",
+          "description": "Find all hidden cats in Normal Mode (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f6da711713fa48c506ec0225abf6a98891d5b3ed.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/af97401fe7d9a78434f6947462ec3c2103e7e136.jpg"
+        },
+        {
+          "id": "tales1_pigs",
+          "name": "Hammer",
+          "description": "Find all cats in Normal Mode (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/12da89bc6832800c51993ee8b9c349a4f071a083.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d1c7114ce69365c209f67960982838a94effce45.jpg"
+        },
+        {
+          "id": "tales1_items",
+          "name": "Souvenirs & Hats",
+          "description": "Find all quest items (Capes & Curses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d42d190491038aab07d83c7679c1b8dcda270a54.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e8dd6bf7e1fcc9c41a9e5a384f7d69e944abacc3.jpg"
+        },
+        {
+          "id": "tales1_beautyhidden",
+          "name": "Rose",
+          "description": "Find all hidden cats in Normal Mode (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2d26d88f387df8ebc71575e7048f4aa52dd5c41b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6c7dc42eb27845cfa54a05e71a8baf4140942d5a.jpg"
+        },
+        {
+          "id": "tales1_beauty",
+          "name": "Glass",
+          "description": "Find all cats in Normal Mode (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c420a5229d33041ad461c66de7fa1ddd42ae2534.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b5c05a92d95dc1dd02ab9aceee70dd4c64645b6c.jpg"
+        },
+        {
+          "id": "tales1_100story",
+          "name": "Capes & Curses",
+          "description": "Complete Normal Mode (Capes & Curses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8d449d5fe17073c1b633bff6652dae89ffa03b67.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/56600186cd29f4d0f2fddd3d7d3a150f51e03178.jpg"
+        },
+        {
+          "id": "tales1_100hard",
+          "name": "Grandma Judy",
+          "description": "Complete Expert Mode (Capes & Curses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f15f29cec3679f05fb5b1688efdb371e9a6a5ebc.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9d7db003fdae0064a7515dd2b706f27230998804.jpg"
+        },
+        {
+          "id": "tales1_redhard",
+          "name": "S (Gold)",
+          "description": "Find all cats in Expert Mode (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/71c3edac93938a10694ea09a2589961d69a338d6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/10ee43838494e1819895afabd54b70363ce9d8ae.jpg"
+        },
+        {
+          "id": "tales1_pigshard",
+          "name": "X (Gold)",
+          "description": "Find all cats in Expert Mode (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9686f0aade2c8fffa736a03e4af405223e128391.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1730ab6d407eb121a7a44b86137dbb3e307456ee.jpg"
+        },
+        {
+          "id": "tales1_beautyhard",
+          "name": "W (Gold)",
+          "description": "Find all cats in Expert Mode (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/55e6e673ec9727661a5812759653f6277f01c19b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8a05ca535b6dd1a5098efd74df0d6cd258ef3dbe.jpg"
+        },
+        {
+          "id": "tales1_redhard_item",
+          "name": "V (Gold)",
+          "description": "Find all items (Forest)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/21310c6773d501fcd673acf9586a81c26eb374bc.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a27dc1a0d589c6606860da1aeda2e15c08d8ba03.jpg"
+        },
+        {
+          "id": "tales1_pigshard_item",
+          "name": "U (Gold)",
+          "description": "Find all items (Houses)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a95c65edbf4719f5e9dc74c4be24a919f7d6389f.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f3564aaf98bc5d6020ba5098c2eac6e5a4952187.jpg"
+        },
+        {
+          "id": "tales1_beautyhard_item",
+          "name": "T (Gold)",
+          "description": "Find all items (Palace)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a0f71dfcbb11eea5e93082c5ea16dc67ac755fb3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ae3cf739daa84ba78c659ed5eb9e801051fc9364.jpg"
+        },
+        {
+          "id": "monst1_100story",
+          "name": "Bugs & Bolts",
+          "description": "Complete Normal Mode (Bugs & Bolts)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/29ca3a36479d73dd5c22422a2f77cf04c0177301.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f0ce4b2103986190705ac3e582eb4624b9e2bf19.jpg"
+        },
+        {
+          "id": "hist1_peasanthidden",
+          "name": "Straw",
+          "description": "Find all hidden cats in Normal Mode (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/168c0edd09531aa90778c4afaed0fa8f21cf0b46.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6c8c6eb6aee5f67a63fc8bc12d3db3860637b801.jpg"
+        },
+        {
+          "id": "hist1_peasant",
+          "name": "Home",
+          "description": "Find all cats in Normal Mode (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8c129a5c3d9e6aa0810691121df0418625a3379a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0b074a6451519e7a656b22d2f7205c1f4bebcd42.jpg"
+        },
+        {
+          "id": "hist1_kinghidden",
+          "name": "Sword",
+          "description": "Find all hidden cats in Normal Mode (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fe608322b60ffc828960dd1d137eca13f77a9d98.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/70caa8e43648204f811b2589637282ff18aa5f7b.jpg"
+        },
+        {
+          "id": "hist1_king",
+          "name": "Crown",
+          "description": "Find all cats in Normal Mode (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9f3f97d43b9674071273c1fdf7b761c57124ecf7.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8286d679ee1379a5e39c280f6b4ce631a4586abc.jpg"
+        },
+        {
+          "id": "hist1_items",
+          "name": "Relics & Cards",
+          "description": "Find all quest items (Gold & Candles)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e981b0fe408f2c427758a322dcbeabcb3ffa8c89.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/29a817c1a46d13c8347c5da040ab416d136f15c7.jpg"
+        },
+        {
+          "id": "hist1_churchhidden",
+          "name": "Cleric",
+          "description": "Find all hidden cats in Normal Mode (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/67feef6ab8bb7774df6905716c28a406acc68700.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/09384e85ba0e4aed196d791d5272f9a98488f8a1.jpg"
+        },
+        {
+          "id": "hist1_church",
+          "name": "Father",
+          "description": "Find all cats in Normal Mode (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/69cd46b448f0e437d03e49b0cfaa387e67645b30.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cf54698557cb3cd4a98cbddae8b3dc01093a48d6.jpg"
+        },
+        {
+          "id": "hist1_100story",
+          "name": "Gold & Candles",
+          "description": "Complete Normal Mode (Gold & Candles)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4c2a1747eb6de1bf3ef124c9d233a3a9a2ba5747.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c5135a9b13fe50bd19acd6da13cdf3cac87557dd.jpg"
+        },
+        {
+          "id": "hist1_100hard",
+          "name": "Sir Giovani",
+          "description": "Complete Expert Mode (Gold & Candles)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/668aeb2e89130235f0c8098ece4d4308b31f74fd.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fb356b1270505c170b30f88fb8943dc2bc9236c4.jpg"
+        },
+        {
+          "id": "hist1_peasanthard",
+          "name": "F (Gold)",
+          "description": "Find all cats in Expert Mode (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/52b19b21741af4447b5ade04f99811adcdd85fbe.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fd5042b0b52b59c9951a5bccdaa5d0f8c6be96fd.jpg"
+        },
+        {
+          "id": "hist1_kinghard",
+          "name": "E (Gold)",
+          "description": "Find all cats in Expert Mode (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/87b2b0d45c9ccbeee93c58ab6f19a16ab5fbdbee.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8be3ea993980a3836dba0194e457e06254fe1786.jpg"
+        },
+        {
+          "id": "hist1_churchhard",
+          "name": "D (Gold)",
+          "description": "Find all cats in Expert Mode (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/abde7b8ee3e4bc24df5a4768f5d945fe5a28844d.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/93217c73302bfc48c3ee0b44f04d2c2a3873c5ae.jpg"
+        },
+        {
+          "id": "hist1_peasanthard_item",
+          "name": "C (Gold)",
+          "description": "Find all items (Cottage)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/caa1ecb72df64ac626cc1cbfa370d50d13528784.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/85a0686627b969b848814b518bb7f157cad7429f.jpg"
+        },
+        {
+          "id": "hist1_kinghard_item",
+          "name": "B (Gold)",
+          "description": "Find all items (Castle)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a927a09acb5459277152ad0a614bc84474886108.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/da10bc99ccf9abc0f69a1747b15bbb95523afb89.jpg"
+        },
+        {
+          "id": "hist1_churchhard_item",
+          "name": "A (Gold)",
+          "description": "Find all items (Church)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/56d25b3cc3a76e05bea02e0922e0a27eead5b2d3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2bfaf0096545c9bfc4643294f1d83f8442d844d4.jpg"
+        },
+        {
+          "id": "monst2_witchhidden",
+          "name": "Cauldron",
+          "description": "Find all hidden cats in Normal Mode (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/61b27b77e21b1ba40a90951034398ec1208f39f6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/31d2ebcdb57dfac166315564c6e810e83888b92a.jpg"
+        },
+        {
+          "id": "monst2_witch",
+          "name": "Magical",
+          "description": "Find all cats in Normal Mode (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7f29b0d8c87d07b69063d09c556d5d42a35d8696.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f402d2ecb66844fda607ff63abb20efb2c7d232f.jpg"
+        },
+        {
+          "id": "monst2_onihidden",
+          "name": "Lucille",
+          "description": "Find all hidden cats in Normal Mode (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8065e4ddabdadfd83a5f7f3feb4447a7c389bb29.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f66519831ec464abfd636379db3db1b2d746bc86.jpg"
+        },
+        {
+          "id": "monst2_oni",
+          "name": "Horns",
+          "description": "Find all cats in Normal Mode (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0787fb7691ba948f53f6734cf86c2c152354540b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cf81a824bfc80c85bd23498ed52ec7caf4e48dc6.jpg"
+        },
+        {
+          "id": "monst2_items",
+          "name": "Food & Gadjets",
+          "description": "Find all quest items (Potions & Masks)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/01c670f3002892cdf980ab01cb13c1092327ad5a.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c68c45f855d9786868bbbba35a4e3e4eb6de5256.jpg"
+        },
+        {
+          "id": "monst2_alienhidden",
+          "name": "Extraterrestrial",
+          "description": "Find all hidden cats in Normal Mode (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/402d4113ef51fb1b81396f65175ee072de152880.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e992f9ede1384fea65944b1b5567d8c8f442c48d.jpg"
+        },
+        {
+          "id": "monst2_alien",
+          "name": "Green Cat",
+          "description": "Find all cats in Normal Mode (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4fea144cd681e17af077e68fde66a3806c731c8b.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fdf4478e74486aa13598acad62789ebeaea9e8fc.jpg"
+        },
+        {
+          "id": "monst2_100story",
+          "name": "Potions & Masks",
+          "description": "Complete Normal Mode (Potions & Masks)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/82039084713b1de55559d964f44467ad717d3b83.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6ae209737b8f9e2d31d0e96c48a88c49e3c4a4c2.jpg"
+        },
+        {
+          "id": "monst2_100hard",
+          "name": "Cath's Magic",
+          "description": "Complete Expert Mode (Potions & Masks)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8035251d07e88bd009b1c5a20096f94a2b681da3.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ce463f69fc6381ffa5261537294864c3c7a5d19f.jpg"
+        },
+        {
+          "id": "monst2_witchhard",
+          "name": "5 (Gold)",
+          "description": "Find all cats in Expert Mode (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9e8c77e3c6b6ff2b67eb9a372b4d9ea489243080.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7dd8a618d15f5e35dc9e2409681b1fb8f7b82eae.jpg"
+        },
+        {
+          "id": "monst2_onihard",
+          "name": "4 (Gold)",
+          "description": "Find all cats in Expert Mode (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/136672857143d87566044c23d94df1a8f8278280.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6873b3f7c13bef339b71276eb4fe922e921c1422.jpg"
+        },
+        {
+          "id": "monst2_alienhard",
+          "name": "3 (Gold)",
+          "description": "Find all cats in Expert Mode (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/77a414a1e94e42459ed21a06050538ff82ccce17.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9cd41019767f8c0196adfdec02fd1c648a6b20b5.jpg"
+        },
+        {
+          "id": "monst2_witchhard_item",
+          "name": "2 (Gold)",
+          "description": "Find all items (Witch)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ab215ba2e855e66e1dbcdf3e24296a3e386c7927.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/bacb57e73c3df65da6aac37151dd542cfd3fc246.jpg"
+        },
+        {
+          "id": "monst2_onihard_item",
+          "name": "1 (Gold)",
+          "description": "Find all items (Oni)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b5f6389b68608fa483f406af2e6bc1ff7c66c7ad.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/957a4d3b48cfbc36d4e0a2cb5f430e1501d91b99.jpg"
+        },
+        {
+          "id": "monst2_alienhard_item",
+          "name": "0 (Gold)",
+          "description": "Find all items (Alien)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/25fb392e7bb38232f73284ea6d4c9688c32adfa1.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1417af9de66694c17eab822b2c8b63160eb809e1.jpg"
+        },
+        {
+          "id": "hist2_stonehidden",
+          "name": "Club",
+          "description": "Find all hidden cats in Normal Mode (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/96f8457577a497d10d7dbb053ec19b3b1226cb09.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4586d696521834ce259218298fdd6efc29d560f3.jpg"
+        },
+        {
+          "id": "hist2_stone",
+          "name": "Leather",
+          "description": "Find all cats in Normal Mode (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/420e3e08e519eac3146299b05e2d7ddb9ed80a62.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/3ce6984873a87bf50e6e1404d84063e583e53ae6.jpg"
+        },
+        {
+          "id": "hist2_junglehidden",
+          "name": "Life Finds a Way",
+          "description": "Find all hidden cats in Normal Mode (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0a22624eb4c3d6502ef3cfaee2a4a1f91e0a8100.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ece8762b55b45c304ff5eabbd42bd4d8ffc7082d.jpg"
+        },
+        {
+          "id": "hist2_jungle",
+          "name": "Cotton",
+          "description": "Find all cats in Normal Mode (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/abe886f740e9030099c5918632d8959e0d8b6545.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5932430331788fd778bc961002efcdf82cdd75f5.jpg"
+        },
+        {
+          "id": "hist2_items",
+          "name": "Flies & Insects",
+          "description": "Find all quest items (Spines & Stones)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/d00f2d9540c8efb2dbf162a5910c54c9f9971a63.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/0b42c6fd2a0485412ddca11824d53f2dd4b8ee4d.jpg"
+        },
+        {
+          "id": "hist2_icehidden",
+          "name": "Spear",
+          "description": "Find all hidden cats in Normal Mode (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2948901b41844974ca9a046a2974ab66a8861d86.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5da68001da39c5ff41ec7649853329a4b588c2dc.jpg"
+        },
+        {
+          "id": "hist2_ice",
+          "name": "Fur",
+          "description": "Find all cats in Normal Mode (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a50c0efe0035c20f6038ee086b621523c90f25f4.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/842217db196744584261390872e77b4f953b9410.jpg"
+        },
+        {
+          "id": "hist2_100story",
+          "name": "Spines & Stones",
+          "description": "Complete Normal Mode (Spines & Stones)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8e0cc419bc0dbbde674ca3a8850ce3a6156eaf17.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ea1eb68ab84ac18adf7c4df36274ed98acd043e0.jpg"
+        },
+        {
+          "id": "hist2_100hard",
+          "name": "Smilodon Fofiño",
+          "description": "Complete Expert Mode (Spines & Stones)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/eae24fa81f2f235a4fa584e85c2063dece42cf43.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ef966294dea2e104ce801b4772d2eb2617776f4d.jpg"
+        },
+        {
+          "id": "hist2_stonehard",
+          "name": "Z (Gold)",
+          "description": "Find all cats in Expert Mode (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a68e6d4a63b9c5a8c0f48031e4a648da089e12e8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/4cf96ce04d6528fd0cce4b5af5160963f4b3e594.jpg"
+        },
+        {
+          "id": "hist2_junglehard",
+          "name": "Y (Gold)",
+          "description": "Find all cats in Expert Mode (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/780f7d657f01bca26037d2c2b53ca95a1538e307.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/366cd003495a9d9935a8b6a568a1f22ec488d06a.jpg"
+        },
+        {
+          "id": "hist2_icehard",
+          "name": "9 (Gold)",
+          "description": "Find all cats in Expert Mode (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/da3e49b22017eb2d7929906cabcfb8439f42d6c1.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/e2b10e7c230424909a86d4bf51357f5e6dadef9f.jpg"
+        },
+        {
+          "id": "hist2_stonehard_item",
+          "name": "8 (Gold)",
+          "description": "Find all items (Stone Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/234a95ba95e57e886dd79f445debe9616bb16882.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/dbb6d4942697566868dc784e3f694b1924da7f86.jpg"
+        },
+        {
+          "id": "hist2_junglehard_item",
+          "name": "7 (Gold)",
+          "description": "Find all items (Dino Park)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/aae466d958758b48055a25f756d15323082fd4e8.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/1bfcb53ea15635ecf2b663be2f00c8731832cf1a.jpg"
+        },
+        {
+          "id": "hist2_icehard_item",
+          "name": "6 (Gold)",
+          "description": "Find all items (Ice Age)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2aeb80c2b9e288f6ba9c077c60edace66b784e24.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/64c81ed11b96b0dd5037e26f8dc326f7f832c47d.jpg"
+        },
+        {
+          "id": "prof1_chef",
+          "name": "Plate",
+          "description": "Find all cats in Normal Mode (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fc2b0c4415130e3d3cea349317bfc02e6943e727.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/27bc63c603b7446b83f1db819b53b45ba2acd746.jpg"
+        },
+        {
+          "id": "prof1_chefhidden",
+          "name": "Spoon",
+          "description": "Find all hidden cats in Normal Mode (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/303574fb99d56ad38880f8179f389843bf7588fa.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/76b0fc864d9cf18403d498321e59f2e98ad4cb4c.jpg"
+        },
+        {
+          "id": "prof1_fish",
+          "name": "Fishing Rod",
+          "description": "Find all cats in Normal Mode (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2eaa155b545341c248e5ebc5ff6877208df823ef.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/6ca29710c1b9057656aa41742c13e4f16663a2f8.jpg"
+        },
+        {
+          "id": "prof1_fishhidden",
+          "name": "Tuna",
+          "description": "Find all hidden cats in Normal Mode (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ccc87ff2cb3d0b921d955881002c2378803f0475.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a2e0903939d5860e69c26d766db9cfd39cc1739b.jpg"
+        },
+        {
+          "id": "prof1_astro",
+          "name": "Jumpsuit",
+          "description": "Find all cats in Normal Mode (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/c26ebd7f55ae761cb4e3688266c33e1d4990d92f.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a775be45fd21b0c90dcb7024592df16ea5e6ae53.jpg"
+        },
+        {
+          "id": "prof1_astrohidden",
+          "name": "Zero Gravity",
+          "description": "Find all hidden cats in Normal Mode (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/b122eca0d416e1865c09a209857dedb0934614f6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2b98f40385dd4a9ae58760b1717c78101cde09be.jpg"
+        },
+        {
+          "id": "prof1_100story",
+          "name": "Stars & Oysters",
+          "description": "Complete Normal Mode (Stars & Oysters)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/58fe082b98ba1235002c3e9315185d3515ca0b11.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/407a709ed64de74ad8ff16ca5ccae115a17d8001.jpg"
+        },
+        {
+          "id": "prof1_100hard",
+          "name": "Lily in Space",
+          "description": "Complete Expert Mode (Stars & Oysters)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/3df21e3b98eaadc31bc4eefdf67187a749c3499e.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/7c45c97c58b60a83f0f0a70429752177e34db266.jpg"
+        },
+        {
+          "id": "prof1_items",
+          "name": "Tools & Desserts",
+          "description": "Find all quest items (Stars & Oysters)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/23b0ee7b9fc6eb65fb519041502204cdebf7d369.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8fcd8c3f38506541e74e6e9a06cef766452ab22d.jpg"
+        },
+        {
+          "id": "prof1_chefhard",
+          "name": "M (Gold)",
+          "description": "Find all cats in Expert Mode (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/fd04e1696e1701dcb20c0bece754615cd5656314.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/a4d41cdf889879432f6a8b5987dae1c6d4f64819.jpg"
+        },
+        {
+          "id": "prof1_fishhard",
+          "name": "N (Gold)",
+          "description": "Find all cats in Expert Mode (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/68856f605f07a80fd6e69d0677b9b854aec82a03.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9a3c6bd3c970c69d59e3ffecb87135086266bade.jpg"
+        },
+        {
+          "id": "prof1_astrohard",
+          "name": "O (Gold)",
+          "description": "Find all cats in Expert Mode (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/8be52f451c08c0dab283400ee516647e065f64c6.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/5e8573fd1548840c6e4ea18ac0c7a6547c6d451c.jpg"
+        },
+        {
+          "id": "prof1_chefhard_item",
+          "name": "P (Gold)",
+          "description": "Find all items (Chef)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/ea6cacc0ac74b971ae1cf03312c0e27fc798dee0.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/30b12319b22fb93204a026de2ee15944db202a3b.jpg"
+        },
+        {
+          "id": "prof1_fishhard_item",
+          "name": "Q (Gold)",
+          "description": "Find all items (Fisherman)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/f2ee5c7a61a58e433f75460c8f3454d2ae29dfa2.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/9b53b78b3ef3cc3ab1986269bef996c0902e98cb.jpg"
+        },
+        {
+          "id": "prof1_astrohard_item",
+          "name": "R (Gold)",
+          "description": "Find all items (Astronaut)",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/2e0fee5d3660159ac87dff6675cc84d70fad2662.jpg",
+          "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4098230/cdbcd858e0aaa80eec602bf2721e545811da805f.jpg"
+        }
+      ],
+      "schemaChecked": 1797002582,
+      "checked": 1797002582,
+      "syncedPlaytime": 171,
+      "syncedLastPlayed": 1796970676,
+      "retryAfter": 0,
+      "errors": 0
+    },
+    {
+      "platform": "Steam",
       "id": "1057800",
       "achievements": [
         {
@@ -779706,8 +781838,8 @@
           "description": "Fill progress bar 10 times in a single endless run",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/c6c7e1cfd46da936653c75a101fa7c71948eaba6.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/113b0b979cb7a398a95a25d576132ebe0afb9588.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T01:24:48+00:00"
         },
         {
           "id": "AMATERASU",
@@ -779715,15 +781847,15 @@
           "description": "Reach 100,000 energy",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/2405e1c11ec674681affd044c554ec36f760ee21.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421300/979d862529c7830443b73b5179b93cadc3e74c6e.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T01:12:17+00:00"
         }
       ],
       "total": 12,
-      "unlocked": 10,
+      "unlocked": 12,
       "name": "Lyca",
-      "playtime": 427,
-      "lastPlayed": 1796890454,
+      "playtime": 482,
+      "lastPlayed": 1796952307,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3421300/library_600x900.jpg",
       "definitions": [
         {
@@ -779812,9 +781944,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796943894,
-      "syncedPlaytime": 427,
-      "syncedLastPlayed": 1796890454,
+      "checked": 1797002582,
+      "syncedPlaytime": 482,
+      "syncedLastPlayed": 1796952307,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5475482,
@@ -927836,8 +929968,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 11696,
-      "lastPlayed": 1796941545,
+      "playtime": 11918,
+      "lastPlayed": 1796979811,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -928192,9 +930324,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796943894,
-      "syncedPlaytime": 11696,
-      "syncedLastPlayed": 1796941545,
+      "checked": 1797002582,
+      "syncedPlaytime": 11918,
+      "syncedLastPlayed": 1796979811,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1021691,8 +1023823,8 @@
           "description": "Max out all Tarot Upgrades",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/90dbb7493c420b6cf2ddb42e55c6dffd3e2efb84.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/76f61fde0b543f739913667190216de6842676f9.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T03:31:10+00:00"
         },
         {
           "id": "ACH_649",
@@ -1022794,10 +1024926,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 646,
+      "unlocked": 647,
       "name": "Revolution Idle",
-      "playtime": 69179,
-      "lastPlayed": 1796940131,
+      "playtime": 69188,
+      "lastPlayed": 1796960365,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1028192,9 +1030324,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796943894,
-      "syncedPlaytime": 69179,
-      "syncedLastPlayed": 1796940131,
+      "checked": 1797002582,
+      "syncedPlaytime": 69188,
+      "syncedLastPlayed": 1796960365,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1274390,8 +1276522,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3470960/0adbda4037fbc26ab085554ec2393ddb83acfcdd.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3470960/b6239c02f8fbc4d96076de8c20da7b00be1ab80c.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T04:56:54+00:00"
         },
         {
           "id": "NEW_ACHIEVEMENT_1_2",
@@ -1274827,10 +1276959,10 @@
         }
       ],
       "total": 50,
-      "unlocked": 0,
+      "unlocked": 1,
       "name": "Tales of Eternia Remastered",
-      "playtime": 0,
-      "lastPlayed": 0,
+      "playtime": 90,
+      "lastPlayed": 1796966811,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3470960/library_600x900.jpg",
       "definitions": [
         {
@@ -1275185,9 +1277317,9 @@
         }
       ],
       "schemaChecked": 1796816459,
-      "checked": 1796816459,
-      "syncedPlaytime": 0,
-      "syncedLastPlayed": 0,
+      "checked": 1797002582,
+      "syncedPlaytime": 90,
+      "syncedLastPlayed": 1796966811,
       "retryAfter": 0,
       "errors": 0
     },
@@ -1506183,43 +1508315,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-10T23:04:54+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-11T15:23:02+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 7,
-      "checkedAt": "2026-12-10T23:04:54+00:00"
+      "requests": 9,
+      "checkedAt": "2026-12-11T15:23:02+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1796872783,
+      "attemptedAt": 1797002594,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-10T23:04:54+00:00",
+  "updated": "2026-12-11T15:23:02+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1796872769,
-  "raCursor": 1796943894,
+  "raReconciled": 1797002582,
+  "raCursor": 1797002582,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1796872769,
+  "raAwardsChecked": 1797002582,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
-    "games": 1801,
-    "imported": 1800,
+    "games": 1802,
+    "imported": 1801,
     "remaining": 1,
-    "queued": 4,
-    "processed": 4,
+    "queued": 5,
+    "processed": 5,
     "failed": 0,
     "deferred": 1
   },
@@ -1506234,7 +1508366,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-10T03:19:46.570996+00:00",
+    "updated": "2026-12-11T15:23:18.062118+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
