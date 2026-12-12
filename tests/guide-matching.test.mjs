@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const norm=html.slice(html.indexOf('const normGuide='),html.indexOf('const guideAlias='));
+const code=html.slice(html.indexOf('const INDEX_VERSION='),html.indexOf('function excerpts('));
+const {matchGuideText,buildIndex,candidateLines}=new Function(norm+code+';return {matchGuideText,buildIndex,candidateLines}')();
+const cases=[['Master Linguist - Missable','Master Linguist',true],['Master Linguist - Not missable','Master Linguist',false],['Other achievement\nMaster Linguist is mentioned near missable items','Master Linguist',false],['Missable\nMovie Critic - Watch 79 events','Movie Critic',true],['Missable\nMovie Critic\n=== Story ===\nOther Prize - Finish','Other Prize',false]];
+for(const [t,n,w] of cases)assert.equal(matchGuideText(t,n).some(h=>h.miss),w);
+assert.deepEqual(candidateLines(buildIndex('Movie Critic\nMovie\nCritic\nMovie Critic - Watch events'),'Movie Critic'),[0,3]);
+assert.deepEqual(candidateLines(buildIndex('constructor __proto__'),'constructor'),[0]);
+console.log('7 regression checks passed');
