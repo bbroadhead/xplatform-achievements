@@ -1,0 +1,1220 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+	 IMPORTANT
+	 MAKE A COPY OF THIS DOCUMENT
+
+	The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+	 CLICK HERE TO MAKE A COPY 
+
+
+	Note: Some sections are still a work in progress.
+
+P.S.: If the formatting looks odd or broken, it is usually an issue with the published version of Google Sheets. Once you create a copy, the format should look ok.
+
+
+
+
+
+	GUIDE BY	VERSION	LAST UPDATE
+	xenodusk	0.77	Jan 22, 2025
+		(WIP)
+	If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Quests		World Intel
+	Combat Simulator		Treasure Trove
+	Collection
+	Weapons		Materia
+	Queen's Blood Cards
+	Other
+	More Tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/61 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	The Planet's Hope	Earn all FINAL FANTASY VII REBIRTH trophies.
+ⓘ	Spoilers / Hidden Achievements
+FALSE		Bronze	Never Meet Your Heroes	Complete Chapter 1.
+FALSE		Bronze	Swampy Situation	Complete Chapter 2.
+FALSE		Bronze	Make Mine Black	Complete Chapter 3.
+FALSE		Bronze	The President's Commendation	Complete Chapter 4.
+FALSE		Bronze	Cryptic Cameo	Complete Chapter 5.
+FALSE		Bronze	Fun in the Sun	Complete Chapter 6.
+FALSE		Bronze	The Price of Progress	Complete Chapter 7.
+FALSE		Bronze	Worth the Weight?	Complete Chapter 8.
+FALSE		Bronze	Crying Out	Complete Chapter 9.
+FALSE		Bronze	Stars Fell from My Eyes	Complete Chapter 10.
+FALSE		Bronze	You're Not Murasaki	Complete Chapter 11.
+FALSE		Bronze	Hearts Out, Dukes Up	Complete Chapter 12.
+FALSE		Bronze	I'm Here for You	Complete Chapter 13.
+FALSE		Bronze	Confluence of Worlds	Complete Chapter 14.
+FALSE		Bronze	I Got This	Win a battle.
+FALSE		Bronze	Exploitative Practices	Exploit an enemy's weakness.
+FALSE		Bronze	Unfettered Friendship	Free a bound ally.
+FALSE		Bronze	Staggered Learning	Stagger an enemy.
+FALSE		Bronze	Break It Down	Use a limit break.
+FALSE		Bronze	Fledgling Summoner	Invoke a summon.
+FALSE		Bronze	Team Player	Use a synergy skill.
+FALSE		Bronze	No "I" in "Synergy"	Use a synergy ability.
+FALSE		Bronze	Entering New Markets	Complete a quest.
+FALSE		Bronze	Weapons 101	Max out a weapon ability's proficiency.
+FALSE		Bronze	A Materia World	Level up an orb of materia.
+FALSE		Bronze	New Blood	Raise your Queen's Blood rank.
+FALSE		Bronze	Caching In	Complete your search of a cache location.
+FALSE		Bronze	I Brake for Chocobos	Repair three chocobo stops.
+FALSE		Bronze	Expert Ex-kweh-vator	Use a chocobo to find two treasures buried by rabbits.
+FALSE		Bronze	You Work for Me Now	Defeat a summon in battle and obtain its materia.
+FALSE		Bronze	Intelligence Aide	Gather world intel at five separate locations.
+FALSE		Bronze	Intelligence Specialist	Gather world intel at fifty separate locations.
+FALSE		Bronze	Director of Regional Intelligence	Gather all pieces of world intel in a region.
+ⓘ	Spoilers / Hidden Achievements
+FALSE		Bronze	Founder's Bonus	Obtain a protorelic in the grasslands.
+FALSE		Bronze	Fort Condor Commander	Obtain a protorelic in the Junon region.
+FALSE		Bronze	Cactuar Crusher	Obtain a protorelic in the Corel region.
+FALSE		Bronze	Honorary Turk	Obtain a protorelic in the Gongaga region.
+FALSE		Bronze	The Gambit Paid Off	Obtain a protorelic in the Cosmo Canyon region.
+FALSE		Bronze	Professional Handler	Obtain a protorelic in the Nibel region.
+FALSE		Silver	Bladesman of Legend	Defeat Gilgamesh.
+FALSE		Bronze	Moogle Lover	Max out your moogle emporium merchant rank.
+FALSE		Silver	Materia Completionist	Develop all possible materia together with Chadley.
+ⓘ	Spoilers / Hidden Achievements
+FALSE		Bronze	7th, Assemble!	Recruit all Midgar 7th Infantry units for the parade in Junon.
+FALSE		Bronze	Stealing the Show	Win the prize for outstanding performance in the Junon parade.
+FALSE		Bronze	Card Royalty	Win the Queen's Blood tournament held on board the Shinra-8.
+FALSE		Bronze	Critically Acclaimed	Receive a review of S or higher for your performance in Loveless at the Gold Saucer.
+FALSE		Bronze	1-Star Startup	Donate 10 items to the treasure trove at Johnny's Seaside Inn.
+Progress
+FALSE		Bronze	3-Star Hotel	Donate 30 items to the treasure trove at Johnny's Seaside Inn.
+Progress
+FALSE		Silver	5-Star Hotel	Donate 60 items to the treasure trove at Johnny's Seaside Inn.
+Progress
+FALSE		Gold	7-Star Hotel	Inform Johnny that you have donated all possible items to his treasure trove.
+Progress
+FALSE		Bronze	Polygonal Prizefighter	Defeat Sephiroth in 3D Brawler.
+FALSE		Bronze	Piano Virtuoso	Play all six Piano Outreach Association songs well enough to receive remuneration.
+ⓘ	Spoilers / Hidden Achievements
+FALSE		Bronze	Are You Not Entertained?	Complete all bouts in the Musclehead Colosseum.
+FALSE		Bronze	Hall of Famer	Win all chocobo races.
+FALSE		Bronze	My Job Here Is Done	Complete all quests.
+Progress
+FALSE		Bronze	Grind It Out	Attain level 70 with a character.
+FALSE		Bronze	Staggering Success	Deal 300% or more damage to a staggered enemy.
+FALSE		Bronze	Well-Rounded	Master all weapon abilities and limit breaks, including those found in folios.
+FALSE		Silver	Of Hardy Stock	Complete all chapters on Hard difficulty.
+FALSE		Silver	Virtually Renowned	Complete all of Chadley's combat simulations.
+Progress
+
+=== Quests ===
+	
+Quests			0/36 completed  
+
+✓	Quest	Location	Affinity	Requirement
+ • Grasslands
+FALSE	Flowers from the Hill	Bill's Ranch	Aerith	Main scenario progression (Chapter 2)
+FALSE	A Rare Card Lost	Kalm	Tifa	Main scenario progression (Chapter 2)
+FALSE	Lifeline in Peril	Kalm	Barret	Main scenario progression (Chapter 2)
+FALSE	Livestock's Bane	Oliver's Farm	Red XIII	Main scenario progression (Chapter 2)
+FALSE	Where the Wind Blows	Kalm	Red XIII	Complete Livestock's Bane
+FALSE	Hustle and Grind	Kalm	Barret	Main scenario progression (Chapter 12)
+Gather all the Grasslands Phenomenon Intel (protorelic side story)
+ • Junon Region
+FALSE	Stuck in a Rut	Gabe's Ranch	Aerith	Main scenario progression (Chapter 4)
+FALSE	When Words Won't Do	Under Junon	Barret	Main scenario progression (Chapter 4)
+FALSE	Calling All Frogs	Under Junon (Port)	Tifa	Main scenario progression (Chapter 4)
+FALSE	The Hardest Sell	Crow's Nest	Red XIII	Complete When Words Won't Do
+FALSE	Dreaming of Blue Skies	Crow's Nest (Condor Hill)	Tifa	Complete When Words Won't Do
+FALSE	Tides of War and Worry	Under Junon (Port)	Yuffie	Main scenario progression (Chapter 12)
+FALSE	Beneath Still Waters	Crater Cape	Aerith	Complete Tides of War and Worry
+ • Corel Region
+FALSE	The Saga of the Seaside Inn	Costa del Sol (Johnny's Seaside Inn)	Yuffie	Main scenario progression (Chapter 7)
+Can't be completed until Chapter 9
+FALSE	Rendezvous in Costa del Sol	Costa del Sol	Aerith	Main scenario progression (Chapter 7)
+FALSE	Bodybuilders in a Bind	Training Gym 	Tifa	Complete Rendezvous in Costa del Sol
+FALSE	Of Robed Men and Ransoms	North Corel	Red XIII	Main scenario progression (late Chapter 7)
+FALSE	Missing: Mr. Birdie	North Corel	Barret	Main scenario progression (Chapter 9)
+FALSE	Trouble in Paradise	Costa del Sol	Yuffie	Main scenario progression (Chapter 12)
+Complete Lifeline in Peril and The Hardest Sell
+FALSE	Gold Cup or Bust	Gold Saucer (Chocobo Square)	Tifa	Main scenario progression (Chapter 12)
+Complete Esoteric Secrets of the Elders
+FALSE	Sand and Circuses	The Dustbowl	Tifa	Complete Trouble in Paradise
+FALSE	Can't Stop Won't Stop	Gold Saucer	-	Main scenario progression (late Chapter 12)
+Requirements unclear; may require doing some sidequests and Gold Saucer minigames before
+ • Gongaga Region
+FALSE	The Pursuit of Perfection	Izo's Smithery	Barret	Main scenario progression (Chapter 9)
+FALSE	Teach Me, Great Warrior	Gongaga	Yuffie	Main scenario progression (Chapter 9)
+FALSE	O Chicken, Where Art Thou	Gongaga	Red XIII	Main scenario progression (Chapter 9)
+FALSE	The Spice of Life	Gongaga	Aerith	Complete Teach Me, Great Warrior
+FALSE	Escape from Endless Writer's Block	Gongaga	Barret	Main scenario progression (Chapter 12)
+FALSE	Woodland Vigil	Gongaga	Aerith	Complete Escape from Endless Writer's Block
+ • Cosmo Canyon Region
+FALSE	Bonds of Trust	Kamaria's Ranch	Yuffie	Main scenario progression (Chapter 10)
+FALSE	Absence of a Sign	Cosmo Canyon (Flight of Scholarship)	Aerith	Main scenario progression (late Chapter 10)
+FALSE	From Whence Life Flows	Cosmo Canyon (Cliff of Observation)	Red XIII	Main scenario progression (late Chapter 10)
+FALSE	Promises to Keep	Cosmo Canyon (Flight of Vagrancy)	Red XIII	Complete From Whence Life Flows
+FALSE	Victim of Circumstance	Cosmo Canyon region (Northeast from Actival Intel 2)	Yuffie	Main scenario progression (Chapter 12)
+ • Nibel Region
+FALSE	Esoteric Secrets of the Elders	Chocobo Sage's Manor	Yuffie	Main scenario progression (Chapter 11)
+FALSE	My White-Haired Angel	Nibelheim	Tifa	Main scenario progression (late Chapter 11)
+FALSE	Lament of the Damned	Nibelheim	Barret	Main scenario progression (Chapter 12)
+
+=== World Intel ===
+	World Intel	0/169 completed  
+ⓘ	This section is a work in progress. The descriptions will be added at a later date.
+
+✓	Name	Location / Description
+ • Grasslands Region
+FALSE	Chocobo Intel: All Rounders of the Grasslands
+FALSE	Activation Intel 1: Bill’s Ranch Tower
+FALSE	Activation Intel 2: Eastern Seaboard Tower
+FALSE	Activation Intel 3: Swamplands Tower
+FALSE	Activation Intel 4: Plains Tower
+FALSE	Activation Intel 5: Kalm Outskirts Tower
+FALSE	Activation Intel 6: Wastelands Tower
+FALSE	Fiend Intel 1: Voracious and Venomous
+FALSE	Fiend Intel 2: Bearer of Grudges
+FALSE	Fiend Intel 3: Keepers of the Burrow
+FALSE	Fiend Intel 4: Wailing Weed
+FALSE	Fiend Intel 5: Picky Eater
+FALSE	Fiend Intel 6: Voltaic Canine
+FALSE	Divine Intel 1: Titan Sanctuary α
+FALSE	Divine Intel 2: Titan Sanctuary β
+FALSE	Divine Intel 3: Titan Sanctuary y
+FALSE	Expedition Intel 1: Cragshade Lifespring
+FALSE	Expedition Intel 2: Wetlands Lifespring
+FALSE	Expedition Intel 3: Morass Lifespring
+FALSE	Expedition Intel 4: Grasswastes Lifespring
+FALSE	Expedition Intel 5: Mako Pipeline Lifespring
+FALSE	Expedition Intel 6: Cavern Lifespring
+FALSE	Excavation Intel 1: Bygone Settlement
+FALSE	Classified Intel: Winged Lacertilian of Yore
+FALSE	Excavation Intel 2: Pipeline Depository
+FALSE	Moogle Intel: Prairie Moogle
+FALSE	Phenomenon Intel 1: Wild Bandit Chase
+FALSE	Phenomenon Intel 2: One Badass Barbecue
+FALSE	Phenomenon Intel 3: Diversionary Tactics
+FALSE	Phenomenon Intel 4: Taking Care of Business
+ • Junon Region
+FALSE	Chocobo Intel: Birds of the Mountain
+FALSE	Activation Intel 1: Seabreeze Tower
+FALSE	Activation Intel 2: Buffeted Cape Tower
+FALSE	Activation Intel 3: Batteryhill Tower
+FALSE	Activation Intel 4: Piedmont Tower
+FALSE	Activation Intel 5: Prospect Tower
+FALSE	Fiend Intel 1: Cacophonic Corvid
+FALSE	Fiend Intel 2: Zemze Breaks
+FALSE	Fiend Intel 3: Scorched Earth
+FALSE	Fiend Intel 4: Weather the Storm
+FALSE	Divine Intel 1: Phoenix Sanctuary α
+FALSE	Divine Intel 2: Phoenix Sanctuary β
+FALSE	Divine Intel 3: Phoenix Sanctuary y
+FALSE	Expedition Intel 1: Chocobluff Lifespring
+FALSE	Expedition Intel 2: Castaway Lifespring
+FALSE	Expedition Intel 3: Mountain Outpost Lifespring
+FALSE	Expedition Intel 4: Pharecape Lifespring
+FALSE	Excavation Intel: The Scars of War
+FALSE	Classified Intel: The Whisperer in the Darkness
+FALSE	Moogle Intel: Mariner Moogle
+FALSE	Phenomenon Intel 1: Wrack and Ruin
+FALSE	Phenomenon Intel 2: Flotsam and Jetsam
+FALSE	Phenomenon Intel 3: Crumbling Fastness
+FALSE	Phenomenon Intel 4: Interdimensional Warlock
+ • Corel Region
+FALSE	Activation Intel 1: Costa Port Tower
+FALSE	Activation Intel 2: Seashell Coast Tower
+FALSE	Activation Intel 3: Wasteland Tower
+FALSE	Activation Intel 4: Riverside Tower
+FALSE	Activation Intel 5: Stonearch Tower
+FALSE	Activation Intel 6: Ravine Tower
+FALSE	Fiend Intel 1: Hit the Squids
+FALSE	Fiend Intel 2: Seahorsing Around
+FALSE	Fiend Intel 3: Top of the Pecking Order
+FALSE	Fiend Intel 4: Death from Below
+FALSE	Fiend Intel 5: Fish Out of Water
+FALSE	Fiend Intel 6: Unholy Union
+FALSE	Divine Intel 1: Alexander Sanctuary α
+FALSE	Divine Intel 2: Alexander Sanctuary β
+FALSE	Divine Intel 3: Alexander Sanctuary y
+FALSE	Expedition Intel 1: Secluded Grotto Lifespring
+FALSE	Expedition Intel 2: Gelncross Lifespring
+FALSE	Expedition Intel 3: Oasis Lifespring
+FALSE	Expedition Intel 4: Watermain Lifespring
+FALSE	Expedition Intel 5: Stonebowl Lifespring
+FALSE	Expedition Intel 6: Rockspout Lifespring
+FALSE	Excavation Intel 1: Valve Factory Ruins
+FALSE	Excavation Intel 2: Deserted Village
+FALSE	Classified Intel: Heavy Lies the Crown
+FALSE	Moogle Intel 1: Tropical Moogle
+FALSE	Moogle Intel 2: Wasteland Moogle
+FALSE	Phenomenon Intel 1: Treasure Protector G
+FALSE	Phenomenon Intel 2: Kid G’s Trial
+FALSE	Phenomenon Intel 3: Unfriendly Competition
+FALSE	Phenomenon Intel 4: Bladesman of Legend
+ • Gongaga Region
+FALSE	Activation Intel 1: Midriver Isle Tower
+FALSE	Activation Intel 2: Old Pipeline Tower
+FALSE	Activation Intel 3: Verdant Plateau Tower
+FALSE	Activation Intel 4: Gongaga Ruins Tower
+FALSE	Activation Intel 5: Fungi Forest Tower
+FALSE	Fiend Intel 1: A Croaking Chorus
+FALSE	Fiend Intel 2: Mean Green Mother
+FALSE	Fiend Intel 3: Shake the Earth
+FALSE	Fiend Intel 4: Maddened by Mako
+FALSE	Fiend Intel 5: A Two-Pronged Assault
+FALSE	Fiend Intel 6: Reactor Royalty
+FALSE	Divine Intel 1: Kujata Sanctuary α
+FALSE	Divine Intel 2: Kujata Sanctuary β
+FALSE	Divine Intel 3: Kujata Sanctuary y
+FALSE	Expedition Intel 1: Clearwater Lifespring
+FALSE	Expedition Intel 2: Fallbasin Lifespring
+FALSE	Expedition Intel 3: Valefloor Lifespring
+FALSE	Expedition Intel 4: Grotto Lifespring
+FALSE	Expedition Intel 5: Holy Ruins Lifespring
+FALSE	Expedition Intel 6: Cavern Lake Lifespring
+FALSE	Classified Intel: The Sultan of Stench
+FALSE	Excavation Intel 1: Mako-Laden Canyon
+FALSE	Excavation Intel 2: Wildgrove Ruins
+FALSE	Moogle Intel 1: Woodland Moogle
+FALSE	Phenomenon Intel 1: Training Facility V-B (Turks Training)
+FALSE	Phenomenon Intel 2: Training Facility A-D (Dissident Destruction)
+FALSE	Phenomenon Intel 3: Training Facility W-T (His Personal Escorts)
+FALSE	Phenomenon Intel 4: Training Facility B-T (The Deadliest Game)
+ • Cosmo Canyon Region
+FALSE	Chocobo Intel: Cosmo Canyon’s Soaring Birds
+FALSE	Activation Intel 1: Kamaria’s Ranch Tower
+FALSE	Activation Intel 2: Crimson Earth Tower
+FALSE	Activation Intel 3: Dried Oasis Tower
+FALSE	Activation Intel 4: Gliding Range Tower
+FALSE	Activation Intel 5: Spiritwastes Tower
+FALSE	Activation Intel 6: Ancient Capital Tower
+FALSE	Fiend Intel 1: Wizards of the Waste
+FALSE	Fiend Intel 2: Fury Takes Flight
+FALSE	Fiend Intel 3: Guardian of Gold
+FALSE	Fiend Intel 4: Too Hot to Handle
+FALSE	Fiend Intel 5: The Shapeless Assassin
+FALSE	Fiend Intel 6: Forgotten Toys
+FALSE	Divine Intel 1: Bahamut Arisen Sanctuary α
+FALSE	Divine Intel 2: Bahamut Arisen Sanctuary β
+FALSE	Divine Intel 3: Bahamut Arisen Sanctuary y
+FALSE	Expedition Intel 1: Gulch Lifespring
+FALSE	Expedition Intel 2: Templeway Lifespring
+FALSE	Expedition Intel 3: Dawnvale Lifespring
+FALSE	Expedition Intel 4: Blustercave Lifespring
+FALSE	Expedition Intel 5: Shrouded Ruins Lifespring
+FALSE	Expedition Intel 6: Plateau Ruins Lifespring
+FALSE	Classified Intel: The Wyvern Awoken
+FALSE	Excavation Intel 1: Dilapidated Ship
+FALSE	Excavation Intel 2: Cosmo Range Ruins
+FALSE	Moogle Intel: Highlands Moogle
+FALSE	Phenomenon Intel 1: Avalanche HQ
+FALSE	Phenomenon Intel 2: Empyrean Ruins
+FALSE	Phenomenon Intel 3: Capital Ruins
+FALSE	Phenomenon Intel 4: Temple Ruins
+ • Nibel Region
+FALSE	Chocobo Intel: Feathered Waverunners
+FALSE	Activation Intel 1: Airstrip Tower
+FALSE	Activation Intel 2: Gull Bridge Tower
+FALSE	Activation Intel 3: Beacon Hill Tower
+FALSE	Activation Intel 4: Whitecap Reef Tower
+FALSE	Fiend Intel 1: Roaring Flames
+FALSE	Fiend Intel 2: Gluttonous Devourer
+FALSE	Fiend Intel 3: Mako-Cursed Abomination
+FALSE	Fiend Intel 4: Stone-Cold Spitter
+FALSE	Divine Intel 1: Odin Sanctuary α
+FALSE	Divine Intel 2: Odin Sanctuary β
+FALSE	Divine Intel 3: Odin Sanctuary y
+FALSE	Expedition Intel 1: Estuary Bluff Lifespring
+FALSE	Expedition Intel 2: Gunnthra Terrace Lifespring
+FALSE	Expedition Intel 3: Coastal Lifespring
+FALSE	Expedition Intel 4: Delta Island Lifespring
+FALSE	Classified Intel: Avian Tyrant
+FALSE	Excavation Intel: Island Base
+FALSE	Moogle Intel: Highland Moogle
+FALSE	Phenomenon Intel 1: Adumbral Thong
+FALSE	Phenomenon Intel 2: Airstrip Amblers
+FALSE	Phenomenon Intel 3: Cursed Confidant
+FALSE	Phenomenon Intel 4: Shoreline Shamblers
+ • Meridian Ocean Region
+FALSE	Phenomenon Intel 1: Gilgamesh Gardens
+FALSE	Phenomenon Intel 2: The Bladesman of Legend
+FALSE	Phenomenon Intel 3: The Genji Armaments
+FALSE	Phenomenon Intel 4: Shrine of the Full Moon
+
+=== Combat Simulator ===
+	Chadley's Combat Simulator		0/56 completed  
+
+✓	Name	Requirements	Reward
+ • Summon Entities
+FALSE	Summon Entity: Titan	Unlock the combat simulator	Titan Materia
+FALSE	Summon Entity: Phoenix	Reach the Junion region	Phoenix Materia
+FALSE	Summon Entity: Alexander	Reach the Corel region	Alexander Materia
+FALSE	Summon Entity: Kujata	Reach the Gongaga region	Kujata Materia
+FALSE	Summon Entity: Bahamut Arisen	Reach the Cosmo Canyon region	Bahamut Arisen Materia
+FALSE	Summon Entity: Odin	Reach the Nibel region	Odin Materia
+ • Assignment Intel
+FALSE	Grasslands Battle Intel:
+Horror on the Range	Defeat venorat and enmidunk	First Strike Materia ☆
+FALSE	Grasslands Battle Intel:
+Plains Stalkers	Defeat mandrake and thunderclaw	Vitality Up Materia ☆
+FALSE	Grasslands Battle Intel:
+Natural Order	Defeat mi and aggrevrikon	Provoke Materia ☆
+FALSE	Junon Battle Intel:
+Conqueror of the Skies	Defeat fonadu and stormwing	Spirit Up Materia ☆
+FALSE	Junon Battle Intel:
+White Squall	Defeat whymzelett and lavalisk	Elemental Materia ☆
+FALSE	Corel Battle Intel:
+Oh, Skewer It	Defeat shankhalopod and saberhawk	Vitality Up Materia ☆
+FALSE	Corel Battle Intel:
+Sand Slitherers	Defeat duneworm and bladefin	Strength Up Materia ☆
+FALSE	Corel Battle Intel:
+Badlands Beasts	Defeat heliopora terpsicolt and silver chimera	Ap Up Materia ☆
+FALSE	Gongaga Battle Intel:
+Lethal Chocobo	Defeat pastel amphidex and fulvum varanus	Spirit Up Materia ☆
+FALSE	Gongaga Battle Intel:
+Rooted in the Planet	Defeat brumeflower and grandhorn warden	Speed Up Materia ☆
+FALSE	Gongaga Battle Intel:
+Distant Tremors	Defeat savage grandhorn and maloceros	Time Materia ☆☆
+FALSE	Cosmo Battle Intel:
+Flower of Destruction	Defeat drohdroh and bashfulisk	Elemental Materia ☆
+FALSE	Cosmo Battle Intel:
+Nature's Vengeance	Defeat pyrowire and elder golem	First Strike Materia ☆
+FALSE	Cosmo Battle Intel:
+Antediluvian Memories	Defeat sahagin warrior and shirdal	Level Boost Materia ☆
+FALSE	Nibel Battle Intel:
+Death's Harbingers	Defeat pyretail and carnifex	Magic Up Materia ☆
+FALSE	Nibel Battle Intel:
+Chthonian Rondo	Defeat marquis valron and suevite disgorgon	AP Up Materia ☆
+ • Regional Data
+FALSE	Grassland Region Intel: Level 1	Battle 5 types of enemy in the grasslands	Healing Materia ☆☆
+FALSE	Grassland Region Intel: Level 2	Battle 24 types of enemy in the grasslands	Ice Materia ☆☆
+FALSE	Junon Region Intel: Level 1	Battle 7 types of enemy in the Junon region	Lightning Materia ☆☆
+FALSE	Junon Region Intel: Level 2	Battle 15 types of enemy in the Junon region	Cleansing Materia ☆☆
+FALSE	Corel Region Intel: Level 1	Battle 20 types of enemy in the Corel Region	Wind Materia ☆☆
+FALSE	Corel Region Intel: Level 2	Battle 38 types of enemy in the Corel Region	Fire Materia ☆☆
+FALSE	Gongaga Region Intel: Level 1	Battle 12 types of enemy in the Gongaga Region	Poison Materia ☆☆
+FALSE	Gongaga Region Intel: Level 2	Battle 20 types of enemy in the Gongaga Region	HP Up Materia ☆☆
+FALSE	Cosmo Canyon Region Intel: Level 1	Battle 15 types of enemy in the Cosmo Canyon Region	Barrier Materia ☆☆
+FALSE	Cosmo Canyon Region Intel: Level 2	Battle 22 types of enemy in the Cosmo Canyon Region	MP Up Materia ☆☆☆
+FALSE	Nibel Region Intel: Level 1	Battle 20 types of enemy in the Nibel region	Time Materia ☆☆
+FALSE	Nibel Region Intel: Level 2	Battle 24 types of enemy in the Nibel region	Revival Materia ☆☆
+ • Biological Intel
+FALSE	Biological Intel: Know Thine Enemy	Unlock the combat simulator	Enemy Skill Materia ☆
+Enemy Skill: Sonic Boom
+FALSE	Biological Intel: Blinded by Light	Defeat the classified foe in the grasslands, assess 16 types of enemy in the grasslands and hold a 2☆ Enemy Skill Materia	Enemy Skill: Plasma Discharge
+FALSE	Biological Intel: Breath of Life	Defeat the classified foe in the grasslands, assess 10 types of enemy in the Junon region and hold a 2☆ Enemy Skill Materia	Enemy Skill: Soothing Breeze
+FALSE	Biological Intel: At Any Cost	Defeat the classified foe in the Junon region, assess 25 types of enemy in the Corel region and hold a 3☆ Enemy Skill Materia	Enemy Skill: Self-Destruct
+FALSE	Biological Intel: Head Case	Defeat the classified foe in the Junon region, assess 14 types of enemy in the Gongaga region and hold a 3☆ Enemy Skill Materia	Enemy Skill: Mind Blast
+FALSE	Biological Intel: That's the Smell	Defeat the classified foe in the Gongaga region, assess 15 types of enemy in the Cosmo Canyon region and hold a 4☆ Enemy Skill Materia	Enemy Skill: Rancid Breath
+FALSE	Biological Intel: Stony Stare	Defeat the classified foe in the Cosmo Canyon region, assess 16 types of enemy in the Nibel region and hold a 5☆ Enemy Skill Materia	Enemy Skill: Gorgon Shield
+ • Brutal
+FALSE	Brutal Challenge:
+Army of the Damned	Defeat the Protorelic storyline final boss	Binding Materia Earrings
+FALSE	Brutal Challenge:
+Requiem for the Scorned	Complete Brutal Challenge: Army of the Damned	Elemental Materia ☆
+FALSE	Brutal Challenge:
+Unending Nightmare	Complete Brutal Challenge: Requiem for the Scorned	Prayer Materia Earrings
+FALSE	Brutal Challenge:
+Hellions' Intonement	Complete Brutal Challenge: Unending Nightmare	Magnify Materia ☆
+FALSE	Brutal Challenge:
+The Seventh Seal	Complete Brutal Challenge: Hellions' Intonement	MP Up Materia Earrings
+FALSE	Brutal Challenge:
+Rulers of the Outer Worlds	Complete Brutal Challenge: The Seventh Seal	Götterdämmerung
+ • Legendary
+FALSE	Legendary Challenge:
+Cloud vs. The Warriors	Complete the main scenario	The Art of Swordplay Vol. XV
+FALSE	Legendary Challenge:
+Barret vs, The Colossi	Complete the main scenario and defeat the classified foe in the Junion region	Sharpshooter's Companion Vol. XVI
+FALSE	Legendary Challenge:
+Tifa vs. The Martialists	Complete the main scenario and defeat the classified foe in the Cosmo Canyon region	Way of the Fist Vol. XVI
+FALSE	Legendary Challenge:
+Aerith vs. The Magi	Complete the main scenario and defeat the classified foe in the grasslands	Telluyric Scriptures Vol. XVI
+FALSE	Legendary Challenge:
+Red XIII vs. The Beasts	Complete the main scenario and defeat the classified foe in the Gongaga region	Tale of the Red Warrior Vol. XVI
+FALSE	Legendary Challenge:
+Yuffie vs. The Wronged	Complete the main scenario and defeat the classified foe in the Nibel region	Secrets of the Ninja Vol. XVI
+FALSE	Legendary Challenge:
+Cait Sith vs. The Abominable	Complete the main scenario	Fortunes Untold Vol. XVI
+FALSE	Legendary Bout: Bonds of Friendship	Complete all Legendary solo combat courses and obtain the corsair's compass accessory	Ribbon
+FALSE	Legendary Bout: To Be a Hero	Complete all Legendary solo combat courses and obtain the corsair's compass accessory	The Art of Swordplay Vol. XVI
+ • Tutorial
+FALSE	Combat Training: Beginner's Hall		HP Up Materia ☆
+FALSE	Combat Training: Cloud		Fire Materia ☆
+FALSE	Combat Training: Barret		Lightning Materia ☆
+FALSE	Combat Training: Tifa		Ice Materia ☆
+FALSE	Combat Training: Aerith		Wind Materia ☆
+FALSE	Combat Training: Red XIII		MP Up Materia ☆
+FALSE	Combat Training: Yuffie		Precision Defense Focus Materia ☆
+FALSE	Combat Training: Cait Sith		Luck Up Materia ☆
+FALSE	Combat Training: Synergy		Steadfast Block Materia ☆
+
+=== Treasure Trove ===
+	Johnny's treasure trove		0/86 obtained  
+
+✓	No.	Item	How to get it
+FALSE	1	Fledgling Chocobo Jockey	Beat Rank III target time in Hustle de Chocobo at Bill's Ranch in the Grasslands
+FALSE	2	Soaring Chocobo Jocket	Beat Rank III target score in Glide de Chocobo in the Cosmo Canyon region
+FALSE	3	Salientian Seal of Master	Beat Rank III target time in Jumpfrog: Wriligig Whack in Under Junon
+FALSE	4	Peerless Polliwog	Beat Rank III target time in Jumpfrog: Ribbiting Rollers in Under Junon
+FALSE	5	Dolphin Stuntman	Beat Rank III target time in the dolphin show in Under Junon
+FALSE	6	Pride of the Condor Calvary	Complete Fort Condor on Hard Mode in the Junon region
+FALSE	7	Award for Outstanding Performance	Finish the Junon parade sequence with a mostly high approval rate
+FALSE	8	Presidential Commendation	Complete the parade sequence in Junon
+FALSE	9	QB Tournament Champion	Win the Queen's Blood tournament on the Shinra-8 cruise
+FALSE	10	Buccaneer Blaster	Beat Rank III target score in the Brigantine stage of Pirate's Rampage in Costa del Sol
+FALSE	11	Pirate King's Marksman	Beat Rank III target score in the Ghost Ship stage of Pirate's Rampage in Costa del Sol
+FALSE	12	Neophyte QB Stragegian	Complete the Easy Card Puzzles at Card Carnival in Costa del Sol
+FALSE	13	Bloody Brilliant Card Sharp	Complete the Advanced Card Puzzles at Card Carnival in Costa del Sol
+FALSE	14	Legendary Card Collector	Complete the Collection Challenges at Card Carnival in Costa del Sol
+FALSE	15	Madder Machinator	Complete the Skill Drills at Card Carnival in Costa del Sol
+FALSE	16	King of the Jungle	Finish in 1st place in the Free-for-All stage of Run Wild in Costa del Sol
+FALSE	17	Red Bolt XIII	Beat Rank III target time in the Time Trial stage of Run Wild in Costa del Sol
+FALSE	18	Ab-Fab	Beat all ranks of the crunch-off at the Training Gym in Corel
+FALSE	19	Speedy Motorcyclist	Beat Rank III target score in the standard G-Bike course at the Gold Saucer
+FALSE	20	Crazy Motorcyclist	Beat Rank III target score+ in the expert G-Bike course at the Gold Saucer
+FALSE	21	Welterweight Brawler	Defeat all standard 3D Brawler opponents at the Gold Saucer
+FALSE	22	Heavyweight Brawler	Defeat all hard 3D Brawler opponents at the Gold Saucer
+FALSE	23	Super Heavyweight BRawler	Defeat the final 3D Brawler opponent at the Gold Saucer
+FALSE	24	Rookie Ranger	Beat Rank III target score in the standard mission in Galactic Survivors at the Gold Saucer
+FALSE	25	SOLDIER: Galaxy Class	Beat Rank III target score in the hard mission in Galactic Survivors at the Gold Saucer
+FALSE	26	Chocobo Bug Boy	Reach Bronze Rank in the Chocobo Races at the Gold Saucer
+FALSE	27	Fleet-footed Jocket	Win all of the Grade III chocobo races at the Gold Saucer
+FALSE	28	Chocobo Whisperer	Win all of the Grade II chocobo races at the Gold Sauccer
+FALSE	29	Champion Jockey	Win the Gold Cup at the Chocobo Races at the Gold Saucer
+FALSE	30	Card Savant	Complete all Easy rank Queen's Blood challenges at the Gold Saucer
+FALSE	31	Card Whiz	Complete all Advanced rank Queen's Blood challenges at the Gold Saucer
+FALSE	32	Card Slayer	Complete all Survival Queen's Blood challenges at the Gold Saucer
+FALSE	33	Twin Muscleheads	Complete all Easy 2-person Musclehead Colosseum battles at the Gold Saucer
+FALSE	34	Musclehead Warriors	Complete all Advanced rank 2-person Musclehead Colosseum battles at the Gold Saucer
+FALSE	35	Twin Team Titans	Complete all Easy 6-person Musclehead Colosseum battles at the Gold Saucer
+FALSE	36	The Six Musc-keteers	Complete all Advanced rank 6-person Musclehead Colosseum battles at the Gold Saucer
+FALSE	37	Best Actor: Cloud	Perform exceptionally in Loveless
+FALSE	38	Best Actress: Tifa	Perform exceptionally in Loveless with Tifa (she has to be your Gold Saucer date in Chapter 12)
+FALSE	39	Best Actress: Aerith	Perform exceptionally in Loveless with Aerith (your Gold Saucer date in Chapter 12 has to be anyone but Tifa or Yuffie)
+FALSE	40	Best Supporting Actor: Barret	Perform exceptionally in Loveless
+FALSE	41	Best Actress: Yuffie	Perform exceptionally in Loveless with Yuffie (she has to be your Gold Saucer date in Chapter 12)
+FALSE	42	Best Supporting Animal: Red XIII	Perform exceptionally in Loveless
+FALSE	43	Best Feline Narration: Cait Sith	Perform exceptionally in Loveless
+FALSE	44	Dustbowl Smasher	Earn rank three in Desert Rush in the Dustbowl
+FALSE	45	Dustbowl Demolisher	Complete all three challenging levels of Desert Rush in the Dustbowl with the requisite score
+FALSE	46	Sylkis Cup Champion	Win all three Sylkis Cup rounds of Beast Battleground in the Dustbowl
+FALSE	47	Prison Tourney Champion	Win all three Prison Tourney rounds of Beast Battleground in the Dustbowl
+FALSE	48	Belles of the Ball	Beat the "Sand and Ciruses" side quest portion of Beast Battleground in the Dustbowl
+FALSE	49	1,000 Needle Pincushion	Beat Rank III target score in Cactuar Crush on normal mode in the Corel region
+FALSE	50	10,000 Needle Pincushion	Beat Rank III target score in Cactuar Crush on hard mode in the Corel region
+FALSE	51	Gambit Technician	Complete Gears and Gambits on hard mode in the Cosmo Canyon region
+FALSE	52	Adequately Functional Specimen	Complete all the Preliminary Trial Challenges in the Shinra Combat Simulator located in Shinra Manor in Nibelheim
+FALSE	53	Somewhat Intriguing Specimen	Complete all the Evaluation Challenges in the Shinra Combat Simulator located in Shinra Manor in Nibelheim
+FALSE	54	MAI's Participation Award	Complete all Chadley's normal combat simulator challenges
+FALSE	55	MAI's Gold Star	Complete all Chadley's brutal and legendary combat simulator challenges
+FALSE	56	Peerless Pianist	Earn an A-rank in all 6 songs on the piano and claim the rewards from Dorian
+FALSE	57	Shutterbug Supreme	Complete every photo challenge given by Snaps
+FALSE	58	Blood Champion	Attain the highest rank in Queen's Blood (Blood Champion)
+FALSE	59	The True Ultimate Party Animal	Complete the Can't Stop Won't Stop side quest
+FALSE	60	PLAY ARTS Rest Spot	Find and excavate a particular rabbit burrow with a chocobo in the Grasslands region
+FALSE	61	PLAY ARTS Sweeper	Find and excavate a particular rabbit burrow with a chocobo in the Junon region
+FALSE	62	PLAY ARTS Wheelie	Find and excavate a particular rabbit burrow with a chocobo in the Corel region
+FALSE	63	PLAY ARTS Buggy	Find and excavate a particular rabbit burrow with a chocobo in the Gongaga region
+FALSE	64	PLAY ARTS Tiny Bronco	Find and excavate a particular rabbit burrow with a chocobo in the Cosmo Canyon region
+FALSE	65	PLAY ARTS Shinra Box	Find and excavate a particular rabbit burrow with a chocobo in the Nibel region
+FALSE	66	Stuffed Moogle	Complete all the Moogle Emporium challenges
+FALSE	67	Stuffed Stamp	Escape from Junon with all five Seventh Infantry soldiers alive
+FALSE	68	Stuffed Fat Moogle	Destroy ten or more supply crates on the conveyor belt in Shinra Manor
+FALSE	69	Stuffed Bomb	Exchange GP at the Battle Square in the Gold Saucer
+FALSE	70	Stuffed Chocobo	Exchange GP at the Chocobo Square in the Gold Saucer
+FALSE	71	Stuffed Cactuar	Exchange GP at the Skywheel Square in the Gold Saucer
+FALSE	72	Stuffed Fat Chocobo	Exchange GP at the Event Square in the Gold Saucer
+FALSE	73	Stuffed Tonberry	Exchange GP at the Ghost Square in the Gold Saucer
+FALSE	74	Space Ranger PLAY ARTS Figure	Exchange GP at the Speed Square in the Gold Saucer
+FALSE	75	PLAY ARTS Starfighter	Exchange GP at the Speed Square in the Gold Saucer
+FALSE	76	PLAY ARTS G-Bike	Exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	77	Queen's Blood Gameboard	Exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	78	3D Brawler Cloud Figurine	Exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	79	3D Brawler Pugilist Figurine	Defeat the saucer brawler in 3D Brawler and then exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	80	3D Brawler Moogle Figurine	Defeat the fat moogle in 3D Brawler and then exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	81	3D Brawler Dio Figurine	Defeat Dio in 3D Brawler  and then exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	82	3D Brawler Shiva Figurine	Defeat Shiva in 3D Brawler and then exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	83	3D Brawler Ifrit Figurine	Defeat Ifrit in 3D Brawler and then exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	84	3D Brawler Masamune Replica	Defeat Sephiroth in 3D Brawler and then exchange GP at the Wonderment Square in the Gold Saucer
+FALSE	85	Dio's Autograph	Complete all the Musclehead Colosseum fights and then exchange GP at the Battle Square in the Gold Saucer
+FALSE	86	Loveless Poster	Exchange GP at the Event Square in the Gold Saucer
+FALSE	87	Save Crystal	Exchange GP at the Skywheel Square in the Gold Saucer
+FALSE	88	Rufus Shinra Cutout	Take a photo of the Seventh Infantry soldiers next to the Rufus Shinra cutout in Upper Junon
+
+=== Weapons ===
+	Weapons			0/49 completed  
+
+✓	Name	How to get it	Ability	Mastered
+	Cloud
+FALSE	Buster Sword	Received by default	Focused Thrust	FALSE
+FALSE	Sleek Saber	Treasure chest at the Abandoned Dock in the Grasslands	Firebolt Blade	FALSE
+FALSE	Rune Blade	Treasure chest in the Starboard Connecting Passage of Junon	Disorder	FALSE
+FALSE	Umbral Blade	Treasure chest at the front door of Solemnitude Manor in The Dustbowl	Prime Mode	FALSE
+FALSE	Crystal Sword	Treasure chest in the Freight Corridor of the Gongaga Reactor	Infinity's End	FALSE
+FALSE	Igneous Saber	Treasure chest in the Northern Ridge - Upper Level of Mt. Nibel	Blade Burst	FALSE
+FALSE	Slipstream Saber	Treasure chest in the Corridor of Trepidation on the Labyrinth Ceiling level of the Temple of the Ancients	Counterstance	FALSE
+	Barret
+FALSE	Gatling Gun	Received by default	Focused Shot	FALSE
+FALSE	Hi-Caliber Rifle	Treasure chest around the Swamp in the Grasslands	Bonus Round	FALSE
+FALSE	Barrage Blaster	Treasure chest in the Railway Control Tower - 1F room on the Ground Level of the Coal Mines	Lifesaver	FALSE
+FALSE	Vulcan Cannon	Treasure chest in the Scrapyard Prison Cell in the Corel Desert	Charging Uppercut	FALSE
+FALSE	Fafnir Rifle	Complete the quest "The Pursuit of Perfection"	Point Blank	FALSE
+FALSE	Calamitous Bazooka	Treasure chest in the Gate of Anger room on the Chamber of Sacrifice in the Cave of the Gi	Smackdown	FALSE
+FALSE	Battle Cry	Treasure chest in the Corridor of Catastrophe in the Temple of the Ancients	Turbulent Spirit	FALSE
+	Tifa
+FALSE	Leather Gloves	Received by default	Divekick	FALSE
+FALSE	Slyph Gloves	Treasure chest in Northern Quarry - Storage in the Mythril Mine	Reverse Gale	FALSE
+FALSE	Kaiser Knuckles	Treasure chest in the 1st Freight Room on the Cargo Deck 1F level of the Shinra-8	Overpower	FALSE
+FALSE	Dragon Claws	Reach Rank III on the Desert Rush mini-game	Starshower	FALSE
+FALSE	Tiger Fangs	Treasure chest in the Output Regulation - B1 floor on the B1 level of the Gongaga Reactor	Chi Trap	FALSE
+FALSE	Crystal Gloves	Treasure chest in the Garm Pass of the Nibel Region	Unfettered Fury	FALSE
+FALSE	Járngreipr	Treasure chest in the Corridor of Currents in the Temple of the Ancients	True Strike	FALSE
+	Aerith
+FALSE	Guard Stick	Received by default	Arcane Ward	FALSE
+FALSE	Timeless Rod	Treasure chest in Bill's Ranch in the Grasslands	Chrono Aegis	FALSE
+FALSE	Empress's Scepter	Treasure chest in the first floor of the Under Junon Inn	Radiant Ward	FALSE
+FALSE	Wizard's Rod	Treasure chest in Mt. Corel Ascent Rest Spot in the Corel Region	Lustrous Shield	FALSE
+FALSE	Ceremonial Staff	Treasure chest in Outcasts' Shore in the Village of the Gi	ATB Ward	FALSE
+FALSE	Plumose Rod	Treasure chest in Simulator Control Room in the Shinra Manor	Ray of Judgement	FALSE
+FALSE	Gambanteinn	Treasure chest in Order's Altar in the Temple of the Ancients	Noble Sacrifice	FALSE
+	Red XIII
+FALSE	Mythril Collar	Received by default	Stardust Ray	FALSE
+FALSE	Renegade's Collar	Treasure chest in the Subterranean Terrace in the Mythril Mine	Crescent Claw	FALSE
+FALSE	Silver Collar	Reach Rank III on the Run Wild mini-game	Chilling Roar	FALSE
+FALSE	Amethyst Collar	Treasure chest in the Old South Corel Mine in the Corel Region	Supernal Fervor	FALSE
+FALSE	Golden Collar	Treasure chest in the Coolant Control - B3 floor of the Gongaga Reactor	Watcher's Respite	FALSE
+FALSE	Mystic Collar	Treasure chest in the Hall of Diversion in the Cave of the Gi	Watcher's Spirit	FALSE
+FALSE	Brísingamen	Treasure chest in the Corridor of Repose in the Temple of the Ancients	Reaper Touch	FALSE
+	Yuffie
+FALSE	4-Point Shuriken	Received by default	Elemental Ninjutsu	FALSE
+FALSE	Savage Dagger	Received by default	Blindside	FALSE
+FALSE	Twin Viper	Treasure chest in the Preparation Plant - 1F in the Coal Mines	Windstorm	FALSE
+FALSE	Bird of Prey	Treasure chest in Gongaga Village in the Gongaga Region	Dopplegänger	FALSE
+FALSE	Crescent Sickle	Reach Rank III score on the Glide de Chocobo Training Course No. 1 mini-game	Shooting Star	FALSE
+FALSE	Crystalline Cross	Treasure chest in the Park - 1F of the Gold Saucer	Banishment	FALSE
+FALSE	Fuma Shuriken	Treasure chest in the Shrine of Ambition in the Temple of the Ancients	Purification	FALSE
+	Cait Sith
+FALSE	Yellow Megaphone	Received by default	Roll o' the Dice	FALSE
+FALSE	Iron Megaphone	Received by default	Fortune Telling	FALSE
+FALSE	Red Megaphone	Gongaga Gorge in Gongaga Village	Moogle Kaboom	FALSE
+FALSE	Resounding Megaphone	Gongaga Airstrip in the Gongaga Region	Moogle Mine	FALSE
+FALSE	Crystal Megaphone	Observatory Treasury of Cosmo Canyon	Moogle Magic	FALSE
+FALSE	Golden Megaphone	Specimen Testing Room in the Shinra Manor	Moogle Knuckle	FALSE
+FALSE	Gjallarhorn	Complete the quest "Esoteric Secrets of the Elders"	Lady Luck	FALSE
+
+=== Materia ===
+	Materia		0/87 completed  
+
+✓	Name	Description	How to get it
+	Magic Materia
+FALSE	Healing	Allows you to use healing spells:
+Lv. 1 Cure, Lv. 2 Cura, Lv. 3 Regen, Lv. 4 Curaga.	Received by default
+Purchasable from the start in regular stores
+FALSE	Cleansing	Allows you to use curative spells:
+Lv. 1 Poisona, Lv. 2 Esuna, Lv.3 Resist.	Purchasable in regular stores after reaching Costa del Sol
+FALSE	Revival	Allows you to use revival spells:
+Lv. 1 Raise, Lv. 2 Arise.	Purchasable in regular stores after reaching Cosmo Canyon
+FALSE	Reraise	Allows you to use magic that can automatically revive allies when they fall in battle: Lv. 1 Reraise.	Chadley's world intel in Meridian Ocean
+FALSE	Fire	Allows you to use fire magic:
+Lv. 1 Fire, Lv. 2 Fira, Lv. 3 Firaga.	Received by default
+Purchasable from the start in regular stores
+FALSE	Ice	Allows you to use ice magic:
+Lv. 1 Blizzard, Lv. 2 Blizzara, Lv. 3 Blizzaga.	Received by default
+Purchasable from the start in regular stores
+FALSE	Fire and Ice	Allows you to use fire and ice magic: Lv. 1 Fire and Blizzard, Lv. 2 Fira and Blizzara, Lv. 3 Firaga and Blizzaga.	Chadley's world intel in the Grasslands
+FALSE	Lightning	Allows you to use lightning magic:
+Lv. 1 Thunder, Lv. 2 Thundara, Lv. 3 Thundaga.	Received by default
+Purchasable from the start in regular stores
+FALSE	Wind	Allows you to use wind magic:
+Lv. 1 Aero, Lv. 2 Aerora, Lv. 3 Aeroga.	Received by default
+Purchasable from the start in regular stores
+FALSE	Lightning and Wind	Allows you to use lightning and wind magic: Lv. 1 Thunder and Aero, Lv. 2 Thundara and Aerora, Lv. 3 Thundaga and Aeroga.	Chadley's world intel in Junon
+FALSE	Poison	Allows you to use toxin-related spells:
+Lv. 1 Bio, Lv. 2 Biora, Lv. 3 Bioga.	Purchasable in regular stores after reaching Cosmo Canyon
+FALSE	Petrify	Allows you to use petrification spells:
+Lv. 1 Quake, Lv. 2 Quakera, Lv. 3 Quaga.	Chadley's world intel in Gongaga
+FALSE	Poison and Petrify	Allows you to use toxin-related and petrification spells: Lv. 1 Bio and Quake, Lv. 2 Biora and Quakera, Lv. 3 Bioga and Quaga.	Chadley's world intel in Cosmo Canyon
+FALSE	Gravity	Allows you to use gravity spells:
+Lv. 1 Gravity, Lv. 2 Gravira, Lv. 3 Graviga.	Chadley's world intel in Corel
+FALSE	Comet	Allows you to use celestial spells:
+Lv. 1 Comet, Lv. 2 Cometeor.	Chadley's world intel in Nibel
+FALSE	Binding	Allows you to use disruptive spells:
+Lv. 1 Sleep, Lv. 2 Silence, Lv. 3 Berserk.	Purchasable in regular stores after reaching Cosmo Canyon
+FALSE	Time	Allows you to use time magic:
+Lv. 1 Haste, Lv. 2 Slow, Lv. 3 Stop.	Purchasable in regular stores after reaching Cosmo Canyon
+FALSE	Subversion	Allows you to use subversive spells:
+Lv. 1 Breach, Lv. 2 Dispel.	Purchasable in regular stores after reaching Gongaga
+FALSE	Barrier	Allows you to use defensive spells:
+Lv. 1 Barrier, Lv. 2 Manaward, Lv. 3 Manawall.	Purchasable in regular stores after reaching Costa del Sol
+FALSE	Empowerment	Allows you to use physical and magic attack-strengthening spells. Pairing with warding materia grants resistance to physical and magic attack reduction: Lv. 1 Bravery, Lv. 2 Faith.	Receive by default with Cait Sith
+Purchasable in regular stores after reaching Costa del Sol
+FALSE	Fortification	Allows you to use physical and magic defense-strengthening spells. Pairing with warding materia grants resistance to physical and magic defense reduction: Lv. 1 Protect, Lv. 2 Shell.	Purchasable in regular stores after reaching Costa del Sol
+FALSE	Disempowerment	Allows you to use physical and magic attack-reducing spells. Pairing with warding materia grants resistance to physical and magic attack reduction: Lv. 1 Debrave, Lv. 2 Defaith.	Purchasable in regular stores after reaching Gongaga
+FALSE	Enervation	Allows you to use physical and magic defense-reducing spells. Pairing with warding materia grants resistance to physical and magic defense reduction: Lv. 1 Deprotect, Lv. 2 Deshell.	Purchasable in regular stores after reaching Cosmo Canyon
+	Support Materia
+FALSE	AP Up	Doubles AP earned by linked materia.	Exploration: Mythril Mine; Reward: Corel Battle Intel, Nibel Battle Intel, Colosseum
+FALSE	Elemental	Adds the element of the linked materia to your equipment, either infusing your attacks with that element (8%/15%/23%) or granting resistance to it (halve/nullify/absorb).	Reward: Junon Battle Intel, Gongaga Battle Intel, Brutal Challenge "Requiem for the Second"
+FALSE	Warding	Great resistance to the linked materia's status ailment (25%/50%/100%).	Exploration: Gongaga Region, Mt. Nibel; Quest: "Dreaming of Blue Skies"
+FALSE	Level Boost	Increases the level of the linked materia by one. Has no effect when paired with materia at maximum level.	Receive by default with Cait Sith; Reward: Cosmo Battle Intel; Quest: "Missing: Mr. Birdie"; Purchase: 6 Moogle Medals
+FALSE	Magnify	Allows you to expand the range of spells with the linked materia (60%/45%/25% less effective).	Receive by default with Cait Sith; Reward: Brutal Challenge "Hellions’ Intonement"; Quest: "Victim of Circumstance"
+FALSE	Synergy	Allows an ally to follow the leader's attack command with an attack from linked materia. (Does not consume ATB charges or MP.)	Chadley's world intel in Cosmo Canyon
+FALSE	HP Absorption	Allows you to recover HP when unleashing an attack of the linked materia's type.	Chadley's world intel in Corel
+FALSE	MP Absorption	Allows you to recover MP when unleashing an attack of the linked materia's type.	Chadley's world intel in Nibel
+FALSE	Auto-Cast	Allows an ally to automatically use spells with the linked materia when not actively controlled during battle.	Chadley's world intel in the Grasslands
+FALSE	Magic Efficiency	Reduces MP cost of spells for linked materia (15%/30%/50%).	Chadley's world intel in the Junon
+FALSE	Magic Focus	Increases potency and duration of spells for linked materia (5%/10%/15%/20%/25%).	Chadley's world intel in Gongaga
+FALSE	Swiftcast	        Reduces the cast time of the linked materia's spells (50%/60%/70%/80%/100%).	Chadley's world intel in Meridian Ocean
+	Command Materia
+FALSE	Chakra	Allows you to restore your own HP (20%/25%/30%/35%/40%) and cure Poison with Chakra.	Purchasable from the start in regular stores
+FALSE	Assess	Allows you to view enemy info with Assess (multi-target at Lv. 2).	Received by default
+Purchasable from the start in regular stores
+FALSE	Prayer	Heals the entire party, with its heal based on the user's Magic.	Received by default; Purchasable in regular stores after reaching Cosmo Canyon
+FALSE	Steal	Allows you to take items from enemies with: Lv. 1 Steal, Lv. 2 Mug.	Received by default with Yuffie
+Purchasable in Vending Machines
+FALSE	Enemy Skill	Use enemy skills as abilities. Lv. 2: HP +5%, Lv. 3: MP +5%, Lv. 4: Strength +5%, Lv. 5: Magic +5%.	Biological Intel: Know Thine Enemy
+FALSE	Morph	Allows you to turn enemies into items with Morph.	Chadley's world intel in the Grasslands
+FALSE	Item Economizer	Use items in battle without consuming ATB, after performing a certain number of ATB actions.	Chadley's world intel in the Junon
+FALSE	ATB Boost	Doubles the user's current ATB gauge.	Chadley's world intel in Corel
+FALSE	Limit Siphon	Allows you to absorb an ally's limit gauge to fill your own with Limit Siphon.
+	Chadley's world intel in Gongaga
+FALSE	Jump	Causes a party member to go untargetable for its duration, before landing down with a strong physical attack.	Chadley's world intel in Cosmo Canyon
+FALSE	Darkside	Increases the potency of the user's abilities (7%/10%/15%/17%/20%), but causes them to drain 5% HP each use.	Chadley's world intel in Nibel
+FALSE	Spare Change	Throws gil at an enemy for damage.	Chadley's world intel in Meridian Ocean
+FALSE	Gambler	Randomly use one of the abilities of spells from any materia the party have equipped.	Quest: "Can't Stop Won't Stop"
+	Complete Materia
+FALSE	HP Up	Increases your max HP (10%/15%/20%/25%/30%).	Received by default
+Purchasable in Vending Machines
+FALSE	MP Up	Increases your max MP (10%/15%/20%/25%/30%).	Chadley's world intel in Cosmo Canyon
+FALSE	Strength Up	Increases your strength (5%/10%/15%/20%/25%).	Reward: Corel Battle Intel
+FALSE	Magic Up	Increases your magic (5%/10%/15%/20%/25%).	Reward: Cosmo Canyon Battle Intel
+FALSE	Vitality Up	Increases your vitality (5%/10%/15%/20%/25%).	Reward: Grasslands Battle Intel, Corel Battle Intel
+FALSE	Spirit Up	Increases your spirit (5%/10%/15%/20%/25%).	Reward: Junon Battle Intel, Gongaga Battle Intel
+FALSE	Luck Up	Increases your luck (10%/20%/30%/40%/50%).	Receive by default with Cait Sith; Reward: Combat Training for Cait Sith
+FALSE	Speed Up	Increases your speed (5%/10%/15%/20%/25%).	Reward: Gongaga Battle Intel
+FALSE	Gil Up	Doubles the amount of gil looted from enemies after defeating them.	Purchase in Gold Saucer Chocobo Square
+FALSE	First Strike	Increases how full the ATB gauge is at the start of battle.	Reward: Cosmo Canyon Battle Intel
+FALSE	Provoke	Automatically uses Provoke to temporarily draw the enemy's attention when teammates are severely injured.	Reward: Grasslands Battle Intel
+FALSE	Item Master	Increases the effectiveness of items used in battle.	Purchasable in Vending Machines
+FALSE	Steadfast Block	Further decreases enemy damage and fills the ATB gauge faster when guarding.	Reward: Combat Training "Synergy"
+FALSE	Precision Defense Focus	Improves the chance the wearer has of precision defense, meaning blocking attacks entirely, based on when they start guarding.	Received by default
+FALSE	ATB Stagger	Fills a party member's ATB gauge after an enemy staggers.	Chadley's world intel in the Junon
+FALSE	ATB Assist	Increases the teammates' ATB gauge after executing the same ATB ability multiple times.	Chadley's world intel in Nibel
+FALSE	Skill Master	Slightly fills the ATB gauge when multiple ATB commands are performed.	Chadley's world intel in Cosmo Canyon
+FALSE	Auto-Unique Ability	Allows an ally to automatically use unique abilities when not actively controlled during combat.
+	Chadley's world intel in the Grasslands
+FALSE	Auto-Weapon Ability	Allows an ally to automatically use weapon abilities when not actively controlled during battle.	Chadley's world intel in Corel
+FALSE	Synergy Support	Slightly increases synergy when other party members use a synergy ability during battle.	Chadley's world intel in Gongaga
+FALSE	Limit Support	Transfers any increase in limit gauge to allies. Your own limit gauge will no longer fill.
+	Chadley's world intel in Meridian Ocean
+FALSE	HP<=>MP	Swaps your max HP and MP values.	Exploration: Mt. Nibel
+FALSE	ATK<=>MATK	Swaps your physical attack and magic attack power values.	Exploration: Shinra Manor
+FALSE	VIT<=>SPR	Swaps your vitality and spirit values.	Reward: Nibel Battle Intel
+	Summoning Materia
+FALSE	Magic Pot	Support and Healing summon	Included with the Digital Deluxe Edition and Collector's Edition
+FALSE	Moogle Trio	Support summon	Pre-order bonus
+FALSE	Posh Chocobo	Offensive summon (non-elemental)	Pre-order bonus in certain regions and limited-time campaign (PS5); included with the Digital Deluxe Edition (PC)
+FALSE	Chocobo & Moogle	Offensive summon (Wind)	Received by default
+FALSE	Ifrit	Offensive summon (Fire)	Received by default
+FALSE	Shiva	Offensive summon (Ice)	Received by default
+FALSE	Leviathan	Offensive summon (non-elemental)	Save data of FFVII REMAKE INTERGRADE (Main Story)
+FALSE	Ramuh	Offensive summon (Lightning)	Save data of FFVII REMAKE INTERGRADE (INTERmission)
+FALSE	Titan	Offensive summon (non-elemental)	Combat Simulator
+FALSE	Phoenix	Healing and Offensive summon (Fire)	Combat Simulator
+FALSE	Alexander	Offensive summon (non-elemental)	Combat Simulator
+FALSE	Kujata	Offensive summon (Fire, Ice, Lightning)	Combat Simulator
+FALSE	Bahamut Arisen	Offensive summon (non-elemental)	Combat Simulator
+FALSE	Odin	Offensive summon (non-elemental)	Combat Simulator
+FALSE	Gilgamesh	Offensive summon (non-elemental)	Defeat Gilgamesh
+
+=== Cards ===
+	Queen's Blood cards					0/135 obtained  
+
+✓	No.	Card	Power	Ability	Location	How to get it
+FALSE	1	Security Officer	Rank: 1
+Power: 1	-	Grasslands	Starter card
+FALSE	2	Riot Trooper	Rank: 2
+Power: 3	-	Grasslands
+(Torin's Shop)	Buy the "Suppressive Strikers" booster pack
+FALSE	3	Grenadier	Rank: 2
+Power: 1	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Ruffians" booster pack
+FALSE	4	J-Unit Sweeper	Rank: 2
+Power: 2	-	Grasslands	Starter card
+FALSE	5	Queen Bee	Rank: 1
+Power: 1	-	Grasslands	Starter card
+FALSE	6	Toxirat	Rank: 2
+Power: 2	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Suppressive Strikers" booster pack
+FALSE	7	Levikron	Rank: 1
+Power: 2	-	Grasslands	Starter card
+FALSE	8	Grasslands Wolf	Rank: 1
+Power: 2	-	Grasslands	Starter card
+FALSE	9	Mu	Rank: 2
+Power: 1	Enhance	Grasslands	Starter card
+FALSE	10	Mandragora	Rank: 1
+Power: 1	Adds cards to hand	Grasslands
+(Torin's Shop)	Buy the "Ruffians" booster pack
+FALSE	11	Elphadunk	Rank: 2
+Power: 4	-	Grasslands	Starter card
+FALSE	12	Cactuar	Rank: 1
+Power: 1	Enhance	Grasslands	Defeat Nene/Mr. Cuddlesworth in Kalm
+FALSE	13	Crystalline Crab	Rank: 1
+Power: 1	Enhance	Grasslands	Defeat Ned in Kalm
+FALSE	14	Quetzalcoatl	Rank: 2
+Power: 3	-	Grasslands
+(Torin's Shop)	Buy the "Ruffians" booster pack
+FALSE	15	Zu	Rank: 2
+Power: 2	-	Grasslands
+(Torin's Shop)	Buy the "Ruffians" booster pack
+FALSE	16	Devil Rider	Rank: 2
+Power: 4	-	Grasslands
+(Torin's Shop)	Buy the "Suppressive Strikers" booster pack
+FALSE	17	Screamer	Rank: 3
+Power: 1	-	Grasslands	Defeat Zahira in Kalm
+FALSE	18	Flan	Rank: 1
+Power: 2	-	Grasslands
+(Torin's Shop)	Buy the "Suppressive Strikers" booster pack
+FALSE	19	Crawler	Rank: 1
+Power: 2	-	Grasslands
+(Torin's Shop)	Buy the "Weird and Wicked" booster pack
+FALSE	20	Archdragon	Rank: 1
+Power: 3	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Weird and Wicked" booster pack
+FALSE	21	Ogre	Rank: 2
+Power: 5	-	Junon Region	Defeat the Moore twins in Under Junon
+FALSE	22	Deathwheel	Rank: 1
+Power: 3	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Shut Up 'n' Drive" booster pack
+FALSE	23	Fleetwing	Rank: 1
+Power: 3	-	Corel Region	Win the "Three-Card Stud" Card Carnival challenge in Costa del Sol
+FALSE	24	Zemzelett	Rank: 2
+Power: 1	Enhance	Junon Region	Defeat Zogan in Under Junon
+FALSE	25	Ignilisk	Rank: 1
+Power: 1	Enhance	Grasslands
+(Torin's Shop)	Buy the "Shut Up 'n' Drive" booster pack
+FALSE	26	Capparwire	Rank: 1
+Power: 3	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Weird and Wicked" booster pack
+FALSE	27	Mindflayer	Rank: 2
+Power: 1	Enfeeble	Junon Region	Defeat Michaela in Crow's Nest
+FALSE	28	Scrutineye	Rank: 1
+Power: 2	Enhance	Grasslands
+(Torin's Shop)	Buy the "Shut Up 'n' Drive" booster pack
+FALSE	29	Hell Rider II	Rank: 3
+Power: 5	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Shut Up 'n' Drive" booster pack
+FALSE	30	Flametrooper	Rank: 1
+Power: 3	Enfeeble	Junon Region	Defeat Neil in Crow's Nest
+FALSE	31	Spearhawk	Rank: 1
+Power: 1	Enhance	Corel Region	Win the "Spears and Needles" Card Carnival challenge in Costa del Sol
+FALSE	32	Sea Devil	Rank: 3
+Power: 1	Modifies own power	Corel Region	Win the "Sea Devil by Night" Card Carnival challenge in Costa del Sol
+FALSE	33	Shoalopod	Rank: 2
+Power: 1	Enhance	Grasslands
+(Torin's Shop)	Buy the "High Seas Horror" booster pack
+FALSE	34	Crown Lance	Rank: 2
+Power: 2	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "High Seas Horror" booster pack
+FALSE	35	Tonberry King	Rank: 2
+Power: 1	Modifies own power	Corel Region	Win the "A Kingly Clash" Card Carnival challenge in Costa del Sol
+FALSE	36	Sandhog Pie	Rank: 1
+Power: 1	Enhance (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Uncanny Terrors" booster pack
+FALSE	37	Bloatfloat	Rank: 1
+Power: 1	Enfeeble (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Uncanny Terrors" booster pack
+FALSE	38	Bagnadrana	Rank: 3
+Power: 2	Modifies own power	Corel Region	Defeat Navalan in North Corel (only after reaching rank 5)
+FALSE	39	Cockatrice	Rank: 3
+Power: 3	Destroy	Corel Region	Defeat Rolf in North Corel
+FALSE	40	Heatseeker	Rank: 1
+Power: 1	Adds cards to hand	Grasslands
+(Torin's Shop)	Buy the "Uncanny Terrors" booster pack
+FALSE	41	Bomb	Rank: 2
+Power: 2	Enfeeble	Corel Region	Defeat Biff in North Corel
+FALSE	42	Thug	Rank: 2
+Power: 4	-	Corel Region	Defeat Dax in the Dustbowl
+FALSE	43	Death Claw	Rank: 1
+Power: 2	Modifies own power	Corel Region	Defeat Mary in the Dustbowl
+FALSE	44	Landworm	Rank: 3
+Power: 5	Modifies own power	Grasslands
+(Torin's Shop)	Buy the "Heavy Hitters" booster pack
+FALSE	45	Sandspitter	Rank: 2
+Power: 3	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Heavy Hitters" booster pack
+FALSE	46	Chimera	Rank: 2
+Power: 4	Modifies own power	Grasslands
+(Torin's Shop)	Buy the "Heavy Hitters" booster pack
+FALSE	47	Joker	Rank: 2
+Power: 2	Modifies own power	Corel Region	Defeat Pietro in the Dustbowl
+FALSE	48	Amphidex	Rank: 1
+Power: 1	Enhance	Grasslands
+(Torin's Shop)	Buy the "Jungle Arcanum" booster pack
+FALSE	49	Frightflower	Rank: 1
+Power: 1	Enhance (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Jungle Arcanum" booster pack
+FALSE	50	Gagighandi	Rank: 2
+Power: 4	Enfeeble (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Jungle Arcanum" booster pack
+FALSE	51	Insectoid Chimera	Power: 2	Replace	Cosmo Canyon Region	Defeat Robin in the Cosmo Canyon inn
+FALSE	52	Gigantoad	Power: 3	Replace	Grasslands
+(Torin's Shop)	Buy the "Jungle Arcanum" booster pack
+FALSE	53	Maloceros	Rank: 3
+Power: 5	Bonus points	Gongaga Region	Defeat Regina (only after reaching rank 8)
+FALSE	54	Grandhorn	Power: 3	Replace	Grasslands
+(Torin's Shop)	Buy the "Heavy Hitters" booster pack
+FALSE	55	Great Malboro	Rank: 3
+Power: 3	Enfeeble	Gongaga Region	Defeat Zhijun in Gongaga Village
+FALSE	56	Grangalan	Rank: 3
+Power: 3	Adds cards to hand	Corel Region	Defeat Wize in the Dustbowl (only after reaching rank 7)
+FALSE	57	Amalgam	Rank: 1
+Power: 1	Adds cards to hand (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Chimerical Creaturs" booster pack
+FALSE	58	Skeeskee	Rank: 1
+Power: 1	Enhance (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Chimerical Creaturs" booster pack
+FALSE	59	Griffon	Power: 1	Enhance/Replace	Gongaga Region	Defeat Oscar in Gongaga Village
+FALSE	60	Basilisk	Rank: 3
+Power: 2	Destroy	Grasslands
+(Torin's Shop)	Buy the "Chimerical Creaturs" booster pack
+FALSE	61	Reapertail	Rank: 1
+Power: 3	Enfeeble	Cosmo Canyon Region	Defeat Bernard in Cosmo Canyon
+FALSE	62	Jabberwock	Rank: 2
+Power: 6	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Stranger than Fiction" booster pack
+FALSE	63	Desert Sahagin	Rank: 1
+Power: 3	Enhance	Grasslands
+(Torin's Shop)	Buy the "Stranger than Fiction" booster pack
+FALSE	64	Cavestalker	Rank: 2
+Power: 4	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Stranger than Fiction" booster pack
+FALSE	65	Stone Golem	Rank: 2
+Power: 4	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Chimerical Creaturs" booster pack
+FALSE	66	Two Face	Rank: 2
+Power: 3	Enhance/Enfeeble	Cosmo Canyon Region	Defeat Ka'dina in Cosmo Canyon
+FALSE	67	Gi Specter	Power: 2	Replace/Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Stranger than Fiction" booster pack
+FALSE	68	Valron	Rank: 2
+Power: 3	Modifies own power	Nibel Region	Defeat Turner in the Nibelheim town hall
+FALSE	69	Disgorgon	Rank: 2
+Power: 3	Raise position ranks	Grasslands
+(Torin's Shop)	Buy the "Prehistoric Beasts" booster pack
+FALSE	70	Dragon	Rank: 3
+Power: 5	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Prehistoric Beasts" booster pack
+FALSE	71	Twin Brain	Rank: 1
+Power: 1	Raise position ranks	Nibel Region	Defeat Dale in the Nibelheim treatment center
+FALSE	72	Black Bat	Rank: 1
+Power: 2	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Carnival of Carnage" booster pack
+FALSE	73	Bahba Velamyu	Rank: 1
+Power: 2	Enfeeble (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Prehistoric Beasts" booster pack
+FALSE	74	Rictus	Rank: 1
+Power: 1	Modifies own power	Corel Region	Defeat Dokaccha in Costa del Sol (chapter 12)
+FALSE	75	Adjudicator	Rank: 2
+Power: 1	Modifies own power	Grasslands
+(Torin's Shop)	Buy the "Carnival of Carnage" booster pack
+FALSE	76	Yin & Yang	Power: 3	Replace/Enhance	Grasslands
+(Torin's Shop)	Buy the "Carnival of Carnage" booster pack
+FALSE	77	Diabolic Variant	Power: 2	Replace/Enfeeble	Corel Region	Defeat Riana in Costa del Sol (chapter 12)
+FALSE	78	Special Forces Opeartor	Rank: 1
+Power: 2	Enhance	Grasslands
+(Torin's Shop)	Buy the "Endgame Baddies" booster pack
+FALSE	79	2-C SOLDIER Operator	Rank: 2
+Power: 3	Enhance	Corel Region	Defeat Maahir in Costa del Sol (chapter 12)
+FALSE	80	Kelzmelzer	Power: 3	Replace/Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Ancient Stewards" booster pack
+FALSE	81	Panthera Protector	Rank: 2
+Power: 3	Enhance (when enhanced)	Grasslands
+(Torin's Shop)	Buy the "Ancient Stewards" booster pack
+FALSE	82	Hecteyes	Rank: 1
+Power: 1	Enhance (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Ancient Stewards" booster pack
+FALSE	83	Floating Death	Rank: 1
+Power: 1	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Ancient Stewards" booster pack
+FALSE	84	Ironclad	Rank: 3
+Power: 1	Modifies own power	Grasslands
+(Torin's Shop)	Buy the "Chtonic Sentinels" booster pack
+FALSE	85	Moss-Grown Adamantoise	Rank: 3
+Power: 4	Raise position ranks	Grasslands
+(Torin's Shop)	Buy the "Chtonic Sentinels" booster pack
+FALSE	86	Cloud	Rank: 2
+Power: 3	Enhance	Corel Region	Win the "Collector's Card: Cloud" Card Carnival challenge in Costa del Sol
+FALSE	87	Barret	Rank: 3
+Power: 4	Enfeeble	Corel Region	Win the "Collector's Card: Barret" Card Carnival challenge in Costa del Sol
+FALSE	88	Tifa	Rank: 1
+Power: 1	Bonus points	Corel Region	Win the "Collector's Card: Tifa" Card Carnival challenge in Costa del Sol
+FALSE	89	Aerith	Rank: 2
+Power: 1	Enhance	Corel Region	Win the "Collector's Card: Aerith" Card Carnival challenge in Costa del Sol
+FALSE	90	Red XIII	Rank: 1
+Power: 3	Enfeeble (when enfeebled)	Corel Region	Win the "Collector's Card: Red XIII" Card Carnival challenge in Costa del Sol
+FALSE	91	Yuffie	Power: 1	Replace/Enfeeble	Corel Region	Win the "Collector's Card: Yuffie" Card Carnival challenge in Costa del Sol
+FALSE	92	Cait Sith	Rank: 1
+Power: 1	Adds cards to hand	Corel Region	Win the "Collector's Card: Cait Sith" Card Carnival challenge in Costa del Sol
+FALSE	93	Cid	Rank: 1
+Power: 2	Adds cards to hand	Corel Region	Win the "Collector's Card: Cid" Card Carnival challenge in Costa del Sol
+FALSE	94	Vincent	Rank: 1
+Power: 2	Adds cards to hand (when destroyed)	Corel Region	Win the "Collector's Card: Vincent" Card Carnival challenge in Costa del Sol
+FALSE	95	Ifrit	Rank: 3
+Power: 6	Modifies own power	Junon Region	Win the cruise ship tournament in chapter 5 or Buy from Queen's Blood Vendor
+FALSE	96	Shiva	Rank: 2
+Power: 3	Fill empty positions	Junon Region	Defeat Isabelle in Under Junon
+FALSE	97	Ramuh	Rank: 3
+Power: 3	Enfeeble	Gold Saucer	Defeat Lidrehl in Ghost Square
+FALSE	98	Titan	Rank: 2
+Power: 5	Raise position ranks	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	99	Kujata	Rank: 3
+Power: 6	Enfeeble (when enhanced)	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	100	Odin	Rank: 2
+Power: 3	Modifies own power	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	101	Phoenix	Rank: 3
+Power: 4	Enhance (when destroyed)	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	102	Leviathan	Rank: 3
+Power: 4	Enfeeble	Gold Saucer	Finish the "Extreme" Queen's Blood survival challenge in Wonderment Square with +10 points
+FALSE	103	Alexander	Rank: 3
+Power: 4	Modifies own power	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	104	Bahamut	Rank: 3
+Power: 5	Enfeeble	Gold Saucer	Finish the "Nightmare" Queen's Blood survival challenge in Wonderment Square with +10 points
+FALSE	105	Bahamut Arisen	Rank: 3
+Power: 4	Fill empty positions	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	106	Gilgamesh	Power: 3	Replace/Enfeeble	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	107	Chocobo and Moogle	Rank: 1
+Power: 1	Modifies own power	Grasslands	Complete the "A Rare Card Lost" side quest in Kalm
+FALSE	108	Fat Chocobo	Rank: 3
+Power: 5	-	Grasslands
+(Torin's Shop)	Buy from Queen's Blood Vendor
+FALSE	109	Posh Chocobo	Rank: 1
+Power: 2	Bonus points	Corel Region	Win the "Go to Choco-Broke" Card Carnival challenge in Costa del Sol
+FALSE	110	Moogle Trio	Rank: 2
+Power: 1	Adds cards to hand	Corel Region	Win the "Mischief-Making Moogles" Card Carnival challenge in Costa del Sol
+FALSE	111	Magic Pot	Rank: 3
+Power: 1	Enhance	Grasslands	Starter card
+FALSE	112	Materia Guardian	Rank: 3
+Power: 5	Enfeeble (when enfeebled)	Gold Saucer	Win the "Ifrit's 32-Bit Flames" Queen's Blood challenge in Wonderment Square
+FALSE	113	Midgardsormr	Rank: 3
+Power: 6	Modifies own power	Junon Region	Defeat Cameron in Crow's Nest (only after reaching rank 3)
+FALSE	114	Mythril Golem	Rank: 3
+Power: 8	-	Gold Saucer	Win the "Luxury Real Estate" Queen's Blood challenge in Wonderment Square
+FALSE	115	Terror of the Deep	Rank: 3
+Power: 2	Enfeeble	Junon Region	Win the cruise ship tournament in chapter 5 or buy from Queen's Blood Vendor
+FALSE	116	Grasptropod	Rank: 3
+Power: 5	Enfeeble (when enhanced)	Gold Saucer	Win the "Succulent Succor" Queen's Blood challenge in Wonderment Square
+FALSE	117	Custom Valkyrie	Rank: 3
+Power: 4	Enfeeble	Gold Saucer	Win the "Behind Enemy Line" Queen's Blood challenge in Wonderment Square
+FALSE	118	Gigatrice	Rank: 3
+Power: 5	Destroy	Gold Saucer	Win the "Chadley the Callous" Queen's Blood challenge
+FALSE	119	Dyne	Rank: 3
+Power: 4	Enfeeble	Corel Region	Win the "One Shot, One Kill" Card Carnival challenge in Costa del Sol
+FALSE	120	Anuran Suppressor	Rank: 2
+Power: 2	Modifies own power	Gold Saucer	Win the "Don't Fear, MAI's Here" Queen's Blood challenge in Wonderment Square
+FALSE	121	Specimen H1024	Rank: 3
+Power: 6	Enhance	Gold Saucer	Win the "High Ground" Queen's Blood challenge in Wonderment Square
+FALSE	122	Crimson Mare Mk. II	Rank: 3
+Power: 5	Enfeeble (when enfeebled)	Gold Saucer	Win the "Outflanked" Queen's Blood challenge in Wonderment Square
+FALSE	123	Gi Nattak	Power: 1	Replace/Enhance	Corel Region	Win the "Curse of the Gi" Card Carnival challenge in Costa del Sol
+FALSE	124	Forgotten Specimen	Rank: 3
+Power: 4	Enhance	Gold Saucer	Win the "Vertical Integration" Queen's Blood challenge in Wonderment Square
+FALSE	125	Don Corneo & Abzu	Rank: 2
+Power: 4	Adds cards to hand	Grasslands
+(Torin's Shop)	Buy the "Endgame Baddies" booster pack
+FALSE	126	Red Dragon	Rank: 3
+Power: 6	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Chtonic Sentinels" booster pack
+FALSE	127	Demon Gate	Rank: 3
+Power: 5	Enfeeble (when destroyed)	Grasslands
+(Torin's Shop)	Buy the "Chtonic Sentinels" booster pack
+FALSE	128	Reno	Rank: 1
+Power: 2	Enhance	Grasslands
+(Torin's Shop)	Buy the "The Turks" booster pack
+FALSE	129	Rude	Rank: 1
+Power: 2	Enhance	Grasslands
+(Torin's Shop)	Buy the "The Turks" booster pack
+FALSE	130	Elena	Rank: 1
+Power: 2	Enfeeble (when enhanced)	Grasslands
+(Torin's Shop)	Buy the "The Turks" booster pack
+FALSE	131	Tseng	Rank: 1
+Power: 1	Enhance (when enhanced)	Grasslands
+(Torin's Shop)	Buy the "The Turks" booster pack
+FALSE	132	Rufus	Rank: 2
+Power: 4	-	Gold Saucer	Win the "Back to the Wall" Queen's Blood challenge in Wonderment Square
+FALSE	133	Roche	Rank: 2
+Power: 5	Enfeeble	Grasslands
+(Torin's Shop)	Buy the "Endgame Baddies" booster pack
+FALSE	134	J-Squad	Rank: 3
+Power: 2	Fill empty positions	Corel Region	Finish the "Saga of the Seaside Inn" side quest
+FALSE	135	Chocobo Jockey	Rank: 2
+Power: 2	Bonus points	Gold Saucer	Exchange for 150 GP in Chocobo Square
+FALSE	136	Space Ranger	Rank: 1
+Power: 2	Modifies own power	Gold Saucer	Exchange for 150 GP in Speed Square
+FALSE	137	Haunted Hotel	Rank: 1
+Power: 1	Enhance	Gold Saucer	Exchange for 150 GP in Ghost Square
+FALSE	138	Skywheel	Rank: 3
+Power: 2	-	Gold Saucer	Exchange for 150 GP in Skywheel Square
+FALSE	139	Loveless	Rank: 1
+Power: 1	Enhance	Gold Saucer	Exchange for 150 GP in Event Square
+FALSE	140	Saucer Squad	Rank: 2
+Power: 3	-	Gold Saucer	Exchange for 150 GP in Wonderment Square
+FALSE	141	Dio	Rank: 3
+Power: 4	Modifies own power	Gold Saucer	Exchange for 150 GP in Battle Square
+FALSE	142	Ultimate Party Animal	Rank: 1
+Power: 1	Bonus points	Gold Saucer	Complete the "Can't Stop Won't Stop" side quest
+FALSE	143	Sephiroth	Rank: 3
+Power: 4	Destroy	Gold Saucer	Finish the "Boot Camp" Queen's Blood survival challenge in Wonderment Square with +10 points
+FALSE	144	Emerald Witch	Rank: 2
+Power: 2	Enhance	Nibel Region	Defeat Vincent in Shinra Manor
+FALSE	145	Shadowblood Queen	Rank: 3
+Power: 3	Modifies own power	Gongaga Region	Defeat the Shadowblood Queen in Gongaga Ruins
+
+=== Minigames ===
+	
+Chadley's Combat Simulator		0/9 completed  
+
+✓	Name	Requirements	Reward
+ • Piano Sheets
+FALSE	On Our Way	Crow's Nest (Chapter 4)	A Rank: HP Up Materia ☆☆
+FALSE	Tifa's Theme	Costa del Sol (Chapter 6)	A Rank: MP Up Materia ☆☆
+FALSE	Barrett's Theme	North Corel (Chapter 7)	A Rank: Steadfast Block Materia ☆☆
+FALSE	Cinco de Chocobo	Gongaga (Chapter 9)	A Rank: Disempowerment Materia ☆☆
+FALSE	Two Legs? Nothin' To It	Cosmo Canyon (Chapter 10)	A Rank: Binding Materia ☆☆☆
+FALSE	Aerith's Theme	Nibelheim (Chapter 11)	A Rank: MP Up Materia ☆☆
+FALSE	Let the Battles Begin!	Earn Rank A the previous pieces	-
+FALSE	One-Winged Angel	Complete Johnny's Treasure Trove	-
+FALSE
+FALSE	Hustle de Chocobo	Billy's Chocobo Ranch (Chapter 2)	Rank I: Crescent Moon Charm; Rank II: Mist Seed x5; Rank III: Beast Talon x5
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+FALSE
+
+=== More Tips ===
+	
+Additional tips
+	"Grind It Out" achievement - Tips for EXP farming
+	TBA
+	"Bladesman of Legend" achievement
+	TBA
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Click here to make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Final Fantasy VII Rebirth".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you have crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see which quests give affinity for Tifa, you should click on the filter icon next to the "Affinity" column, clear the filter and select "Tifa" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+0.77	January 23, 2025	Beta release.
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+FINAL FANTASY series
+
+KINGDOM HEARTS series
+
+Voice of Cards series
+
+FANTASIAN checklist
