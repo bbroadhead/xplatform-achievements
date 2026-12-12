@@ -1,0 +1,15 @@
+name: Guide validation
+on:
+  push:
+    paths: ['index.html', 'guides/**', 'tests/**', 'scripts/**', '.github/workflows/guide-validation.yml']
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/guide-matching.test.mjs
+      - run: node scripts/build-guide-indexes.mjs
