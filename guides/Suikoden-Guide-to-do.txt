@@ -1,0 +1,154 @@
+﻿[u][b]Suikoden I Achievements (I):[/b][/u]
+The Stars of Destiny Assembled - Got the 108 Stars ending in Suikoden I.
+The Ultimate Tenkai Star - Completed Suikoden I on Hard.
+The Gate Rune War - Completed Suikoden I.
+First Mission - Received a mission from Kraze.
+Showdown with Neclord - Vanquished Neclord in Suikoden I.
+The Castle on Lake Toran - Obtained the HQ in Suikoden I.
+Leaving Home - Escaped Gregminster.
+Night in Sarady - Said farewell to Odessa.
+A Painter for the Ages - Completed Ivanov's painting.
+Zombie Dragon Slayer - Defeated the Zombie Dragon.
+All That We've Lost - Said farewell to Gremio.
+A Day for Alliances - Became allies with the Dragon Knights.
+Showdown in Shasarazade - Defeated Sonya.
+My Son - Defeated Teo McDohl in a duel.
+
+
+[u][b]Suikoden II Achievements (II):[/b][/u]
+108 Stars Together - Got the 108 Stars ending in Suikoden II.
+Surpassing the Tenkai Star - Completed Suikoden II on Hard.
+The Dunan Unification War- Completed Suikoden II.
+Natural Born Trader - Made 100,000 potch through trading in Suikoden II.
+The Best Blacksmith - Raised the hero's weapon to Lv. 16 in Suikoden II.
+North Window Reclaimed - Obtained the HQ in Suikoden II.
+The Howling Voice Guild - Completed Clive's quest in Suikoden II.
+On the Trail of a Mysterious Woman - Recruited Clive in Suikoden II.
+Manhood Ceremony - Recruited Tengaar and Hix in Suikoden II.
+A New Dragon - Recruited Futch in Suikoden II.
+Neclord, Dead at Last - Defeated Neclord in Suikoden II.
+Soul Eater - Recruited the protagonist of Suikoden I.
+Rope Climbing Master - 1st in Rope Climbing (10,000 potch).
+Lord of the Dance - Beat Stage 5 of Dance with Karen.
+Fishing Master - Caught every type of fish in Fishing.
+Whack-A-Mole Master - Beat Whack-A-Mole on Hard Mode.
+The Journey Begins - Fled the fort with Jowy.
+Mist Shade Shattered - Defeated the Mist Shade.
+Die, You Pig! - Witnessed the massacre at Ryube Village.
+The Rune of Beginning - Obtained the Bright Shield Rune.
+Jowy's Return - Jowy returned from the garrison.
+A Job Well Done - Recruited Shu.
+A Knight's Pride - Recruited Miklotov and Camus.
+Battle with the Mad Prince - Defeated Luca Blight.
+The Fall of Rockaxe - Made Rockaxe surrender.
+The Fall of L'Renouille - Escaped L'Renouille.
+The Promised Place - Fought the final battle with Jowy.
+The Five Squirrel Squad - Recruited all five flying squirrels.
+Fledgling Fisherman - Caught a fish for the first time.
+Open for Business - Recruited Hai Yo.
+A Dancer is Born - Beat Dance with Karen for the first time.
+Rope Climbing - Got 1st in Rope Climbing for the first time.
+Ranch - Collected 4 types of livestock.
+Observation Deck - Used the telescope at headquarters.
+Greetings, Guardian Deity - Built a Guardian Deity for the first time.
+A Lush Field - Built a garden.
+The Path of a Chef - Emerged victorious in the final cook-off.
+
+
+[u][b]Either/Both (=):[/b][/u]
+Suikoden - [strike]Reset[/strike] Obtain all achievements.
+Your First Victory - Won a battle for the first time.
+Debut Deployment - Commanded an army battle for the first time.
+Duel - Completed a duel for the first time.
+First Unite Attack - Used a Unite Attack for the first time.
+
+
+[*] Highlight character recruitment throughout the walkthroughs to make them easier to find
+[*] Add achievement icons throughout the walkthroughs for when they are obtained to make them easier to find (and make sure they aren't missed for the achievement hunters)
+[*] Add Gameplay Basics section
+[*] Finish individual Achievement sections
+[*] Add image to the end of Suikoden II Walkthrough
+[*] Update flying squirrel screenshots to remaster
+[*] Follow up on comments:[list]
+[*] Null - Pull info from suikosource and integrate into guide, fast flying squirrel recruit link
+[*] ZZzenny - Use select button before hero's turn to dance during Karen's dance minigame
+[*] Semi-Successful Necromancer - Update duel prompts for Teo's 2nd duel using posted link, update other duel prompts as well
+[*] Tyrant - Limited window for Leon recruitment
+[*] Enno/seridenivan - Castle level 4 unlocks with 90 characters recruited, check guide to verify correctness
+[*] Enno - Taggart/Griffith, stone tablet. 90 recruits/Castle lvl 4/Dragon Knight quest
+[*] LumberJak - 100 potch, armor S1
+[*] V2C - maps, oldbook/windowset/sound dedicated sections
+[*] Soulfire Twin Blade - menu space
+[*] Kulukz - cooking battle hypnosis
+[*] Jami - orb loss, not in warehouse
+[*] NeonCrimsonSkye - Sacrificial Buddhas
+
+
+Suikoden I Achievements (I)
+Story Progression & Battle Achievements
+* First Mission - Earned after receiving a mission from Kraze at Gregminster Castle 1F.
+* Leaving Home - Obtained after escaping Gregminster following Ted's departure.
+* Zombie Dragon Slayer - Earned after defeating the Zombie Dragon in the Castle of Toran.
+* Showdown with Neclord - Earned after defeating Neclord in Neclord's Castle.
+* Showdown in Shasarazade - Earned after defeating Sonya in Shasarazade.
+* My Son - Earned after dueling Teo McDohl during the Final Battle against Teo.
+Castle & Recruitment Achievements
+* The Castle on Lake Toran - Obtained after acquiring Toran Castle.
+* A Day for Alliances - Achieved after forming an alliance with the Dragon Knights at Dragon Knights' Fortress.
+* The Stars of Destiny Assembled - Earned after recruiting all 108 Stars of Destiny before the final battle.
+Emotional & Character-Based Achievements
+* Night in Sarady - Obtained after bidding farewell to Odessa in Lenankamp.
+* All That We've Lost - Earned after Gremio's sacrifice in Soniere Prison.
+* A Painter for the Ages - Earned after collecting all paints and completing Ivanov's mural at Scarleticia Castle.
+________________
+
+
+Suikoden II Achievements (II)
+Story Progression & Battle Achievements
+* The Journey Begins - Earned after fleeing the fort with Jowy at the beginning of the game.
+* Mist Shade Shattered - Achieved after defeating the Mist Shade.
+* Die, You Pig! - Earned after witnessing the massacre at Ryube Village.
+* The Rune of Beginning - Obtained after receiving the Bright Shield Rune.
+* Jowy’s Return - Achieved when Jowy returns from the garrison.
+* Battle with the Mad Prince - Earned after defeating Luca Blight.
+* The Fall of Rockaxe - Achieved after making Rockaxe surrender.
+* The Fall of L’Renouille - Earned after escaping L’Renouille.
+* The Promised Place - Obtained after fighting the final battle with Jowy.
+Castle & Recruitment Achievements
+* North Window Reclaimed - Earned after acquiring the North Window Castle HQ.
+* 108 Stars Together - Achieved after recruiting all 108 Stars of Destiny before the final battle.
+* Soul Eater - Earned after recruiting Tir McDohl in Gregminster.
+Minigame & Side Quest Achievements
+* Natural Born Trader - Achieved after making 100,000 potch through trading.
+* The Best Blacksmith - Earned after upgrading the hero’s weapon to level 16.
+* The Howling Voice Guild - Earned after completing Clive’s quest.
+* On the Trail of a Mysterious Woman - Earned after recruiting Clive (Clive has a limited recruitment window).
+* Manhood Ceremony - Earned after recruiting Tengaar and Hix.
+* A New Dragon - Achieved after recruiting Futch.
+* Neclord, Dead at Last - Earned after defeating Neclord.
+* Rope Climbing Master - Earned after winning the Rope Climbing contest on Hard Mode.
+* Lord of the Dance - Earned after beating Stage 5 of Dance with Karen (Mention in the guide that you can press Select before the hero’s turn to see the dance moves and time them with Karen’s claps).
+* Fishing Master - Earned after catching every type of fish.
+* Whack-A-Mole Master - Earned after beating Whack-A-Mole on Hard Mode.
+* Open for Business - Earned after recruiting Hai Yo.
+* A Lush Field - Earned after building a garden.
+* The Path of a Chef - Earned after winning the final cook-off (Check if the guide mentions hypnosis in the cooking battle).
+* Greetings, Guardian Deity - Earned after building a Guardian Deity for the first time.
+________________
+
+
+Additional Tasks & Guide Checks
+Character Recruitment Highlighting
+* The guide already uses bold and icons to mark Stars of Destiny recruitment, ensuring they are easier to locate.
+Limited Recruitment Window for Leon
+* The guide mentions Leon’s recruitment being time-sensitive and requiring Mathiu’s Letter.
+Castle Level 4 Unlocking
+* The guide states that castle level 4 unlocks at 90 recruits; verified as correct.
+Menu Space
+* The guide does not currently mention menu space; it may need to be addressed.
+Cooking Battle Hypnosis
+* The guide does not mention hypnosis as a cooking battle mechanic; this may need to be added.
+Automatic Item Warehouse Storage
+* The guide mentions that items are automatically put in the warehouse, but this may not be accurate and should be corrected.
+Sacrificial Buddhas
+* Sacrificial Buddhas are mentioned in the Dwarf Trail dungeon loot list.
