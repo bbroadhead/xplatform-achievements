@@ -128185,8 +128185,8 @@
       "total": 75,
       "unlocked": 69,
       "name": "Assassin's Creed Shadows",
-      "playtime": 10266,
-      "lastPlayed": 1792024917,
+      "playtime": 10474,
+      "lastPlayed": 1797059084,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -128716,9 +128716,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796141751,
-      "syncedPlaytime": 10266,
-      "syncedLastPlayed": 1792024917,
+      "checked": 1797068758,
+      "syncedPlaytime": 10474,
+      "syncedLastPlayed": 1797059084,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -237767,8 +237767,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25495,
-      "lastPlayed": 1796939239,
+      "playtime": 25558,
+      "lastPlayed": 1797027302,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -238074,9 +238074,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796943894,
-      "syncedPlaytime": 25495,
-      "syncedLastPlayed": 1796939239,
+      "checked": 1797068758,
+      "syncedPlaytime": 25558,
+      "syncedLastPlayed": 1797027302,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -434823,8 +434823,8 @@
           "description": "Fuse one Evoling.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/f240aedc2a6f16fc977bb2ab480ff427a8c5f376.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/f240aedc2a6f16fc977bb2ab480ff427a8c5f376.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T23:05:23+00:00"
         },
         {
           "id": "ACHIEVEMENT_EVOLINGSFUSED_10",
@@ -434850,8 +434850,8 @@
           "description": "Defeat 10 Evolings.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/429706131a60e1acac8e64bdae19ee14e41a27b6.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/429706131a60e1acac8e64bdae19ee14e41a27b6.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T22:35:56+00:00"
         },
         {
           "id": "ACHIEVEMENT_EVOLINGSKILLED_100",
@@ -434931,8 +434931,8 @@
           "description": "Finish act one.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/e570e2456aadca881e54f12f143b45b9d1e6f354.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/e570e2456aadca881e54f12f143b45b9d1e6f354.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T23:51:01+00:00"
         },
         {
           "id": "ACHIEVEMENT_FINISHACT_2",
@@ -435003,8 +435003,8 @@
           "description": "Do not press anything for one minute.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/cd6483bd1d5d4c50cd0192f1e24c655bba99e26b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/cd6483bd1d5d4c50cd0192f1e24c655bba99e26b.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T22:16:47+00:00"
         },
         {
           "id": "ACHIEVEMENT_CHANGEGRAPHICFILTER",
@@ -435012,15 +435012,15 @@
           "description": "Change the filter in the settings.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/8bcbc4d27dc1436bfde03909211a9068adf3b7bf.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2281820/8bcbc4d27dc1436bfde03909211a9068adf3b7bf.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-11T23:54:41+00:00"
         }
       ],
       "total": 40,
-      "unlocked": 0,
+      "unlocked": 5,
       "name": "Evolings",
-      "playtime": 0,
-      "lastPlayed": 0,
+      "playtime": 99,
+      "lastPlayed": 1797033318,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2281820/library_600x900.jpg",
       "definitions": [
         {
@@ -435305,9 +435305,9 @@
         }
       ],
       "schemaChecked": 1796816459,
-      "checked": 1796816459,
-      "syncedPlaytime": 0,
-      "syncedLastPlayed": 0,
+      "checked": 1797068758,
+      "syncedPlaytime": 99,
+      "syncedLastPlayed": 1797033318,
       "retryAfter": 0,
       "errors": 0
     },
@@ -930162,8 +930162,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 11918,
-      "lastPlayed": 1796979811,
+      "playtime": 12068,
+      "lastPlayed": 1797068095,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -930518,9 +930518,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797002582,
-      "syncedPlaytime": 11918,
-      "syncedLastPlayed": 1796979811,
+      "checked": 1797068758,
+      "syncedPlaytime": 12068,
+      "syncedLastPlayed": 1797068095,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1025122,8 +1025122,8 @@
       "total": 770,
       "unlocked": 647,
       "name": "Revolution Idle",
-      "playtime": 69188,
-      "lastPlayed": 1796960365,
+      "playtime": 69213,
+      "lastPlayed": 1797046657,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1030518,9 +1030518,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797002582,
-      "syncedPlaytime": 69188,
-      "syncedLastPlayed": 1796960365,
+      "checked": 1797068758,
+      "syncedPlaytime": 69213,
+      "syncedLastPlayed": 1797046657,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1508511,13 +1508511,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-11T15:23:02+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-12T09:45:58+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 9,
-      "checkedAt": "2026-12-11T15:23:02+00:00"
+      "requests": 8,
+      "checkedAt": "2026-12-12T09:45:58+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1508529,10 +1508529,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-11T15:23:02+00:00",
+  "updated": "2026-12-12T09:45:58+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797002582,
-  "raCursor": 1797002582,
+  "raCursor": 1797068758,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
