@@ -1,0 +1,337 @@
+=== TOTAL ===
+Game Achievement Total				Gold Hoarders					Battle for the Sea of Thieves - Title Update					Fort of the Damned
+0	Out Of	246		Achievement Total	14	Your Total	0		Achievement Total	5	Your Total	0		Achievement Total	5	Your Total	0
+
+				Order of Souls					Captaincy - Title Update					Sea Fort
+				Achievement Total	13	Your Total	0		Achievement Total	13	Your Total	0		Achievement Total	3	Your Total	0
+
+To use this checklist, type 'x' into the orange (x) column next to any completed achievement.
+Your totals should automatically update.				Merchant Alliance					Guilds - Title Update					Tomes
+				Achievement Total	15	Your Total	0		Achievement Total	9	Your Total	0		Achievement Total	24	Your Total	0
+
+				Reaper's Bones					The Sunken Kingdom - Title Update					Emissary Ledger
+				Achievement Total	3	Your Total	0		Achievement Total	9	Your Total	0		Achievement Total	5	Your Total	0
+
+Created by BarLarKay				Pirate Legend & Athena's Fortune					Buried Treasure - Title Update					Combat
+				Achievement Total	9	Your Total	0		Achievement Total	10	Your Total	0		Achievement Total	4	Your Total	0
+
+				Hunter's Call					Tall Tales - Shores of Gold					Purchases
+				Achievement Total	8	Your Total	0		Achievement Total	19	Your Total	0		Achievement Total	4	Your Total	0
+
+				Fort of Fortune - World Event					Tall Tales - Ashen					The Legend of Glitterbeard
+				Achievement Total	2	Your Total	0		Achievement Total	4	Your Total	0		Achievement Total	1	Your Total	0
+
+				Ashen Winds - World Event					Tall Tales - A Pirate's Life					Miscellaneous
+				Achievement Total	4	Your Total	0		Achievement Total	11	Your Total	0		Achievement Total	40	Your Total	0
+
+				Skull of Siren Song - World Event								Tall Tales - The Journey to Mêlée Island
+				Achievement Total	5	Your Total	0		Achievement Total	7	Your Total	0
+
+=== GoldHoarders ===
+Gold Hoarders
+#	Name	Description	Help Link	x
+1	It's A Pirates Life For Me	The Voyage is done, a chest of old now safe with those who hoard their gold!	https://seaofthieves.wiki.gg/wiki/Gold_Hoarders_Voyages		
+
+2	Voyager of Gold	You dived to, and completed, a voyage for the Gold Hoarders.	https://seaofthieves.wiki.gg/wiki/Dive_to_Location		
+
+3	Keeper of a Glittering Hoard	Receive the Commendation for earning 150,000 gold from Gold Hoarder voyages	-		
+
+4	Golden Ticket	Be part of a crew that votes to raise an Emissary Flag for the Gold Hoarders.	https://seaofthieves.wiki.gg/wiki/Emissary_Flags		
+
+5	Master Gold Hoarder	You've gathered gold from near and far. A Master Hoarder now, you are!	-		
+
+6	So… Many… Chests!	Be promoted to level 75 with the Gold Hoarders.	https://www.thegamer.com/sea-of-thieves-gold-hoarders-faction-level-up/		
+
+7	Seeker of Lost Maps	Receive the Commendation for purchasing 250 X Marks the Spot Voyages.	https://seaofthieves.wiki.gg/wiki/Gold_Hoarders_Voyages#Treasure_Map_Voyages		
+
+8	Golden Voyager	Receive the Commendation for completing 250 Gold Hoarder Voyages.	https://seaofthieves.wiki.gg/wiki/Gold_Hoarders_Voyages		
+
+9	Sailor of the Gold Horizon	Receive the Commendation for sailing 1,000 nautical miles on Gold Hoarder voyages.	-		
+
+10	Hoarder of Barnacled Gold	Receive the Commendation for selling 300 Shipwrecked Chests.	https://seaofthieves.wiki.gg/wiki/Shipwrecked_Treasure_Chests		
+
+11	Hoarder of the Captain’s Gold	Receive the Commendation for selling 360 Captain’s Chests.	https://seaofthieves.wiki.gg/wiki/Captain%27s_Chest		
+
+12	We Don't Need Maps	Find a Vault Key using only 1 piece of Torn Map Parchment.	https://www.chaptercheats.com/cheat/pc/337852/Sea-Of-Thieves/hint/138042/		
+
+13	No Mound Left Behind	Pick up all the mounds of gold inside a Treasure Vault.	https://seaofthieves.wiki.gg/wiki/Ancient_Vaults		
+
+14	Golden Retriever	Open three Treasure Vaults with gold vault keys.	https://seaofthieves.wiki.gg/wiki/Gold_Treasure_Vault_Keys		
+
+	0	Out Of	14
+
+=== OrderOfSouls ===
+Order of Souls
+#	Name	Description	Help Link	x
+1	Taking Orders	Your Voyage complete, a skull returned, praise from the Order thusly earned!	https://seaofthieves.wiki.gg/wiki/Order_of_Souls_Voyage		
+
+2	Voyager of the Soul	You dived to, and completed, a voyage for the Order of Souls.	https://seaofthieves.wiki.gg/wiki/Dive_to_Location		
+
+3	Mercenary of the Ancient Order	Receive the Commendation for earning 150,000 gold from Order of Souls Voyages.	-		
+
+4	Ship of Souls	Be part of a crew that votes to raise an Emissary Flag for the Order of Souls.	https://seaofthieves.wiki.gg/wiki/Emissary_Flags		
+
+5	Master of the Order	Sun-bleached skulls from across the ocean earn the Order's highest Promotion!	-		
+
+6	Taking Heads	Be promoted to level 75 with the Order of Souls.	https://www.gamesradar.com/sea-of-thieves-order-of-souls-mission-guide/		
+
+7	Seeker of Lost Souls	Receive the Commendation for purchasing 250 Cursed Captain Bounty contracts.	https://seaofthieves.wiki.gg/wiki/Bounty_Voyages		
+
+8	Voyager of Lost Souls	Receive the Commendation for completing 250 Order of Souls Voyages.	https://seaofthieves.wiki.gg/wiki/Order_of_Souls_Voyage		
+
+9	Sailor of the Whispering Bones	Receive the Commendation for sailing 1,000 nautical miles on Order of Souls Voyages.	-		
+
+10	Hunter of Cursed Captains	Receive the Commendation for defeating 1,000 Skeleton Captains.	https://seaofthieves.wiki.gg/wiki/Skeleton_Captain		
+
+11	Master Hunter Of Villainous Skulls	Receive the Commendation for selling 360 Villainous Skulls.	https://seaofthieves.wiki.gg/wiki/Villainous_Bounty_Skull		
+
+12	Banisher of the Spectral Flame	Defeat the ghost of the Burning Blade 10 times!	https://seaofthieves.wiki.gg/wiki/Burning_Blade		
+
+13	Scourge of the Damned	Defeat 500 ghost ships!	https://seaofthieves.wiki.gg/wiki/Ghost_Ship		
+
+	0	Out Of	13
+
+=== MerchantAlliance ===
+Merchant Alliance
+#	Name	Description	Help Link	x
+1	I Am Not Obsessed With Treasure	A Voyage is over, back to land a merchant's cargo in your hand!	https://seaofthieves.wiki.gg/wiki/Merchant_Voyages		
+
+2	Voyager for the Alliance	You dived to, and completed, a voyage for the Merchant Alliance.	https://seaofthieves.wiki.gg/wiki/Dive_to_Location		
+
+3	Gilded Merchant	Receive the Commendation for earning 150,000 gold from Merchant Alliance Voyages	-		
+
+4	Trade Ambassador	Be part of a crew that votes to raise an Emissary Flag for the Merchant Alliance.	https://seaofthieves.wiki.gg/wiki/Emissary_Flags		
+
+5	Master Merchant	The Merchant Alliance applauds your devotion bestowing upon you a Master Promotion!	-		
+
+6	Deliverance	Be promoted to level 75 with the Merchant Alliance.	https://www.thegamer.com/sea-of-thieves-merchant-alliance-faction-rank-level-up-tips/		
+
+7	Merchant Adventurer	Receive the Commendation for purchasing 250 Merchant Alliance contracts.	https://seaofthieves.wiki.gg/wiki/Merchant_Voyages		
+
+8	Merchant Voyager	Receive the Commendation for completing 250 Merchant Alliance Voyages.	https://seaofthieves.wiki.gg/wiki/Merchant_Voyages		
+
+9	Sailor of the Merchant Alliance	Receive the Commendation for sailing 1,000 nautical miles on Merchant Alliance Voyages.	-		
+
+10	Black Powder Merchant	Receive the Commendation for delivering 100 Gunpowder Kegs on time.	https://seaofthieves.wiki.gg/wiki/Merchant_Voyages#Trade_Good_Commission		
+
+11	Merchant Forager	Receive the Commendation for delivering 50 Fruit Crates on time.	https://seaofthieves.wiki.gg/wiki/Fruit_Crate		
+
+12	Wreckless Pursuit	Locate the missing ship on a Lost Shipment Voyage without finding all the clues.	https://seaofthieves.wiki.gg/wiki/Merchant_Voyages#Lost_Shipments		
+
+13	Many, Many Manifests	Recover 5 Revered Manifests while on Lost Shipment Voyages.	https://seaofthieves.wiki.gg/wiki/Revered_Merchant_Manifest		
+
+14	Get Wrecked	On Lost Shipment Voyages, locate a missing ship along each of the Merchants' trade routes.	https://www.seaofthieves.com/community/forums/topic/132556/get-wrecked-achievement/4		
+
+15	Convenient Stores	Supplies from the Merchants will save you a wait. Buy every Resource and Commodity Crate!	https://www.xboxachievements.com/game/sea-of-thieves/achievement/224610-convenient-stores.html		
+
+	0	Out Of	15
+
+=== ReapersBones ===
+Reaper's Bones
+#	Name	Description	Help Link	x
+1	The Reaping Begins	Be part of a crew that votes to raise an Emissary Flag for the Reaper's Bones.	https://seaofthieves.wiki.gg/wiki/Emissary_Flags		
+
+2	You Reap What You See	Be promoted to level 75 with the Reaper's Bones.	https://medium.com/golden-sands-blogpost/guide-to-the-reapers-bones-287455c7f9a7		
+
+3	A Favour for the Flame	Hand in 30 Reaper's Chests or Reaper's Bounties.	https://seaofthieves.wiki.gg/wiki/Reaper%27s_Chest		
+
+	0	Out Of	3
+
+=== AthenasFortune ===
+Pirate Legend & Athena's Fortune
+#	Name	Description	Help Link	x
+1	Become Pirate Legend	A true Pirate Legend is one of the greats and for them, Athena's Fortune awaits…	https://seaofthieves.wiki.gg/wiki/Pirate_Legend		
+
+2	For Athena	Be part of a crew that votes to raise an Emissary Flag for Athena's Fortune.	https://seaofthieves.wiki.gg/wiki/Emissary_Flags		
+
+3	Legendary Plunge	You dived to, and completed, a voyage for Athena's Fortune.	https://seaofthieves.wiki.gg/wiki/Dive_to_Location		
+
+4	Collector of Legendary Treasures	Find and sell at least one of each Legendary Treasure.	-		
+
+5	Legen… Wait for it… Dary!	Be promoted to level 20 with Athena's Fortune.	https://www.thegamer.com/sea-of-thieves-athenas-fortune-faction-level-up-reputation-quickly/		
+
+6	True Legend	Complete 25 Legend of the Veil quest as a Grade 5 Athena Emissary	-		
+
+7	Legendary Loot Seller	Sell 500 Legendary Treasures	-		
+
+8	Veil Seeker	Complete 100 Legend of the Veil Quests	https://rarethief.com/sea-of-thieves-legend-of-the-veil-voyage-guide/		
+
+9	Getting A Head	Uncover a Skull of Destiny	https://rarethief.com/sea-of-thieves-a-legendary-search-for-the-skull-of-destiny-voyage-guide/		
+
+	0	Out Of	9
+
+=== HuntersCall ===
+Hunter's Call
+#	Name	Description	Help Link	x
+1	Master of the Hunters	Purchase the Master Hunter Promotion from The Hunter's Call Trading Company.	https://www.thegamer.com/sea-of-thieves-hunters-call-faction-level-up-reputation-quickly/		
+
+2	Legendary Hunter of the Sea of Thieves	Receive the Commendation for completing 57 Grade 5 Hunter's Call Commendations.	https://rarethief.com/sea-of-thieves-fishing-guide/		
+
+3	Night Bite	Little fishie, all aglow, off to The Hunter's Call you go.	https://seaofthieves.wiki.gg/wiki/Fish		
+
+4	A Rare Delicacy	If reeling a coloured fish in, take care, The Hunter's Call claim they're incredibly rare!	https://seaofthieves.wiki.gg/wiki/Fish		
+
+5	Hunter of Trophy Fish	Receive the Commendation for delivering 25 Trophy Fish to The Hunter's Call.	https://seaofthieves.wiki.gg/wiki/Fish#Trophy_Fish		
+
+6	Hook, Line and Sinker	A platter of each kind of fish will serve the Hunters quite a dish!	https://seaofthieves.wiki.gg/wiki/Fish		
+
+7	Meat and Greet	A feast of meats all roasted well, each kind to The Hunter's Call you'll sell.	https://sot-cooking-timer.herokuapp.com/		
+
+8	Another Pirate's Treasure	Ill-gotten gains - yet, after all, they still sold to the Hunter's Call.	https://seaofthieves.wiki.gg/wiki/Fishing#Treacherous_Plunder		
+
+	0	Out Of	8
+
+=== FortOfFortune ===
+Fort of Fortune - World Event
+#	Name	Description	Help Link	x
+1	Fortune-ate Outcome	Conquer 3 Fort of Fortune.	https://rarethief.com/sea-of-thieves-fort-of-fortune-guide/		
+
+2	Favour the Bold	Hand in 30 Chests of Fortune.	https://seaofthieves.wiki.gg/wiki/Chest_of_Fortune		
+
+	0	Out Of	2
+
+=== AshenWinds ===
+Ashen Winds - World Event
+#	Name	Description	Help Link	x
+1	Hunter of Captain Grimm	Defeat Captain Grimm 5 times	https://seaofthieves.wiki.gg/wiki/Captain_Grimm		
+
+2	Hunter of Red Ruth	Defeat Red Ruth 5 times	https://seaofthieves.wiki.gg/wiki/Red_Ruth		
+
+3	Hunter of Old Horatio	Defeat Old Horatio 5 times	https://seaofthieves.wiki.gg/wiki/Old_Horatio		
+
+4	Hunter of Warden Chi	Defeat Warden Chi 5 times	https://seaofthieves.wiki.gg/wiki/Warden_Chi		
+
+	0	Out Of	4
+
+=== SkullOfSirenSong ===
+Skull of Siren Song - World Event				
+#	Name	Description	Help Link	x
+1	Novice of Siren Song	Awarded the Commendation 'Savior of the Siren Song Grade 1	https://seaofthieves.wiki.gg/wiki/Skull_of_Siren_Song#Rewards		
+
+2	Guardian of Siren Song	Awarded the Commendation 'Savior of the Siren Song Grade 5	https://seaofthieves.wiki.gg/wiki/Commendations#Saviour_of_Siren_Song		
+
+3	Master of Siren Song	Awarded the Commendation 'Seeker of The Siren Song Grade 5	https://seaofthieves.wiki.gg/wiki/Commendations#Seeker_of_Siren_Song		
+
+4	Liberator of Siren Song	Awarded the Commendation 'Sentry of the Siren Song Grade 5	https://seaofthieves.wiki.gg/wiki/Commendations#Sentry_of_Siren_Song		
+
+5	Sacrifice of Siren Song	Sink a ship carrying a Siren Song Treasure	https://seaofthieves.wiki.gg/wiki/Skull_of_Siren_Song_Voyage#The_Voyage		
+
+	0	Out Of	5
+
+=== BftSoT ===
+Battle for the Sea of Thieves - Title Update
+#	Name	Description	Help Link	x
+1	You Gotta Fight	Win your first fight in the Battle for the Sea of Thieves.	https://rarethief.com/sea-of-thieves-season-eight-on-demand-pvp-guide/		
+
+2	A Sunken Century	Sink 100 Faction ships in the Battle for the Sea of Thieves.	-		
+
+3	Nigh Unsinkable!	Earn an Allegiance Streak of 4 for either Faction.	-		
+
+4	Blessing of Athena's Fortune	Receive the Blessing of Athena's Fortune.	https://seaofthieves.wiki.gg/wiki/Legendary_Blessing_of_Athena%27s_Fortune		
+
+5	Ritual of the Flame	Undergo the Ritual of the Flame.	https://rarethief.com/sea-of-thieves-how-to-take-part-in-the-ritual-of-the-flame/		
+
+	0	Out Of	5
+
+=== Captaincy ===
+Captaincy - Title Update
+#	Name	Description	Help Link	x
+1	Ready for Next Time	Save a fully-decorated, Captained ship in the Ship Decoration Chest.	https://gamertweak.com/save-ship-loadout-sea-of-thieves/		
+
+2	A Professional Pirate	Unlock a Legendary Title by progressing your Pirate Milestones.	https://www.youtube.com/watch?v=rhnENulhsXM		
+
+3	A Seasoned Ship	Unlock a Legendary Ship Title by progressing your Ship Milestones.	https://rarethief.com/how-to-unlock-a-legendary-title-for-your-ship-in-sea-of-thieves/		
+
+4	Spared No Expense	Purchase a cherished trinket.	https://seaofthieves.wiki.gg/wiki/Milestones		
+
+5	The Art Collector	Place 15 trinkets aboard a Captained ship at once.	https://www.youtube.com/watch?v=mb64_rlrEfY		
+
+6	A Touch of Class	Hand in 200 treasure items to the Sovereigns.	-		
+
+7	A Crewed Wisdom	Read another crew's Captain's Log.	https://seaofthieves.wiki.gg/wiki/Captain%27s_Logbook		
+
+8	A Veteran Voyager	Complete 30 Captain's Voyages aboard a Captained ship.	https://seaofthieves.wiki.gg/wiki/Captaincy		
+
+9	Chasing the Horizon	Spend 10 days at sea aboard a Captained ship, either as the Captain or one of the crew.	https://www.youtube.com/watch?v=7Z2KoktfcnA		
+
+10	The Quartermaster	Stock your ship with each type of supply using the Ship's Manifest.	-		
+
+11	That's 'Captain', Mate...	Set sail as a Captain of Adventure for the first time.	https://seaofthieves.wiki.gg/wiki/Captaincy#Captaincy_tutorial		
+
+12	O Captain!	Set sail on a Captained ship as one of the crew.	https://seaofthieves.wiki.gg/wiki/Captaincy		
+
+13	A Fleeting Fancy	Own 15 ships.	https://www.thegamer.com/sea-of-thieves-how-captaincy-works/		
+
+	0	Out Of	13
+
+=== Guilds ===
+Guilds - Title Update
+#	Name	Description	Help Link	x
+1	Sworn Guild Captain	Pledge a Captained Ship to a Guild.	https://seaofthieves.wiki.gg/wiki/Guilds#Guild_Ships		
+
+2	Guild Initiate	Set sail on a ship enrolled in a Guild to which you belong.	-		
+
+3	Distinguished Guild Member	Set sail representing a Guild you are a member of with Distinction 1 or higher.	https://seaofthieves.wiki.gg/wiki/Guilds#Guild_Distinction		
+
+4	Distinguished Guild Legend	Complete 'Distinguished' Guild Commendations.	https://www.youtube.com/watch?v=sgKdWgqbhlo		
+
+5	Legendary Guild Navigator	Complete all 'Navigator' Guild Commendations.	https://www.youtube.com/watch?v=4Ph3KBJCeho		
+
+6	Legendary Guild Chef	Complete all 'Chef' Guild Commendations.	https://www.youtube.com/watch?v=AXiOoBJuWGc		
+
+7	Legendary Guild Cannoneer	Complete all 'Cannoneer' Guild Commendations.	https://www.youtube.com/watch?v=mMj-knu-ewY		
+
+8	Legendary Guild Helm	Complete all 'Helm' Guild Commendations.	https://www.youtube.com/watch?v=nQywLHIDOLQ		
+
+9	Emissary of Guilds	Become a Guild Emissary for the first time for a Guild to which you belong.	https://seaofthieves.wiki.gg/wiki/Guilds#Guild_Emissary		
+
+	0	Out Of	9		
+
+
+=== TheSunkenKingdom ===
+The Sunken Kingdom - Title Update
+#	Name	Description	Help Link	x
+1	Legend of the Sunken Kingdom	Complete all Sunken Kingdom Commendations.	-		
+
+2	Sunken Kingdom Marauder	Complete the Marauder of the Sunken Kingdom Commendation.	https://seaofthieves.wiki.gg/wiki/Commendations#Marauder_of_the_Sunken_Kingdom		
+
+3	Seeker of the Sea	Complete the Seeker of the Sea Commendation.	https://rarethief.com/sea-of-thieves-how-to-do-the-seeker-of-the-sea-commendation/		
+
+4	Mystery of the Coral Tomb	Complete the Mystery of the Shrine of the Coral Tomb Commendation.	https://rarethief.com/sea-of-thieves-shrine-of-the-coral-tomb-secret-journal-locations-guide/		
+
+5	Mystery of Hungering	Complete the Mystery of the Shrine of Hungering Commendation.	https://rarethief.com/sea-of-thieves-shrine-of-hungering-secret-journal-locations-guide/		
+
+6	Mystery of Flooded Embrace	Complete the Mystery of the Shrine of Flooded Embrace Commendation.	https://rarethief.com/sea-of-thieves-shrine-of-flooded-embrace-secret-journal-location-guide/		
+
+7	Mystery of Ocean's Fortune	Complete the Mystery of the Shrine of Ocean's Fortune Commendation.	https://rarethief.com/sea-of-thieves-shrine-of-oceans-fortune-secret-journal-locations-guide/		
+
+8	Mystery of Ancient Tears	Complete the Mystery of the Shrine of Ancient Tears Commendation.	https://rarethief.com/sea-of-thieves-shrine-of-ancient-tears-secret-journal-locations-guide/		
+
+9	Mystery of Tribute	Complete the Mystery of the Shrine of Tribute Commendation.	https://rarethief.com/sea-of-thieves-shrine-of-tribute-secret-journal-locations-guide/		
+
+	0	Out Of	9
+
+=== BuriedTreasure ===
+Buried Treasure - Title Update
+#	Name	Description	Help Link	x
+1	Stolen Secrets	You stole a Map Bundle from another crew.	https://seaofthieves.wiki.gg/wiki/Map_Bundle		
+
+2	Who Needs A Bigger Boat?	You attacked a Megalodon or Kraken using a Cannon Rowboat.	https://www.gamepur.com/guides/how-to-get-the-who-needs-a-bigger-boat-commendation-in-sea-of-thieves		
+
+3	Night-Time Spectacular	You set off a display of five or more fireworks at night.	https://seaofthieves.wiki.gg/wiki/Firework		
+
+4	Tribute Seat	You took a seat upon the throne during the 'Shores of Gold' Tall Tale.	https://rarethief.com/sea-of-thieves-the-shores-of-gold-tall-tale-guide/		
+
+5	Sleepover	Sleep in a bed aboard another crew's ship.	https://seaofthieves.wiki.gg/wiki/Sitting_and_Sleeping#Sleeping		
+
+6	Critical Roll	You rolled a natural 20 using the Roll a D20 Emote.	https://seaofthieves.wiki.gg/wiki/Roll_a_D20_Emote		
+
+7	Hider of Secret Treasures	You buried treasures for safekeeping.	https://rarethief.com/how-to-bury-treasure-create-treasure-stash-maps-and-steal-maps-in-sea-of-thieves/		
+
+8	Master Cartographer	You donated Treasure Stash maps to a Quest Board.	https://rarethief.com/how-to-bury-treasure-create-treasure-stash-maps-and-steal-maps-in-sea-of-thieves/		
+
+9	Seeker of Pirate Plunder	You uncovered valuable treasures buried by other pirate crews.	https://rarethief.com/how-to-bury-treasure-create-treasure-stash-maps-and-steal-maps-in-sea-of-thieves/		
+
+10	Beholder of Buried Treasures	You completed all Buried Treasures Commendations.	-		
+
+	0	Out Of	10
