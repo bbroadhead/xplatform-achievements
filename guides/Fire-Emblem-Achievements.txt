@@ -1,0 +1,25 @@
+=== Sheet1 ===
+Path of Radiance		Level up Mist's sword ability an equip her with a Runesword
+Tutorial	Drop Ike's sword
+Chapter 3	Speak to Marcia with Ike
+Chapter 8	Speak to Ilyana with Ike. Clear with only Ike for an achievement.
+Chapter 9	Hire Volke before Chapter 10. Make sure Lethe and Mordecai survive
+Chapter 10	Speak to Brom and Nephenee with Ike (in a prison cell), and Kieran with Oscar. Clear without alarming any guard for an achievement.
+Chapter 11	Speak to Zihark with Lethe or Mordecai
+Chapter 12	Speak to Jill with Ike
+Chapter 13	Speak to Astrid with Ike. Speak to Gatrie with Astrid. Recruit on first turn for achievement. Gather all treasures without enemy getting any for another achievement. Clear with only Ike for another achievement.
+Chapter 14	Speak to Makalov with Marcia
+Chapter 15	Stand on the Vague Katti space with Lethe or Mordecai. Gather all treasures. Don't kill any Laguz for another achievement.
+Chapter 16	Speak to Devdan with Mist, Rolf, Soren, Sothe, or Tormod
+Chapter 18	Accept Reyson's offer. Talk to Shinon with Rolf, then defeat him with Ike
+Chapter 19	Clear the chapter triggering Homasa dialogue with Ike, Stefan, and Zihark. The two latter can die. Can be triggered from a distance attack. - Clear the chapter after having Reyson and Naesala make up while no ravens die. - Read the info section about Calill in your base before starting Chapter 20.
+Chapter 20	Witness the special conversation without skipping it between Shiharam and Jill without her leaving the army
+Chapter 21	Speak to Tauroneo with Ike. Get all treasures without the enemy getting any.
+Chapter 22	Obtain all treasure and prevent the enemy from obtaining any of them, then clear the chapter. Don't kill any priests (Reload if needed)
+Chapter 23	Speak to Haar with Jill
+Chapter 24	Have Ike clash with Black Knight and survive to make him leave early and earn an achievement. Make sure Geoffrey survives. Read the info section about Largo in your base before Chapter 25
+Chapter 28	Obtain all treasures and reach the Black Knight without the enemy getting any of them for achievement. Defeat the Black Knight to recruit Nasir. Reload a save. Escape without killing the knight to recruit Ena.
+Final	Steal the Rexaura. No achievements tied to who you choose to recruit here.
+Trial maps	After beating the game on Hard, clear the 3 trial maps - Hillside Battle, Lonely Isle, and Strange Turn
+
+Finish filling in from "Dialogue Route" and up
