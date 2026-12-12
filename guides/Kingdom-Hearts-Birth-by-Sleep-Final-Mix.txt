@@ -885,3 +885,1503 @@ FALSE	Royalberry	Bladecharge	Gaspberry x7	Nebula Nectar x10	Birthday Cake x8	Ros
 FALSE	Sugary Skies	Sky Climber	Cream Fluff x10	Rainbow Syrup x8	Cotton Cloudcandy x14	-
 FALSE	Donald Fizz	Ghost Drive	Crystal Soda x8	Mermaid Salt x13	Fizzy Tizzy x15	Sky Blue Mousse x8
 FALSE	Daisy Sorbet	Rhythm Mixer	Starry Sky Delight x8	Rich Marshmallow x15	Merry Mint x10	Melodious Grape x12
+
+=== Flavors ===
+	Ice Cream Flavors (Ingredients)				0/42 obtained  
+
+✓	Flavor	Ice Cream	Location (Terra)	Location (Ventus)	Location (Aqua)
+FALSE	Dancin' Lemon	Spark Lemon	Skull Rock: Entrance (Never Land),
+ Risky Riches (Mirage Arena)	Mermaid Lagoon (Never Land),
+ Risky Riches (Mirage Arena)	Indian Camp (Never Land),
+ Risky Riches (Mirage Arena)
+FALSE	Cherryberry	Double Crunch	-	Audience Chamber (Enchanted Dominion)	-
+FALSE	Apple Pie	Honeybunny	Underground Waterway (Dwarf Woodlands)	The Mine (Dwarf Woodlands)	Flower Glade (Dwarf Woodlands)
+FALSE	Balloon Melon	Fabracadabra	-	-	Turo Prison Block (Deep Space)
+FALSE	Peach Fantasy	Fabracadabra	-	-	Flower Glade (Dwarf Woodlands)
+FALSE	Heroic Orange	Fabracadabra	-	-	Town Near Thebes (Olympus Coliseum)
+FALSE	Melodious Grape	Daisy Sorbet	Raceway (Disney Town)	Raceway (Disney Town)	Raceway (Disney Town)
+FALSE	Open Sesame	Snow Bear	Treasure Tussle, Risky Riches (Mirage Arena)	Treasure Tussle, Risky Riches (Mirage Arena)	Treasure Tussle, Risky Riches (Mirage Arena)
+FALSE	Bijou Bean	Vanilla Glitz	Waterside (Enchanted Dominion)	-	-
+FALSE	Nutty Nut	Rockin' Crunch	Underground Waterway (Dwarf Woodlands), Town Near Thebes (Olympus Coliseum)	-	-
+FALSE	Bizarro Bean	Big Bad Pete	Turo Prison Block (Deep Space)	-	-
+FALSE	Gaspberry	Royalberry	Underground Waterway (Dwarf Woodlands)	-	Flower Glade (Dwarf Woodlands)
+FALSE	Crystal Sugar	Vanilla Glitz	Palace Courtyard (Castle of Dreams)	-	-
+FALSE	Jumbo Almond	Goofy Parfait	-	Audience Chamber (Enchanted Dominion)	-
+FALSE	Mermaid Salt	Donald Fizz	-	-	Indian Camp (Never Land)
+FALSE	Prickle Pepper	Bueno Volcano	Raceway (Disney Town)	Raceway (Disney Town)	Raceway (Disney Town)
+FALSE	Toonbasco	Bueno Volcano	Raceway (Disney Town)	Raceway (Disney Town)	Raceway (Disney Town)
+FALSE	Merry Mint	Daisy Sorbet	Underground Waterway (Dwarf Woodlands)	The Mine (Dwarf Woodlands)	Flower Glade (Dwarf Woodlands)
+FALSE	Rose Honey	Royalberry	Waterside (Enchanted Dominion)	-	Waterside (Enchanted Dominion)
+FALSE	Golden Jam	Vanilla Glitz	Skull Rock: Entrance (Never Land)	-	-
+FALSE	Whipped Dream	Big Bad Pete	Skull Rock: Entrance (Never Land)	-	-
+FALSE	Honeybunch	Honeybunny	-	Mermaid Lagoon (Never Land)	-
+FALSE	Star Syrup	Double Crunch	-	Durgon Transporter (Deep Space)	-
+FALSE	Rainbow Syrup	Sugary Skies	-	Mermaid Lagoon (Never Land)	Indian Camp (Never Land)
+FALSE	Sky Blue Mousse	Donald Fizz	-	-	Waterside (Enchanted Dominion)
+FALSE	Cream Fluff	Sugary Skies	-	Durgon Transporter (Deep Space)	Turo Prison Block (Deep Space)
+FALSE	Soy Milk	Snow Bear	Fountain Court (Radiant Garden)	Fountain Court (Radiant Garden)	Fountain Court (Radiant Garden)
+FALSE	Merry Dairy	Double Crunch	-	The Mine (Dwarf Woodlands)	-
+FALSE	Moogle Coffee	Goofy Parfait	-	Fountain Court (Radiant Garden)	-
+FALSE	Crystal Soda	Donald Fizz	-	-		Foyer (Castle of Dreams)
+FALSE	Rocket Soda	Spark Lemon	Fountain Court (Radiant Garden)	Fountain Court (Radiant Garden)	Fountain Court (Radiant Garden)
+FALSE	Fizzy Tizzy	Donald Fizz	-	-	Turo Prison Block (Deep Space)
+FALSE	Galactic Caramel	Rockin' Crunch	Turo Prison Block (Deep Space)	-	-
+FALSE	Chocolate Valentine	Goofy Parfait	-	Mousehole (Castle of Dreams)	-
+FALSE	Thundercracker	Spark Lemon	Town Near Thebes (Olympus Coliseum)	Town Near Thebes (Olympus Coliseum)	Town Near Thebes (Olympus Coliseum)
+FALSE	Cotton Cloudcandy	Sugary Skies	-	Town Near Thebes (Olympus Coliseum)	Town Near Thebes (Olympus Coliseum)
+FALSE	Nebula Nectar	Royalberry	Fountain Court (Radiant Garden)	-	Fountain Court (Radiant Garden)
+FALSE	Birthday Cake	Royalberry	Palace Courtyard (Castle of Dreams)	-		Foyer (Castle of Dreams)
+FALSE	Wedding Cake	Double Crunch	-	Mousehole (Castle of Dreams)	-
+FALSE	Forest Muffin	Goofy Parfait	-	Audience Chamber (Enchanted Dominion)	-
+FALSE	Rich Marshmallow	Daisy Sorbet	Palace Courtyard (Castle of Dreams)	Mousehole (Castle of Dreams)		Foyer (Castle of Dreams)
+FALSE	Starry Sky Delight	Daisy Sorbet	Treasure Tussle (Mirage Arena)	Treasure Tussle (Mirage Arena)	Treasure Tussle (Mirage Arena)
+
+=== Commands (Terra) ===
+	Command Collection (Terra)	0/202 obtained  
+
+This is not a comprehensive list with all options. If you want to know other command-melding options or other ways to obtain these commands, I recommend checking the KHWiki. Some commands are more easily obtained in Treasure Chests or as mini-game rewards.
+✓	Entry	How to obtain it
+	Battle Commands - Attacks
+FALSE	Quick Blitz	Received by default, Command Shop
+FALSE	Blitz	Command Shop, Command Melding (ex: Quick Blitz + Slot Edge)
+FALSE	Meteor Crash	Command Melding (ex: Fire Strike + Brutal Blast)
+FALSE	Sliding Dash	Received by default, Command Shop
+FALSE	Fire Dash	Command Melding (ex: Sliding Dash + Fire)
+FALSE	Dark Haze	Command Melding (ex: Zero Gravity + Fire Surge)
+FALSE	Sonic Blade	Command Melding (ex: Air Slide + Blitz)
+FALSE	Chaos Blade	Command Melding (Sonic Blade + Dark Haze)
+FALSE	Zantetsuken	Command Shop, Command Melding (ex: Dark Haze + Stopga)
+FALSE	Strike Raid	Command Shop, Command Melding (ex: Sliding Dash + Quick Blitz)
+FALSE	Freeze Raid	Command Melding (ex: Strike Raid + Blizzara)
+FALSE	Fire Surge	Command Shop, Command Melding (ex: Fire Strike + Fira)
+FALSE	Thunder Surge	Command Melding (ex: Thundara + Fire Dash)
+FALSE	Aerial Slam	Command Melding (ex: Aero + Fire Surge)
+FALSE	Ars Solum	Rare Command Melding (ex: Dark Haze + Stopga, 20% chance)
+FALSE	Poison Edge	Command Melding (ex: Quick Blitz + Poison)
+FALSE	Blizzard Edge	Command Shop, Command Melding (ex: Quick Blitz + Blizzard)
+FALSE	Stun Edge	Command Melding (ex: Thunder + Sliding Dash)
+FALSE	Slot Edge	Command Melding (ex: Cura + Blizzard Edge)
+FALSE	Fire Strike	Command Melding (ex: Fire + Stun Edge)
+FALSE	Confusion Strike	Command Shop, Command Melding (ex: Quick Blitz + Confuse)
+FALSE	Binding Strike	Command Shop, Command Melding (ex: Quick Blitz + Bind)
+FALSE	Brutal Blast	Command Melding (ex: Mine Shield + Stun Edge)
+FALSE	Magnet Spiral	Command Melding (ex: Binding Strike + Magnega)
+FALSE	Windcutter	Command Melding (ex: Aeroga + Confusion Strike)
+FALSE	Limit Storm	Command Melding (ex: Brutal Blast + Confusion Strike)
+FALSE	Collision Magnet	Command Melding (ex: Quick Blitz + Magnera)
+FALSE	Geo Impact	Command Melding (Brutal Blast + Brutal Blast)
+FALSE	Sacrifice	Command Melding (ex: Warp + Poison Edge)
+FALSE	Break Time	Command Melding (ex: Curaga + Renewal Block)
+	Battle Commands - Magic
+FALSE	Fire	Command Shop
+FALSE	Fira	Command Melding (ex: Fire + Fire)
+FALSE	Firaga	Command Melding (ex: Fire + Fira)
+FALSE	Dark Firaga	Command Melding (ex: Firaga + Blackout)
+FALSE	Fission Firaga	Command Melding (ex: Firaga + Aerora)
+FALSE	Crawling Fire	Command Melding (ex: Firaga + Slow)
+FALSE	Blizzard	Command Shop
+FALSE	Blizzara	Command Melding (ex: Blizzard + Blizzard)
+FALSE	Blizzaga	Command Melding (ex: Blizzard + Blizzara)
+FALSE	Thunder	Command Shop
+FALSE	Thundara	Command Melding (ex: Thunder + Thunder)
+FALSE	Thundaga	Command Melding (ex: Thunder + Thundara)
+FALSE	Cure	Command Shop
+FALSE	Cura	Command Melding (ex: Cure + Cure)
+FALSE	Curaga	Command Melding (ex: Cure + Cura)
+FALSE	Esuna	Command Shop
+FALSE	Mine Shield	Command Shop, Command Melding (ex: Fira + Zero Gravity)
+FALSE	Mine Square	Command Shop, Command Melding (ex: Fira + Stop)
+FALSE	Zero Gravity	Command Shop
+FALSE	Zero Gravira	Command Melding (ex: Zero Gravity + Zero Gravity)
+FALSE	Zero Graviga	Command Melding (ex: Zero Gravity + Zero Gravira)
+FALSE	Magnet	Command Shop
+FALSE	Magnera	Command Melding (ex: Magnet + Magnet)
+FALSE	Magnega	Command Melding (ex: Magnet + Magnera)
+FALSE	Aero	Command Shop
+FALSE	Aerora	Command Melding (ex: Aero + Aero)
+FALSE	Aeroga	Command Melding (ex: Aero + Aerora)
+FALSE	Warp	Rare Command Melding (ex: Zero Gravity + Zero Gravira, 20% chance)
+FALSE	Deep Freeze	Command Melding (ex: Blizzaga + Binding Strike)
+FALSE	Mega Flare	Command Melding (Fission Firaga + Crawling Fire)
+FALSE	Quake	Command Melding (ex: Zero Graviga + Brutal Blast)
+FALSE	Meteor	Command Melding (Quake + Geo Impact)
+FALSE	Transcendence	Command Melding (ex: Zero Graviga + Magnet Spiral)
+FALSE	Mini	Command Melding (ex: Bind + Magnega)
+FALSE	Blackout	Command Shop, Command Melding (ex: Confuse + Zero Gravity)
+FALSE	Ignite	Command Shop, Command Melding (ex: Bind + Fire)
+FALSE	Confuse	Command Shop
+FALSE	Bind	Command Shop
+FALSE	Poison	Command Shop
+FALSE	Slow	Command Shop
+FALSE	Stop	Command Shop
+FALSE	Stopra	Command Melding (ex: Stop + Stop)
+FALSE	Stopga	Command Melding (ex: Stop + Stopra)
+FALSE	Sleep	Command Shop
+	Battle Commands - Items
+FALSE	Potion	Treasure Chests
+FALSE	Hi-Potion	Treasure Chests
+FALSE	Mega-Potion	Treasure Chests
+FALSE	Ether	Treasure Chests
+FALSE	Mega-Ether	Treasure Chests
+FALSE	Panacea	Treasure Chests
+FALSE	Elixir	Treasure Chests
+FALSE	Megalixir	Treasure Chests
+FALSE	Balloon Letter	Treasure Chests
+FALSE	Vanilla Glitz	Ice Cream Shop
+FALSE	Bueno Volcano	Ice Cream Shop
+FALSE	Snow Bear	Ice Cream Shop
+FALSE	Spark Lemon	Ice Cream Shop
+FALSE	Royalberry	Ice Cream Shop
+FALSE	Rockin' Crunch	Ice Cream Shop
+FALSE	Daisy Sorbet	Ice Cream Shop
+FALSE	Big Bad Pete	Ice Cream Shop
+	Battle Commands - Friendship
+FALSE	Group Cure	Medal Shop (Mirage Arena)
+FALSE	Group Cura	Medal Shop (Mirage Arena)
+FALSE	Group Curaga	Medal Shop (Mirage Arena)
+FALSE	Confetti	Attack the mailbox in the Main Plaza (Disney Town), Medal Shop (Mirage Arena)
+FALSE	Fireworks	Sticker Album, Medal Shop (Mirage Arena)
+FALSE	Victory Pose	Medal Shop (Mirage Arena)
+FALSE	Vanish	Medal Shop (Mirage Arena)
+FALSE	Unison Rush	Medal Shop (Mirage Arena)
+FALSE	Voltage Stack	Unversed Mission (Never Land)
+FALSE	Trinity Limit	Medal Shop (Mirage Arena)
+FALSE	Illusion-F	Unversed Mission (The Keyblade Graveyard)
+FALSE	Illusion-L	Unversed Mission (Castle of Dreams)
+FALSE	Illusion-V	Unversed Mission (Dwarf Woodlands)
+FALSE	Illusion-R	Unversed Mission (Disney Town)
+FALSE	Illusion-B	Unversed Mission (Radiant Garden)
+	Action Commands - Movement
+FALSE	Jump	Received by default
+FALSE	High Jump	Treasure Chest in Deep Space
+FALSE	Air Slide	Story progression
+FALSE	Ice Slide	Command Melding (ex: Air Slide + Blizzard Edge)
+FALSE	Sonic Impact	Story progression
+FALSE	Slide	Received by default
+	Action Commands - Defense
+FALSE	Block	Received by default
+FALSE	Renewal Block	Command Melding (ex: Block + Esuna)
+FALSE	Focus Block	Bonus panel (Royal Board)
+FALSE	Stun Block	Medal Shop, Command Melding (ex: Block + Stun Edge)
+FALSE	Poison Block	Command Melding (ex: Block + Poison Edge)
+	Action Commands - Reprisals
+FALSE	Counter Hammer	Story progression
+FALSE	Payback Fang	Command Shop, Command Melding (ex: Sliding Dash + Counter Hammer)
+FALSE	Aerial Recovery	Medal Shop (Mirage Arena)
+	Shotlock Commands
+FALSE	Meteor Shower	Bonus panel (Royal Board)
+FALSE	Flame Salvo	Treasure Chest in Dwarf Woodlands
+FALSE	Chaos Snake	Fruitball (Disney Town)
+FALSE	Dark Volley	Story progression
+FALSE	Ragnarok	Bonus panel (Command Board and Secret Board)
+FALSE	Thunderstorm	Treasure Chest in Castle of Dreams
+FALSE	Bio Barrage	Medal Shop (Mirage Arena), Rare Command Melding (ex: Poison + Block, 20% chance)
+FALSE	Photon Charge	Medal Shop (Mirage Arena), bonus panel (Skull Board)
+FALSE	Absolute Zero	Treasure Chest in Disney Town
+FALSE	Lightning Ray	Bonus panel (Spaceship Board and Secret Board), Rare Command Melding (ex: Air Slide + Blitz, 10% chance)
+FALSE	Sonic Shadow	Received by default
+FALSE	Ultima Cannon	Complete "Keepers of the Arena" (Mirage Arena)
+	Miscellaneous - Dimension Links
+FALSE	Finish (Ven)	Forge a D-Link with Ventus (story progression)
+FALSE	Finish (Aqua)	Forge a D-Link with Aqua (story progression)
+FALSE	Dreamsparkle	Forge a D-Link with Cinderella (story progression)
+FALSE	Thunderchaser	Forge a D-Link with Maleficent (story progression)
+FALSE	Hero's Entrance	Forge a D-Link with Zack (story progression)
+FALSE	Random Beam	Forge a D-Link with Experiment 626 (story progression)
+FALSE	Swordbill	Forge a D-Link with Peter Pan (story progression)
+FALSE	Fruit Shot	Forge a D-Link with Pete (see More Tips)
+FALSE	Air Dive	Collect 2 symbol marks while using Ven's D-Link
+FALSE	Magic Volley	Collect 2 symbol marks while using Aqua's D-Link
+FALSE	Miracle Dance	Collect 2 symbol marks while using Cinderella's D-Link
+FALSE	Dragonfire	Collect 2 symbol marks while using Maleficent's D-Link
+FALSE	Hero's Pride	Collect 2 symbol marks while using Zack's D-Link
+FALSE	Ohana Beat	Collect 2 symbol marks while using Experiment 626's D-Link
+FALSE	Barrel Roll	Collect 2 symbol marks while using Peter Pan's D-Link
+FALSE	Rumble Rave	Collect 2 symbol marks while using Pete's D-Link
+	Miscellaneous - Finish Commands
+FALSE	Finish	See Finish Commands
+FALSE	Rising Rock 1	See Finish Commands
+FALSE	Heat Slash 1	See Finish Commands
+FALSE	Gold Rush	See Finish Commands
+FALSE	Rising Rock 2	See Finish Commands
+FALSE	Ramuh's Judgement	See Finish Commands
+FALSE	Twisted Hours	See Finish Commands
+FALSE	Surprise! 1	See Finish Commands
+FALSE	Dark Star 1	See Finish Commands
+FALSE	Heal Strike	See Finish Commands
+FALSE	Random End	See Finish Commands
+FALSE	Surprise! 2	See Finish Commands
+FALSE	Dark Star 2	See Finish Commands
+FALSE	Explosion	See Finish Commands
+FALSE	Demolition	See Finish Commands
+FALSE	Critical Impact	Unlock this command style (story progression) and activate it by using Attack commands
+FALSE	Firestorm	Unlock this command style (story progression) and activate it by using Fire commands
+FALSE	Diamond Dust	Unlock this command style (story progression) and activate it by using Blizzard commands
+FALSE	Thunderbolt	Unlock this command style (story progression) and activate it by using Thunder commands
+FALSE	Bladecharge	Unlock this command style (story progression) and activate it by using Fire, Blizzard and Strike commands while a Level-1 command style is active
+FALSE	Rockbreaker	Unlock this command style (story progression) and activate it by using Edge, Mine and more commands while a Level-1 command style is active
+FALSE	Rhythm Mixer	Unlock this command style (receive 140 points in the Sticker Album) and activate it by using Thunder, Mine and Strike commands while a Level-1 command style is active
+FALSE	Dark Impulse	Unlock this command style (story progression) and activate it by using Fire, Blizzard and Strike commands while a Level-1 command style is active
+FALSE	Frozen Fortune	Unlock this command style (obtain a Fantastic score on Master Mode for Dessert Paradise in Ice Cream Beat) and activate it by using an Ice Cream item (20% chance)
+	Miscellaneous - Abilities
+FALSE	Treasure Magnet	Command Melding with a Hungry Crystal (ex: Thunder + Thunder + Hungry Crystal)
+FALSE	HP Prize Plus	Command Melding with a Hungry Crystal (ex: Fire + Fire + Hungry Crystal)
+FALSE	Link Prize Plus	Command Melding with an Abounding Crystal (ex: Thunder + Thunder + Abounding Crystal)
+FALSE	Lucky Strike	Command Melding with an Abounding Crystal (ex: Cure + Cure + Abounding Crystal)
+FALSE	HP Boost	Command Melding with a Soothing Crystal (ex: Fire + Fire + Soothing Crystal)
+FALSE	Zero EXP	Received by default
+FALSE	Fire Boost	Command Melding with a Shimmering Crystal (ex: Fire + Fire + Shimmering Crystal)
+FALSE	Blizzard Boost	Command Melding with a Shimmering Crystal (ex: Blizzard + Blizzard + Shimmering Crystal)
+FALSE	Thunder Boost	Command Melding with a Shimmering Crystal (ex: Thunder + Thunder + Shimmering Crystal)
+FALSE	Cure Boost	Command Melding with a Shimmering Crystal (ex: Cure + Cure + Shimmering Crystal)
+FALSE	Item Boost	Command Melding with a Soothing Crystal (ex: Cure + Cure + Soothing Crystal)
+FALSE	Attack Haste	Command Melding with a Fleeting Crystal (ex: Fire + Sliding Dash + Fleeting Crystal)
+FALSE	Magic Haste	Command Melding with a Fleeting Crystal (ex: Fire + Fire + Fleeting Crystal)
+FALSE	Combo F Boost	Command Melding with a Pulsing Crystal (ex: Cure + Cure + Pulsing Crystal)
+FALSE	Finish Boost	Command Melding with a Pulsing Crystal (ex: Sliding Dash + Thunder + Pulsing Crystal)
+FALSE	Combo Plus	Command Melding with a Wellspring Crystal (ex: Fire + Sliding Dash + Wellspring Crystal)
+FALSE	Air Combo Plus	Command Melding with a Wellspring Crystal (ex: Blizzard + Strike Raid + Wellspring Crystal)
+FALSE	Fire Screen	Command Melding with a Shimmering Crystal (ex: Fire + Sliding Dash + Shimmering Crystal)
+FALSE	Blizzard Screen	Command Melding with a Shimmering Crystal (ex: Blizzard + Strike Raid + Shimmering Crystal)
+FALSE	Thunder Screen	Command Melding with a Shimmering Crystal (ex: Thunder + Sliding Dash + Shimmering Crystal)
+FALSE	Dark Screen	Command Melding with a Shimmering Crystal (ex: Cure + Aero + Shimmering Crystal)
+FALSE	Reload Boost	Command Melding with a Fleeting Crystal (ex: Cura + Cura + Fleeting Crystal)
+FALSE	Defender	Command Melding with a Soothing Crystal (ex: Thundara + Thundara + Soothing Crystal)
+FALSE	EXP Chance	Command Melding with an Abounding Crystal (ex: Fira + Fira + Abounding Crystal)
+FALSE	EXP Walker	Command Melding with an Abounding Crystal (ex: Quick Blitz + Blizzara + Abounding Crystal)
+FALSE	Damage Syphon	Command Melding with a Soothing Crystal (ex: Fira + Fira + Soothing Crystal)
+FALSE	Second Chance	Command Melding with a Pulsing Crystal (ex: Cura + Cura + Pulsing Crystal)
+FALSE	Once More	Command Melding with a Wellspring Crystal (ex: Fira + Fira + Wellspring Crystal)
+FALSE	Scan	Received by default
+FALSE	Leaf Bracer	Command Melding with a Pulsing Crystal (ex: Fire + Fire + Pulsing Crystal)
+
+=== Commands (Ventus) ===
+	Command Collection (Ventus)	0/208 obtained  
+
+This is not a comprehensive list with all options. If you want to know other command-melding options or other ways to obtain these commands, I recommend checking the KHWiki. Some commands are more easily obtained in Treasure Chests or as mini-game rewards.
+✓	Entry	How to obtain it
+	Battle Commands - Attacks
+FALSE	Quick Blitz	Received by default, Command Shop
+FALSE	Blitz	Command Shop, Command Melding (ex: Quick Blitz + Slot Edge)
+FALSE	Sliding Dash	Command Shop
+FALSE	Fire Dash	Command Melding (ex: Sliding Dash + Fire)
+FALSE	Sonic Blade	Command Melding (ex: Air Slide + Blitz)
+FALSE	Strike Raid	Received by default, Command Melding (ex: Sliding Dash + Quick Blitz)
+FALSE	Freeze Raid	Command Melding (ex: Strike Raid + Blizzara)
+FALSE	Treasure Raid	Command Melding (ex: Strike Raid + Slot Edge)
+FALSE	Spark Raid	Command Melding (ex: Freeze Raid + Magnega)
+FALSE	Wind Raid	Command Melding (ex: Freeze Raid + Aeroga)
+FALSE	Fire Surge	Command Shop, Command Melding (ex: Fire Strike + Fira)
+FALSE	Thunder Surge	Command Melding (ex: Thundara + Fire Dash)
+FALSE	Aerial Slam	Command Melding (ex: Aero + Fire Surge)
+FALSE	Ars Arcanum	Command Melding (ex: Aerial Slam + Blitz)
+FALSE	Time Splicer	Command Melding (ex: Aerial Slam + Stopga)
+FALSE	Poison Edge	Command Melding (ex: Quick Blitz + Poison)
+FALSE	Blizzard Edge	Command Shop, Command Melding (ex: Quick Blitz + Blizzard)
+FALSE	Stun Edge	Command Melding (ex: Thunder + Sliding Dash)
+FALSE	Slot Edge	Command Melding (ex: Cura + Blizzard Edge)
+FALSE	Fire Strike	Command Melding (ex: Fire + Stun Edge)
+FALSE	Confusion Strike	Command Shop, Command Melding (ex: Quick Blitz + Confuse)
+FALSE	Binding Strike	Command Shop, Command Melding (ex: Quick Blitz + Bind)
+FALSE	Tornado Strike	Command Melding (ex: Confusion Strike + Aeroga)
+FALSE	Magnet Spiral	Command Melding (ex: Binding Strike + Magnega)
+FALSE	Salvation	Command Melding (Wind Raid + Curaga)
+FALSE	Collision Magnet	Command Melding (ex: Quick Blitz + Magnera)
+FALSE	Break Time	Command Melding (ex: Curaga + Renewal Block)
+	Battle Commands - Magic
+FALSE	Fire	Command Shop
+FALSE	Fira	Command Melding (ex: Fire + Fire)
+FALSE	Firaga	Command Melding (ex: Fire + Fira)
+FALSE	Fission Firaga	Command Melding (ex: Firaga + Aerora)
+FALSE	Crawling Fire	Command Melding (ex: Firaga + Slow)
+FALSE	Blizzard	Command Shop
+FALSE	Blizzara	Command Melding (ex: Blizzard + Blizzard)
+FALSE	Blizzaga	Command Melding (ex: Blizzard + Blizzara)
+FALSE	Thunder	Command Shop
+FALSE	Thundara	Command Melding (ex: Thunder + Thunder)
+FALSE	Thundaga	Command Melding (ex: Thunder + Thundara)
+FALSE	Cure	Command Shop
+FALSE	Cura	Command Melding (ex: Cure + Cure)
+FALSE	Curaga	Command Melding (ex: Cure + Cura)
+FALSE	Esuna	Command Shop
+FALSE	Mine Shield	Command Shop, Command Melding (ex: Fira + Zero Gravity)
+FALSE	Mine Square	Command Shop, Command Melding (ex: Fira + Stop)
+FALSE	Zero Gravity	Command Shop
+FALSE	Zero Gravira	Command Melding (ex: Zero Gravity + Zero Gravity)
+FALSE	Zero Graviga	Command Melding (ex: Zero Gravity + Zero Gravira)
+FALSE	Magnet	Command Shop
+FALSE	Magnera	Command Melding (ex: Magnet + Magnet)
+FALSE	Magnega	Command Melding (ex: Magnet + Magnera)
+FALSE	Aero	Received by default, Command Shop
+FALSE	Aerora	Command Melding (ex: Aero + Aero)
+FALSE	Aeroga	Command Melding (ex: Aero + Aerora)
+FALSE	Faith	Command Melding (Wind Raid + Break Time)
+FALSE	Deep Freeze	Command Melding (ex: Blizzaga + Binding Strike)
+FALSE	Mega Flare	Command Melding (Fission Firaga + Crawling Fire)
+FALSE	Tornado	Command Melding (ex: Magnega + Aeroga)
+FALSE	Transcendence	Command Melding (ex: Zero Graviga + Magnet Spiral)
+FALSE	Mini	Command Melding (ex: Bind + Magnega)
+FALSE	Blackout	Command Shop, Command Melding (ex: Confuse + Zero Gravity)
+FALSE	Ignite	Command Shop, Command Melding (ex: Bind + Fire)
+FALSE	Confuse	Command Shop
+FALSE	Bind	Command Shop
+FALSE	Poison	Command Shop
+FALSE	Slow	Command Shop
+FALSE	Stop	Command Shop
+FALSE	Stopra	Command Melding (ex: Stop + Stop)
+FALSE	Stopga	Command Melding (ex: Stop + Stopra)
+FALSE	Sleep	Command Shop
+	Battle Commands - Items
+FALSE	Potion	Treasure Chests
+FALSE	Hi-Potion	Treasure Chests
+FALSE	Mega-Potion	Treasure Chests
+FALSE	Ether	Treasure Chests
+FALSE	Mega-Ether	Treasure Chests
+FALSE	Panacea	Treasure Chests
+FALSE	Elixir	Treasure Chests
+FALSE	Megalixir	Treasure Chests
+FALSE	Balloon Letter	Treasure Chests
+FALSE	Honeybunny	Ice Cream Shop
+FALSE	Bueno Volcano	Ice Cream Shop
+FALSE	Snow Bear	Ice Cream Shop
+FALSE	Spark Lemon	Ice Cream Shop
+FALSE	Goofy Parfait	Ice Cream Shop
+FALSE	Sugary Skies	Ice Cream Shop
+FALSE	Daisy Sorbet	Ice Cream Shop
+FALSE	Double Crunch	Ice Cream Shop
+	Battle Commands - Friendship
+FALSE	Group Cure	Medal Shop (Mirage Arena)
+FALSE	Group Cura	Medal Shop (Mirage Arena)
+FALSE	Group Curaga	Medal Shop (Mirage Arena)
+FALSE	Confetti	Attack the mailbox in the Main Plaza (Disney Town), Medal Shop (Mirage Arena)
+FALSE	Fireworks	Sticker Album, Medal Shop (Mirage Arena)
+FALSE	Victory Pose	Medal Shop (Mirage Arena)
+FALSE	Vanish	Medal Shop (Mirage Arena)
+FALSE	Unison Rush	Medal Shop (Mirage Arena)
+FALSE	Voltage Stack	Unversed Mission (Never Land)
+FALSE	Trinity Limit	Medal Shop (Mirage Arena)
+FALSE	Illusion-F	Unversed Mission (The Keyblade Graveyard)
+FALSE	Illusion-L	Unversed Mission (Castle of Dreams)
+FALSE	Illusion-V	Unversed Mission (Dwarf Woodlands)
+FALSE	Illusion-R	Unversed Mission (Disney Town)
+FALSE	Illusion-B	Unversed Mission (Radiant Garden)
+	Action Commands - Movement
+FALSE	Jump	Received by default
+FALSE	High Jump	Story progression
+FALSE	Dodge Roll	Received by default
+FALSE	Thunder Roll	Command Melding (ex: Dodge Roll + Thundaga)
+FALSE	Air Slide	Story progression
+FALSE	Ice Slide	Command Melding (ex: Air Slide + Blizzard Edge)
+FALSE	Reversal	Story progression
+FALSE	Glide	Story progression
+FALSE	Superglide	Treasure Chest in Disney Town
+FALSE	Fire Glide	Command Melding (ex: Glide + Firaga)
+FALSE	Homing Slide	Command Melding (ex: Sliding Dash + Magnera)
+	Action Commands - Defense
+FALSE	Block	Received by default
+FALSE	Renewal Block	Command Melding (ex: Block + Esuna)
+FALSE	Focus Block	Bonus panel (Royal Board)
+FALSE	Stun Block	Medal Shop, Command Melding (ex: Block + Stun Edge)
+FALSE	Poison Block	Command Melding (ex: Block + Poison Edge)
+	Action Commands - Reprisals
+FALSE	Counter Rush	Command Shop, Treasure Chest in Radiant Garden
+FALSE	Reversal Slash	Command Shop, Treasure Chest in Disney Town
+FALSE	Payback Raid	Command Shop, Command Melding (ex: Sliding Dash + Strike Raid)
+FALSE	Aerial Recovery	Medal Shop (Mirage Arena)
+	Shotlock Commands
+FALSE	Meteor Shower	Bonus panel (Royal Board)
+FALSE	Flame Salvo	Received by default
+FALSE	Chaos Snake	Fruitball (Disney Town)
+FALSE	Ragnarok	Bonus panel (Command Board and Secret Board)
+FALSE	Thunderstorm	Treasure Chest in Castle of Dreams
+FALSE	Bio Barrage	Medal Shop (Mirage Arena), Rare Command Melding (ex: Poison + Block, 20% chance)
+FALSE	Pulse Bomb	Treasure Chest in Deep Space
+FALSE	Photon Charge	Medal Shop (Mirage Arena), bonus panel (Skull Board)
+FALSE	Absolute Zero	Treasure Chest in Radiant Garden
+FALSE	Lightning Ray	Bonus panel (Spaceship Board and Secret Board), Rare Command Melding (ex: Air Slide + Blitz, 10% chance)
+FALSE	Multivortex	Complete "Keepers of the Arena" (Mirage Arena)
+	Miscellaneous - Dimension Links
+FALSE	Finish (Aqua)	Forge a D-Link with Aqua (story progression)
+FALSE	Finish (Terra)	Forge a D-Link with Terra (story progression)
+FALSE	Lightcharge	Forge a D-Link with Mickey (story progression)
+FALSE	Donald Flare	Forge a D-Link with Donald Duck (story progression)
+FALSE	Goofy Spin	Forge a D-Link with Goofy (story progression)
+FALSE	Sweet Memory	Forge a D-Link with Snow White (story progression)
+FALSE	Dream Sparkle	Forge a D-Link with Cinderella (story progression)
+FALSE	Hero's Entrance	Forge a D-Link with Zack (story progression)
+FALSE	Random Beam	Forge a D-Link with Experiment 626 (story progression)
+FALSE	Swordbill	Forge a D-Link with Peter Pan (story progression)
+FALSE	Fruit Shot	Forge a D-Link with Pete (see More Tips)
+FALSE	Magic Volley	Collect 2 symbol marks while using Aqua's D-Link
+FALSE	Landbreaker	Collect 2 symbol marks while using Terra's D-Link
+FALSE	Faithcharge	Collect 2 symbol marks while using Mickey's D-Link
+FALSE	Cosmic Donald	Collect 2 symbol marks while using Donald Duck's D-Link
+FALSE	Goofy Turbo	Collect 2 symbol marks while using Goofy's D-Link
+FALSE	Sweet Seven	Collect 2 symbol marks while using Snow White's D-Link
+FALSE	Miracle Dance	Collect 2 symbol marks while using Cinderella's D-Link
+FALSE	Hero's Pride	Collect 2 symbol marks while using Zack's D-Link
+FALSE	Ohana Beat	Collect 2 symbol marks while using Experiment 626's D-Link
+FALSE	Barrel Roll	Collect 2 symbol marks while using Peter Pan's D-Link
+FALSE	Rumble Rave	Collect 2 symbol marks while using Pete's D-Link
+	Miscellaneous - Finish Commands
+FALSE	Finish	See Finish Commands
+FALSE	Air Flair 1	See Finish Commands
+FALSE	Heat Slash 1	See Finish Commands
+FALSE	Gold Rush	See Finish Commands
+FALSE	Air Flair 2	See Finish Commands
+FALSE	Ramuh's Judgment	See Finish Commands
+FALSE	Twisted Hours	See Finish Commands
+FALSE	Surprise! 1	See Finish Commands
+FALSE	Air Flair 3	See Finish Commands
+FALSE	Heal Strike	See Finish Commands
+FALSE	Surprise! 2	See Finish Commands
+FALSE	Air Flair 4	See Finish Commands
+FALSE	Explosion	See Finish Commands
+FALSE	Celebration	See Finish Commands
+FALSE	Stratosphere	See Finish Commands
+FALSE	Fever Pitch	Unlock this command style (story progression) and activate it by using Attack commands
+FALSE	Firestorm	Unlock this command style (story progression) and activate it by using Fire commands
+FALSE	Diamond Dust	Unlock this command style (story progression) and activate it by using Blizzard commands
+FALSE	Thunderbolt	Unlock this command style (story progression) and activate it by using Thunder commands
+FALSE	Cyclone	Unlock this command style (story progression) and activate it by using Aero, Raid and Strike commands while a Level-1 command style is active
+FALSE	Sky Climber	Unlock this command style (complete "Sinister Sentinel" at the Mirage Arena) and activate it by using Gravity, Status and more commands while a Level-1 command style is active
+FALSE	Rhythm Mixer	Unlock this command style (receive 140 points in the Sticker Album) and activate it by using Thunder, Mine and Strike commands while a Level-1 command style is active
+FALSE	Wingblade	Unlock this command style (story progression) and activate it by using Reprisal, Edge and more commands while a Level-1 command style is active
+FALSE	Frozen Fortune	Unlock this command style (obtain a Fantastic score on Master Mode for Dessert Paradise in Ice Cream Beat) and activate it by using an Ice Cream item (20% chance)
+	Miscellaneous - Abilities
+FALSE	Treasure Magnet	Command Melding with a Hungry Crystal (ex: Thunder + Thunder + Hungry Crystal)
+FALSE	HP Prize Plus	Command Melding with a Hungry Crystal (ex: Fire + Fire + Hungry Crystal)
+FALSE	Link Prize Plus	Command Melding with an Abounding Crystal (ex: Thunder + Thunder + Abounding Crystal)
+FALSE	Lucky Strike	Command Melding with an Abounding Crystal (ex: Cure + Cure + Abounding Crystal)
+FALSE	HP Boost	Command Melding with a Soothing Crystal (ex: Fire + Fire + Soothing Crystal)
+FALSE	Zero EXP	Received by default
+FALSE	Fire Boost	Command Melding with a Shimmering Crystal (ex: Fire + Fire + Shimmering Crystal)
+FALSE	Blizzard Boost	Command Melding with a Shimmering Crystal (ex: Blizzard + Blizzard + Shimmering Crystal)
+FALSE	Thunder Boost	Command Melding with a Shimmering Crystal (ex: Thunder + Thunder + Shimmering Crystal)
+FALSE	Cure Boost	Command Melding with a Shimmering Crystal (ex: Cure + Cure + Shimmering Crystal)
+FALSE	Item Boost	Command Melding with a Soothing Crystal (ex: Cure + Cure + Soothing Crystal)
+FALSE	Attack Haste	Command Melding with a Fleeting Crystal (ex: Fire + Sliding Dash + Fleeting Crystal)
+FALSE	Magic Haste	Command Melding with a Fleeting Crystal (ex: Fire + Fire + Fleeting Crystal)
+FALSE	Combo F Boost	Command Melding with a Pulsing Crystal (ex: Cure + Cure + Pulsing Crystal)
+FALSE	Finish Boost	Command Melding with a Pulsing Crystal (ex: Sliding Dash + Thunder + Pulsing Crystal)
+FALSE	Combo Plus	Command Melding with a Wellspring Crystal (ex: Fire + Sliding Dash + Wellspring Crystal)
+FALSE	Air Combo Plus	Command Melding with a Wellspring Crystal (ex: Blizzard + Strike Raid + Wellspring Crystal)
+FALSE	Fire Screen	Command Melding with a Shimmering Crystal (ex: Fire + Sliding Dash + Shimmering Crystal)
+FALSE	Blizzard Screen	Command Melding with a Shimmering Crystal (ex: Blizzard + Strike Raid + Shimmering Crystal)
+FALSE	Thunder Screen	Command Melding with a Shimmering Crystal (ex: Thunder + Sliding Dash + Shimmering Crystal)
+FALSE	Dark Screen	Command Melding with a Shimmering Crystal (ex: Cure + Aero + Shimmering Crystal)
+FALSE	Reload Boost	Command Melding with a Fleeting Crystal (ex: Cura + Cura + Fleeting Crystal)
+FALSE	Defender	Command Melding with a Soothing Crystal (ex: Thundara + Thundara + Soothing Crystal)
+FALSE	EXP Chance	Command Melding with an Abounding Crystal (ex: Fira + Fira + Abounding Crystal)
+FALSE	EXP Walker	Command Melding with an Abounding Crystal (ex: Quick Blitz + Blizzara + Abounding Crystal)
+FALSE	Damage Syphon	Command Melding with a Soothing Crystal (ex: Fira + Fira + Soothing Crystal)
+FALSE	Second Chance	Command Melding with a Pulsing Crystal (ex: Cura + Cura + Pulsing Crystal)
+FALSE	Once More	Command Melding with a Wellspring Crystal (ex: Fira + Fira + Wellspring Crystal)
+FALSE	Scan	Received by default
+FALSE	Leaf Bracer	Command Melding with a Pulsing Crystal (ex: Fire + Fire + Pulsing Crystal)
+
+=== Commands (Aqua) ===
+	Command Collection (Aqua)	0/213 obtained  
+
+This is not a comprehensive list with all options. If you want to know other command-melding options or other ways to obtain these commands, I recommend checking the KHWiki. Some commands are more easily obtained in Treasure Chests or as mini-game rewards.
+✓	Entry	How to obtain it
+	Battle Commands - Attacks
+FALSE	Quick Blitz	Received by default, Command Shop
+FALSE	Blitz	Command Shop, Command Melding (ex: Quick Blitz + Slot Edge)
+FALSE	Magic Hour	Command Melding (ex: Aeroga + Barrier Surge)
+FALSE	Sliding Dash	Received by default, Command Shop
+FALSE	Fire Dash	Command Melding (ex: Sliding Dash + Fire)
+FALSE	Sonic Blade	Command Melding (ex: Air Slide + Blitz)
+FALSE	Strike Raid	Command Shop, Command Melding (ex: Sliding Dash + Quick Blitz)
+FALSE	Freeze Raid	Command Melding (ex: Strike Raid + Blizzara)
+FALSE	Fire Surge	Command Shop, Command Melding (ex: Fire Strike + Fira)
+FALSE	Barrier Surge	Command Shop, Command Melding (ex: Fire Dash + Barrier)
+FALSE	Thunder Surge	Command Melding (ex: Thundara + Fire Dash)
+FALSE	Aerial Slam	Command Melding (ex: Aero + Fire Surge)
+FALSE	Time Splicer	Command Melding (ex: Aerial Slam + Stopga)
+FALSE	Poison Edge	Command Melding (ex: Quick Blitz + Poison)
+FALSE	Wishing Edge	Command Melding (ex: Strike Raid + Barrier Surge)
+FALSE	Blizzard Edge	Command Shop, Command Melding (ex: Quick Blitz + Blizzard)
+FALSE	Stun Edge	Command Melding (ex: Thunder + Sliding Dash)
+FALSE	Slot Edge	Command Melding (ex: Cura + Blizzard Edge)
+FALSE	Fire Strike	Command Melding (ex: Fire + Stun Edge)
+FALSE	Confusion Strike	Command Shop, Command Melding (ex: Quick Blitz + Confuse)
+FALSE	Binding Strike	Command Shop, Command Melding (ex: Quick Blitz + Bind)
+FALSE	Magnet Spiral	Command Melding (ex: Binding Strike + Magnega)
+FALSE	Collision Magnet	Command Melding (ex: Quick Blitz + Magnera)
+FALSE	Break Time	Command Melding (ex: Curaga + Renewal Block)
+	Battle Commands - Magic
+FALSE	Fire	Command Shop
+FALSE	Fira	Command Melding (ex: Fire + Fire)
+FALSE	Firaga	Command Melding (ex: Fire + Fira)
+FALSE	Fission Firaga	Command Melding (ex: Firaga + Aerora)
+FALSE	Triple Firaga	Command Melding (ex: Firaga + Fira)
+FALSE	Crawling Fire	Command Melding (ex: Firaga + Slow)
+FALSE	Blizzard	Command Shop
+FALSE	Blizzara	Command Melding (ex: Blizzard + Blizzard)
+FALSE	Blizzaga	Command Melding (ex: Blizzard + Blizzara)
+FALSE	Triple Blizzaga	Command Melding (ex: Blizzaga + Blizzara)
+FALSE	Thunder	Command Shop
+FALSE	Thundara	Command Melding (ex: Thunder + Thunder)
+FALSE	Thundaga	Command Melding (ex: Thunder + Thundara)
+FALSE	Thundaga Shot	Command Melding (ex: Strike Raid + Thundaga)
+FALSE	Cure	Command Shop
+FALSE	Cura	Command Melding (ex: Cure + Cure)
+FALSE	Curaga	Command Melding (ex: Cure + Cura)
+FALSE	Esuna	Command Shop
+FALSE	Mine Shield	Command Shop, Command Melding (ex: Fira + Zero Gravity)
+FALSE	Mine Square	Command Shop, Command Melding (ex: Fira + Stop)
+FALSE	Seeker Mine	Command Melding (ex: Mine Shield + Magnega)
+FALSE	Zero Gravity	Command Shop
+FALSE	Zero Gravira	Command Melding (ex: Zero Gravity + Zero Gravity)
+FALSE	Zero Graviga	Command Melding (ex: Zero Gravity + Zero Gravira)
+FALSE	Magnet	Command Shop
+FALSE	Magnera	Command Melding (ex: Magnet + Magnet)
+FALSE	Magnega	Command Melding (ex: Magnet + Magnera)
+FALSE	Munny Magnet	Command Melding (ex: Magnera + Thundara)
+FALSE	Energy Magnet	Command Melding (ex: Cure + Thundara)
+FALSE	D-Link Magnet	Command Melding (ex: Stopra + Thundara)
+FALSE	Aero	Command Shop
+FALSE	Aerora	Command Melding (ex: Aero + Aero)
+FALSE	Aeroga	Command Melding (ex: Aero + Aerora)
+FALSE	Deep Freeze	Command Melding (ex: Blizzaga + Binding Strike)
+FALSE	Glacier	Command Melding (ex: Blizzaga + Deep Freeze)
+FALSE	Ice Barrage	Command Melding (ex: Blizzaga + Mine Square)
+FALSE	Firaga Burst	Treasure Chest in Never Land, Rare Command Melding (ex: Firaga + Aerora, 20% chance)
+FALSE	Raging Storm	Command Melding (ex: Fission Firaga + Firaga Burst)
+FALSE	Mega Flare	Command Melding (Fission Firaga + Crawling Fire)
+FALSE	Transcendence	Command Melding (ex: Zero Graviga + Magnet Spiral)
+FALSE	Mini	Command Melding (ex: Bind + Magnega)
+FALSE	Blackout	Command Shop, Command Melding (ex: Confuse + Zero Gravity)
+FALSE	Ignite	Command Shop, Command Melding (ex: Bind + Fire)
+FALSE	Confuse	Command Shop
+FALSE	Bind	Command Shop
+FALSE	Poison	Command Shop
+FALSE	Slow	Command Shop
+FALSE	Stop	Command Shop
+FALSE	Stopra	Command Melding (ex: Stop + Stop)
+FALSE	Stopga	Command Melding (ex: Stop + Stopra)
+FALSE	Sleep	Command Shop
+	Battle Commands - Items
+FALSE	Potion	Treasure Chests
+FALSE	Hi-Potion	Treasure Chests
+FALSE	Mega-Potion	Treasure Chests
+FALSE	Ether	Treasure Chests
+FALSE	Mega-Ether	Treasure Chests
+FALSE	Panacea	Treasure Chests
+FALSE	Elixir	Treasure Chests
+FALSE	Megalixir	Treasure Chests
+FALSE	Balloon Letter	Treasure Chests
+FALSE	Fabracadabra	Ice Cream Shop
+FALSE	Bueno Volcano	Ice Cream Shop
+FALSE	Snow Bear	Ice Cream Shop
+FALSE	Spark Lemon	Ice Cream Shop
+FALSE	Royalberry	Ice Cream Shop
+FALSE	Sugary Skies	Ice Cream Shop
+FALSE	Donald Fizz	Ice Cream Shop
+FALSE	Daisy Sorbet	Ice Cream Shop
+	Battle Commands - Friendship
+FALSE	Group Cure	Medal Shop (Mirage Arena)
+FALSE	Group Cura	Medal Shop (Mirage Arena)
+FALSE	Group Curaga	Medal Shop (Mirage Arena)
+FALSE	Confetti	Attack the mailbox in the Main Plaza (Disney Town), Medal Shop (Mirage Arena)
+FALSE	Fireworks	Sticker Album, Medal Shop (Mirage Arena)
+FALSE	Victory Pose	Medal Shop (Mirage Arena)
+FALSE	Vanish	Medal Shop (Mirage Arena)
+FALSE	Unison Rush	Medal Shop (Mirage Arena)
+FALSE	Voltage Stack	Unversed Mission (Never Land)
+FALSE	Trinity Limit	Medal Shop (Mirage Arena)
+FALSE	Illusion-F	Unversed Mission (The Keyblade Graveyard)
+FALSE	Illusion-L	Unversed Mission (Castle of Dreams)
+FALSE	Illusion-V	Unversed Mission (Dwarf Woodlands)
+FALSE	Illusion-R	Unversed Mission (Disney Town)
+FALSE	Illusion-B	Unversed Mission (Radiant Garden)
+	Action Commands - Movement
+FALSE	Jump	Received by default
+FALSE	High Jump	Story progression
+FALSE	Cartwheel	Received by default
+FALSE	Firewheel	Command Melding (ex: Firaga + Cartwheel)
+FALSE	Air Slide	Story progression
+FALSE	Ice Slide	Command Melding (ex: Air Slide + Blizzard Edge)
+FALSE	Homing Slide	Command Melding (ex: Sliding Dash + Magnera)
+FALSE	Teleport	Treasure Chest in Deep Space
+FALSE	Doubleflight	Story progression
+	Action Commands - Defense
+FALSE	Barrier	Received by default
+FALSE	Renewal Barrier	Command Melding (ex: Barrier + Esuna)
+FALSE	Focus Barrier	Bonus panel (Royal Board)
+FALSE	Confuse Barrier	Command Shop, Command Melding (ex: Barrier + Confuse)
+FALSE	Stop Barrier	Command Melding (ex: Barrier + Stopga)
+	Action Commands - Reprisals
+FALSE	Counter Blast	Command Shop, Treasure Chest in Radiant Garden
+FALSE	Payback Surge	Command Shop, Command Melding (ex: Sliding Dash + Fire Surge)
+FALSE	Aerial Recovery	Medal Shop (Mirage Arena)
+	Shotlock Commands
+FALSE	Meteor Shower	Bonus panel (Royal Board), Rare Command Melding (ex: Thundaga + Strike Raid, 15% chance)
+FALSE	Flame Salvo	Medal Shop (Mirage Arena)
+FALSE	Chaos Snake	Fruitball (Disney Town)
+FALSE	Bubble Blaster	Received by default
+FALSE	Ragnarok	Bonus panel (Command Board and Secret Board)
+FALSE	Thunderstorm	Treasure Chest in Castle of Dreams
+FALSE	Bio Barrage	Medal Shop (Mirage Arena), Rare Command Melding (ex: Poison + Quick Blitz, 5% chance)
+FALSE	Prism Rain	Treasure Chest in Deep Space
+FALSE	Photon Charge	Medal Shop (Mirage Arena), bonus panel (Skull Board)
+FALSE	Absolute Zero	Treasure Chest in Enchanted Dominion
+FALSE	Lightning Ray	Bonus panel (Spaceship Board and Secret Board), Rare Command Melding (ex: Air Slide + Blitz, 10% chance)
+FALSE	Lightbloom	Complete "Keepers of the Arena" (Mirage Arena)
+	Miscellaneous - Dimension Links
+FALSE	Finish (Ven)	Forge a D-Link with Ven (story progression)
+FALSE	Finish (Terra)	Forge a D-Link with Terra (story progression)
+FALSE	Lightcharge	Forge a D-Link with Mickey (story progression)
+FALSE	Donald Flare	Forge a D-Link with Donald Duck (story progression)
+FALSE	Goofy Spin	Forge a D-Link with Goofy (story progression)
+FALSE	Sweet Memory	Forge a D-Link with Snow White (story progression)
+FALSE	Dream Sparkle	Forge a D-Link with Cinderella (story progression)
+FALSE	Hero's Entrance	Forge a D-Link with Zack (story progression)
+FALSE	Random Beam	Forge a D-Link with Experiment 626 (story progression)
+FALSE	Swordbill	Forge a D-Link with Peter Pan (story progression)
+FALSE	Fruit Shot	Forge a D-Link with Pete (see More Tips)
+FALSE	Air Dive	Collect 2 symbol marks while using Ven's D-Link
+FALSE	Landbreaker	Collect 2 symbol marks while using Terra's D-Link
+FALSE	Faithcharge	Collect 2 symbol marks while using Mickey's D-Link
+FALSE	Cosmic Donald	Collect 2 symbol marks while using Donald Duck's D-Link
+FALSE	Goofy Turbo	Collect 2 symbol marks while using Goofy's D-Link
+FALSE	Sweet Seven	Collect 2 symbol marks while using Snow White's D-Link
+FALSE	Miracle Dance	Collect 2 symbol marks while using Cinderella's D-Link
+FALSE	Hero's Pride	Collect 2 symbol marks while using Zack's D-Link
+FALSE	Ohana Beat	Collect 2 symbol marks while using Experiment 626's D-Link
+FALSE	Barrel Roll	Collect 2 symbol marks while using Peter Pan's D-Link
+FALSE	Rumble Rave	Collect 2 symbol marks while using Pete's D-Link
+	Miscellaneous - Finish Commands
+FALSE	Finish	See Finish Commands
+FALSE	Magic Pulse 1	See Finish Commands
+FALSE	Heat Slash 1	See Finish Commands
+FALSE	Gold Rush	See Finish Commands
+FALSE	Magic Pulse 2	See Finish Commands
+FALSE	Heat Slash 2	See Finish Commands
+FALSE	Ramuh's Judgment	See Finish Commands
+FALSE	Twisted Hours	See Finish Commands
+FALSE	Surprise! 1	See Finish Commands
+FALSE	Magic Pulse 3	See Finish Commands
+FALSE	Heal Strike	See Finish Commands
+FALSE	Surprise! 2	See Finish Commands
+FALSE	Magic Pulse 4	See Finish Commands
+FALSE	Explosion	See Finish Commands
+FALSE	Ice Burst	See Finish Commands
+FALSE	Teleport Spike	See Finish Commands
+FALSE	Spellweaver	Unlock this command style (story progression) and activate it by using Magic commands
+FALSE	Firestorm	Unlock this command style (story progression) and activate it by using Fire commands
+FALSE	Diamond Dust	Unlock this command style (story progression) and activate it by using Blizzard commands
+FALSE	Thunderbolt	Unlock this command style (story progression) and activate it by using Thunder commands
+FALSE	Bladecharge	Unlock this command style (story progression) and activate it by using Fire, Blizzard and Strike commands while a Level-1 command style is active
+FALSE	Sky Climber	Unlock this command style (complete "Combined Threat" at the Mirage Arena) and activate it by using Gravity, Status and more commands while a Level-1 command style is active
+FALSE	Ghost Drive	Unlock this command style (story progression) and activate it by using Thunder, Reprisal and more commands while a Level-1 command style is active
+FALSE	Rhythm Mixer	Unlock this command style (receive 140 points in the Sticker Album) and activate it by using Thunder, Mine and Strike commands while a Level-1 command style is active
+FALSE	Frozen Fortune	Unlock this command style (obtain a Fantastic score on Master Mode for Dessert Paradise in Ice Cream Beat) and activate it by using an Ice Cream item (20% chance)
+	Miscellaneous - Abilities
+FALSE	Treasure Magnet	Command Melding with a Hungry Crystal (ex: Thunder + Thunder + Hungry Crystal)
+FALSE	HP Prize Plus	Command Melding with a Hungry Crystal (ex: Fire + Fire + Hungry Crystal)
+FALSE	Link Prize Plus	Command Melding with an Abounding Crystal (ex: Thunder + Thunder + Abounding Crystal)
+FALSE	Lucky Strike	Command Melding with an Abounding Crystal (ex: Cure + Cure + Abounding Crystal)
+FALSE	HP Boost	Command Melding with a Soothing Crystal (ex: Fire + Fire + Soothing Crystal)
+FALSE	Zero EXP	Received by default
+FALSE	Fire Boost	Command Melding with a Shimmering Crystal (ex: Fire + Fire + Shimmering Crystal)
+FALSE	Blizzard Boost	Command Melding with a Shimmering Crystal (ex: Blizzard + Blizzard + Shimmering Crystal)
+FALSE	Thunder Boost	Command Melding with a Shimmering Crystal (ex: Thunder + Thunder + Shimmering Crystal)
+FALSE	Cure Boost	Command Melding with a Shimmering Crystal (ex: Cure + Cure + Shimmering Crystal)
+FALSE	Item Boost	Command Melding with a Soothing Crystal (ex: Cure + Cure + Soothing Crystal)
+FALSE	Attack Haste	Command Melding with a Fleeting Crystal (ex: Fire + Sliding Dash + Fleeting Crystal)
+FALSE	Magic Haste	Command Melding with a Fleeting Crystal (ex: Fire + Fire + Fleeting Crystal)
+FALSE	Combo F Boost	Command Melding with a Pulsing Crystal (ex: Cure + Cure + Pulsing Crystal)
+FALSE	Finish Boost	Command Melding with a Pulsing Crystal (ex: Sliding Dash + Thunder + Pulsing Crystal)
+FALSE	Combo Plus	Command Melding with a Wellspring Crystal (ex: Fire + Sliding Dash + Wellspring Crystal)
+FALSE	Air Combo Plus	Command Melding with a Wellspring Crystal (ex: Blizzard + Strike Raid + Wellspring Crystal)
+FALSE	Fire Screen	Command Melding with a Shimmering Crystal (ex: Fire + Sliding Dash + Shimmering Crystal)
+FALSE	Blizzard Screen	Command Melding with a Shimmering Crystal (ex: Blizzard + Strike Raid + Shimmering Crystal)
+FALSE	Thunder Screen	Command Melding with a Shimmering Crystal (ex: Thunder + Sliding Dash + Shimmering Crystal)
+FALSE	Dark Screen	Command Melding with a Shimmering Crystal (ex: Cure + Aero + Shimmering Crystal)
+FALSE	Reload Boost	Command Melding with a Fleeting Crystal (ex: Cura + Cura + Fleeting Crystal)
+FALSE	Defender	Command Melding with a Soothing Crystal (ex: Thundara + Thundara + Soothing Crystal)
+FALSE	EXP Chance	Command Melding with an Abounding Crystal (ex: Fira + Fira + Abounding Crystal)
+FALSE	EXP Walker	Command Melding with an Abounding Crystal (ex: Quick Blitz + Blizzara + Abounding Crystal)
+FALSE	Damage Syphon	Command Melding with a Soothing Crystal (ex: Fira + Fira + Soothing Crystal)
+FALSE	Second Chance	Command Melding with a Pulsing Crystal (ex: Cura + Cura + Pulsing Crystal)
+FALSE	Once More	Command Melding with a Wellspring Crystal (ex: Fira + Fira + Wellspring Crystal)
+FALSE	Scan	Received by default
+FALSE	Leaf Bracer	Command Melding with a Pulsing Crystal (ex: Fire + Fire + Pulsing Crystal)
+
+=== Finish Commands ===
+	The Warrior		0/46 obtained  
+
+✓	Finish Command	Equipped Finish Command	Unlock condition
+	Terra
+FALSE	Finish	-	Equipped by default
+FALSE	Heat Slash 1	Finish	Activate Firestorm 8 times
+FALSE	Rising Rock 1	Finish	Earn 2000 CP
+FALSE	Gold Rush	Finish	Collect 1000 munny
+FALSE	Ramuh's Judgment	Rising Rock 1	Activate Thunderbolt 12 times
+FALSE	Rising Rock 2	Rising Rock 1	Earn 4200 CP
+FALSE	Twisted Hours	Rising Rock 1,
+Gold Rush	Take 7000 steps
+FALSE	Surprise! 1	Gold Rush	Collect 1400 munny
+FALSE	Dark Star 1	Rising Rock 2	Defeat 420 enemies
+FALSE	Heal Strike	Rising Rock 2	Survive lethal damage 5 times with Second Chance and/or Once More
+FALSE	Random End	Twisted Hours	Take 8000 steps
+FALSE	Surprise! 2	Twisted Hours,
+Surprise! 1	Collect 5200 munny
+FALSE	Dark Star 2	Dark Star 1	Defeat 550 enemies
+FALSE	Explosion	Dark Star 1	Earn 6400 CP
+FALSE	Demolition	Dark Star 2	Earn 10,000 CP
+	Ventus
+FALSE	Finish	-	Equipped by default
+FALSE	Heat Slash 1	Finish	Activate Firestorm 8 times
+FALSE	Air Flair 1	Finish	Earn 2000 CP
+FALSE	Gold Rush	Finish	Collect 1000 munny
+FALSE	Ramuh's Judgment	Air Flair 1	Activate Thunderbolt 12 times
+FALSE	Air Flair 2	Air Flair 1	Earn 4000 CP
+FALSE	Twisted Hours	Air Flair 1,
+Gold Rush	Take 7000 steps
+FALSE	Surprise! 1	Gold Rush	Collect 1400 munny
+FALSE	Air Flair 3	Air Flair 2	Take 4500 steps
+FALSE	Heal Strike	Air Flair 2	Survive lethal damage 5 times with Second Chance and/or Once More
+FALSE	Surprise! 2	Twisted Hours,
+Surprise! 1	Collect 5200 munny
+FALSE	Air Flair 4	Air Flair 3	Take 7000 steps
+FALSE	Explosion	Air Flair 3	Earn 6400 CP
+FALSE	Celebration	Surprise! 2	Collect 7000 munny
+FALSE	Stratosphere	Air Flair 4	Defeat 800 enemies
+	Aqua
+FALSE	Finish	-	Equipped by default
+FALSE	Heat Slash 1	Finish	Activate Firestorm 8 times
+FALSE	Magic Pulse 1	Finish	Earn 2000 CP
+FALSE	Gold Rush	Finish	Collect 1000 munny
+FALSE	Heat Slash 2	Heat Slash 1	Activate Firestorm 12 times
+FALSE	Ramuh's Judgment	Magic Pulse 1	Activate Thunderbolt 12 times
+FALSE	Magic Pulse 2	Magic Pulse 1	Earn 3800 CP
+FALSE	Twisted Hours	Magic Pulse 1,
+Gold Rush	Take 7000 steps
+FALSE	Surprise! 1	Gold Rush	Collect 1400 munny
+FALSE	Magic Pulse 3	Magic Pulse 2	Defeat 350 enemies
+FALSE	Heal Strike	Magic Pulse 2	Survive lethal damage 5 times with Second Chance and/or Once More
+FALSE	Surprise! 2	Twisted Hours,
+Surprise! 1	Collect 5200 munny
+FALSE	Magic Pulse 4	Magic Pulse 3	Defeat 500 enemies
+FALSE	Explosion	Magic Pulse 3	Earn 6400 CP
+FALSE	Ice Burst	Magic Pulse 3	Activate Diamond Dust 15 times
+FALSE	Teleport Spike	Magic Pulse 4	Defeat 800 enemies
+
+=== Treasures (Terra) ===
+	Treasure Chests (Terra)		0/122 open 
+
+For visual reference, I recommend this video.
+✓	Reward	Area	Where to find it
+	The Land of Departure
+FALSE	Pulsing Crystal	Mountain Path	From the passage to the Summit, go to the right and you will find two chests in a land section next to the waterfall.
+FALSE	Hi-Potion	Mountain Path	Same as the Pulsing Crystal chest.
+FALSE	Stop	Mountain Path	In the lower level, between a tree and a table with a set of chairs.
+FALSE	Soothing Crystal	Summit	From the save point, go forward and to the left. You will find the chest at the border of a broken path.
+	Enchanted Dominion
+FALSE	Potion	Waterside	In front of the passage to the Forest Clearing.
+FALSE	Pulsing Crystal	Waterside	Go through the gap in the main area and you will find it in a hill, in front of the firewall blocking the entrance to Maleficent's castle.
+FALSE	Blizzard	Forest Clearing	From the save point, up the hill to the left.
+FALSE	Zero Gravity	Audience Chamber	From the gate, facing the throne, go the right and you will find it in a corner.
+FALSE	Ether	Audience Chamber	To the right of the stairs leading to the Hallway.
+FALSE	Potion	Audience Chamber	To the left of the throne.
+FALSE	Ether	Hallway	In the same corridor as Aurora's room, in front of a window.
+FALSE	Map	Aurora's Chamber	Big chest next to the save point.
+FALSE	Sleep	Tower Room	To the left of the window.
+FALSE	Attack Recipe	Tower Room	Big chest to the right of the window.
+	Dwarf Woodlands
+FALSE	Balloon Letter	Vault	In the lower level, next to the waterway and close to the boiling pot that takes you to the upper center level.
+FALSE	Ether	Vault	From the passage to the Magic Mirror Chamber, look back and you will see it to the left, next to a large chest that is actually an enemy.
+FALSE	Potion	Vault	In the upper side level, you will see a small chest close to a big chest (which is actually an enemy).
+FALSE	Flame Salvo	Vault	In the upper center level. You can get there by turning on the boiling pot below with Fire commands, or by using two Sliding Dashes from the upper level where the passage to the Underground Waterway is.
+FALSE	Potion	Underground Waterway	Hit the wheel in the lower level, go through the gate that opened on the back and you will find this chest next to another wheel.
+FALSE	Block Recipe	Underground Waterway	Hit the wheel in the upper level (the one next to the chest above), go through the gate that opened next to the waterway and you will find this chest up some stairs.
+FALSE	Poison Edge	Underground Waterway	Follow exactly the same path as for the Block Recipe, and go through the gateway next to that chest before the wheel time expires (you can go back and hit the first and second wheels again if you didn't make it). After going through the gateway, you will see two chests in the upper level next to the waterway.
+FALSE	Fire	Underground Waterway	Same as Poison Edge.
+FALSE	Fission Firaga	Courtyard	Climb the wall with an archway, and use Air Slide or Sliding Dash to the platform in the corner.
+FALSE	Potion	Courtyard	Right next to the passage to the Underground Waterway.
+FALSE	Map	Courtyard	Big chest to the left of the stairs.
+FALSE	Soothing Crystal	Courtyard	Up the stairs.
+FALSE	Hungry Crystal	Flower Glade	From the passage to the Courtyard, go forward and you will find it in a corner to the left.
+	Castle of Dreams
+FALSE	Thunderstorm	The Chateau	In a corner, next to a sticker.
+FALSE	Pulsing Crystal	Palace Courtyard	In a corner to the right of the stairs leading to the castle.
+FALSE	Wellspring Crystal	Palace Courtyard	Near the castle entrance, in the "porch" of the castle.
+FALSE	Slow	Palace Courtyard	Facing the castle from the outside gates, go to the right and you will find this chest in a corner of the courtyard.
+FALSE	Map	Palace Courtyard	Big chest near the save point.
+FALSE	Fleeting Crystal	Ballroom	In the balcony (upper level). You can get there via the Antechamber.
+FALSE	Strike Raid	Foyer	In the lower level, to the left of the stairs.
+FALSE	Potion	Foyer	In the lower level, to the right of the stairs.
+FALSE	Hi-Potion	Foyer	In the upper level, to the left of the stairs.
+FALSE	Soothing Crystal	Foyer	In the upper level, to the right of the stairs.
+FALSE	Thunder	Antechamber	In the corner of the room with the save point.
+	The Mysterious Tower
+FALSE	Pulsing Crystal	Mysterious Tower	At the border of the level.
+FALSE	Balloon Letter	Mysterious Tower	From the tower entrance, go to the right.
+FALSE	Cure	Mysterious Tower	Next to the entrance.
+FALSE	Magic Recipe	Tower Entrance	Big chest below the stairs.
+	Radiant Garden
+FALSE	Fira	Outer Gardens	Near the passage to the Purification Facility. If you're looking at it from the bridge, then you will find the chest to your left.
+FALSE	Pulsing Crystal	Outer Gardens	From the gates at the border of the area (where you find a sticker), you will see this chest to your left.
+FALSE	Potion	Central Square	Near the passage to Castle Town.
+FALSE	Hi-Potion	Central Square	Near the stairs leading down to the Entryway.
+FALSE	Esuna	Aqueduct	At the end of a corridor, before going up to the waterway.
+FALSE	Blackout	Aqueduct	Behind a machine in the waterway. 
+FALSE	Hi-Potion	Aqueduct	In a balcony along the waterway.
+FALSE	Map	Castle Town	Big chest in front of Merlin's House.
+FALSE	Panacea	Fountain Court	In a corner in the lower side.
+FALSE	Thunder Surge	Fountain Court	Use the fountains to reach the upmost level, and the use Air Slide or Sliding Dash to reach the isolated upper platform in the right corner.
+FALSE	Fleeting Crystal	Fountain Court	Same as Thunder Surge.
+FALSE	Shimmering Crystal	Merlin's House	Right in front of the entrance.
+FALSE	Mega-Potion	Purification Facility	In the corner of the corridor leading to the area where you fought Braig.
+FALSE	Chaos Crystal	Purification Facility	In the big area where you fought Braig.
+	Disney Town
+FALSE	Map	Main Plaza	Big chest to the right of the Fruitball Court.
+FALSE	Potion	Main Plaza	Next to a popcorn machine.
+FALSE	Abounding Crystal	Raceway	In a corner in the second floor.
+FALSE	Payback Fang	Raceway	Below the bridge, close to the passage to the Fruitball Court.
+FALSE	Slot Edge	Raceway	In the upper level, from the passage to Pete's Rec Room, to the left.
+FALSE	Panacea	Gizmo Gallery	Go to the upper level with the Mickey-shaped lift, jump through the gears and hands towards the left. This one is next to the passage to Pete's Rec Room.
+FALSE	Action Recipe	Gizmo Gallery	Go to the upper level with the Mickey-shaped lift, jump through the gears and hands towards the right, until you reach a platform with two chests.
+FALSE	Chaos Crystal	Gizmo Gallery	Same as Action Recipe.
+FALSE	Thunder	Gizmo Gallery	Across the entrance from the Main Plaza.
+FALSE	Thunder	Gizmo Gallery	Next to the green machine.
+FALSE	Absolute Zero	Gizmo Gallery	Go up with the Mickey-shaped lift and you will find two chests on a ledge.
+FALSE	Mega-Potion	Gizmo Gallery	Same as Absolute Zero.
+FALSE	Zero Gravira	Pete's Rec Room	In a ledge to the left of the pinball minigame.
+FALSE	Aerial Slam	Pete's Rec Room	Use the pinball bumpers to reach an upper level to the right.
+FALSE	Break Time	Pete's Rec Room	Locked in a cell in the pinball minigame. You need to touch all four green bumpers to open it.
+FALSE	Chaos Crystal	Pete's Rec Room	Next to the passage to the Raceway.
+	Olympus Coliseum
+FALSE	Fire Strike	Coliseum Gates	Facing the coliseum, you will find it next to the right statue.
+FALSE	Mega Attack Recipe	Coliseum Gates	Facing the coliseum, you will find it behind some columns next to the left statue.
+FALSE	Mega-Potion	Coliseum Gates	From the Vestibule entrance, next to the leaderboards to the right.
+FALSE	Map	Vestibule	Big chest in front of the save point.
+	Deep Space
+FALSE	High Jump	Turo Prison Block	In a cell in the 3rd level.
+FALSE	Brutal Blast	Turo Prison Block	In a cell in the 7th level.
+FALSE	Pulsing Crystal	Turo Prison Block	In a cell in the 7th level.
+FALSE	Mega-Ether	Turo Prison Block	In a cell in the 5th level.
+FALSE	Mega-Potion	Turo Prison Block	In a cell in the 7th level.
+FALSE	Map	Turo Transporter	Big chest next to the transporter.
+FALSE	Hi-Potion	Durgon Transporter	Next to the transporter.
+FALSE	Ether	Ship Corridor	Next to a dead end, close to the passage to the Control Room.
+FALSE	Hi-Potion	Ship Corridor	Near a doorway, below a sticker.
+FALSE	Pulsing Crystal	Ship Corridor	In front of the passage to the Durgon Transporter.
+FALSE	Warp	Ship Corridor	Next to a dead end, close to the passage to the Durgon Transporter.
+FALSE	Hi-Potion	Control Room	Near the save point.
+FALSE	Hungry Crystal	Ship Hub	On a platform in the 2nd level.
+FALSE	Mega-Potion	Ship Hub	In the lower level (gravity must be enabled).
+FALSE	Fleeing Crystal	Ship Hub	On a platform in the 3rd level (gravity must be enabled).
+FALSE	Thundara	Launch Deck	Disable gravity and use the floating platforms to reach the isolated balcony on the upper level.
+FALSE	Abounding Crystal	Launch Deck	Across the room from the gravity machine and the Wellspring Crystal treasure chest.
+FALSE	Wellspring Crystal	Launch Deck	To the right of the gravity machine.
+FALSE	Mine Square	Machinery Bay Access	Near the save point.
+	Never Land
+FALSE	Hi-Potion	Cove	Near the passage to Skull Rock: Entrance.
+FALSE	Ether	Cove	Near the save point.
+FALSE	Hi-Potion	Cliff Path	In the lower level, next to a slope.
+FALSE	Mega-Potion	Cliff Path	From the passage to the Cove, climb up the platform that is straight ahead and, once above, use Air Slide or Sliding Dash to reach the next upper platform.
+FALSE	Firaga	Cliff Path	From the passage to the Cove, go to the right and this chest will be hidden under a rock that needs to be destroyed.
+FALSE	Dark Haze	Mermaid Lagoon	Inside a cave you can reach by swimming in the water.
+FALSE	Geo Impact	Mermaid Lagoon	From the upper platform mentioned in the Mega-Potion chest, you can use Air Slide + Sonic Impact to reach a passage above a palm tree, leading to an upper level in Mermaid Lagoon.
+FALSE	Elixir	Mermaid Lagoon	In the border of the area, in a piece of land surrounded by water.
+FALSE	Hi-Potion	Jungle Clearing	Next to the passage to the Mermaid Lagoon.
+FALSE	Shimmering Crystal	Peter's Hideout	Up the stairs.
+FALSE	Mega Magic Recipe	Peter's Hideout	Big chest up the stairs.
+FALSE	Map	Gully	Big chest next to the save point.
+FALSE	Hi-Potion	Gully	In front of the save point.
+FALSE	Megalixir	Rainbow Falls: Base	On an elevated platform.
+FALSE	Zero Graviga	Rainbow Falls: Base	In a corner.
+FALSE	Abounding Crystal	Rainbow Falls: Crest	In a corner.
+FALSE	Panacea	Skull Rock: Entrance	From the area entrance, keep going straight until the path leads you to a hidden corner.
+FALSE	Megalixir	Skull Rock: Cavern	From the Panacea chest, climb the ledges until you find an alternative passage to Skull Rock: Cavern. This chest is right there. 
+FALSE	Ars Solum	Skull Rock: Cavern	From the previous chest, use Air Slide + Sonic Impact to reach another platform with two chests.
+FALSE	Chaos Crystal	Skull Rock: Cavern	Same as Ars Solum.
+	The Keyblade Graveyard
+FALSE	Elixir	Seat of War	In the innermost area.
+FALSE	Mega-Potion	Seat of War	When exiting the innermost area, to the left.
+FALSE	Map	Seat of War	Big chest close to the passage to the next area.
+FALSE	Windcutter	Twister Trench	In a corner of the pillar in the middle, on the opposite side from the Mega-Potion chest.
+FALSE	Mega-Potion	Twister Trench	When coming from Seat of War, go towards the pillar in the middle and you will soon see it.
+FALSE	Mega-Ether	Twister Trench	When coming from Seat of War, hug the wall to the right and you will eventually find it.
+FALSE	Megalixir	Twister Trench	When coming from Seat of War, hug the wall to the left and you will eventually find it.
+
+=== Treasures (Ventus) ===
+	Treasure Chests (Ventus)		0/130 open 
+
+For visual reference, I recommend this video.
+✓	Reward	Area	Where to find it
+	The Land of Departure
+FALSE	Sliding Dash	Mountain Path	Available only during the tutorial. Does not appear in the Reports (and does not count towards any achievement).
+	Dwarf Woodlands
+FALSE	Payback Raid	The Mine	From the entrance, follow the path to the right.
+FALSE	Panacea	The Mine	Right below the Mini chest.
+FALSE	Mini	The Mine	From the entrance, go straight and climb up the platforms until you see the chest.
+FALSE	Soothing Crystal	Flower Glade	Crossing the bridge across the entrance from the Deep Woods.
+FALSE	Shimmering Crystal	Deep Woods	Near the passage to the Flower Glade.
+FALSE	Potion	Deep Woods	In front of the passage to the Cottage Clearing.
+FALSE	Ether	Deep Woods	Near the passage to the Cottage Clearing.
+FALSE	Fire	Cottage Clearing	Behind the cottage.
+FALSE	Poison	Cottage Clearing	Follow the creek to a hidden corner.
+FALSE	Map	Cottage Clearing	Big chest to the right of the cottage.
+FALSE	Attack Recipe	The Cottage	Big chest inside the cottage.
+FALSE	Potion	Mountain Trail	Near the passage to the Cottage Clearing.
+FALSE	Ether	Mountain Trail	Right next to the passage to The Mine.
+FALSE	Potion	Mountain Trail	In the upper level.
+	Castle of Dreams
+FALSE	Map	Cinderella's Room	Big chest next to Jaq, below the window.
+FALSE	Stun Edge	Cinderella's Room	On top of a the nightstand, next to the bed. Ride the ball of yarn to reach it.
+FALSE	Magic Recipe	Cinderella's Room	Big chest on top of a furniture with a candle. Ride the ball of yarn to reach it.
+FALSE	Potion	Mousehole	From the entrance to Cinderella's Room, drop down and you will see it near the passage to the Wardrobe Room.
+FALSE	Thunderstorm	Mousehole	From the Ether chest, use Air Slide or Sliding Dash to reach the upper ledge across the corridor.
+FALSE	Ether	Mousehole	From the Potion chest below, get to the upper level using the fork and follow the upper level path (the one without a box of matches) until you can go down to ledge with a fork and a chest. This is it.
+FALSE	Pulsing Crystal	Mousehole	Near the green barrel with a passage to the Wardrobe Room.
+FALSE	Potion	Mousehole	Go through the passage in the Wardrobe Room next to a column. Once in the Mousehole, go straight ahead until the end and you will find it in a corner above.
+FALSE	Hungry Crystal	Mousehole	Behind the jumping fork in the area with the green barrel.
+FALSE	Zero Gravity	Wardrobe Room	From the Ether chest in the Mousehole, go through the passage and you will appear on top of a wardrobe in the Wardrobe Room. Go through the ruler and jump onto the shelf with some books.
+FALSE	Balloon Letter	Wardrobe Room	On top of a table in a corner.
+FALSE	Bllizzard	Wardrobe Room	Below a table in the corner of the room across from the Ballon Letter chest.
+FALSE	Fleeting Crystal	Wardrobe Room	From the Zero Gravity chest, drop down carefully and land on some piled-up boxes with this chest.
+	Enchanted Dominion
+FALSE	Balloon Letter	Gates	From the Forbidden Mountain passage, go straight and climb up to the upper level. Follow the path and go up the stairs to find 2 chests.
+FALSE	Soothing Crystal	Gates	From the Maleficent's Throne passage, go straight and slightly to the right, and climb up to the upper level. Follow the path to find it.
+FALSE	Cure	Gates	From the Maleficent's Throne passage, to the right.
+FALSE	Wellspring Crystsal	Gates	Same as Ballon Letter chest.
+FALSE	Absolute Zero	Gates	From the Forbidden Mountain passage, go to the left and climb up the stairs to the upper level.
+FALSE	Hi-Potion	Maleficent's Throne	From the Gates passage, across the room, to the right of the passage to the Hall.
+FALSE	Fleeting Crystal	Dungeon	In the upper level, near a passage to the Hall.
+FALSE	Tornado Strike	Dungeon	In the upper level, in a corner.
+FALSE	Wellspring Crystal	Hall	From the Hi-Potion chest below, take the green teleport. Then, follow the path straight ahead and you will find this.
+FALSE	Hungry Crystal	Hall	From the Hi-Potion chest below, take the green teleport. Then, follow the path hugging the wall to the right and you will find this.
+FALSE	Magnet	Hall	Access the Hall from the passage in the lower level of the Dungeon (up the stairs), and take the purple teleport (it shifts between purple and yellow), then follow the path towards the chest.
+FALSE	Hi-Potion	Hall	From the Fleeting Crystal chest in the Dungeon, take the passage nearby. You will find the chest to the right after getting to the Hall.
+FALSE	Ether	Forbidden Mountain	From the Waterside passage, to the left.
+FALSE	Potion	Waterside	Go through the gap in the main area and you will find it in a hill, in the path leading to Maleficent's castle.
+FALSE	Map	Forest Clearing	Big chest up the hill to the left from the save point.
+FALSE	Hi-Potion	Audience Chamber	From the gate, facing the throne, go the right and you will find it in a corner.
+FALSE	Thunder	Audience Chamber	To the left of the throne.
+FALSE	Hi-Potion	Hallway	In the same corridor as Aurora's room, in front of a window.
+FALSE	Sleep	Tower Room	In front of the window.
+	Radiant Garden
+FALSE	Soothing Crystal	Outer Gardens	Going straight forward from the bridge, hug the wall to the left.
+FALSE	Pulsing Crystal	Outer Gardens	From the gates at the border of the area, you will see this chest to your left.
+FALSE	Ether	Central Square	Near the passage to Castle Town.
+FALSE	Potion	Central Square	Near the stairs leading down to the Entryway.
+FALSE	Panacea	Aqueduct	At the end of a corridor, before going up to the waterway.
+FALSE	Fira	Aqueduct	Behind a machine in the waterway. 
+FALSE	Hi-Potion	Aqueduct	In a balcony along the waterway.
+FALSE	Map	Castle Town	Big chest in front of Merlin's House.
+FALSE	Counter Rush	Fountain Court	Use the fountains to reach the upmost level, and the use Air Slide or Sliding Dash to reach the isolated upper platform in the right corner.
+FALSE	Block Recipe	Merlin's House	Big chest right next to the entrance.
+FALSE	Hi-Potion	Gardens	From the passage to Central Square, go straight hugging the wall to the left.
+FALSE	Binding Strike	Gardens	In a corner of the second floor, near a fountain.
+FALSE	Wellspring Crystal	Gardens	In the second floor, below the gate to the Reactor.
+FALSE	Slow	Gardens	After taking the steps to the third floor, go to the left.
+FALSE	Hi-Potion	Front Doors	Near the save point.
+FALSE	Freeze Raid	Front Doors	After going up the stairs, to the left.
+	Disney Town
+FALSE	Map	Main Plaza	Big chest to the right of the Fruitball Court.
+FALSE	Potion	Main Plaza	Next to a popcorn machine.
+FALSE	Superglide	Raceway	In the upper level, from the passage to Pete's Rec Room, Glide towards the ledge right across the area.
+FALSE	Reversal Slash	Raceway	In the third floor, below the platform with the passage to Pete's Rec Room.
+FALSE	Slot Edge	Raceway	In the upper level, from the passage to Pete's Rec Room, to the left.
+FALSE	Shimmering Crystal	Raceway	In a corner in the second floor.
+FALSE	Stop	Raceway	Below the bridge, close to the passage to the Fruitball Court.
+FALSE	Mega-Ether	Gizmo Gallery	Go to the upper level with the Mickey-shaped lift, jump through the gears and hands towards the left. This one is next to the passage to Pete's Rec Room.
+FALSE	Mega-Potion	Gizmo Gallery	Go to the upper level with the Mickey-shaped lift, jump through the gears and hands towards the right, until you reach a platform with two chests.
+FALSE	Chaos Crystal	Gizmo Gallery	Same as the Mega-Potion chest above.
+FALSE	Thunder	Gizmo Gallery	Across the entrance from the Main Plaza.
+FALSE	Thunder	Gizmo Gallery	Next to the green machine.
+FALSE	Mega-Potion	Gizmo Gallery	Go up with the Mickey-shaped lift and you will find this chest on a ledge.
+FALSE	Panacea	Pete's Rec Room	In a ledge to the left of the pinball minigame.
+FALSE	Action Recipe	Pete's Rec Room	Same as the Panacea chest.
+FALSE	Aerial Slam	Pete's Rec Room	Use the pinball bumpers to reach an upper level to the right.
+FALSE	Break Time	Pete's Rec Room	Locked in a cell in the pinball minigame. You need to touch all four green bumpers to open it.
+FALSE	Wellspring Crystal	Pete's Rec Room	Next to the passage to the Raceway.
+	Olympus Coliseum
+FALSE	Fire Strike	Coliseum Gates	Facing the coliseum, you will find it next to the right statue.
+FALSE	Cura	Coliseum Gates	Facing the coliseum, you will find it behind some columns next to the left statue.
+FALSE	Mega-Potion	Coliseum Gates	From the Vestibule entrance, next to the leaderboards to the right.
+FALSE	Map	Vestibule	Big chest in front of the save point.
+	Deep Space
+FALSE	Abounding Crystal	Durgon Transporter	Next to the transporter.
+FALSE	Hi-Potion	Ship Corridor	Near the passage to the Durgon Transporter.
+FALSE	Pulsing Crystal	Ship Corridor	Same as the Hi-Potion chest above.
+FALSE	Mega-Ether	Ship Corridor	Along the corridor.
+FALSE	Hi-Potion	Ship Corridor	Same as the Mega-Ether chest.
+FALSE	Map	Control Room	Big chest near the save point.
+FALSE	Thundara	Ship Hub	On a platform in the 2nd level.
+FALSE	Zero Gravira	Ship Hub	In the lower level (gravity must be enabled).
+FALSE	Pulse Bomb	Ship Hub	On a platform in the 3rd level (gravity must be enabled).
+FALSE	Chaos Crystal	Machinery Bay	Above the gravity machine (disable gravity to reach it).
+FALSE	Mine Shield	Machinery Bay	In the upper level, on top of the platform in the middle (disable gravity to reach it).
+FALSE	Xehanort's Report 1	Launch Deck	Disable gravity and use the floating platforms to reach the isolated balcony with a big chest on the upper level .
+FALSE	Mega Attack Recipe	Launch Deck	Next to the passage to the Ship Hub.
+FALSE	Fire Surge	Launch Deck	Across the room from the gravity machine and the Fleeting Crystal treasure chest.
+FALSE	Fleeting Crystal	Launch Deck	To the right of the gravity machine.
+FALSE	Mega-Potion	Machinery Bay Access	Near the save point.
+	Never Land
+FALSE	Megalixir	Cove	Near the passage to Skull Rock: Entrance.
+FALSE	Mega-Potion	Cove	Same as the Megalixir chest.
+FALSE	Ether	Cove	Near the save point.
+FALSE	Hi-Potion	Cliff Path	In the lower level, next to a slope.
+FALSE	Firaga	Cliff Path	From the passage to the Cove, climb up the platform that is straight ahead and, once above, use Air Slide or Sliding Dash to reach the next upper platform.
+FALSE	Treasure Raid	Cliff Path	From the passage to the Cove, go to the right and this chest will be hidden under a rock that needs to be destroyed.
+FALSE	Aeroga	Mermaid Lagoon	Inside a cave you can reach by swimming in the water.
+FALSE	Blitz	Mermaid Lagoon	From the upper platform mentioned in the Firaga chest above, you can use Glide to reach a passage above a palm tree, leading to an upper level in Mermaid Lagoon.
+FALSE	Elixir	Mermaid Lagoon	In the border of the area, in a piece of land surrounded by water.
+FALSE	Hi-Potion	Seacoast	From the passage to the Mermaid Lagoon, to the right.
+FALSE	Panacea	Seacoast	Once you reach a bifurcation, instead of going right to Rainbow Falls: Base, go to the left.
+FALSE	Balloon Letter	Jungle Clearing	Next to the passage to the Mermaid Lagoon.
+FALSE	Mega-Ether	Peter's Hideout	Up the stairs.
+FALSE	Fleeting Crystal	Peter's Hideout	Up the stairs.
+FALSE	Map	Gully	Big chest next to the save point.
+FALSE	Abounding Crystal	Gully	In front of the save point.
+FALSE	Megalixir	Rainbow Falls: Base	At the border of the area.
+	The Mysterious Tower
+FALSE	Magnega	Mysterious Tower	At the border of the level.
+FALSE	Wellspring Crystal	Mysterious Tower	From the tower entrance, go to the right.
+FALSE	Chaos Crystal	Mysterious Tower	Next to the entrance.
+FALSE	Mega Magic Recipe	Tower Entrance	Big chest below the stairs.
+	The Keyblade Graveyard
+FALSE	Elixir	Seat of War	In the innermost area.
+FALSE	Mega-Potion	Seat of War	When exiting the innermost area, to the left.
+FALSE	Map	Seat of War	Big chest close to the passage to the next area.
+FALSE	Wind Raid	Twister Trench	In a corner of the pillar in the middle, on the opposite side from the Mega-Potion chest.
+FALSE	Mega-Ether	Twister Trench	When coming from Seat of War, go towards the pillar in the middle and you will soon see it.
+FALSE	Mega-Potion	Twister Trench	When coming from Seat of War, hug the wall to the right and you will eventually find it.
+FALSE	Megalixir	Twister Trench	When coming from Seat of War, hug the wall to the left and you will eventually find it.
+FALSE	Elixir	Twister Trench	Near the Wind Raid chest.
+FALSE	Xehanort's Report 12	Seat of War	Big chest in the innermost area.
+
+=== Treasures (Aqua) ===
+	Treasure Chests (Aqua)		0/130 open 
+
+For visual reference, I recommend this video.
+✓	Reward	Area	Where to find it
+	The Land of Departure
+FALSE	Shimmering Crystal	Mountain Path	From the passage to the Summit, go to the right and you will find two chests in a land section next to the waterfall.
+FALSE	Hi-Potion	Mountain Path	Same as the Shimmering Crystal chest.
+FALSE	Bind	Mountain Path	In the lower level, between a tree and a table with a set of chairs.
+FALSE	Fleeting Crystal	Summit	From the save point, go forward and to the left. You will find the chest at the border of a broken path.
+	Castle of Dreams
+FALSE	Magic Recipe	The Chateau	Big chest in a corner.
+FALSE	Hi-Potion	Palace Courtyard	In a corner to the left of the stairs leading to the castle.
+FALSE	Slow	Palace Courtyard	Facing the castle from the outside gates, follow the path to the left and you will eventually find it once you pass the gate with a sticker.
+FALSE	Potion	Palace Courtyard	Facing the castle from the outside gates, go to the right and you will find this chest in a corner of the courtyard.
+FALSE	Fleeting Crystal	Foyer	In the lower level, to the left of the stairs.
+FALSE	Barrier Surge	Foyer	In the lower level, to the right of the stairs.
+FALSE	Potion	Foyer	In the upper level, to the left of the stairs.
+FALSE	Thunderstorm	Foyer	In the upper level, to the right of the stairs.
+	Dwarf Woodlands
+FALSE	Balloon Letter	Vault	In the lower level, next to the waterway and close to the boiling pot that takes you to the upper center level.
+FALSE	Potion	Vault	From the passage to the Magic Mirror Chamber, look back and you will see it to the left, next to a large chest that is actually an enemy.
+FALSE	Shimmering Crystal	Vault	In the upper side level, you will see a small chest close to a big chest (which is actually an enemy).
+FALSE	Magnet	Vault	In the upper center level. You can get there by turning on the boiling pot below with Fire commands, or by using two Sliding Dashes from the upper level where the passage to the Underground Waterway is.
+FALSE	Shimmering Crystal	Underground Waterway	Hit the wheel in the lower level, go through the gate that opened on the back and you will find this chest next to another wheel.
+FALSE	Fleeting Crystal	Underground Waterway	Hit the wheel in the upper level (the one next to the chest above), go through the gate that opened next to the waterway and you will find this chest up some stairs.
+FALSE	Fire	Underground Waterway	Follow exactly the same path as for the Fleeting Crystal, and go through the gateway next to that chest before the wheel time expires (you can go back and hit the first and second wheels again if you didn't make it). After going through the gateway, you will see this chest in the upper level next to the waterway.
+FALSE	Fission Firaga	Courtyard	Climb the wall with an archway, and use Air Slide or Sliding Dash to the platform in the corner.
+FALSE	Potion	Courtyard	Right next to the passage to the Underground Waterway.
+FALSE	Map	Courtyard	Big chest to the left of the stairs.
+FALSE	Fleeting Crystal	Courtyard	Up the stairs.
+FALSE	Hungry Crystal	Flower Glade	From the passage to the Deep Woods, go to the right.
+FALSE	Hi-Potion	Deep Woods	Near the passage to the Flower Glade.
+FALSE	Ether	Deep Woods	In front of the passage to the Cottage Clearing.
+FALSE	Potion	Deep Woods	Near the passage to the Cottage Clearing.
+FALSE	Payback Surge	Cottage Clearing	Behind the cottage.
+FALSE	Poison	Cottage Clearing	Follow the creek to a hidden corner.
+FALSE	Attack Recipe	The Cottage	Big chest inside the cottage.
+	Enchanted Dominion
+FALSE	Map	Dungeon Cell	Big chest next to the save point.
+FALSE	Absolute Zero	Gates	From the Forbidden Mountain passage, go straight and climb up to the upper level. Follow the path and go up the stairs to find 2 chests.
+FALSE	Wellspring Crystal	Gates	From the Maleficent's Throne passage, go straight and slightly to the right, and climb up to the upper level. Follow the path to find it.
+FALSE	Cure	Gates	From the Maleficent's Throne passage, to the right.
+FALSE	Pulsing Crystal	Gates	Same as Absolute Zero chest.
+FALSE	Sleep	Gates	From the Forbidden Mountain passage, go to the left and climb up the stairs to the upper level.
+FALSE	Confusion Strike	Maleficent's Throne	On the right side of the throne.
+FALSE	Hi-Potion	Dungeon	In the upper level, near a passage to the Hall.
+FALSE	Ice Barrage	Dungeon	In the upper level, in a corner.
+FALSE	Hi-Potion	Forbidden Mountain	From the Waterside passage, to the left.
+FALSE	Ether	Waterside	In front of the passage leading to Maleficent's castle.
+FALSE	Balloon Letter	Waterside	Go through the gap in the main area and you will find it in a hill, in the path leading to Maleficent's castle.
+FALSE	Potion	Waterside	Near the passage to the Forest Clearing.
+FALSE	Hi-Potion	Forest Clearing	From the save point, up the hill to the left.
+	Radiant Garden
+FALSE	Potion	Central Square	Near the passage to Castle Town.
+FALSE	Ether	Central Square	Near the stairs leading down to the Entryway.
+FALSE	Hi-Potion	Aqueduct	At the end of a corridor, before going up to the waterway.
+FALSE	Thundara	Aqueduct	Behind a machine in the waterway. 
+FALSE	Hi-Potion	Aqueduct	In a balcony along the waterway.
+FALSE	Block Recipe	Aqueduct	Same as Thundara.
+FALSE	Counter Blast	Fountain Court	Use the fountains to reach the upmost level, and the use Air Slide or Sliding Dash to reach the isolated upper platform in the right corner.
+FALSE	Soothing Crystal	Fountain Court	Same as Counter Blast.
+FALSE	Xehanort's Report 3	Merlin's House	Big chest right next to the entrance.
+FALSE	Zero Gravity	Gardens	From the passage to Central Square, go straight hugging the wall to the left.
+FALSE	Wellspring Crystal	Gardens	In a corner of the second floor, near a fountain.
+FALSE	Strike Raid	Gardens	In the second floor, below the gate to the Reactor.
+FALSE	Fleeting Crystal	Gardens	After taking the steps to the third floor, go to the left.
+FALSE	Map	Front Doors	Big chest in front of the save point.
+FALSE	Panacea	Front Doors	From the save point facing the castle, to the left.
+FALSE	Mine Square	Front Doors	After going up the stairs, to the left.
+	Disney Town
+FALSE	Map	Main Plaza	Big chest to the right of the Fruitball Court.
+FALSE	Potion	Main Plaza	Next to a popcorn machine.
+FALSE	Abounding Crytsal	Raceway	In a corner in the second floor.
+FALSE	Fira	Raceway	Below the bridge, close to the passage to the Fruitball Court.
+FALSE	Slot Edge	Raceway	In the upper level, from the passage to Pete's Rec Room, to the left.
+FALSE	Hungry Crystal	Gizmo Gallery	Go to the upper level with the Mickey-shaped lift, jump through the gears and hands towards the left. This one is next to the passage to Pete's Rec Room.
+FALSE	Mega-Potion	Gizmo Gallery	Go to the upper level with the Mickey-shaped lift, jump through the gears and hands towards the right, until you reach a platform with two chests.
+FALSE	Chaos Crystal	Gizmo Gallery	Same as Action Recipe.
+FALSE	Thunder	Gizmo Gallery	Across the entrance from the Main Plaza.
+FALSE	Thunder	Gizmo Gallery	Next to the green machine.
+FALSE	Pulsing Crystal	Gizmo Gallery	Go up with the Mickey-shaped lift and you will find two chests on a ledge.
+FALSE	Mega-Potion	Gizmo Gallery	Same as Pulsing Crystal.
+FALSE	Panacea	Pete's Rec Room	In a ledge to the left of the pinball minigame.
+FALSE	Action Recipe	Pete's Rec Room	Same as Panacea.
+FALSE	Aerial Slam	Pete's Rec Room	Use the pinball bumpers to reach an upper level to the right.
+FALSE	Break Time	Pete's Rec Room	Locked in a cell in the pinball minigame. You need to touch all four green bumpers to open it.
+FALSE	Soothing Crystal	Pete's Rec Room	Next to the passage to the Raceway.
+	Olympus Coliseum
+FALSE	Fire Strike	Coliseum Gates	Facing the coliseum, you will find it next to the right statue.
+FALSE	Cura	Coliseum Gates	Facing the coliseum, you will find it behind some columns next to the left statue.
+FALSE	Mega-Potion	Coliseum Gates	From the Vestibule entrance, next to the leaderboards to the right.
+FALSE	Map	Vestibule	Big chest in front of the save point.
+	Deep Space
+FALSE	Teleport	Turo Prison Block	In a cell in the 7th level.
+FALSE	Blitz	Turo Prison Block	In a cell in the 7th level.
+FALSE	Abounding Crystal	Turo Prison Block	In a cell in the 3rd level.
+FALSE	Mega-Potion	Turo Prison Block	In a cell in the 3rd level.
+FALSE	Map	Turo Transporter	Big chest next to the transporter.
+FALSE	Hi-Potion	Durgon Transporter	Next to the transporter.
+FALSE	Ether	Control Room	Near the save point.
+FALSE	Balloon Letter	Control Room	In the hallway.
+FALSE	Fire Surge	Ship Hub	In the lower level (gravity must be enabled).
+FALSE	Prism Rain	Ship Hub	On a platform in the 3rd level (gravity must be enabled).
+FALSE	Zero Gravira	Launch Deck	Disable gravity and use the floating platforms to reach the isolated balcony on the upper level.
+FALSE	Hungry Crystal	Launch Deck	Across the room from the gravity machine and the Mega-Ether treasure chest.
+FALSE	Mega-Ether	Launch Deck	To the right of the gravity machine.
+FALSE	Mega Attack Recipe	Machinery Bay Access	Big chest in front of the save point.
+	Never Land
+FALSE	Firaga Burst	Mermaid Lagoon	Inside a cave you can reach by swimming in the water.
+FALSE	Elixir	Mermaid Lagoon	In the border of the area, in a piece of land surrounded by water.
+FALSE	Hi-Potion	Seacoast	From the passage to the Mermaid Lagoon, to the right.
+FALSE	Ether	Seacoast	Once you reach a bifurcation, instead of going right to Rainbow Falls: Base, go to the left.
+FALSE	Hi-Potion	Jungle Clearing	Next to the passage to the Mermaid Lagoon.
+FALSE	Mine Shield	Peter's Hideout	Up the stairs.
+FALSE	Elixir	Peter's Hideout	Up the stairs.
+FALSE	Map	Gully	Big chest next to the save point.
+FALSE	Mega-Potion	Gully	In front of the save point.
+FALSE	Panacea	Rainbow Falls: Base	On an elevated platform.
+FALSE	Fleeting Crystal	Rainbow Falls: Base	In a corner.
+FALSE	Time Splicer	Rainbow Falls: Ascent	In the upmost level.
+FALSE	Thundaga	Rainbow Falls: Ascent	In the lowest level.
+FALSE	Chaos Crystal	Rainbow Falls: Ascent	In the lowest level.
+FALSE	Firaga	Rainbow Falls: Ascent	From the passage to Rainbow Falls: Base, go to the right and keep going up and following the upper path.
+FALSE	Mega-Ether	Rainbow Falls: Crest	Next to the passage to Rainbow Falls: Ascent.
+	The Mysterious Tower
+FALSE	Magnega	Mysterious Tower	At the border of the level.
+FALSE	Shimmering Crystal	Mysterious Tower	From the tower entrance, go to the right.
+FALSE	Megalixir	Mysterious Tower	Next to the entrance.
+FALSE	Mega Magic Recipe	Tower Entrance	Big chest below the stairs.
+	The Keyblade Graveyard
+FALSE	Elixir	Seat of War	In the innermost area.
+FALSE	Mega-Potion	Seat of War	When exiting the innermost area, to the left.
+FALSE	Map	Seat of War	Big chest close to the passage to the next area.
+FALSE	Aeroga	Twister Trench	In a corner of the pillar in the middle, on the opposite side from the Mega-Potion chest.
+FALSE	Mega-Ether	Twister Trench	When coming from Seat of War, go towards the pillar in the middle and you will soon see it.
+FALSE	Mega-Potion	Twister Trench	When coming from Seat of War, hug the wall to the right and you will eventually find it.
+FALSE	Megalixir	Twister Trench	When coming from Seat of War, hug the wall to the left and you will eventually find it.
+	Realm of Darkness (The treasure chests in this section are not required for any achievement, I simply listed them for completionists)
+FALSE	Zero Graviga	Middle Zone	From the starting point, follow the path to the right.
+FALSE	Blackout	Lower Zone	Follow the passage near the Zero Graviga chest. This chest is in that lower area.
+FALSE	Balloon Letter	Middle Zone	In the second level, near a jumping dark aura.
+FALSE	Chaos Crystal	Lower Zone	From the Balloon Letter chest, go up to the third level and drop down the cliff. This chest is right where you drop down.
+FALSE	Secret Gem	Lower Zone	You should find this on your way to the Upper Zone. It is on a narrow path, slightly before the passage to the Upper Zone.
+FALSE	Transcendence	Lower Zone	Drop down from the Upper Zone. This chest is in the border of the circular area you land on.
+FALSE	Triple Firaga	Upper Zone	From the passage to the Lower Zone, go to the right.
+FALSE	Megalixir	Upper Zone	From the passage to the Lower Zone, go to the left.
+
+=== Stickers ===
+	Collector			0/60 obtained  
+
+You can find a detailed video guide here.
+✓	Sticker	World	Area	How to get it
+	Terra
+FALSE	Balloon Sticker	Enchanted Dominion	Forest Clearing	Near the passage to the castle bridge.
+FALSE	Huey Sticker	Enchanted Dominion	Audience Chamber	In the center of the room (High Jump and Air Slide required).
+FALSE	Flying Balloon Sticker	Enchanted Dominion	Tower Room	Near the window.
+FALSE	Louie Sticker	Dwarf Woodlands	Underground Waterway	In a corner high above the waterway (High Jump required).
+FALSE	Balloon Sticker	Dwarf Woodlands	Flower Glade	In a corner near the entrance of the forest.
+FALSE	Traffic Cone Sticker	Castle of Dreams	The Chateau	In a corner, near a treasure chest to the right of the mansion.
+FALSE	Flying Balloon Sticker	Castle of Dreams	Passage	Below the archway (High Jump required).
+FALSE	Balloon Sticker	Mysterious Tower	Sorcerer's Chamber	Near the door (High Jump required).
+FALSE	Flying Balloon Sticker	Radiant Garden	Central Square	Near the doorway to the castle.
+FALSE	Dale Sticker	Radiant Garden	Fountain Court	High above near the passage to Castle Town (High Jump and Air Slide required).
+FALSE	Airplane Sticker	Radiant Garden	Outer Gardens	At the end of the area, next to a doorway (High Jump required).
+FALSE	Traffic Cone Sticker	Disney Town	Raceway	On a ledge in the top floor. Only accessible by using Air Slide and Sonic Impact from the platform you get to after going through Pete's Rec Room.
+FALSE	Pete Sticker	Disney Town	Gizmo Gallery	In the center of the room. Jump from the platforms above and use Air Slide to get it.
+FALSE	Balloon Sticker	Olympus Coliseum	Coliseum Gates	Behind columns on the right side.
+FALSE	Flying Balloon Sticker	Deep Space	Turo Prison Block	Very high above, near the top cells (High Jump and Air Slide required).
+FALSE	UFO Sticker	Deep Space	Ship Corridor	Near a doorway, above a chest.
+FALSE	Rainbow Sticker	Never Land	Rainbow Falls: Base	Near the center of the room (High Jump and Air Slide required).
+FALSE	Chip Sticker	Never Land	Skull Rock: Entrance	On a ledge. Only accessible from a platform with two chests in Skull Rock: Cavern.
+FALSE	Dewey Sticker	Never Land	Peter's Hideout	In the center of the room.
+FALSE	Traffic Cone Sticker	Keyblade Graveyard	Twister Trench	Near the pillar in the center (High Jump required).
+	Ventus
+FALSE	Balloon Sticker	Dwarf Woodlands	Mine Entrance	Near the Moogle Shop.
+FALSE	Ice Cream Sticker	Dwarf Woodlands	Cottage Clearing	Above Doc and Grumpy (High Jump required).
+FALSE	Louie Sticker	Castle of Dreams	Mousehole	Below a platform with cheese on a spiderweb (Air Slide required).
+FALSE	Fireworks Sticker	Castle of Dreams	Cinderella's Room	In front of the mirror (use the ball of yarn to reach the cabinet).
+FALSE	Dewey Sticker	Enchanted Dominion	Hall	Access the Hall from the passage in the lower level of the Dungeon, and take the purple teleport (it shifts between purple and yellow), then follow the path towards the sticker.
+FALSE	Confetti Sticker	Enchanted Dominion	Audience Chamber	Navigate through the labyrinth.
+FALSE	Ice Cream Sticker	Radiant Garden	Gardens	Near the big blue door that leads to the Reactor area.
+FALSE	Fireworks Sticker	Radiant Garden	Front Doors	Near the doors to the castle. High Jump required.
+FALSE	Huey Sticker	Radiant Garden	Fountain Court	Between the fountain area and the stairs to Castle Town. Go to the upper platforms and use Air Slide.
+FALSE	Chip Sticker	Disney Town	Raceway	Drop down to the right side from the platform you get to after going through Pete's Rec Room.
+FALSE	Mickey Sticker	Disney Town	Gizmo Gallery	Use Air Slide or Glide from the hand platforms.
+FALSE	Minnie Sticker	Disney Town	Pete's Rec Room	Use Pete's Pinball Machine to reach the higher area to the right.
+FALSE	Confetti Sticker	Olympus Coliseum	Coliseum Gates	Near the leaderboards (High Jump required).
+FALSE	UFO Sticker	Deep Space	Ship Hub	In center of the room (disable gravity or use High Jump).
+FALSE	Ice Cream Sticker	Deep Space	Launch Deck	Disable gravity and use the platforms to reach it.
+FALSE	Rainbow Sticker	Never Land	Rainbow Falls: Base	Near the center of the room (High Jump and Air Slide/Glide required).
+FALSE	Dale Sticker	Never Land	Mermaid Lagoon	Above water, near the border of the area (Glide required).
+FALSE	Ice Cream Sticker	Mysterious Tower	Mysterious Tower	Near the border of the area.
+FALSE	Ice Cream Sticker	Keyblade Graveyard	Seat of War	In the alcove with two treasure chests.
+FALSE	Ice Cream Sticker	Keyblade Graveyard	Twister Trench	From the entrance, you will find it if you stick to the right wall.
+	Aqua
+FALSE	Fireworks Sticker	Castle of Dreams	Foyer	On the second floor, after climbing up the stairs.
+FALSE	Bubble Sticker	Castle of Dreams	Palace Courtyard	Near the save point (High Jump required).
+FALSE	Picnic Basket Sticker	Dwarf Woodlands	Courtyard	On the left side from the entrance, going through the archway.
+FALSE	Bubble Sticker	Dwarf Woodlands	Vault	Reach the top platform and use High Jump and Doubleflight to get even higher and obtain the sticker.
+FALSE	Horace Sticker	Enchanted Dominion	Dungeon	Above the archway going down to the Dungeon Cell (High Jump and Doubleflight required).
+FALSE	Flower Sticker	Enchanted Dominion	Forest Clearing	Near the passage to the castle bridge.
+FALSE	Juice Sticker	Radiant Garden	Front Doors	Near the save point (High Jump required).
+FALSE	Donut Sticker	Radiant Garden	Aqueduct	Behind a machine in the waterway. Use High Jump from a ledge.
+FALSE	Flower Sticker	Radiant Garden	Castle Town	Near the save point.
+FALSE	Minnie Sticker	Disney Town	Main Plaza	Near the center of the area (High Jump and Doubleflight required).
+FALSE	Daisy Sticker	Disney Town	Raceway	Use High Jump and Air Slide from the upper platform.
+FALSE	Fireworks Sticker	Olympus Coliseum	Coliseum Gates	Near the leaderboards (High Jump required).
+FALSE	Dale Sticker	Deep Space	Turo Prison Block	Inside a cell in the upper levels.
+FALSE	UFO Sticker	Deep Space	Ship Hub	In center of the room (disable gravity or use High Jump).
+FALSE	Fireworks Sticker	Never Land	Jungle Clearing	Near entrance to Peter's Hideout, above the tree (High Jump required).
+FALSE	Rainbow Sticker	Never Land	Mermaid Lagoon	Above the water, near the border of the area (High Jump and Air Slide/Doubleflight required).
+FALSE	Chip Sticker	Never Land	Rainbow Falls: Ascent	Below a cliff. Drop down from higher platforms or use High Jump and Air Slide.
+FALSE	Donald Sticker	Mysterious Tower	Tower Entrance	Near the entrance (High Jump and Doubleflight required).
+FALSE	Flower Sticker	Keyblade Graveyard	Seat of War	Next to the treasure chest (High Jump and Doubleflight required).
+FALSE	Bubble Sticker	Keyblade Graveyard	Fissure	Near the passage to the final area (High Jump and Doubleflight required).
+
+=== Mirage Arena ===
+	Mirage Arena Missions			0/16 completed  
+
+✓	Stage	Rank	Unlock condition	Bonus Challenge
+FALSE	Day of Reckoning	★☆☆☆☆	Unlocked by default	Tough as Nails: Heal 5 times or less.
+FALSE	Wheels of Misfortune	★☆☆☆☆	 Aqua: Unlocked by default
+Terra/Ventus: Clear the game with Aqua	Down to the Wire: Complete this battle within 6:00.
+FALSE	Risky Riches	★☆☆☆☆	Arena Level 8
+Purchase a Risky Ticket (Medal Shop)	Rags to Riches: Obtain at least 1400 munny.
+FALSE	Weaver Fever	★★☆☆☆	Terra: Unlocked by default
+ Ventus/Aqua: Clear the game with Terra	Practices Make Perfect: Perform a combined total of at least 8 Style Changes and Shotlocks.
+FALSE	Sinister Sentinel	★★☆☆☆	Arena Level 3
+Purchase a Sentinel Ticket (Medal Shop)	Lightning Reflexes: Successfully block enemy attack at least 20 times.
+FALSE	Dead Ringer	★★☆☆☆	Arena Level 5
+Purchase a Ringer Ticket (Medal Shop)	Tough as Nails: Heal 3 times or less.
+FALSE	Combined Threat	★★★☆☆	Clear Radiant Garden
+Purchase a Threat Ticket (Medal Shop)	Down to the Wire: Complete this battle within 5:30.
+FALSE	Treasure Tussle	★★★☆☆	Arena Level 15
+Purchase a Treasure Ticket (Medal Shop)	Rags to Riches: Obtain at least 1750 munny.
+FALSE	Harsh Punishment	★★★☆☆	Arena Level 10	Tough as Nails: Heal 3 times or less.
+FALSE	A Time to Chill	★★★★☆	Aqua: Clear Olympus Coliseum or purchase a Chill Ticket (Medal Shop)
+Terra/Ventus: Clear the game with Aqua	Lightning Reflexes: Successfully block enemy attack at least 50 times.
+FALSE	Copycat Crisis	★★★★☆	Arena Level 17	Practices Make Perfect: Perform a combined total of at least 15 Style Changes and Shotlocks.
+FALSE	Keepers of the Arena	 ★★★★☆	Arena Level 20	Tough as Nails: Heal 15 times or less.
+FALSE	Monster of the Sea	★★★★☆	Arena Level 8	Down to the Wire: Complete this battle within 7:30.
+FALSE	Villains' Vendetta	★★★★★	 Arena Level 25	Practices Make Perfect: Perform a combined total of at least 25 Style Changes and Shotlocks.
+FALSE	Light's Lessons	★★★★★	Arena Level 28	Lightning Reflexes: Successfully block enemy attack at least 100 times.
+FALSE	Peering into Darkness	★★★★★	Arena Level 30	Down to the Wire: Complete this battle within 25:00.
+
+=== In-game Trophies ===
+	In-game Trophies			0/8 completed  
+
+In-game trophies don't have a platform achievement counterpart (i.e. you don't need them to get the Platinum trophy on PS4 or the 100% completion on Steam). However, you do need them if you want that 100% completion in the Trinity Archives menu.
+✓	Icon	Trophy	Unlock condition	Reward
+FALSE		Power Walker	Take 99,999 steps.	Break Time
+FALSE		Keyslinger	Take out 9,999 Unversed.	Aerial Slam
+FALSE		Clockwork	Play for 80 hours or more.	Stopga and Slow
+FALSE		Arena Sweeper	Finish every event in the Mirage Arena.	1000 Medals to all characters
+FALSE		Dairy Devotee	Use the Frozen Fortune Command Style 30 times.	Deep Freeze
+FALSE		In the Munny	Amass 33,333 munny.	1000 Munny to all characters
+FALSE		One Down	Finish one character's story.	Rhythm Mixer
+FALSE		Trinity Trophy	Finish all the stories in Proud Mode or above.	Trinity Limit
+
+=== More Tips ===
+	
+OTHER GUIDES
+	About Aqua's Reports
+	It is important to note that, even though you can control Aqua during the Final Episode and still move around the worlds, it is only possible to complete her Reports during her story (i.e. in Aqua's save file). This is due to the unavailability of certain worlds during the Final Episode, which prevents you from getting certain treasure chests and stickers, and from fighting the Mysterious Figure.
+	How to unlock the Final Episode and the Secret Episode
+	In order to unlock the Final Episode, you must first complete Terra, Ventus, and Aqua's stories, and also collect all of the Secret Reports.
+
+The requirements to unlock the Secret Episode depend on the difficulty level you choose:
+ - Beginner: Complete the Final Episode, get 140 points in the Sticker Album with Terra, Aqua, and Ventus, and obtain the "Keyslinger", "In the Munny", and "Power Walker" in-game trophies.
+ - Standard: Complete the Final Episode, get 140 points in the Sticker Album with Terra, Aqua, and Ventus, and obtain the "Keyslinger" in-game trophy.
+ - Proud: Complete the Final Episode and get 140 points in the Sticker Album with Terra, Aqua, and Ventus.
+ - Critical: Complete the Final Episode.
+	Leveling up tips: Terra
+	Even though there are no achievements for reaching level 99 in this game, you probably will want to level up your characters if you plan to face the secret bosses. Here, I will cover some of the best methods to do so.
+
+Method 1: Radiant Garden + Megaflare
+ - Keyblade: Your keyblade with the highest Magic stat (Pixie Petal from the story, or No Name / Royal Radiance if you have them)
+ - Required commands: Megaflare x2 (to defeat enemies), Victory Pose x2 (to get extra EXP), Sacrifice x1 or x2 (to lower your health)
+ - Required abilities: Fire Boost x3. Magic Haste x5, Reload Boost, EXP Chance (and maybe Defender, Second Chance and Once More for safety)
+ - Disable the following abilities: Treasure Magnet (to avoid drawing HP orbs to yourself), HP Prize Plus (to avoid generating more HP orbs), HP Boost (to have lower base HP), EXP Walker (this ability ruins how Victory Pose works)
+ - Location: Reactor (Radiant Garden), where you fought the Trinity Armor
+ 
+Go to the Reactor (via the Aqueduct). First, we want to get our HP down to 25% or lower to trigger the Reload Boost and EXP Chance abilities. Terra can thankfully do this easily with the Sacrifice command.
+
+Once you're at low HP (your HP bar will be beeping with red lights), enter the Reactor, and three waves of Unversed will spawn if you get close to the center. One Megaflare cast can wipe out the first two waves, so you will need a second one for the 3rd wave. Make sure not to stand in the center to avoid picking up HP orbs (if you do, with Terra, you can simply use Sacrifice to get back to low HP again), but also don't go too far, or the enemies will despawn. Also, since Terra has lower Magic stats than his peers, you may need an additional Megaflare spell during your early levels.
+
+Now, you have two options:
+ - Option 1: Enter the Reactor > spawn enemies > step back > use Megaflare (defeating 2 waves) > use Victory Pose > use Megaflare (defeating the 3rd wave) > use Victory Pose > track back to the Aqueduct > repeat (remember to use Sacrifice if your HP ever gets above 25%).
+ - Option 2: Enter the Reactor > spawn enemies > step back > use Megaflare (defeating 2 waves) > use Victory Pose > track back to the Aqueduct > repeat (i.e. ignore the 3rd wave).
+
+For me, Option 2 tends to work better. The 3rd wave of enemies simply does not offer enough experience to justify the animation lock of using another Megaflare + Victory Pose.
+
+About world level: Once you beat the Final Episode, the world level of Radiant Garden for Terra might go from 6 to 10 (making enemies stronger and, in turn, giving more EXP). I say "might" because it seems that this doesn't happen to everybody due to a glitch (I have always been lucky whenever I've played this game). I am clueless as to how to fix this, so please look for a fix online if you notice that your Radiant Garden world level is not 10 with Terra.
+
+Method 2: EXP Walker
+ - Required abilities: EXP Walker
+
+This method is a very passive way of obtaining EXP. Basically, the EXP Walker ability gives you 1 EXP for each step you take. So, what many people did in the past was wrap their controller joysticks with a rubberband in a way that the character was endlessly running in circles. I have never used this myself, but I know many people have. Now that the game is available on PC, there is probably some way of doing this that is less harmful for your controller (maybe a keyboard macro for AWSD?). I don't know, I'm not a fan of this method, but I wanted to lay it down here for those interested.
+	Leveling up tips: Ventus
+	Method 1: Radiant Garden + Megaflare
+This method is almost identical as Terra's, but since you don't have access to Sacrifice, you will need to get hit by enemies to lose HP. The annoying Mandrakes in the Aqueduct should take you to low HP relatively fast. If your HP ever gets above 25% while you farm, go back to them and let them hit you until you're at low HP again. Other than that, the method is exactly the same.
+
+About world level: Just like Terra, once you beat the Final Episode, the world level of Radiant Garden for Ventus might go from 6 to 9 (not 10). I say "might" because it seems that this doesn't happen to everybody due to a glitch. I am clueless as to how to fix this, so please look for a fix online if you notice that your Radiant Garden world level is not 9 with Ventus.
+
+Method 2: EXP Walker
+Exactly the same as Terra.
+
+Method 3: Never Land + Mickey's D-link
+ - Keyblade: Your keyblade with the highest Magic stat
+ - Required commands: Mickey's D-link upgraded twice (to have the Double EXP passive ability)
+ - Required abilities: Treasure Magnet x5, Link Prize Plus x3
+ - Location: Jungle Clearing, outside Peter's Hideout
+
+Strategy:
+Land on Peter's Hideout, go to the Jungle Clearing, and clear the enemies there using Mickey's D-link. Very fast and easy.
+
+Process: Go to Jungle Clearing > activate Mickey's D-link > go to the right (enemies spawn) > use Sign of Faith (it should defeat all enemies > keep walking around the tree (more enemies spawn) > use Mine Shield and finish any remaining enemies > turn off the D-link > pick up the D-link orbs to restore the bar > go back into Peter's Hideout > repeat.
+	Leveling up tips: Aqua
+	About world level: Aqua's world levels stay the same even after beating the Final Chapter, because they level up only in the Final Chapter. However, as stated above, it is recommended to do the optional stuff in Aqua's story instead of the Final Chapter. This, sadly, makes leveling her up more tedious than it should be.
+
+Method 1: Radiant Garden + Megaflare strategy 
+Exactly the same as Ventus (the EXP rewards are lower since the world level is 6).
+
+Method 2: EXP Walker
+Exactly the same as Terra.
+
+Method 3: Never Land + Mickey's D-link
+Exactly the same as Ventus.
+
+Method 4: Deep Space + Thundaga
+ - Keyblade: Your keyblade with the highest Magic stat
+ - Required commands: Thundaga x3 (to defeat enemies), Thundaga Shot x3 (to defeat enemies), Victory Pose x2, Firewheel
+ - Required abilities: Thunder Boost x3. Magic Haste x5, Reload Boost, EXP Chance (and maybe Defender, Second Chance and Once More for safety)
+ - Disable the following abilities: Treasure Magnet (to avoid drawing HP orbs to yourself), HP Prize Plus (to avoid generating more HP orbs), HP Boost (to have lower base HP), EXP Walker (this ability ruins how Victory Pose works)
+ - Location: Launch Deck, where you fought Captain Gantu (land on Machinery Bay Access)
+
+This method is one that I came across years ago with the PS3 release and I haven't tested it since, but it should work (especially if you are tired of doing the other 2 methods). As with the Radiant Garden method, you want to get your HP down to 25%. Since Aqua doesn't have access to Sacrifice, you need to get hit until you are at low health. I recommend killing the first wave of enemies at the Launch Deck and then let the second wave (with multiple strong enemies) beat you up.
+
+From Machinery Bay Access, go to the Launch Deck and use Thundaga against the first wave. Get relatively far to avoid picking up HP orbs, then use Thundaga / Thundaga Shot against the subsequent waves (remember to lock on on a centered enemy before using Thundaga Shot). Use Victory Pose after defeating Tank Topplers for extra EXP. There are 5 total waves in the middle, after which a Blobmob will appear. The first version should be easy to defeat with Firewheel, then use Thundaga /Thundaga Shot to defeat its smaller versions. You can even use Victory Pose while it divides itself.
+	How to unlock Pete's D-Link - "Justice & Dark" achievement
+	After beating the story in Disney Town, play the Command Board via the main menu* and aim for special panels (the purple ones). There is a possibility that, instead of triggering the special event of that board, you will trigger a special event with Pete. Complete that Command Board game and you will unlock this D-Link.
+
+* This cannot be triggered in Command Board games at the Mirage Arena.
+	How to reach 140 points in the Sticker Album
+	In order to complete the Sticker Album, you need to receive 140 points, which can only be achieved by arranging the stickers in a certain manner. Whenever you place a sticker, it will do a special noise if you place it in the correct place.
+
+If you need help figuring out where each sticker goes, check the reference images at the KHWiki.
+	General tips for endgame content / optional bosses
+	 - Highly recommended abilities: Second Chance, Once More, Leaf Bracer, Attack Haste x5, Magic Haste x5
+ - Recommended abilities: all blue abilities and Damage Syphon
+ - Useful battle commands: Curaga (meld at least 4), Thunder Surge/Fire Surge (the former is more useful since it can trigger the Rhythm Mixer command style), Mine commands (I usually prefer Mine Square over Mine Shield)
+ - Useful movement commands: elemental movement commands (Firewheel, Thunder Roll, Ice Slide) and Sonic Impact should be avoided; the non-elemental versions (Cartwheel, Dodge Roll) offer a lot of invulneravility frames when used at maximum level, making you almost invincible when dodging enemy attacks (unfortunately, Terra's Slide is not as good)
+ - Useful defense command: make sure to use Renewal Block and Renewal Barrier to heal whenever you block an enemy attack
+ - Even if some enemies are immune or resistant to Shotlocks, these can be helpful as a lengthy invulnerability window
+	Vanitas Remnant secret boss - "A Mere Shell" achievement
+	Vanitas Remnant is the first secret boss that you unlock in this game after completing the Final Episode. To face him, inspect the mysterious aura in the Badlands (Keyblade Graveyard).
+
+The fight can be kind of difficult, but it is not that bad with a good strategy. To learn proper strategies as well as a way to cheese the fight, I recommend checking out the KHWiki. Very important: don't use Cure spells in this fight; heal yourself with items.
+	Unknown / Mysterious Figure secret boss - "Time's Teller" achievement
+	The Mysterious Figure can be fought in Land of Departure after beating Vanitas Remnant. This fight is much more brutal than Vanitas Remnant's.
+
+The most popular strategy is using a Command Deck with Thunder Surge x4 and Cura/Curaga x4. If you notice that he adopts a blocking stance, don't attack him or he will be healed. Again, for more in-depth knowledge and strategies, I would recommend checking out the KHWiki.
+	Armor of Eraqus secret boss - "Light's Will" achievement
+	You can fight the Armor of Eraqus in the Mirage Arena once you reach Arena Level 28. This Final Mix exclusive boss can pack a punch, but I personally think he's easier to defeat than the other bosses.
+
+Unlike Vanitas Remnant and the Mysterious Figure, the Armor of Eraqus does not counter Shotlocks (which are extremely overpowered) in a way that is detrimental for you, so use them. Thunder Surge and Mine commands are probably your best allies in this fight, which will also help you trigger the hard-hitting Rhythm Mixer command style. Just get familiarized with his moveset (you can learn about it in the KHWiki), and you should be fine.
+	No Heart secret boss - "Darkness's Will" achievement
+	You can fight No Heart in the Mirage Arena once you reach Arena Level 30. This Final Mix exclusive boss hits very hard, so prepare well (level up, use powerful keyblades, etc).
+
+Like the Armor of Eraqus, he does not have a way to counter Shotlocks in a way that is detrimental for you, so use them to deal great damage. Also, bring many Cure commands and at least one stack of Potions, in case you need to heal while all your Cure commands are in cooldown. Other than that, follow the usual strategies: Thunder Surge can help you deal damage with some invulneravility frames, while Mines can help dish out damage even while you are under attack; counterattacks are also a great way to deal damage and fill the command gauge quickly.
+
+This foe is probably the strongest in the game, so make sure to learn his moves to avoid defeat. This KHWiki page lists all of his attacks.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Kingdom Hearts Birth by Sleep Final Mix".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you haven't crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see only the Dalmatians located in Hollow Bastion, you should click on the filter icon next to the "World" column, clear the filter and select "Hollow Bastion" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	July 20, 2024	Initial release.
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS FINAL MIX Checklist
+
+KINGDOM HEARTS Re: Chain of Memories Checklist
+
+KINGDOM HEARTS II FINAL MIX Checklist
+
+KINGDOM HEARTS Dream Drop Distance Checklist
+
+KINGDOM HEARTS 0.2 Birth by Sleep -A fragmentary passage- Checklist
+
+KINGDOM HEARTS III Re Mind Checklist
+
+[COMING SOON] KINGDOM HEARTS Melody of Memory Checklist
