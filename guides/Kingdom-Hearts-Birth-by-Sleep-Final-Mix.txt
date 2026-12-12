@@ -1,0 +1,887 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+		 IMPORTANT
+		The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+
+
+
+		 MAKE A COPY 
+
+
+
+
+
+		GUIDE BY	VERSION	LAST UPDATE
+		xenodusk	1.00	July 20, 2024
+
+		If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Terra's Reports
+	Secret Reports		Game Records
+	Character Files		The Unversed
+	Ice Cream Guide		Command Collection
+	Treasures        		Sticker Album
+	Ventus's Reports
+	Secret Reports		Game Records
+	Character Files		The Unversed
+	Ice Cream Guide		Command Collection
+	Treasures        		Sticker Album
+	Aqua's Reports
+	Secret Reports		Game Records
+	Character Files		The Unversed
+	Ice Cream Guide		Command Collection
+	Treasures        		Sticker Album
+	Other
+	More Tips		Unversed Missions
+	Ice Cream Ingredients		Finish Commands
+	Mirage Arena		In-game trophies
+
+=== Achievements ===
+	ACHIEVEMENTS			0/46 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	Birth by Sleep Master	Obtain all trophies. (PS3/PS4 only)
+FALSE		Gold	Critical Competitor	Clear game on Critical.
+FALSE		Gold	The Lost Chapter	Complete the secret episode.
+FALSE		Silver	The Vessel	Clear Terra's story mode.
+FALSE		Silver	The Dormant	Clear Ventus's story mode.
+FALSE		Silver	The Seeker	Clear Aqua's story mode.
+FALSE		Silver	Connected Hearts	Complete the final episode.
+FALSE		Silver	A Mere Shell	Defeat the Vanitas Remnant.
+FALSE		Silver	Time's Teller	Defeat the Unknown.
+FALSE		Silver	Darkness's Will	Defeat No Heart.
+FALSE		Silver	Light's Will	Defeat Armor of Eraqus.
+FALSE		Silver	Savage Slayer	Complete all Unversed battle missions with the highest rank.
+FALSE		Silver	Profiler	Collect all Secret Reports.
+FALSE		Silver	Collector	Collect all stickers.
+FALSE		Bronze	The Adventurer: Terra	Complete Reports with Terra.
+FALSE		Bronze	The Adventurer: Ventus	Complete Reports with Ventus.
+FALSE		Bronze	The Adventurer: Aqua	Complete Reports with Aqua.
+FALSE		Bronze	Perfect Shot	Use Shotlock 50 times.
+FALSE		Bronze	Justice & Dark	Use the Pete D-Link 10 times.
+FALSE		Bronze	D.J.	Use the Rhythm Mixer Command Style 20 times.
+FALSE		Bronze	The Warrior: Terra	Learn all of Terra's Finish Commands.
+FALSE		Bronze	The Warrior: Ventus	Learn all of Ventus's Finish Commands.
+FALSE		Bronze	The Warrior: Aqua	Learn all of Aqua's Finish Commands.
+FALSE		Bronze	Musclehead	Unleash Break Time with Terra.
+FALSE		Bronze	B-Boy	Unleash Break Time with Ventus.
+FALSE		Bronze	Majorette	Unleash Break Time with Aqua.
+FALSE		Bronze	Pâtissier	Create all flavors of ice cream.
+FALSE		Bronze	Command Board Conqueror	Win each playable Command Board.
+FALSE		Bronze	Maestro	Obtain a Fantastic rating for each song in Ice Cream Beat Master Mode.
+FALSE		Bronze	Rapid Racer	Finish first in all Rumble Racing courses.
+FALSE		Bronze	Fantasista	Beat all opponents in Fruitball.
+FALSE		Bronze	The Journey Begins	Clear the prologue, "The Land of Departure."
+FALSE		Bronze	Pursuit of Truth	Clear the Mysterious Tower episode of Terra's story.
+FALSE		Bronze	Defying Darkness	Clear the Disney Town episode of Terra's story.
+FALSE		Bronze	Entrusting Power	Clear the Destiny Islands episode of Terra's story.
+FALSE		Bronze	Encounters	Clear the Badlands episode of Ventus's story.
+FALSE		Bronze	A Moment of Rest	Clear the Disney Town episode of Ventus's story.
+FALSE		Bronze	A Friend in Need	Clear the Mysterious Tower episode of Ventus's story.
+FALSE		Bronze	Drifting Apart	Clear the Radiant Garden episode of Aqua's story.
+FALSE		Bronze	Hopeful Hearts	Clear the Destiny Islands episode of Aqua's story.
+FALSE		Bronze	Pawn of the Arena	Complete all one-star missions in the Mirage Arena.
+FALSE		Bronze	Knight of the Arena	Complete all two-star missions in the Mirage Arena.
+FALSE		Bronze	Queen of the Arena	Complete all three-star missions in the Mirage Arena.
+FALSE		Bronze	King of the Arena	Complete all four-star missions in the Mirage Arena.
+FALSE		Bronze	Keepers of the Arena	Win the Keepers of the Arena battle in the Mirage Arena.
+FALSE		Bronze	Villains' Vendetta	Win the Villains' Vendetta battle in the Mirage Arena.
+
+=== Secret Reports ===
+	Profiler	0/13 obtained  
+
+✓	Item	How to get it
+FALSE	Xehanort's Letter	Obtained during Ventus's story
+FALSE	Xehanort's Report I	Chest in the Launch Deck (Deep Space) with Ventus
+FALSE	Xehanort's Report II	Obtained during Terra's story
+FALSE	Xehanort's Report III	Chest in Merlin's House (Radiant Garden) with Aqua
+FALSE	Xehanort's Report IV	Obtained during Aqua's story
+FALSE	Xehanort's Report V	Complete Sinister Sentinel at the Mirage Arena with Terra
+FALSE	Xehanort's Report VI	Obtained during Aqua's story
+FALSE	Xehanort's Report VII	Obtained during Aqua's story
+FALSE	Xehanort's Report VIII	Obtained during Terra's story
+FALSE	Xehanort's Report IX	Obtained during Ventus's story
+FALSE	Xehanort's Report X	Obtained during Ventus's story
+FALSE	Xehanort's Report XI	Obtained during Terra's story
+FALSE	Xehanort's Report XII	Chest in the Seat of War (Keyblade Graveyard) with Ventus
+
+=== Game Records (Terra) ===
+	Game Records (Terra)		0/91 completed  
+
+✓	Category	World	Entry
+	Arena Missions
+FALSE	Medals	Mirage Arena	Collect 300 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 1,000 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 3,333 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 5,555 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 7,777 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 9,999 medals during the game.
+FALSE	Arena Mode	Mirage Arena	Complete "Day of Reckoning."
+FALSE	Arena Mode	Mirage Arena	Complete "Wheels of Misfortune."
+FALSE	Arena Mode	Mirage Arena	Complete "Risky Riches."
+FALSE	Arena Mode	Mirage Arena	Complete "Weaver Fever."
+FALSE	Arena Mode	Mirage Arena	Complete "Sinister Sentinel."
+FALSE	Arena Mode	Mirage Arena	Complete "Dead Ringer."
+FALSE	Arena Mode	Mirage Arena	Complete "Combined Threat."
+FALSE	Arena Mode	Mirage Arena	Complete "Treasure Tussle."
+FALSE	Arena Mode	Mirage Arena	Complete "Harsh Punishment.
+FALSE	Arena Mode	Mirage Arena	Complete "A Time to Chill."
+FALSE	Arena Mode	Mirage Arena	Complete "Copycat Crisis."
+FALSE	Arena Mode	Mirage Arena	Complete "Keepers of the Arena."
+FALSE	Arena Mode	Mirage Arena	Complete "Monster of the Sea."
+FALSE	Arena Mode	Mirage Arena	Complete "Villains' Vendetta."
+FALSE	Arena Mode	Mirage Arena	Complete "Light's Lessons."
+FALSE	Rumble Racing	Mirage Arena	Country Chase: Finish five laps in 2 minutes 30 seconds.
+FALSE	Rumble Racing	Mirage Arena	Disney Drive: Finish five laps in 5 minutes.
+FALSE	Rumble Racing	Mirage Arena	Grand Spree: Finish five laps in 5 minutes.
+FALSE	Rumble Racing	Mirage Arena	Castle Circuit: Finish five laps in 5 minutes 30 seconds.
+FALSE	The Command Board	Mirage Arena	Win a Command Board game.
+FALSE	The Command Board	Mirage Arena	Win 3 Command Board games.
+FALSE	The Command Board	Mirage Arena	Win 5 Command Board games.
+FALSE	The Command Board	Mirage Arena	Win 7 Command Board games.
+	Mini-games
+FALSE	The Command Board	-	Keyblade Board
+FALSE	The Command Board	-	Royal Board
+FALSE	The Command Board	-	Spaceship Board
+FALSE	The Command Board	-	Toon Board
+FALSE	The Command Board	-	Hunny Pot Board
+FALSE	The Command Board	-	Skull Board
+FALSE	The Command Board	-	Secret Board
+FALSE	Ice Cream Beat	Disney Town	It's a Small World: Beginner
+FALSE	Ice Cream Beat	Disney Town	It's a Small World: Master
+FALSE	Ice Cream Beat	Disney Town	Blast Away! -Gummi Ship II-: Beginner
+FALSE	Ice Cream Beat	Disney Town	Blast Away! -Gummi Ship II-: Master
+FALSE	Ice Cream Beat	Disney Town	Dessert Paradise: Beginner
+FALSE	Ice Cream Beat	Disney Town	Dessert Paradise: Master
+FALSE	Ice Cream Beat	Disney Town	Destiny Islands: Beginner
+FALSE	Ice Cream Beat	Disney Town	Destiny Islands: Master
+FALSE	Ice Cream Beat	Disney Town	Hand in Hand: Beginner
+FALSE	Ice Cream Beat	Disney Town	Hand in Hand: Master
+FALSE	Rumble Racing	Disney Town	Country Chase
+FALSE	Rumble Racing	Disney Town	Disney Drive
+FALSE	Rumble Racing	Disney Town	Grand Spree
+FALSE	Rumble Racing	Disney Town	Castle Circuit
+FALSE	Fruitball	Disney Town	Vs. Bruisers
+FALSE	Fruitball	Disney Town	Vs. Chip & Dale
+FALSE	Fruitball	Disney Town	Vs. Captain Dark
+FALSE	Break the Urns	Olympus Coliseum	-
+	Hit Counts
+FALSE	Dimension Links	-	Ventus: Finish
+FALSE	Dimension Links	-	Aqua: Finish
+FALSE	Dimension Links	-	Cinderella: Dream Sparkle
+FALSE	Dimension Links	-	Maleficent: Thunderchaser
+FALSE	Dimension Links	-	Zack: Hero's Entrance
+FALSE	Dimension Links	-	Experiment 626: Random Beam
+FALSE	Dimension Links	-	Peter Pan: Swordbill
+FALSE	Dimension Links	-	Pete: Fruit Shot
+FALSE	Dimension Links	-	Ventus: Air Dive
+FALSE	Dimension Links	-	Aqua: Magic Volley
+FALSE	Dimension Links	-	Cinderella: Miracle Dance
+FALSE	Dimension Links	-	Maleficent: Dragonfire
+FALSE	Dimension Links	-	Zack: Hero's Pride
+FALSE	Dimension Links	-	Experiment 626: Ohana Beat
+FALSE	Dimension Links	-	Peter Pan: Barrel Roll
+FALSE	Dimension Links	-	Pete: Rumble Rave
+FALSE	Shotlock Commands	-	Meteor Shower
+FALSE	Shotlock Commands	-	Flame Salvo
+FALSE	Shotlock Commands	-	Chaos Snake
+FALSE	Shotlock Commands	-	Dark Volley
+FALSE	Shotlock Commands	-	Ragnarok
+FALSE	Shotlock Commands	-	Thunderstorm
+FALSE	Shotlock Commands	-	Bio Barrage
+FALSE	Shotlock Commands	-	Photon Charge
+FALSE	Shotlock Commands	-	Absolute Zero
+FALSE	Shotlock Commands	-	Lightning Ray
+FALSE	Shotlock Commands	-	Sonic Shadow
+FALSE	Shotlock Commands	-	Ultima Cannon
+	Unversed Missions
+FALSE	Flame Box	Enchanted Dominion	-
+FALSE	Lone Runner	Castle of Dreams	-
+FALSE	Vitality Vial	Dwarf Woodlands	-
+FALSE	Belly Balloon	Radiant Garden	-
+FALSE	Ringer	Disney Town	-
+FALSE	Jellyshade	Olympus Coliseum	-
+FALSE	Gluttonous Goo	Deep Space	-
+FALSE	Element Cluster	Never Land	-
+FALSE	Floating Flora	Keyblade Graveyard	-
+
+=== Game Records (Ventus) ===
+	Game Records (Ventus)		0/96 completed  
+
+✓	Category	World	Entry
+	Arena Missions
+FALSE	Medals	Mirage Arena	Collect 300 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 1,000 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 3,333 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 5,555 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 7,777 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 9,999 medals during the game.
+FALSE	Arena Mode	Mirage Arena	Complete "Day of Reckoning."
+FALSE	Arena Mode	Mirage Arena	Complete "Wheels of Misfortune."
+FALSE	Arena Mode	Mirage Arena	Complete "Risky Riches."
+FALSE	Arena Mode	Mirage Arena	Complete "Weaver Fever."
+FALSE	Arena Mode	Mirage Arena	Complete "Sinister Sentinel."
+FALSE	Arena Mode	Mirage Arena	Complete "Dead Ringer."
+FALSE	Arena Mode	Mirage Arena	Complete "Combined Threat."
+FALSE	Arena Mode	Mirage Arena	Complete "Treasure Tussle."
+FALSE	Arena Mode	Mirage Arena	Complete "Harsh Punishment.
+FALSE	Arena Mode	Mirage Arena	Complete "A Time to Chill."
+FALSE	Arena Mode	Mirage Arena	Complete "Copycat Crisis."
+FALSE	Arena Mode	Mirage Arena	Complete "Keepers of the Arena."
+FALSE	Arena Mode	Mirage Arena	Complete "Monster of the Sea."
+FALSE	Arena Mode	Mirage Arena	Complete "Villains' Vendetta."
+FALSE	Arena Mode	Mirage Arena	Complete "Light's Lessons."
+FALSE	Rumble Racing	Mirage Arena	Country Chase: Finish five laps in 2 minutes 30 seconds.
+FALSE	Rumble Racing	Mirage Arena	Disney Drive: Finish five laps in 5 minutes.
+FALSE	Rumble Racing	Mirage Arena	Grand Spree: Finish five laps in 5 minutes.
+FALSE	Rumble Racing	Mirage Arena	Castle Circuit: Finish five laps in 5 minutes 30 seconds.
+FALSE	The Command Board	Mirage Arena	Win a Command Board game.
+FALSE	The Command Board	Mirage Arena	Win 3 Command Board games.
+FALSE	The Command Board	Mirage Arena	Win 5 Command Board games.
+FALSE	The Command Board	Mirage Arena	Win 7 Command Board games.
+	Mini-games
+FALSE	The Command Board	-	Keyblade Board
+FALSE	The Command Board	-	Royal Board
+FALSE	The Command Board	-	Spaceship Board
+FALSE	The Command Board	-	Toon Board
+FALSE	The Command Board	-	Hunny Pot Board
+FALSE	The Command Board	-	Skull Board
+FALSE	The Command Board	-	Secret Board
+FALSE	Ice Cream Beat	Disney Town	It's a Small World: Beginner
+FALSE	Ice Cream Beat	Disney Town	It's a Small World: Master
+FALSE	Ice Cream Beat	Disney Town	Blast Away! -Gummi Ship II-: Beginner
+FALSE	Ice Cream Beat	Disney Town	Blast Away! -Gummi Ship II-: Master
+FALSE	Ice Cream Beat	Disney Town	Dessert Paradise: Beginner
+FALSE	Ice Cream Beat	Disney Town	Dessert Paradise: Master
+FALSE	Ice Cream Beat	Disney Town	Destiny Islands: Beginner
+FALSE	Ice Cream Beat	Disney Town	Destiny Islands: Master
+FALSE	Ice Cream Beat	Disney Town	Hand in Hand: Beginner
+FALSE	Ice Cream Beat	Disney Town	Hand in Hand: Master
+FALSE	Rumble Racing	Disney Town	Country Chase
+FALSE	Rumble Racing	Disney Town	Disney Drive
+FALSE	Rumble Racing	Disney Town	Grand Spree
+FALSE	Rumble Racing	Disney Town	Castle Circuit
+FALSE	Fruitball	Disney Town	Vs. Bruisers
+FALSE	Fruitball	Disney Town	Vs. Chip & Dale
+FALSE	Fruitball	Disney Town	Vs. Captain Justice
+FALSE	Break the Urns	Olympus Coliseum	-
+	Hit Counts
+FALSE	Dimension Links	-	Aqua: Finish
+FALSE	Dimension Links	-	Terra: Finish
+FALSE	Dimension Links	-	Mickey: Lightcharge
+FALSE	Dimension Links	-	Donald: Donald Flare
+FALSE	Dimension Links	-	Goofy: Goofy Spin
+FALSE	Dimension Links	-	Snow White: Sweet Memory
+FALSE	Dimension Links	-	Cinderella: Dream Sparkle
+FALSE	Dimension Links	-	Zack: Hero's Entrance
+FALSE	Dimension Links	-	Experiment 626: Random Beam
+FALSE	Dimension Links	-	Peter Pan: Swordbill
+FALSE	Dimension Links	-	Pete: Fruit Shot
+FALSE	Dimension Links	-	Aqua: Magic Volley
+FALSE	Dimension Links	-	Terra: Landbreaker
+FALSE	Dimension Links	-	Mickey: Faithcharge
+FALSE	Dimension Links	-	Donald: Cosmic Donald
+FALSE	Dimension Links	-	Goofy: Goofy Turbo
+FALSE	Dimension Links	-	Snow White: Sweet Seven
+FALSE	Dimension Links	-	Cinderella: Miracle Dance
+FALSE	Dimension Links	-	Zack: Hero's Pride
+FALSE	Dimension Links	-	Experiment 626: Ohana Beat
+FALSE	Dimension Links	-	Peter Pan: Barrel Roll
+FALSE	Dimension Links	-	Pete: Rumble Rave
+FALSE	Shotlock Commands	-	Meteor Shower
+FALSE	Shotlock Commands	-	Flame Salvo
+FALSE	Shotlock Commands	-	Chaos Snake
+FALSE	Shotlock Commands	-	Ragnarok
+FALSE	Shotlock Commands	-	Thunderstorm
+FALSE	Shotlock Commands	-	Bio Barrage
+FALSE	Shotlock Commands	-	Pulse Bomb
+FALSE	Shotlock Commands	-	Photon Charge
+FALSE	Shotlock Commands	-	Absolute Zero
+FALSE	Shotlock Commands	-	Lightning Ray
+FALSE	Shotlock Commands	-	Multivortex
+	Unversed Missions
+FALSE	Flame Box	Enchanted Dominion	-
+FALSE	Lone Runner	Castle of Dreams	-
+FALSE	Vitality Vial	Dwarf Woodlands	-
+FALSE	Belly Balloon	Radiant Garden	-
+FALSE	Ringer	Disney Town	-
+FALSE	Jellyshade	Olympus Coliseum	-
+FALSE	Gluttonous Goo	Deep Space	-
+FALSE	Element Cluster	Never Land	-
+FALSE	Floating Flora	Keyblade Graveyard	-
+
+=== Game Records (Aqua) ===
+	Game Records (Aqua)		0/98 completed  
+
+✓	Category	World	Entry
+	Arena Missions
+FALSE	Medals	Mirage Arena	Collect 300 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 1,000 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 3,333 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 5,555 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 7,777 medals during the game.
+FALSE	Medals	Mirage Arena	Collect 9,999 medals during the game.
+FALSE	Arena Mode	Mirage Arena	Complete "Day of Reckoning."
+FALSE	Arena Mode	Mirage Arena	Complete "Wheels of Misfortune."
+FALSE	Arena Mode	Mirage Arena	Complete "Risky Riches."
+FALSE	Arena Mode	Mirage Arena	Complete "Weaver Fever."
+FALSE	Arena Mode	Mirage Arena	Complete "Sinister Sentinel."
+FALSE	Arena Mode	Mirage Arena	Complete "Dead Ringer."
+FALSE	Arena Mode	Mirage Arena	Complete "Combined Threat."
+FALSE	Arena Mode	Mirage Arena	Complete "Treasure Tussle."
+FALSE	Arena Mode	Mirage Arena	Complete "Harsh Punishment.
+FALSE	Arena Mode	Mirage Arena	Complete "A Time to Chill."
+FALSE	Arena Mode	Mirage Arena	Complete "Copycat Crisis."
+FALSE	Arena Mode	Mirage Arena	Complete "Keepers of the Arena."
+FALSE	Arena Mode	Mirage Arena	Complete "Monster of the Sea."
+FALSE	Arena Mode	Mirage Arena	Complete "Villains' Vendetta."
+FALSE	Arena Mode	Mirage Arena	Complete "Light's Lessons."
+FALSE	Rumble Racing	Mirage Arena	Country Chase: Finish five laps in 2 minutes 30 seconds.
+FALSE	Rumble Racing	Mirage Arena	Disney Drive: Finish five laps in 5 minutes.
+FALSE	Rumble Racing	Mirage Arena	Grand Spree: Finish five laps in 5 minutes.
+FALSE	Rumble Racing	Mirage Arena	Castle Circuit: Finish five laps in 5 minutes 30 seconds.
+FALSE	The Command Board	Mirage Arena	Win a Command Board game.
+FALSE	The Command Board	Mirage Arena	Win 3 Command Board games.
+FALSE	The Command Board	Mirage Arena	Win 5 Command Board games.
+FALSE	The Command Board	Mirage Arena	Win 7 Command Board games.
+	Mini-games
+FALSE	The Command Board	-	Keyblade Board
+FALSE	The Command Board	-	Royal Board
+FALSE	The Command Board	-	Spaceship Board
+FALSE	The Command Board	-	Toon Board
+FALSE	The Command Board	-	Hunny Pot Board
+FALSE	The Command Board	-	Skull Board
+FALSE	The Command Board	-	Secret Board
+FALSE	Ice Cream Beat	Disney Town	It's a Small World: Beginner
+FALSE	Ice Cream Beat	Disney Town	It's a Small World: Master
+FALSE	Ice Cream Beat	Disney Town	Blast Away! -Gummi Ship II-: Beginner
+FALSE	Ice Cream Beat	Disney Town	Blast Away! -Gummi Ship II-: Master
+FALSE	Ice Cream Beat	Disney Town	Dessert Paradise: Beginner
+FALSE	Ice Cream Beat	Disney Town	Dessert Paradise: Master
+FALSE	Ice Cream Beat	Disney Town	Destiny Islands: Beginner
+FALSE	Ice Cream Beat	Disney Town	Destiny Islands: Master
+FALSE	Ice Cream Beat	Disney Town	Hand in Hand: Beginner
+FALSE	Ice Cream Beat	Disney Town	Hand in Hand: Master
+FALSE	Rumble Racing	Disney Town	Country Chase
+FALSE	Rumble Racing	Disney Town	Disney Drive
+FALSE	Rumble Racing	Disney Town	Grand Spree
+FALSE	Rumble Racing	Disney Town	Castle Circuit
+FALSE	Fruitball	Disney Town	Vs. Bruisers
+FALSE	Fruitball	Disney Town	Vs. Chip & Dale
+FALSE	Fruitball	Disney Town	Vs. Captain Justice
+FALSE	Fruitball	Disney Town	Vs. Shoegazers
+FALSE	Break the Urns	Olympus Coliseum	-
+	Hit Counts
+FALSE	Dimension Links	-	Ventus: Finish
+FALSE	Dimension Links	-	Terra: Finish
+FALSE	Dimension Links	-	Mickey: Lightcharge
+FALSE	Dimension Links	-	Donald: Donald Flare
+FALSE	Dimension Links	-	Goofy: Goofy Spin
+FALSE	Dimension Links	-	Snow White: Sweet Memory
+FALSE	Dimension Links	-	Cinderella: Dream Sparkle
+FALSE	Dimension Links	-	Zack: Hero's Entrance
+FALSE	Dimension Links	-	Experiment 626: Random Beam
+FALSE	Dimension Links	-	Peter Pan: Swordbill
+FALSE	Dimension Links	-	Pete: Fruit Shot
+FALSE	Dimension Links	-	Ventus: Air Dive
+FALSE	Dimension Links	-	Terra: Landbreaker
+FALSE	Dimension Links	-	Mickey: Faithcharge
+FALSE	Dimension Links	-	Donald: Cosmic Donald
+FALSE	Dimension Links	-	Goofy: Goofy Turbo
+FALSE	Dimension Links	-	Snow White: Sweet Seven
+FALSE	Dimension Links	-	Cinderella: Miracle Dance
+FALSE	Dimension Links	-	Zack: Hero's Pride
+FALSE	Dimension Links	-	Experiment 626: Ohana Beat
+FALSE	Dimension Links	-	Peter Pan: Barrel Roll
+FALSE	Dimension Links	-	Pete: Rumble Rave
+FALSE	Shotlock Commands	-	Meteor Shower
+FALSE	Shotlock Commands	-	Flame Salvo
+FALSE	Shotlock Commands	-	Chaos Snake
+FALSE	Shotlock Commands	-	Bubble Blaster
+FALSE	Shotlock Commands	-	Ragnarok
+FALSE	Shotlock Commands	-	Thunderstorm
+FALSE	Shotlock Commands	-	Bio Barrage
+FALSE	Shotlock Commands	-	Prism Rain
+FALSE	Shotlock Commands	-	Photon Charge
+FALSE	Shotlock Commands	-	Absolute Zero
+FALSE	Shotlock Commands	-	Lightning Ray
+FALSE	Shotlock Commands	-	Lightbloom
+	Unversed Missions
+FALSE	Flame Box	Enchanted Dominion	-
+FALSE	Lone Runner	Castle of Dreams	-
+FALSE	Vitality Vial	Dwarf Woodlands	-
+FALSE	Belly Balloon	Radiant Garden	-
+FALSE	Ringer	Disney Town	-
+FALSE	Jellyshade	Olympus Coliseum	-
+FALSE	Gluttonous Goo	Deep Space	-
+FALSE	Element Cluster	Never Land	-
+FALSE	Floating Flora	Keyblade Graveyard	-
+
+=== Unversed Missions ===
+	Savage Slayer			0/9 completed  
+
+✓	Unversed	World	Area	Max rank requirement
+FALSE	Flame Box	Enchanted Dominion	Waterside	Destroy at least 30 fireballs
+FALSE	Lone Runner	Castle of Dreams	Ballroom (T/A)
+Wardrobe Room (V)	Defeat at least 30 Lone Runners
+FALSE	Vitality Vial	Dwarf Woodlands	Underground Waterway (T/A)
+Mine (V)	Survive for 2 minutes or longer
+FALSE	Belly Balloon	Radiant Garden	Outer Gardens (T/V)
+Central Square (A)	Completely decrease the gas gauge within 1 minute
+FALSE	Ringer	Disney Town	Raceway	Defeat 40 Ringers within the time limit
+FALSE	Jellyshade	Olympus Coliseum	Town Near Thebes	Defeat 300 Jellyshades within 30 seconds
+FALSE	Gluttonous Goo	Deep Space	Launch Deck	Collect 90 or more orbs within the time limit
+FALSE	Element Cluster	Never Land	Indian Camp	Attack the Element Cluster with the corresponding magic elements 70 times or more
+FALSE	Floating Flora	Keyblade Graveyard	Seat of War	Collect 350 orbs or more
+
+=== Characters (Terra) ===
+	Character Files (Terra)	0/58 completed  
+
+✓	Character	How to unlock it
+	Main Characters
+FALSE	Terra	Obtained during the story.
+FALSE	Ventus	Obtained during the story.
+FALSE	Aqua	Obtained during the story.
+FALSE	Master Eraqus	Obtained during the story.
+FALSE	Master Xehanort	Obtained during the story.
+FALSE	Yen Sid	Obtained during the story.
+FALSE	King Mickey	Obtained during the story.
+FALSE	The Masked Boy	Obtained during the story.
+FALSE	Vanitas	Obtained during the story.
+FALSE	Vanitas Remnant	Defeat the Vanitas Remnant in Keyblade Graveyard. See More Tips.
+FALSE	Braig	Obtained during the story.
+FALSE	Unknown	Defeat the Unknown in Land of Departure. See More Tips.
+FALSE	Armor of Eraqus	Complete "Light's Lessons" at the Mirage Arena. See More Tips.
+FALSE	No Heart	Complete "Peering into Darkness" at the Mirage Arena. See More Tips.
+	Castle of Dreams
+FALSE	Cinderella	Obtained during the story.
+FALSE	Prince Charming	Obtained during the story.
+FALSE	The Fairy Godmother	Obtained during the story.
+FALSE	Lady Tremaine	Obtained during the story.
+FALSE	Anastasia	Obtained during the story.
+FALSE	Drizella	Obtained during the story.
+FALSE	The Grand Duke	Obtained during the story.
+	Dwarf Woodlands
+FALSE	Snow White	Obtained during the story.
+FALSE	The Queen	Obtained during the story.
+FALSE	Spirit of the Magic Mirror	Obtained during the story.
+	Enchanted Dominion
+FALSE	Princess Aurora	Obtained during the story.
+FALSE	Maleficent	Obtained during the story.
+	Radiant Garden
+FALSE	Merlin	Obtained during the story.
+	Disney Town
+FALSE	Queen Minnie	Obtained during the story.
+FALSE	Chip	Obtained during the story.
+FALSE	Dale	Obtained during the story.
+FALSE	Huey	Obtained during the story.
+FALSE	Dewey	Obtained during the story.
+FALSE	Louie	Obtained during the story.
+FALSE	Horace Horsecollar	Obtained during the story.
+FALSE	Captain Dark	Obtained during the story.
+FALSE	Pluto	Obtained during the story.
+	Olympus Coliseum
+FALSE	Hercules	Obtained during the story.
+FALSE	Philoctetes	Obtained during the story.
+FALSE	Hades	Obtained during the story.
+FALSE	Zack	Obtained during the story.
+	Deep Space
+FALSE	Experiment 626 (Stitch)	Obtained during the story.
+FALSE	Dr. Jumba Jookiba	Obtained during the story.
+FALSE	The Grand Councilwoman	Obtained during the story.
+FALSE	Experiment 221 (Sparky)	Obtained during the story.
+FALSE	Captain Gantu	Obtained during the story.
+	Destiny Islands
+FALSE	Sora	Obtained during the story.
+FALSE	Riku	Obtained during the story.
+	Never Land
+FALSE	Peter Pan	Obtained during the story.
+FALSE	Tinker Bell	Obtained during the story.
+FALSE	Slightly	Obtained during the story.
+FALSE	Cubby	Obtained during the story.
+FALSE	Captain Hook	Obtained during the story.
+FALSE	Mr. Smee	Obtained during the story.
+FALSE	The Crocodile	Obtained during the story.
+	The Hundred Acre Wood
+FALSE	Winnie the Pooh	Play the Hunny Pot Board.
+FALSE	Tigger	Play the Hunny Pot Board.
+FALSE	Rabbit	Play the Hunny Pot Board.
+	Other
+FALSE	Monstro	Complete "Monster of the Sea" at the Mirage Arena. See More Tips.
+
+=== Characters (Ventus) ===
+	Character Files (Ventus)	0/68 completed  
+
+✓	Character	How to unlock it
+	Main Characters
+FALSE	Ventus	Obtained during the story.
+FALSE	Aqua	Obtained during the story.
+FALSE	Terra	Obtained during the story.
+FALSE	Master Eraqus	Obtained during the story.
+FALSE	Master Xehanort	Obtained during the story.
+FALSE	Yen Sid	Obtained during the story.
+FALSE	King Mickey	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	The Masked Boy	Obtained during the story.
+FALSE	Vanitas	Obtained during the story.
+FALSE	Vanitas Remnant	Defeat the Vanitas Remnant in Keyblade Graveyard. See More Tips.
+FALSE	Unknown	Defeat the Unknown in Land of Departure. See More Tips.
+FALSE	Armor of Eraqus	Complete "Light's Lessons" at the Mirage Arena. See More Tips.
+FALSE	No Heart	Complete "Peering into Darkness" at the Mirage Arena. See More Tips.
+	Castle of Dreams
+FALSE	Cinderella	Obtained during the story.
+FALSE	Jaq	Obtained during the story.
+FALSE	Lucifer	Obtained during the story.
+FALSE	Lady Tremaine	Obtained during the story.
+FALSE	Anastasia	Obtained during the story.
+FALSE	Drizella	Obtained during the story.
+	Dwarf Woodlands
+FALSE	Snow White	Obtained during the story.
+FALSE	Doc	Obtained during the story.
+FALSE	Grumpy	Obtained during the story.
+FALSE	Happy	Obtained during the story.
+FALSE	Sleepy	Obtained during the story.
+FALSE	Bashful	Obtained during the story.
+FALSE	Sneezy	Obtained during the story.
+FALSE	Dopey	Obtained during the story.
+FALSE	Old Peddler Woman	Obtained during the story.
+	Enchanted Dominion
+FALSE	Princess Aurora	Obtained during the story.
+FALSE	Flora	Obtained during the story.
+FALSE	Fauna	Obtained during the story.
+FALSE	Merryweather	Obtained during the story.
+FALSE	Maleficent	Obtained during the story.
+	Radiant Garden
+FALSE	Aeleus	Obtained during the story.
+FALSE	Even	Obtained during the story.
+FALSE	Ienzo	Obtained during the story.
+FALSE	Dilan	Obtained during the story.
+FALSE	Lea	Obtained during the story.
+FALSE	Isa	Obtained during the story.
+FALSE	Scrooge McDuck	Obtained during the story.
+FALSE	Merlin	Obtained during the story.
+	Disney Town
+FALSE	Queen Minnie	Obtained during the story.
+FALSE	Chip	Obtained during the story.
+FALSE	Dale	Obtained during the story.
+FALSE	Huey	Obtained during the story.
+FALSE	Dewey	Obtained during the story.
+FALSE	Louie	Obtained during the story.
+FALSE	Horace Horsecollar	Obtained during the story.
+FALSE	Captain Justice	Obtained during the story.
+FALSE	Pluto	Obtained during the story.
+	Olympus Coliseum
+FALSE	Hercules	Obtained during the story.
+FALSE	Philoctetes	Obtained during the story.
+FALSE	Zack	Obtained during the story.
+	Deep Space
+FALSE	Experiment 626 (Stitch)	Obtained during the story.
+FALSE	Captain Gantu	Obtained during the story.
+	Never Land
+FALSE	Peter Pan	Obtained during the story.
+FALSE	Tinker Bell	Obtained during the story.
+FALSE	Slightly	Obtained during the story.
+FALSE	Cubby	Obtained during the story.
+FALSE	Captain Hook	Obtained during the story.
+FALSE	Mr. Smee	Obtained during the story.
+FALSE	The Crocodile	Obtained during the story.
+	The Hundred Acre Wood
+FALSE	Winnie the Pooh	Play the Hunny Pot Board.
+FALSE	Tigger	Play the Hunny Pot Board.
+FALSE	Rabbit	Play the Hunny Pot Board.
+	Other
+FALSE	Monstro	Complete "Monster of the Sea" at the Mirage Arena. See More Tips.
+
+=== Characters (Aqua) ===
+	Character Files (Aqua)	0/82 completed  
+
+✓	Character	How to unlock it
+	Main Characters
+FALSE	Aqua	Obtained during the story.
+FALSE	Ventus	Obtained during the story.
+FALSE	Terra	Obtained during the story.
+FALSE	Master Eraqus	Obtained during the story.
+FALSE	Master Xehanort	Obtained during the story.
+FALSE	Yen Sid	Obtained during the story.
+FALSE	King Mickey	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	The Masked Boy	Obtained during the story.
+FALSE	Vanitas	Obtained during the story.
+FALSE	Vanitas Remnant	Defeat the Vanitas Remnant in Keyblade Graveyard. See More Tips.
+FALSE	Unknown	Defeat the Unknown in Land of Departure. See More Tips.
+(You need to fight him during Aqua's story; he will be unavailable during the Final Episode)
+FALSE	Armor of Eraqus	Complete "Light's Lessons" at the Mirage Arena. See More Tips.
+FALSE	No Heart	Complete "Peering into Darkness" at the Mirage Arena. See More Tips.
+	Castle of Dreams
+FALSE	Cinderella	Obtained during the story.
+FALSE	Prince Charming	Obtained during the story.
+FALSE	The Fairy Godmother	Obtained during the story.
+FALSE	Lady Tremaine	Obtained during the story.
+FALSE	Anastasia	Obtained during the story.
+FALSE	Drizella	Obtained during the story.
+FALSE	Jaq	Obtained during the story.
+FALSE	The Grand Duke	Obtained during the story.
+	Dwarf Woodlands
+FALSE	Snow White	Obtained during the story.
+FALSE	The Prince	Obtained during the story.
+FALSE	Doc	Obtained during the story.
+FALSE	Grumpy	Obtained during the story.
+FALSE	Happy	Obtained during the story.
+FALSE	Sleepy	Obtained during the story.
+FALSE	Bashful	Obtained during the story.
+FALSE	Sneezy	Obtained during the story.
+FALSE	Dopey	Obtained during the story.
+FALSE	The Witch	Obtained during the story.
+FALSE	Spirit of the Magic Mirror	Obtained during the story.
+	Enchanted Dominion
+FALSE	Princess Aurora	Obtained during the story.
+FALSE	Prince Phillip	Obtained during the story.
+FALSE	Flora	Obtained during the story.
+FALSE	Fauna	Obtained during the story.
+FALSE	Merryweather	Obtained during the story.
+FALSE	Maleficent	Obtained during the story.
+FALSE	Dragon	Obtained during the story.
+	Radiant Garden
+FALSE	Kairi	Obtained during the story.
+FALSE	Kairi's Grandma	Obtained during the story.
+FALSE	Scrooge McDuck	Obtained during the story.
+FALSE	Merlin	Obtained during the story.
+	Disney Town
+FALSE	Queen Minnie	Obtained during the story.
+FALSE	Daisy Duck	Obtained during the story.
+FALSE	Chip	Obtained during the story.
+FALSE	Dale	Obtained during the story.
+FALSE	Huey	Obtained during the story.
+FALSE	Dewey	Obtained during the story.
+FALSE	Louie	Obtained during the story.
+FALSE	Horace Horsecollar	Obtained during the story.
+FALSE	Captain Justice	Obtained during the story.
+FALSE	Captain Dark	Obtained during the story.
+FALSE	Enchanted Brooms	Obtained during the story.
+FALSE	Pluto	Obtained during the story.
+	Olympus Coliseum
+FALSE	Hercules	Obtained during the story.
+FALSE	Philoctetes	Obtained during the story.
+FALSE	Hades	Obtained during the story.
+FALSE	The Ice Colossus	Obtained during the story.
+FALSE	Zack	Obtained during the story.
+	Deep Space
+FALSE	Experiment 626 (Stitch)	Obtained during the story.
+FALSE	Dr. Jumba Jookiba	Obtained during the story.
+FALSE	The Grand Councilwoman	Obtained during the story.
+FALSE	Captain Gantu	Obtained during the story.
+	Destiny Islands
+FALSE	Sora	Obtained during the story.
+FALSE	Riku	Obtained during the story.
+	Never Land
+FALSE	Peter Pan	Obtained during the story.
+FALSE	Tinker Bell	Obtained during the story.
+FALSE	Slightly	Obtained during the story.
+FALSE	Cubby	Obtained during the story.
+FALSE	Captain Hook	Obtained during the story.
+FALSE	Mr. Smee	Obtained during the story.
+FALSE	The Crocodile	Obtained during the story.
+	The Hundred Acre Wood
+FALSE	Winnie the Pooh	Play the Hunny Pot Board.
+FALSE	Tigger	Play the Hunny Pot Board.
+FALSE	Rabbit	Play the Hunny Pot Board.
+	Other
+FALSE	Monstro	Complete "Monster of the Sea" at the Mirage Arena. See More Tips.
+FALSE	Shadow	Fight this enemy in the Secret Episode.
+(Not required for the achievement)
+FALSE	Neoshadow	Fight this enemy in the Secret Episode.
+(Not required for the achievement)
+FALSE	Darkball	Fight this enemy in the Secret Episode.
+(Not required for the achievement)
+
+=== Unversed (Terra) ===
+	The Unversed (Terra)	0/42 completed  
+
+✓	Enemy	Location
+FALSE	Flood	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Scrapper	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Bruiser	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Red Hot Chili	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Monotrucker	Olympus Coliseum, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Thornbite	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Shoegazer	Castle of Dreams, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Spiderchest	Dwarf Woodlands, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Archraven	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Hareraiser	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Jellyshade	Olympus Coliseum, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Tank Toppler	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Vile Phial	Disney Town, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Sonic Blaster	Deep Space, "Combined Threat" at the Mirage Arena, and more
+FALSE	Triple Wrecker	Never Land, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Wild Bruiser	Never Land, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Blue Sea Salt	Radiant Garden, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Yellow Mustard	Olympus Coliseum, "Combined Threat" at the Mirage Arena, and more
+FALSE	Mandrake	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Buckle Bruiser	Olympus Coliseum, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Chrono Twister	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Axe Flapper	Olympus Coliseum, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Prize Pod	Most worlds, "Risky Riches" at the Mirage Arena, and more
+FALSE	Blobmob	Deep Space, Never Land
+FALSE	Glidewinder	Deep Space
+FALSE	Flame Box	Enchanted Dominion
+FALSE	Lone Runner	Castle of Dreams
+FALSE	Vitality Vial	Dwarf Woodlands
+FALSE	Belly Balloon	Radiant Garden
+FALSE	Ringer	Disney Town
+FALSE	Gluttonous Goo	Deep Space
+FALSE	Element Cluster	Never Land
+FALSE	Jellyshade	Olympus Coliseum
+FALSE	Floating Flora	The Keyblade Graveyard
+FALSE	Symphony Master	Castle of Dreams
+FALSE	Wheel Master	Enchanted Dominion
+FALSE	Trinity Armor	Radiant Garden
+FALSE	Mimic Master	"Dead Ringer" and "Copycat Crisis" at the Mirage Arena
+FALSE	Iron Imprisoner I	"Day of Reckoning" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner II	"Sinister Sentinel" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner III	"Harsh Punishment", "Keepers of the Arena" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner IV	"Keepers of the Arena" and "Villains' Vendetta" at the Mirage Arena
+
+=== Unversed (Ventus) ===
+	The Unversed (Ventus)	0/42 obtained  
+
+✓	Enemy	Location
+FALSE	Flood	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Scrapper	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Bruiser	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Red Hot Chili	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Monotrucker	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Thornbite	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Shoegazer	Castle of Dreams, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Spiderchest	Disney Town, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Archraven	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Hareraiser	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Jellyshade	Olympus Coliseum, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Tank Toppler	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Vile Phial	Disney Town, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Sonic Blaster	Deep Space, "Combined Threat" at the Mirage Arena, and more
+FALSE	Triple Wrecker	Never Land, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Wild Bruiser	Never Land, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Blue Sea Salt	Radiant Garden, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Yellow Mustard	Olympus Coliseum, "Combined Threat" at the Mirage Arena, and more
+FALSE	Mandrake	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Buckle Bruiser	Olympus Coliseum, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Chrono Twister	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Axe Flapper	Olympus Coliseum, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Prize Pod	Most worlds, "Risky Riches" at the Mirage Arena, and more
+FALSE	Blobmob	Deep Space, Never Land
+FALSE	Glidewinder	Deep Space
+FALSE	Flame Box	Enchanted Dominion
+FALSE	Lone Runner	Castle of Dreams
+FALSE	Vitality Vial	Dwarf Woodlands
+FALSE	Belly Balloon	Radiant Garden
+FALSE	Ringer	Disney Town
+FALSE	Gluttonous Goo	Deep Space
+FALSE	Element Cluster	Never Land
+FALSE	Jellyshade	Olympus Coliseum
+FALSE	Floating Flora	The Keyblade Graveyard
+FALSE	Mad Treant	Dwarf Woodlands
+FALSE	Trinity Armor	Radiant Garden
+FALSE	Metamorphosis	Deep Space
+FALSE	Mimic Master	"Dead Ringer" and "Copycat Crisis" at the Mirage Arena
+FALSE	Iron Imprisoner I	"Day of Reckoning" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner II	"Sinister Sentinel" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner III	"Harsh Punishment", "Keepers of the Arena" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner IV	"Keepers of the Arena" and "Villains' Vendetta" at the Mirage Arena
+
+=== Unversed (Aqua) ===
+	The Unversed (Aqua)	0/41 obtained  
+
+✓	Enemy	Location
+FALSE	Flood	Castle of Dreams, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Scrapper	Castle of Dreams, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Bruiser	Castle of Dreams, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Red Hot Chili	Castle of Dreams, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Monotrucker	"Day of Reckoning" at the Mirage Arena, and more
+FALSE	Thornbite	Enchanted Dominion, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Shoegazer	Castle of Dreams, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Spiderchest	Castle of Dreams, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Archraven	Dwarf Woodlands, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Hareraiser	Castle of Dreams, "Day of Reckoning" at the Mirage Arena, and more
+FALSE	Jellyshade	Olympus Coliseum, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Tank Toppler	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Vile Phial	Disney Town, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Sonic Blaster	Deep Space, "Combined Threat" at the Mirage Arena, and more
+FALSE	Triple Wrecker	Never Land, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Wild Bruiser	Never Land, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Blue Sea Salt	Radiant Garden, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Yellow Mustard	Olympus Coliseum, "Combined Threat" at the Mirage Arena, and more
+FALSE	Mandrake	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Buckle Bruiser	Olympus Coliseum, "Copycat Crisis" at the Mirage Arena, and more
+FALSE	Chrono Twister	Radiant Garden, "Combined Threat" at the Mirage Arena, and more
+FALSE	Axe Flapper	Olympus Coliseum, "Wheels of Misfortune" at the Mirage Arena, and more
+FALSE	Prize Pod	Most worlds, "Risky Riches" at the Mirage Arena, and more
+FALSE	Blobmob	Deep Space, Never Land
+FALSE	Glidewinder	Deep Space
+FALSE	Flame Box	Enchanted Dominion
+FALSE	Lone Runner	Castle of Dreams
+FALSE	Vitality Vial	Dwarf Woodlands
+FALSE	Belly Balloon	Radiant Garden
+FALSE	Ringer	Disney Town
+FALSE	Gluttonous Goo	Deep Space
+FALSE	Element Cluster	Never Land
+FALSE	Jellyshade	Olympus Coliseum
+FALSE	Floating Flora	The Keyblade Graveyard
+FALSE	Cursed Coach	Castle of Dreams
+FALSE	Trinity Armor	Radiant Garden
+FALSE	Mimic Master	"Dead Ringer" and "Copycat Crisis" at the Mirage Arena
+FALSE	Iron Imprisoner I	"Day of Reckoning" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner II	"Sinister Sentinel" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner III	"Harsh Punishment", "Keepers of the Arena" and "Villains' Vendetta" at the Mirage Arena
+FALSE	Iron Imprisoner IV	"Keepers of the Arena" and "Villains' Vendetta" at the Mirage Arena
+
+=== Ice Creams ===
+	Pâtissier					0/24 obtained  
+
+You can check where to find each ingredient in Flavors.
+✓	Ice Cream	Command Style	Ingredient 1	Ingredient 2	Ingredient 3	Ingredient 4
+	Terra
+FALSE	Vanilla Glitz	Critical Impact	Golden Jam x1	Bijou Bean x1	Crystal Sugar x3	-
+FALSE	Bueno Volcano	Firestorm	Prickle Pepper x5	Toonbasco x3	-	-
+FALSE	Snow Bear	Diamond Dust	Open Sesame x3	Soy Milk x5	-	-
+FALSE	Spark Lemon	Thunderbolt	Thundercracker x4	Rocket Soda x2	Dancin' Lemon x3	-
+FALSE	Royalberry	Bladecharge	Gaspberry x7	Nebula Nectar x10	Birthday Cake x8	Rose Honey x7
+FALSE	Rockin' Crunch	Rockbreaker	Galactic Caramel x15	Nutty Nut x12	-	-
+FALSE	Big Bad Pete	Dark Impulse	Bizarro Bean x20	Whipped Dream x20	-	-
+FALSE	Daisy Sorbet	Rhythm Mixer	Starry Sky Delight x8	Rich Marshmallow x15	Merry Mint x10	Melodious Grape x12
+	Ventus
+FALSE	Honeybunny	Fever Pitch	Honeybunch x3	Apple Pie x2	-	-
+FALSE	Bueno Volcano	Firestorm	Prickle Pepper x5	Toonbasco x3	-	-
+FALSE	Snow Bear	Diamond Dust	Open Sesame x3	Soy Milk x5	-	-
+FALSE	Spark Lemon	Thunderbolt	Thundercracker x4	Rocket Soda x2	Dancin' Lemon x3	-
+FALSE	Goofy Parfait	Cyclone	Moogle Coffee x7	Jumbo Almond x6	Chocolate Valentine x5	Forest Muffin x10
+FALSE	Sugary Skies	Sky Climber	Cream Fluff x10	Rainbow Syrup x8	Cotton Cloudcandy x14	-
+FALSE	Double Crunch	Wingblade	Cherryberry x9	Merry Dairy x5	Wedding Cake x14	Star Syrup x15
+FALSE	Daisy Sorbet	Rhythm Mixer	Starry Sky Delight x8	Rich Marshmallow x15	Merry Mint x10	Melodious Grape x12
+	Aqua
+FALSE	Fabracadabra	Spellweaver	Balloon Melon x2	Heroic Orange x2	Peach Fantasy x1	-
+FALSE	Bueno Volcano	Firestorm	Prickle Pepper x5	Toonbasco x3	-	-
+FALSE	Snow Bear	Diamond Dust	Open Sesame x3	Soy Milk x5	-	-
+FALSE	Spark Lemon	Thunderbolt	Thundercracker x4	Rocket Soda x2	Dancin' Lemon x3	-
+FALSE	Royalberry	Bladecharge	Gaspberry x7	Nebula Nectar x10	Birthday Cake x8	Rose Honey x7
+FALSE	Sugary Skies	Sky Climber	Cream Fluff x10	Rainbow Syrup x8	Cotton Cloudcandy x14	-
+FALSE	Donald Fizz	Ghost Drive	Crystal Soda x8	Mermaid Salt x13	Fizzy Tizzy x15	Sky Blue Mousse x8
+FALSE	Daisy Sorbet	Rhythm Mixer	Starry Sky Delight x8	Rich Marshmallow x15	Merry Mint x10	Melodious Grape x12
