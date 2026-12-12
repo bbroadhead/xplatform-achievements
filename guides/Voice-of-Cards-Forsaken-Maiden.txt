@@ -1,0 +1,373 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+	 IMPORTANT
+	 MAKE A COPY OF THIS DOCUMENT
+
+	The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+	  CLICK HERE TO MAKE A COPY 
+
+
+
+
+
+
+
+
+	GUIDE BY	VERSION	LAST UPDATE
+	xenodusk	1.20	Sep 3, 2024
+
+	If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Items		Equipment
+	Characters		Monsters
+	More tips
+
+=== Achievements ===
+	
+ACHIEVEMENTS			0/42 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	The Forsaken Maiden	Earned all achievements.
+FALSE		Gold	Card Collector	Completed your collection.
+FALSE		Silver	Item Collector	Collected all item cards.
+FALSE		Silver	Weapon Collector	Collected all equipment cards.
+FALSE		Silver	Antique Collector	Collected all key item cards.
+FALSE		Silver	Character Fanatic	Collected all character cards.
+FALSE		Silver	Jack-of-All-Trades	Collected all skill cards.
+FALSE		Silver	Master of Monsters	Collected all enemy cards.
+FALSE		Bronze	The Tale of Departure	Completed the Tale of Departure.
+FALSE		Bronze	The Tale of the Azure Maiden	Completed the Tale of the Azure Maiden.
+FALSE		Bronze	The Tale of the Crimson Maiden	Completed the Tale of the Crimson Maiden.
+FALSE		Bronze	The Tale of the Ivory Maiden	Completed the Tale of the Ivory Maiden.
+FALSE		Bronze	The Tale of the Onyx Maiden	Completed the Tale of the Onyx Maiden.
+FALSE		Bronze	The Tale of Omega Village	Completed the Tale of Omega Village.
+FALSE		Bronze	The Tale of the Heart's Domain	The Tale of the Heart's Domain will continue...
+FALSE		Gold	The Tale of the Beginning	Completed all tales.
+FALSE		Silver	Filthy Rich!	Obtained more than 50,000G.
+FALSE		Bronze	Empty Mutterings	Talked to Hyd, lingering at the altar of the Seabed Temple.
+FALSE		Bronze	Maiden On a Mission	Met L'via, the determined maiden of the Heroes' Dominion.
+FALSE		Bronze	Strange Friends	Met the young women serving as Alabaster City's maiden and attendant.
+FALSE		Bronze	What Happiness Weighs	Talked to Blight, cradling his newborn in Fenmoss.
+FALSE		Bronze	At Peace	Found a fallen masked youth on the North Isle.
+FALSE		Silver	Azure Spirit's Relic	Obtained the Azure Spirit's Relic.
+FALSE		Silver	Crimson Spirit's Relic	Obtained the Crimson Spirit's Relic.
+FALSE		Silver	Ivory Spirit's Relic	Obtained the Ivory Spirit's Relic.
+FALSE		Silver	Onyx Spirit's Relic	Obtained the Onyx Spirit's Relic.
+FALSE		Silver	Peak Performance	Reached MAX LV with one character.
+FALSE		Bronze	Powered Up	Began a game using saved data carried over.
+FALSE		Gold	The Abyssal Sea	Prevented the Isle Eater from rising anew in the Dread Sea.
+FALSE		Bronze	The Bond Between Maiden and Attendant	Used a Link Skill.
+FALSE		Bronze	Easy Win	Defeated all enemies without taking any damage.
+FALSE		Bronze	Battle Tactics	Struck foes with elements they are weak to thrice in a single battle.
+FALSE		Bronze	Gem-Packed	Saved up the maximum amount of gems.
+FALSE		Bronze	Live and Let Live	Successfully fled a battle.
+FALSE		Bronze	Lost and Found	Returned the lost items found in Coveton and Heroes' Dominion to their rightful owners.
+FALSE		Bronze	The Champion	Emerged the victor of the arena's open tournament.
+FALSE		Silver	Straw Millionaire	Had the armorer in Alabaster City craft a piece of equipment for you.
+FALSE		Bronze	Player in the Making	Played at a game parlor for the first time.
+FALSE		Bronze	Rookie Player	Won a round on Simple at the game parlor.
+FALSE		Bronze	Seasoned Player	Won a round on Add Skills at the game parlor.
+FALSE		Bronze	Passionate Player	Won a round on Add Events at the game parlor.
+FALSE		Silver	Master Player	Won a round on Include All at the game parlor.
+
+=== Items ===
+	
+ITEM COLLECTOR	0/30 completed  
+
+✓	Item	How to get it
+FALSE	Salve	Item Shop
+FALSE	Quality Salve	Item Shop
+FALSE	Supreme Salve	Item Shop (Alabaster City and later)
+FALSE	Omnisalve	Item Shop
+FALSE	Quality Omnisalve	Item Shop (Alabaster City and later)
+FALSE	Antidote	Item Shop
+FALSE	Curative	Item Shop
+FALSE	Defroster	Item Shop
+FALSE	Unsealer	Item Shop
+FALSE	Dispeller	Item Shop
+FALSE	Pepper-Upper	Item Shop
+FALSE	Serum	Item Shop
+FALSE	Panacea	Item Shop (Alabaster City and later)
+FALSE	Omnipanacea	Item Shop (Spirit Spire - 5th Floor)
+FALSE	Inspirilixir	Item Shop
+FALSE	Supreme Inspirilixir	Chest on the western side of North Isle.
+FALSE	Bomb	Item Shop
+FALSE	Invigorant	Item Shop
+FALSE	Protectorant	Item Shop
+FALSE	Soothstone	Item Shop
+FALSE	Large Soothstone	Chest on the northeastern side of the Mystic Forest Depths.
+FALSE	Oil Pot	Item Shop (Heroes' Dominion)
+FALSE	Corrosive	Item Shop (Coveton)
+FALSE	Destruct-o-Box	Item Shop (Fenmoss)
+FALSE	Zapsmoke	Item Shop (Alabaster)
+FALSE	Bellweather	Item Shop
+FALSE	Smoke Bomb	Item Shop
+FALSE	Little Gold Nugget	Potential reward after battles
+FALSE	Medium Gold Nugget	Potential reward after battles
+FALSE	Chunky Gold Nugget	Potential reward after battles
+
+=== Equipment ===
+	
+WEAPON COLLECTOR	0/71 completed  
+
+✓	Item	How to get it
+FALSE	Iron Sword	Story progression
+FALSE	Mercenary Sword	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Protector's Sword	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Militia's Spear	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Ascetic's Glaive	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Knight's Halberd	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Explorer's Shortsword	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Tracker's Shortsword	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Knight's Order Sword	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Sacred Staff	Story progression
+FALSE	Magic Staff	Story progression
+FALSE	Omega Staff	Story progression
+FALSE	Omega Memorial Staff	Story progression
+FALSE	Eternal Maiden's Relic	Story progression
+FALSE	Azure Maiden's Relic	Story progression
+FALSE	Azure Memory’s Relic	Story progression
+FALSE	Azure Spirit’s Relic	See "Azure Spirit's Relic" in Other tips.
+FALSE	Crimson Maiden’s Relic	Story progression
+FALSE	Crimson Memory’s Relic	Story progression
+FALSE	Crimson Spirit’s Relic	See "Crimson Spirit's Relic" in Other tips.
+FALSE	Onyx Maiden’s Relic	Story progression
+FALSE	Onyx Memory’s Relic	Story progression
+FALSE	Onyx Spirit’s Relic	See "Onyx Spirit's Relic" in Other tips.
+FALSE	Ivory Maiden’s Relic	Story progression
+FALSE	Ivory Memory’s Relic	Story progression
+FALSE	Ivory Spirit’s Relic	See "Ivory Spirit's Relic" in Other tips.
+FALSE	Iron Armor	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Knight’s Armor	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Frostmail	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Emperor’s Glory	See "Straw Millionaire" in Other tips.
+FALSE	Simple Breastplate	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Steel Breastplate	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Knight’s Chainmail	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Heavenly Guardian	Chest in the southwestern side of Spirit Spire - 4th Floor
+FALSE	Traveler’s Apparel	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Adventurer’s Attire	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Martialist’s Garb	Armorer Shop (Spirit Spire - 5th Floor)
+FALSE	Champion of the Sea	See "The Champion" in Other tips.
+FALSE	Ring of Protection	Accessory Shop (Alabaster City)
+FALSE	Ring of Protection II	Accessory Shop (Alabaster City)
+FALSE	Firestay Ring	Accessory Shop (Omega Village)
+FALSE	Firestay Ring II	Accessory Shop (Alabaster City)
+FALSE	Waterstay Ring	Accessory Shop (Omega Village)
+FALSE	Waterstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Lightningstay Ring	Accessory Shop (Omega Village)
+FALSE	Lightningstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Windstay Ring	Accessory Shop (Omega Village)
+FALSE	Windstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Lightstay Ring	Accessory Shop (Omega Village)
+FALSE	Lightstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Darkstay Ring	Accessory Shop (Omega Village)
+FALSE	Darkstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Poisonstay Ring	Accessory Shop (Alabaster City)
+FALSE	Poisonstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Numbstay Ring	Accessory Shop (Alabaster City)
+FALSE	Numbstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Freezestay Ring	Accessory Shop (Alabaster City)
+FALSE	Freezestay Ring II	Accessory Shop (Alabaster City)
+FALSE	Bindstay Ring	Accessory Shop (Alabaster City)
+FALSE	Bindstay Ring II	Accessory Shop (Alabaster City)
+FALSE	Cursestay Ring	Accessory Shop (Alabaster City)
+FALSE	Cursestay Ring II	Accessory Shop (Alabaster City)
+FALSE	Ring of Life	Accessory Shop (Coveton)
+FALSE	Ring of Life II	Shipwreck in the northeastern side of the sea (find whirlpools > defeat monsters > get the ring)
+FALSE	Ring of Compassion	Accessory Shop (Heroes' Domain)
+FALSE	Ring of Compassion II	Explore the eastern sea until you receive a "Scratched-Up Key" from a chest event; use the key in the shipwreck where you found the Ring of Life II to get this ring
+FALSE	Ring of Evasion	Accessory Shop (Alabaster City)
+FALSE	Ring of Evasion II	Chest in the southern side of Spirit Spire - 2nd Floor
+FALSE	Gemstone Ring	Accessory Shop (Fenmoss)
+FALSE	Gemstone Ring II	Chest in the western side of Spirit Spire - 3rd Floor
+FALSE	Evilbane Ring	Start a New Game+ after beating the game
+
+=== Characters ===
+	
+CHARACTER FANATIC	0/41 completed  
+
+✓	Character	Note
+Note: This section contains spoilers. You can also check my character card album for visual reference.
+FALSE	Young Navigator	Story progression
+FALSE	Laty	Story progression
+FALSE	Lac	Story progression
+FALSE	Laty (Raiment of Woe)	Story progression
+FALSE	Greith	Story progression
+FALSE	Laty’s Mother	Story progression
+FALSE	Phila	Story progression
+FALSE	Hyd	Story progression
+FALSE	L’via	Story progression
+FALSE	Gladio	Story progression
+FALSE	Queni	Story progression
+FALSE	Blight	Story progression
+FALSE	Lanca	Story progression
+FALSE	Crym	Story progression
+FALSE	Masked Soldier	Story progression
+FALSE	Man in Blue	NPC in Coveton
+FALSE	Woman in Blue	NPC in Coveton
+FALSE	Man in Red	NPC in Heroes' Dominion
+FALSE	Woman in Red	NPC in Heroes' Dominion
+FALSE	Warrior in Red	NPC in Heroes' Dominion
+FALSE	Mayor of Fenmoss	NPC in Fenmoss
+FALSE	Man in Black	NPC in Fenmoss
+FALSE	Woman in Black	NPC in Fenmoss
+FALSE	Soldier in White	NPC in Alabaster City
+FALSE	Knight in White	NPC in Alabaster City
+FALSE	Boy in White	NPC in Alabaster City
+FALSE	Girl in White	NPC in Alabaster City
+FALSE	Simple Boy	NPC in Coveton
+FALSE	Plain Girl	NPC in Omega Village
+FALSE	Woman	NPC in Omega Village
+FALSE	Man	NPC in Omega Village
+FALSE	Mature Woman	NPC in Heroes' Dominion
+FALSE	Aged Man	NPC in Omega Village
+FALSE	Muscle Man	NPC in Coveton
+FALSE	Elderly Woman	NPC in Coveton
+FALSE	Suspicious Man	NPC in Fenmoss
+FALSE	Blacksmith	Visit his shop once in each city
+FALSE	Item Shop Owner	Visit his shop once in each city
+FALSE	Accessory Shop Owner	Visit her shop once in each city
+FALSE	Innkeeper	Visit her inn once in each city
+FALSE	Game Parlor Reception	Visit his parlor once in each city
+
+=== Monsters ===
+	
+MASTER OF MONSTERS	0/48 completed  
+
+✓	Monster	Location
+For more detailed locations, please refer to Knightblazer's guide. You can also check my bestiary card album for visual reference.
+FALSE	Sea Hare	Omega Isle
+FALSE	Sea Slug	Inner Sea
+FALSE	Sea Angel	Outer Sea
+FALSE	Furball	Omega Isle
+FALSE	Waterball	Inner Sea
+FALSE	Blue Fungo	Inner Sea
+FALSE	Red Fungo	Omega Isle
+FALSE	Killer Frog	Crystal Cave (South Isle)
+FALSE	Wolf	Omega Isle
+FALSE	Stormwolf	Mystic Forest (North Isle)
+FALSE	Wasp	Inner Sea
+FALSE	Wind Wasp	Mystic Forest (North Isle)
+FALSE	Sea Worm	Inner Sea
+FALSE	Abyss Worm	Outer Sea
+FALSE	Death Crawler	Story
+FALSE	Shell Crab	Outer Sea
+FALSE	Land Crab	East Isle
+FALSE	Skull	Crystal Cave (South Isle)
+FALSE	Skull Soldier	Wicked Wetlands (East Isle)
+FALSE	Skull Pirate	Outer Sea
+FALSE	Goblin	South Isle
+FALSE	Umbral Goblin	West Isle
+FALSE	Lizard Squire	South Isle
+FALSE	Lizard Warrior	East Isle
+FALSE	Taurus	West Isle
+FALSE	Siren	Outer Sea
+FALSE	Imp	East Isle
+FALSE	Ghost	The Foundation (North Isle)
+FALSE	Poltergeist	The Foundation (North Isle)
+FALSE	Phantom	East Isle
+FALSE	Gargoyle	The Foundation (North Isle)
+FALSE	Fearock	Omega Isle and West Isle event (don't roll a 6)
+FALSE	Aquarock	Omega Isle and West Isle event (don't roll a 6)
+FALSE	The Callow	Heart's Domain, Altered Spirit Spire (lower levels)
+FALSE	The Riant	Heart's Domain, Altered Spirit Spire (lower levels)
+FALSE	The Gazing	Heart's Domain, Altered Spirit Spire (lower levels)
+FALSE	The Unsettled	Heart's Domain, Altered Spirit Spire (lower levels)
+FALSE	The Torpid	Heart's Domain, Altered Spirit Spire (lower levels)
+FALSE	The Turbulent	Heart's Domain, Altered Spirit Spire (lower levels)
+FALSE	The Winged	Heart's Domain, Altered Spirit Spire (upper levels)
+FALSE	The Wrathful	Heart's Domain, Altered Spirit Spire (upper levels)
+FALSE	The Reptant	Heart's Domain, Altered Spirit Spire (all levels)
+FALSE	The Glaring	Heart's Domain, Altered Spirit Spire (upper levels)
+FALSE	The Supercilious	Heart's Domain, Altered Spirit Spire (upper levels)
+FALSE	The Abject	Heart's Domain, Altered Spirit Spire (upper levels)
+FALSE	Isle Eater	Story
+FALSE	Spirit Sovereign	Story
+FALSE	Ancient Scourge	Post-game Boss
+
+=== More tips ===
+	
+ADDITIONAL TIPS
+Icon	Achievement	How to get it
+	Jack-of-All-Trades	Simply get the protagonist and Laty to level 27 (you will probably do so while doing the other stuff).
+	Filthy Rich!	I honestly didn't have much trouble getting this compared to the first Voice of Cards game since we don't really need to spend as much money on equipment for our team.
+
+If you reach the end without getting this, though, the late game bosses offer a huge bunch of money which will put you closer to the 50,000G required. You can then save your game, sell all your stuff in a shop (the best equipment sells for a lot of money) and then load your save after getting the achievement.
+	Azure Spirit's Relic	After obtaining the 4 Maiden Relics, go to the lowest floor of the Seabed Temple (South Isle) and visit the altar. The Azure Relic will be upgraded.
+	Crimson Spirit's Relic	After obtaining the 4 Maiden Relics, visit the Arena in Heroes' Dominion (West Isle). Once there, talk with the recepcionist and accept his offer to see the altar for 1G. The Crimson Relic will be upgraded.
+	Ivory Spirit's Relic	After obtaining the 4 Maiden Relics, visit the altar in The Foundation - B4 (North Isle). The Ivory Relic will be upgraded.
+	Onyx Spirit's Relic	After obtaining the 4 Maiden Relics, visit the altar in the Wicked Wetlands - Nest (East Isle). The Onyx Relic will be upgraded.
+	Lost and Found	This requires completing two event chains:
+1. Explore the South Isle until you get an event where you finde a Parcel.
+2. Deliver the Parcel to the Well-Dressed Villager in Coveton.
+3. Explore the West Isle until you get an event where you find a Simple Neck. Choose to let Laty wear it.
+4. Keep exploring West Isle until another event pops up and a thief tries to steal the necklace, fighting you in the process.
+5. Defeat the thief and let him take the necklace to Heroes' Dominion. The thief will drop a Charm.
+6. Take the Charm to the Accessory Shop in Heroes' Dominion and give it to the thief. He will give you a Gemstone Ring, and you should receive the achievement as well (if you've completed both event chains).
+	The Champion	After completing the Crimson Maiden's Tale, if you revisit the arena in Heroes' Dominion, you will be invited to participate in a battle tournament with 3 rounds.
+
+This can be kind of difficult during the first stages of the game, so I would suggest waiting until later on to revisit this place and take on this challenge.
+	Straw Millionaire	This is another event chain. The Armorer in Alabaster City can craft a unique armor if you give him a special kind of material. To get it, follow these steps:
+1. Make sure you havee a Salve in your inventory (you can get it in any Item Shop). Explore North Isle until you get an event where a Woman with Twisted Ankle asks you for a Salve. Give it to her an, in return, she will give you Sea Grapes.
+2. Look for a ship surrounded by rocks in the Northwestern area of the sea. There, you will find a Fisherman who wants Sea Grapes. Give him the ones you recently received and he will return you the favor by giving you a Bent Stick.
+3. Land on the northern shore of East Isle and go east until you find a shipwreck. Help the man there by giving him the Bent Stick, and he will gift you a Shiny Stone in return.
+4. Head to the Southeastern corner of the sea, and visit a ship that's right at the border of the map. Give the NPC in there the Shiny Stone you just got and he will give you a Silvery Ore in exchange.
+5. Now that you finally have the Silvery Ore, go back to Alabaster City and talk with the Armorer. He will give you a unique piece of armor (Emperor's Glory) as a reward.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Click here to make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Voice of Cards: The Forsaken Maiden".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+ FEATURES 
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you have crossed-out yet, change the filter on the checkbox column to only show the ones with the value "FALSE".
+
+This is not limited to checkboxes. For example, if you want to see which equipment you can buy in Unionville, you should click on the filter icon next to the "Location" column, clear the filter and select "Unionville" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	June 29th, 2022	Official release.
+1.10	September 8th, 2022	Welcome page changed to add a button to easily create a copy of the spreadsheet. Minor changes were made to fit a new way of publishing the spreadsheet.
+1.11	July 7th, 2023	Added "Other guides" section.
+1.20	September 3rd, 2024	Added "Index" section. Replaced all the external images with in-document images. Changed the overall design and size of the document to be consistent with my other guides.
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+VOICE OF CARDS: THE ISLE DRAGON ROARS CHECKLIST
+
+VOICE OF CARDS: THE BEASTS OF BURDEN CHECKLIST
