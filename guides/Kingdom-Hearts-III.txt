@@ -1,0 +1,1079 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+		 IMPORTANT
+		The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+
+
+		 MAKE A COPY 
+
+
+
+
+
+		GUIDE BY	VERSION	LAST UPDATE
+		xenodusk	1.01	July 20, 2024
+
+		If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Gummiphone
+	Lucky Emblems		Classic Kingdom
+	Glossary		Secret Reports
+	Character Files		Adversaries
+	Treasures		Recipe Collection
+	Synthesis		Game Records
+	Synthesis & Collection
+	Synthesis Recipes		Synthesis Materials
+	Photo Missions		Collector's Goals
+	Cooking Ingredients		Flantastic Seven
+	Gummi Ship
+	Gummi Battles		Gummi Blueprints
+	Gummi Treasures		Gummi Missions
+	Other
+	More Tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/52 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	KINGDOM HEARTS III Complete Master	Obtain all trophies. (PS4 only)
+FALSE		Bronze	A New Journey	Begin your brand new adventure.
+FALSE		Bronze	Clash of the Gods	Adventure through Olympus and complete the story.
+FALSE		Bronze	A Wish at Twilight	Adventure through Twilight Town and complete the story.
+FALSE		Bronze	Inseparable Friends	Adventure through Toy Box and complete the story.
+FALSE		Bronze	Happily Ever After	Adventure through the Kingdom of Corona and complete the story.
+FALSE		Bronze	The Power of Laughter	Adventure through Monstropolis and complete the story.
+FALSE		Bronze	An Act of True Love	Adventure through Arendelle and complete the story.
+FALSE		Bronze	Way of the Pirate	Adventure through The Caribbean and complete the story.
+FALSE		Bronze	Making a Difference	Adventure through San Fransokyo and complete the story.
+FALSE		Bronze	Home Again	Adventure through the Hundred Acre Wood and complete the story.
+FALSE		Bronze	The Hearts Joined to His	Gather the seven guardians of light.
+FALSE		Bronze	No Matter What	Reunite with Kairi.
+FALSE		Silver	The Battle to End All	Begin the final confrontation with Master Xehanort.
+FALSE		Gold	Another Chapter Closed	Finish the game and view the ending.
+FALSE		Gold	Hidden Kings	Complete the Lucky Emblems section of the Gummiphone.
+FALSE		Bronze	Know Thine Enemy	Complete the Adversaries section of the Gummiphone.
+FALSE		Silver	No Stone Unturned	Complete the Treasures section of the Gummiphone.
+FALSE		Silver	Synthesist	Complete the Synthesis section of the Gummiphone.
+FALSE		Bronze	One for the Books	Complete the Game Records section of the Gummiphone.
+FALSE		Bronze	Tall Enough to Ride	Use an attraction to defeat enemies for the first time.
+FALSE		Bronze	Heartbound	Use a link to defeat enemies for the first time.
+FALSE		Bronze	Grand Mage	Cast grand magic for the first time.
+FALSE		Bronze	Knight	Defeat 1,000 enemies.
+FALSE		Bronze	Bishop	Defeat 3,000 enemies.
+FALSE		Silver	Rook	Defeat 5,000 enemies.
+FALSE		Silver	Flanmeister	Complete all of the Flantastic Seven missions.
+FALSE		Bronze	Salvager	Use the gummi ship to obtain 20 unique treasures.
+FALSE		Bronze	Stargazer	Use the gummi ship to find and photograph all the constellations.
+FALSE		Gold	Thermosphere	Destroy the Schwarzgeist, menace of the Ocean Between.
+FALSE		Bronze	Centurion	Score at least 12,000,000 pts. in Verum Rex: Beat of Lead.
+FALSE		Bronze	Festive Dancer	Score at least 70,000 pts. in the Festival Dance.
+FALSE		Bronze	Shield Shredder	Score at least 600,000 pts. in Frozen Slider.
+FALSE		Bronze	Datascraper	Get an A rank on both Flash Tracer courses.
+FALSE		Silver	Dreadnought	Fully power up the Leviathan.
+FALSE		Bronze	True Captain	Sink 200 enemy ships in The Caribbean.
+FALSE		Bronze	Say Cheese!	Snap your first photo.
+FALSE		Bronze	Lasting Memories	Hold on to 50 photos.
+FALSE		Bronze	Cornucopia	Collect every type of ingredient.
+FALSE		Bronze	Full Course	Earn your first "Excellent" while preparing cuisine.
+FALSE		Silver	Master Chef	Earn an "Excellent" while preparing every type of cuisine.
+FALSE		Bronze	Muscle Memory	Get a new high score in one of the Classic Kingdom games.
+FALSE		Silver	Classically Trained	Get a new high score in every Classic Kingdom game.
+FALSE		Bronze	Blademaster	Obtain a Keyblade that is fully powered up.
+FALSE		Silver	Ultima Weapon	Synthesize the Ultima Weapon.
+FALSE		Silver	Leveled Out	Raise Sora to LV 99.
+Re Mind DLC
+FALSE		Bronze	All-rounder	Earn all EZ Code merits.
+FALSE		Gold	Risk-taker	Reach the highest PRO Code merit rank.
+FALSE		Bronze	Behind the Curtain	Clear KINGDOM HEARTS III Re Mind.
+FALSE		Bronze	Start Analysis	Eliminate One Darkness in the datascape.
+FALSE		Silver	Analysis Complete	Eliminate Thirteen Darknesses in the datascape.
+FALSE		Silver	Beyond the Curtain	Defeat Yozora.
+
+=== Lucky Emblems ===
+	Hidden Kings		0/90 completed  
+
+✓	Lucky Emblem	Area	Where to find it
+	Olympus
+FALSE	1	Overlook	Near the base of the statue holding up a shield, by some stairs
+FALSE	2	The Big Olive	In the center of the Trinity Sled course
+FALSE	3	Agora	On the stairs south from the save point
+FALSE	4	Overlook	South from the save point
+FALSE	5	Cliff Ascent	On a carved stone pillar along the southern face of the mountain
+FALSE	6	Cliff Ascent	Emblazoned on the Free Run wall next to the waterfall
+FALSE	7	Cliff Ascent	Only viewable from high up on the mountain, on top of a rock pillar
+FALSE	8	Mountainside	In the dark cave, made up of vines hanging from a dead tree
+FALSE	9	Corridors	Northeast from the save point, on the side of the stairs
+FALSE	10	Corridors	North from the save point, in a rectangular room
+FALSE	11	Secluded Forge	On the anvil
+FALSE	12	Cloud Ridge	Made of clouds, viewable from the balcony to the southeast
+	Twilight Town
+FALSE	1	Tram Common	Next to the Gummi Shop
+FALSE	2	Tram Common	On top of the Tram
+FALSE	3	Tram Common	On top of the Synthesis buildings
+FALSE	4	Tram Common	In the theatre area, on the screen
+FALSE	5	Tram Common	On the roof of the green building, some dishes on a table
+FALSE	6	The Woods	On the doors leading to the Underground Conduit
+FALSE	7	The Woods	Climb the western wall
+FALSE	8	The Woods	In the southeast corner, on a hill
+FALSE	9	The Old Mansion	On the wall facing south
+	Toy Box
+FALSE	1	Andy's House	On a blue shoebox, on top of the shelves beside the bedroom door
+FALSE	2	Andy's House	On a shingle at the northwest corner of the garage roof
+FALSE	3	Andy's House	Made up of some leaves in front of the front door
+FALSE	4	Andy's House	On the trunk of the silver car northeast from the house
+FALSE	5	Galaxy Toys	Look for the tape rolls behind checkout register 3
+FALSE	6	Galaxy Toys	Main Floor: 1F, destroy the north circular toy display
+FALSE	7	Galaxy Toys	Lower Vents, by the fan that blows vertically
+FALSE	8	Galaxy Toys	Main Floor: 3F, jump off the eastern walkway to the UFO below
+FALSE	9	Galaxy Toys	Doll store, formed of the disco balls above the checkout
+FALSE	10	Galaxy Toys	Main Floor: 3F, on the wall southeast from the save point
+FALSE	11	Galaxy Toys	Outside the front doors, on some packages
+	Kingdom of Corona
+FALSE	1	Tower	Made up of rocks on the shore next to the waterfall
+FALSE	2	Marsh	Along the western edge of the marsh, in a nook
+FALSE	3	Wetlands	Inside the cave, on a barrel along the eastern wall
+FALSE	4	Shore	East of the entrance to the city, on the stone barrier
+FALSE	5	Thoroughfare	On the west side of the arch before the Festival square
+FALSE	6	Thoroughfare	On a pair of wooden doors northwest of the Festival square
+FALSE	7	Wharf	By the western door on the squat stone tower
+FALSE	8	Wharf	At the southeast corner, made up of barrels
+FALSE	9	Wharf	In the center of the brazier on top of the lighthouse
+	Monstropolis
+FALSE	1	Laugh Floor	On a desk, seventh from the south
+FALSE	2	Laugh Floor	Under the rubber clown ball near the entrance
+FALSE	3	Upper Level	From the save point, ride the rail, then check the east hallway
+FALSE	4	Upper Level	On the wall behind the Banana Flan
+FALSE	5	Ground Floor	In the southwest hallway, near a window
+FALSE	6	Ground Floor	Made of paint, on the floor west from the save point
+FALSE	7	Second Floor	From the elevator, check the southeast corner, in a hallway
+FALSE	8	Accessway	Just north from the save point, on a filing cabinet
+FALSE	9	Accessway	Far south from the save point, on a door frame to the east
+FALSE	10	Tank Yard	From the save point, climb the north wall and look at the pipes
+FALSE	11	Vault Access	Made of oil on the ground
+	Arendelle
+FALSE	1	Treescape	Climb up to the Gorge, drop down to the hidden ledge, it's on a tree to the south
+FALSE	2	Middle Tier	From the entrance/exit orb, use the ice sculpture to go down; find the room with the bridge
+FALSE	3	Lower Tier	In the tunnel northeast from the save point
+FALSE	4	Middle Tier	On the bridge right before the Rail Gauntlet, look to the east
+FALSE	5	Upper Tier	In the northwest room
+FALSE	6	Mountain Ridge	At the top of the last Free Run wall from the Gorge
+FALSE	7	Frozen Wall	By the large Free Run wall, on a platform in the middle
+FALSE	8	Frozen Wall	From the Mountain Ridge entrance, at the north end of the path
+FALSE	9	Snowfield	South from the save point, top of the first Free Run wall
+FALSE	10	Snowfield	Made up of some logs near the Foothills save point
+FALSE	11	Foothills	In the area where there was a blizzard, fourth boulder from the northern exit
+	The Hundred Acre Wood
+FALSE	1	Rabbit's House	In the forest behind Gopher
+FALSE	2	Rabbit's House	On the rear of the giant pumpkin
+FALSE	3	Rabbit's House	Inside the bucket next to Rabbit's clothesline
+	San Fransokyo
+FALSE	1	Hiro's Garage	On the wall beside the Moogle shop
+FALSE	2	South District	East from the save point, red shrubs, viewed from above
+FALSE	3	South District	At night, ascend the building north of the save point, look north at a billboard
+FALSE	4	South District	Stand next to the red-and-white tower, look east to the statues
+FALSE	5	Central District	On top of a building just north of the overpass, near the west side of the map
+FALSE	6	Central District	On top of the large blue building, by the vents
+FALSE	7	Central District	On a fish-shaped windsock south from the North District save point
+FALSE	8	North District	Northwest from the save point, on some stairs
+FALSE	9	North District	Inside the monorail tunnel
+FALSE	10	North District	West from the monorail tunnel, on a taxi
+FALSE	11	North District	On the very top of the monorail building, Airstep to the top of the pole
+	The Caribbean
+FALSE	1	Docks	On a small dinghy north of the docks
+FALSE	2	Docks	In the southern building, behind a yellow crate
+FALSE	3	Seaport	In the center building on the beach
+FALSE	4	Seaport	On the back of a sign over the dock
+FALSE	5	Fort	On the roof, near the flag and Watermelon Flan
+FALSE	6	Fort	In one of the jail cells
+FALSE	7	Isla Verdemontaña	Along the southwest side, in the water, viewable from above
+FALSE	8	Isle of Luck	Boulders on the beach
+FALSE	9	Horseshoe Island	Inside the horseshoe part, on the southern stack
+FALSE	10	Northern Waters	On the small island just west of the Isle de los Mástiles
+FALSE	11	Ship's End	On the deck of the ship sticking out of the water to the south
+FALSE	12	Sandbar Isle	In the secret pool, one of the cave mouths
+FALSE	13	Sandbar Isle	In the secret pool, on top of some rocks
+
+=== Treasures ===
+	No Stone Unturned		0/254 completed  
+
+✓	Reward	Area	Where to find it
+	Olympus
+FALSE	Power Ring	Mount Olympus: Ravine	In the foot of a broken statue
+FALSE	Water Cufflink	Mount Olympus: Ravine	In the river
+FALSE	Potion	Mount Olympus: Cliff Ascent	Break the column in the mountain to reveal a secret area
+FALSE	Panacea	Mount Olympus: Cliff Ascent	Break the column in the mountain to reveal a secret area
+FALSE	Ability Ring	Mount Olympus: Cliff Ascent	Break the column in the mountain to reveal a secret area
+FALSE	Bronze Necklace	Mount Olympus: Cliff Ascent	In the mountains, down from the lucky emblem
+FALSE	Potion	Mount Olympus: Cliff Ascent	On a ledge in the upper side
+FALSE	AP Boost	Mount Olympus: Cliff Ascent	On a ledge near the Zeus statue
+FALSE	Map: Mount Olympus	Mount Olympus: Cliff Ascent	Beneath an apple tree
+FALSE	AP Boost	Mount Olympus: Mountainside	On a ledge near the wall that you climb during the Rock Titan battle
+FALSE	Fluorite	Mount Olympus: Summit	In the area where you fight the Rock Titan, in the left side of a split path
+FALSE	Hi-Ether	Mount Olympus: Mountainside	In the area where you fight the Rock Titan, on a ledge
+FALSE	AP Boost	Thebes: Alleyway	On a ledge
+FALSE	Potion	Thebes: Alleyway	In a waterway
+FALSE	Fluorite	Thebes: Agora	Climb the stairs with the lucky emblem
+FALSE	Ether	Thebes: The Big Olive	Take the left path during the Trinity Sled section
+FALSE	Mega-Potion	Thebes: The Big Olive	In an area filled with Popcat Heartless
+FALSE	Magic Ring	Thebes: Gardens	In a hidden section that can be accessed by taking down the gladiator statue
+FALSE	Ether	Thebes: Overlook	In the corner of the lower area, down from the shield platform
+FALSE	Shield Belt	Thebes: Overlook	On a ledge next to some stairs after the Trinity Sled section
+FALSE	Potion	Thebes: Gardens	In the pavilion, close to the save point
+FALSE	AP Boost	Thebes: Overlook	In an area of the upper side after jumping from the shield platform
+FALSE	Potion	Thebes: Overlook	After the Trinity Sled section
+FALSE	Map: Thebes	Thebes: Overlook	Close to the save point
+FALSE	Fluorite	Realm of the Gods: Courtyard	Go up the stairs to the right of the entrance and look for a balcony in that area
+FALSE	Refocuser	Realm of the Gods: Courtyard	In the big area, on the right section with columns
+FALSE	Potion	Realm of the Gods: Courtyard	In the big area, between two lamps
+FALSE	Mythril Shard	Realm of the Gods: Corridors	Up some stairs, next to the railway
+FALSE	Map: Realm of the Gods	Realm of the Gods: Corridors	Close to the save point
+FALSE	Refocuser	Realm of the Gods: Cloud Ridge	Right after the railway
+FALSE	Elixir	Realm of the Gods: Corridors	Break the box on a ledge with a skydive attack
+FALSE	Potion	Realm of the Gods: Corridors	On a platform in the area where you use the Flowmotion to go upwards
+VIDEOGUIDE
+	Twilight Town
+FALSE	Map: The Neighborhood	Tram Common	Next to the noticeboard
+FALSE	Mythril Shard	Tram Common	On a ledge near the outdoor theater
+FALSE	Fluorite	Tram Common	Across the Underground Conduit entrance
+FALSE	Fluorite	Tram Common	On the roof of a building
+FALSE	Hi-Potion	Tram Common	On a ledge near the restaurant
+FALSE	Refocuser	Underground Conduit	Near the stairs
+FALSE	AP Boost	The Woods	On a fallen tree near the north exit
+FALSE	Ether	The Woods	Next to a fallen tree on the south side
+FALSE	Fluorite	The Woods	Next to a hill on the east side
+FALSE	Defense Boost	The Old Mansion	To the right of the door
+VIDEOGUIDE
+	Toy Box
+FALSE	Map: Andy's House	Andy's House
+FALSE	Elixir	Andy's House
+FALSE	Mythril Gem	Andy's House
+FALSE	Fluorite	Andy's House
+FALSE	Map: Galaxy Toys	Main Floor: 1F
+FALSE	Petite Ribbon	Main Floor: 1F
+FALSE	Potion	Main Floor: 3F
+FALSE	Strength Boost	Action Figures
+FALSE	Ether	Action Figures
+FALSE	Soldier's Earring	Action Figures
+FALSE	Refocuser	Lower Vents
+FALSE	Ether	Lower Vents
+FALSE	Taxi Troubles	Lower Vents
+FALSE	Gold Amulet	Babies & Toddlers: Dolls
+FALSE	Mage's Staff+	Babies & Toddlers: Dolls
+FALSE	Fluorite	Babies & Toddlers: Dolls
+FALSE	Fire Bangle	Babies & Toddlers: Dolls
+FALSE	Hi-Ether	Babies & Toddlers: Outdoors
+FALSE	Abas Chain	Babies & Toddlers: Outdoors
+FALSE	Ability Ring+	Video Games
+FALSE	Fluorite	Kid Korral
+FALSE	Potion	Kid Korral
+FALSE	Buster Ring	Kid Korral
+FALSE	The Barnyard Battle	Kid Korral
+FALSE	Thunder Trinket	Kid Korral
+FALSE	Fire Cufflink	Main Floor: 2F
+FALSE	Hi-Refocuser	Main Floor: 1F
+FALSE	Mythril Stone	Babies & Toddlers: Outdoors
+FALSE	Mickey Cuts Up	Main Floor: 3F
+VIDEOGUIDE
+	Kingdom of Corona
+FALSE	Mask Rosette	Tower
+FALSE	Elven Bandanna	Hills
+FALSE	Wind Fan	Hills
+FALSE	Bronze Amulet	Hills
+FALSE	Panacea	Hills
+FALSE	Potion	Hills
+FALSE	Map: The Forest (1/2)	Hills
+FALSE	Refocuser	Hills
+FALSE	Camping Out	Hills
+FALSE	Map: The Forest (2/2)	Marsh
+FALSE	Potion	Marsh
+FALSE	Shadow Anklet	Marsh
+FALSE	Mage's Earring	Wetlands
+FALSE	Aero Cufflink	Wetlands
+FALSE	Defense Belt	Wetlands
+FALSE	Damascus	Wetlands
+FALSE	Mythril Stone	Wetlands
+FALSE	Ether	Wetlands
+FALSE	Damascus	Marsh
+FALSE	AP Boost	Shore
+FALSE	Hi-Ether	Wildflower Clearing
+FALSE	The Wayward Canary	Wildflower Clearing
+FALSE	Magic Boost	Thoroughfare
+FALSE	The Karnival Kid	Thoroughfare
+FALSE	Ether	Thoroughfare
+FALSE	Sea Bass en Papillote+	Wharf
+FALSE	Rune Ring	Wharf
+FALSE	Hi-Potion	Wharf
+VIDEOGUIDE
+	Monstropolis
+FALSE	Map: Monster's, Inc.	Lobby & Offices
+FALSE	Hi-Potion	Lobby & Offices
+FALSE	Technician's Ring+	Laugh Floor
+FALSE	Refocuser	Laugh Floor
+FALSE	Fencer's Earring	Upper Level
+FALSE	Star Shield+	Lower Level
+FALSE	Hi-Potion	Service Area
+FALSE	Thunder Cuffling	Service Area
+FALSE	Map: The Factory	Basement
+FALSE	How to Play Golf	Ground Floor
+FALSE	Damascus	Ground Floor
+FALSE	Umbrella Rosette	Ground Floor
+FALSE	Hi-Potion	Second Floor
+FALSE	Valor Ring	Second Floor
+FALSE	Firefighter Rosette	Accessway
+FALSE	Fira Bangle	Accessway
+FALSE	Damascus	Accessway
+FALSE	Ether	Tank Yard
+FALSE	Mickey's Circus	Tank Yard
+FALSE	Mega-Ether	Vault Passage
+FALSE	Megalixir	Vault Passage
+FALSE	Hi-Refocuser	Accessway
+VIDEOGUIDE
+	Arendelle
+FALSE	Map: The North Mountain	Treescape
+FALSE	Blizzard Choker	Treescape
+FALSE	Damascus	Treescape
+FALSE	Elixir	Gorge
+FALSE	Guardian's Belt	Gorge
+FALSE	Force Ring	Snowfield
+FALSE	Mickey's Kitten Catch	Snowfield
+FALSE	The Klondike Kid	Treescape
+FALSE	Orichalcum	Snowfield
+FALSE	Map: The Labyrinth of Ice	Middle Tier
+FALSE	Dark Anklet	Upper Tier
+FALSE	Snowman Rosette	Middle Tier
+FALSE	Damascus	Upper Tier
+FALSE	Barnyard Sports	Lower Tier
+FALSE	Blizzard Cufflink	Middle Tier
+FALSE	Hi-Potion	Valley of Ice
+FALSE	Refocuser	Valley of Ice
+FALSE	Hi-Ether	Valley of Ice
+FALSE	Blizzara Choker	Valley of Ice
+FALSE	AP Boost	Valley of Ice
+FALSE	Mega-Ether	Frozen Wall
+FALSE	Silver Amulet	Frozen Wall
+FALSE	Magician's Wand+	Frozen Wall
+FALSE	Slayer's Earring	Foothills
+FALSE	Damascus	Foothills
+VIDEOGUIDE
+	The Caribbean
+FALSE	Master's Ring	Huddled Isles
+FALSE	Adamantite	Undersea Cavern
+FALSE	Orichalcum	Undersea Cavern
+FALSE	Fishin' Frenzy	Undersea Cavern
+FALSE	Damascus	Isla de los Mástiles
+FALSE	Silver Necklace	Isla de los Mástiles
+FALSE	Cosmic Arts	Ship's End
+FALSE	Mega-Ether	Ship's End
+FALSE	Electrum	Isla Verdemontaña
+FALSE	Cast Out to Sea	Isla Verdemontaña
+FALSE	Electrum	Sandbar Isle
+FALSE	Orichalcum+	Exile Island
+FALSE	Beach Party	Confinement Isle
+FALSE	Yin-Yang Cufflink	The Gateway of Regret
+FALSE	Ocean Heartbinder	Undersea Cavern
+FALSE	Acrisius	Horseshoe Island
+FALSE	Map: Isla de los Mástiles	Isla de los Mástiles
+FALSE	Map: Ship's End	Ship's End
+FALSE	Map: Sandbar Isle	Sandbar Isle
+FALSE	Map: Huddled Isles	Huddled Isles
+FALSE	Panacea	Huddled Isles
+FALSE	Mega-Potion	Huddled Isles
+FALSE	Insulator Rosette	Isla de los Mástiles
+FALSE	Adamantite	Isla de los Mástiles
+FALSE	Orichalcum	Isla Verdemontaña
+FALSE	Hungry Crystal	Sandbar Isle
+FALSE	Adamantite	Sandbar Isle
+FALSE	Damascus	Sandbar Isle
+FALSE	Orichalcum	Sandbar Isle
+FALSE	Adamantite	Sandbar Isle
+FALSE	Electrum	Sandbar Isle
+FALSE	Adamantite	Sandbar Isle
+FALSE	Orichalcum	Sandbar Isle
+FALSE	Storm Anchor+	Sandbar Isle
+FALSE	Electrum	Sandbar Isle
+FALSE	Orichalcum	Sandbar Isle
+FALSE	Adamantite	Sandbar Isle
+FALSE	Electrum	Sandbar Isle
+FALSE	Adamantite	Sandbar Isle
+FALSE	Hungry Crystal	Sandbar Isle
+FALSE	Damascus	Horseshoe Island
+FALSE	Firaga Bangle	Horseshoe Island
+FALSE	Blizzaga Choker	Horseshoe Island
+FALSE	Chaos Anklet	Horseshoe Island
+FALSE	Celestriad	Docks
+FALSE	Hi-Refocuser	Fort
+FALSE	Mickey's Prison Escape	Fort
+FALSE	Sorcerer's Ring	Seaport
+FALSE	Hi-Potion	Seaport
+FALSE	Mega-Ether	Seaport
+FALSE	Map: Port Royal Waters	Docks
+FALSE	Tent	Settlement
+FALSE	Hi-Ether	Docks
+FALSE	Elixir	Docks
+FALSE	Mega-Potion	Settlement
+FALSE	Ether	Seaport
+VIDEOGUIDE
+	San Fransokyo
+FALSE	Aegis Chain	Central District
+FALSE	Skill Ring+	South District
+FALSE	Map: The City	South District
+FALSE	Hi-Refocuser	South District
+FALSE	AP Boost	North District
+FALSE	Electrum	North District
+FALSE	Phantom Ring	South District
+FALSE	AP Boost	Central District
+FALSE	Mega-Ether	Central District
+FALSE	Adamantite	North District
+FALSE	Mega-Potion	South District
+FALSE	Thundaga Trinket	South District
+FALSE	Elixir	North District
+FALSE	Storm Fan	North District
+FALSE	AP Boost	North District
+FALSE	Magic Boost	Central District
+FALSE	Hi-Ether	Central District
+FALSE	Mega-Ether	South District
+FALSE	Nirvana+	North District
+FALSE	AP Boost	South District
+FALSE	Damascus	South District
+FALSE	Adamantite	North District
+FALSE	Divine Bandana	Central District
+FALSE	Hi-Refocuser	Central District
+FALSE	Star Charm	Central District
+FALSE	Electrum	Central District
+FALSE	Buster Band	South District
+FALSE	Magic Boost	North District
+FALSE	Strength Boost	North District
+FALSE	Midnight Anklet	Central District
+FALSE	Mega-Potion	South District
+FALSE	Damascus	North District
+FALSE	AP Boost	North District
+FALSE	Mickey's Mechanical Man	Central District
+FALSE	How to Play Baseball	South District
+FALSE	Mickey Steps Out	South District
+VIDEOGUIDE
+	The Keyblade Graveyard
+FALSE	Map: The Badlands	The Badlands	Ahead of first battleground
+FALSE	Cosmic Belt	The Badlands	Near the save point
+FALSE	Map: The Skein of Severance	The Skein of Severance	Near the save point
+FALSE	Megalixir	The Skein of Severance	Between battle areas
+FALSE	Mega-Potion	The Skein of Severance	Before Twist of Isolation
+FALSE	Mega-Ether	The Skein of Severance	Between battle areas
+VIDEOGUIDE
+	The Final World
+FALSE	Orichalcum+	-	Available after clearing The Final World
+	Scala ad Caelum
+FALSE	Map: The Stairway to the Sky	The Stairway to the Sky	In the starting area
+FALSE	Map: Breezy Quarter	Breezy Quarter	Close to the Moguri shop
+FALSE	Megalixir	Breezy Quarter	On a ledge in front of the chest with Map: Breezy Quarter, close to the railway mechanism
+FALSE	Tarte aux Fruits+	Breezy Quarter	Go to the underground waterway, take the hallway that ends with a closed door and hit the chainweel to open it; go into that room and run up the wall until you the upper side of the tower, where the chest lies
+FALSE	Wellspring Crystal	Breezy Quarter	On a ledge near a park in the south side of the area
+FALSE	Wellspring Gem	Breezy Quarter	Down in the waterway, next to the area where you fight the Darkside
+FALSE	Mega-Ether	Breezy Quarter	Near some stairs, slightly northeast from the area where you fight the Darkside
+FALSE	Electrum	Breezy Quarter	In a corner, around the North side of the area
+FALSE	Hungry Crystal	Breezy Quarter	In a corner, in the very North border of the map
+VIDEOGUIDE
+
+=== Recipe Collection ===
+	Master Chef	0/28 completed  
+
+See Ingredients for information on where to get them.
+✓	Journal Entry	How to obtain it
+	Starters
+FALSE	Mushroom Terrine	Morel, Chanterelle, King Oyster Mushroom, Black Trumpet
+FALSE	Scallop Poêlé	Scallop, Olive Oil
+FALSE	Ratatouille	Zucchini, Eggplant, Tomato, Garlic, Bay Leaf
+FALSE	Lobster Mousse	Lobster, Scallop, Dill
+FALSE	Caprese Salad	Strawberry, Tomato, Cheese, Basil
+	Soup
+FALSE	Consommé	Celery, Onion, Cloves
+FALSE	Pumpkin Velouté	Pumpkin, Black Truffle
+FALSE	Carrot Potage	Carrot, Onion, Rice, Butter
+FALSE	Crab Bisque	Crab, Tomato, Carrot, Celery, Olive Oil
+FALSE	Cold Tomato Soup	Watermelon, Tomato, Dill
+	Fish
+FALSE	Sole Meunière	Sole, Caviar
+FALSE	Eel Matelote	Eel, Bay Leaf, Parsley
+FALSE	Bouillabaisse	Mussel, Lobster, Cod, Garlic, Saffron
+FALSE	Sea Bass en Papillote	Sea Bass, Basil, Thyme, Olive Oil
+FALSE	Seafood Tartare	Blood Orange, Lobster, Sea Bass, Olive Oil
+FALSE	Sea Bass Poêlé	Grapes, Sea Bass, Zucchini, Chanterelle, Parsley
+	Meat
+FALSE	Sweetbread Poêlé	Porcini, Lemon, Veal
+FALSE	Beef Sauté	Cornichon, Eggplant, Zucchini, Beef
+FALSE	Beef Bourguignon	Rosemary, Bay Leaf, Thyme, Garlic, Beef
+FALSE	Stuffed Quail	Rice, Portobello, Porcini, Miller Mushroom, Parsley, Quail
+FALSE	Filet Mignon Poêlé	Sour Cherry, Butter, Black Truffle, Rosemary, Cloves, Filet Mignon
+	Dessert
+FALSE	Chocolate Mousse	Chocolate, Lemon, Butter
+FALSE	Fresh Fruit Compote	Pear, Apple, Apricot
+FALSE	Crêpes Suzette	Orange, Butter, Honey
+FALSE	Berries au Fromage	Cheese, Lemon, Gooseberry, Raspberry, Blackberry
+FALSE	Warm Banana Soufflé	Banana, Butter, Honey
+FALSE	Fruit Gelée	Melon, Pear, Gooseberry
+FALSE	Tarte aux Fruits	Sour Cherry, Strawberry, Blood Orange, Banana, Grapes, Melon, Watermelon
+
+=== Classic Kingdom ===
+	Classically Trained			0/23 completed  
+
+✓	Game	World	Area	Location
+FALSE	Giantland	Twilight Town	-	Story event
+FALSE	Mickey, The Mail Pilot	Twilight Town	Tram Common	Poster on the "Now Showing" board
+FALSE	The Musical Farmer	Twilight Town	Tram Common	Poster on the "Now Showing" board
+FALSE	Building A Building	Twilight Town	Tram Common	Poster on the "Now Showing" board (after completing 100 Acre Wood)
+FALSE	The Mad Doctor	Twilight Town	Tram Common	Poster on the "Now Showing" board (after completing 100 Acre Wood)
+FALSE	Mickey Cuts Up	Toy Box	Main Floor: 3F	Large chest
+FALSE	Taxi Troubles	Toy Box	Lower Vents	Large chest
+FALSE	The Barnyard Battle	Toy Box	Kid Korral	Large chest
+FALSE	The Wayward Canary	Kingdom of Corona	Wildflower Clearing	Large chest
+FALSE	Camping Out	Kingdom of Corona	Hills	Large chest
+FALSE	The Karnival Kid	Kingdom of Corona	Thoroughfare	Large chest
+FALSE	How to Play Golf	Monstropolis	Ground Floor	Large chest
+FALSE	Mickey's Circus	Monstropolis	Tank Yard	Large chest
+FALSE	Barnyard Sports	Arendelle	Labyrinth of Ice	Large chest
+FALSE	The Klondike Kid	Arendelle	Treescape	Large chest
+FALSE	Mickey's Kitten Catch	Arendelle	Snowfield	Large chest
+FALSE	Fishin' Frenzy	The Caribbean	Undersea Cavern	Large chest
+FALSE	Beach Party	The Caribbean	Confinement Isle	Large chest
+FALSE	Mickey's Prison Escape	The Caribbean	Fort	Large chest
+FALSE	Cast Out to Sea	The Caribbean	Isla Verdemontaña	Large chest
+FALSE	How to Play Baseball	San Fransokyo	South District	Large chest
+FALSE	Mickey's Mechanical Man	San Fransokyo	Central District	Large chest
+FALSE	Mickey Steps Out	San Fransokyo	South District	Large chest
+
+=== Glossary ===
+	Glossary	0/27 completed  
+
+✓	Journal Entry	How to obtain it
+FALSE	Keyblades	Available from the start
+FALSE	Keyblade Masters	Available from the start
+FALSE	The Keyblade War	Available from the start
+FALSE	The χ-blade	Obtained during the story
+FALSE	Heartless	Available from the start
+FALSE	Nobodies	Available from the start
+FALSE	Unversed	Obtained during the story
+FALSE	Dream Eaters	Available from the start
+FALSE	Organization XIII	Available from the start
+FALSE	The Real Organization XIII	Obtained during the story
+FALSE	The Three Realms	Available from the start
+FALSE	Datascapes	Available from the start
+FALSE	Order	Obtained during the story
+FALSE	The Power of Waking	Available from the start
+FALSE	Lost Memories	Available from the start
+FALSE	Ansem's Code	Available from the start
+FALSE	The Replica Program	Obtained during the story
+FALSE	The Black Box	Available from the start
+FALSE	The Old Words	Available from the start
+FALSE	Coat that Wards Darkness	Obtained during the Re Mind DLC
+FALSE	Mark of Mastery Examination	Obtained during the Re Mind DLC
+FALSE	No. i	Obtained during the Re Mind DLC
+FALSE	Tear in the Fabric of Time	Obtained during the Re Mind DLC
+FALSE	Young Xehanort's Experiments	Obtained during the Re Mind DLC
+FALSE	Recusant's Sigil	Obtained during the Re Mind DLC
+FALSE	The Promise with Terra	Obtained during the Re Mind DLC
+FALSE	Dive into Sora's Dream	Obtained during the Re Mind DLC
+
+=== Secret Reports ===
+	Secret Reports	0/13 completed  
+
+✓	Journal Entry	How to obtain it
+FALSE	Secret Report 1	Complete Battlegate #1 in Olympus - Courtyard
+FALSE	Secret Report 2	Complete Battlegate #2 in Olympus - Apex
+FALSE	Secret Report 3	Complete Battlegate #3 in Twilight Town - The Old Mansion
+FALSE	Secret Report 4	Complete Battlegate #4 in Toy Box - Kid Korral
+FALSE	Secret Report 5	Complete Battlegate #5 in Toy Box - Main Floor: 1F
+FALSE	Secret Report 6	Complete Battlegate #6 in Kingdom of Corona - Wetlands
+FALSE	Secret Report 7	Complete Battlegate #7 in Kingdom of Corona - Hills
+FALSE	Secret Report 8	Complete Battlegate #8 in Monstropolis - Tank Yard
+FALSE	Secret Report 9	Complete Battlegate #9 in Arendelle - Middle Tier
+FALSE	Secret Report 10	Complete Battlegate #10 in The Caribbean - Huddled Isles
+FALSE	Secret Report 11	Complete Battlegate #11 in San Fransokyo - North District
+FALSE	Secret Report 12	Complete Battlegate #12 in San Fransokyo - Central District
+FALSE	Secret Report 13	Complete Battlegate #13 in Keyblade Graveyard - The Badlands
+
+=== Characters ===
+	Professor	0/141 completed  
+
+✓	Journal Entry	How to obtain it
+	Main Characters
+FALSE	Sora	Obtained during the story
+FALSE	Donald Duck	Obtained during the story
+FALSE	Goofy	Obtained during the story
+FALSE	Jiminy Cricket	Obtained during the story
+FALSE	King Mickey	Obtained during the story
+FALSE	Riku	Obtained during the story
+FALSE	Kairi	Obtained during the story
+FALSE	Aqua	Obtained during the story
+FALSE	Ventus	Obtained during the story
+FALSE	Terra	Obtained during the story
+FALSE	Axel / Lea	Obtained during the story
+FALSE	Roxas	Obtained during the story
+FALSE	Xion	Obtained during the story
+FALSE	Naminé	Obtained during the story
+FALSE	Riku Replica	Obtained during the story
+FALSE	Master Xehanort	Obtained during the story
+FALSE	Young Xehanort	Obtained during the story
+FALSE	Terra-Xehanort	Obtained during the story
+FALSE	Ansem	Obtained during the story
+FALSE	Xemnas	Obtained during the story
+FALSE	Vanitas	Obtained during the story
+FALSE	Xigbar	Obtained during the story
+FALSE	Vexen/Even	Obtained during the story
+FALSE	Saïx	Obtained during the story
+FALSE	Demyx	Obtained during the story
+FALSE	Luxord	Obtained during the story
+FALSE	Marluxia	Obtained during the story
+FALSE	Larxene	Obtained during the story
+FALSE	Dark Riku	Obtained during the story
+FALSE	Anti-Aqua	Obtained during the story
+FALSE	Ansem the Wise	Obtained during the story
+FALSE	Ienzo	Obtained during the story
+FALSE	Dilan	Obtained during the story
+FALSE	Aeleus	Obtained during the story
+FALSE	Lingering Will	Obtained during the story
+FALSE	Master Eraqus	Obtained during the story
+FALSE	The Boy in White	Obtained during the story
+FALSE	The Boy in Black	Obtained during the story
+FALSE	Chirithy	Obtained during the story
+FALSE	? ? ?	Obtained during the story
+	Everyone Else
+FALSE	Yen Sid	Obtained during the story
+FALSE	Chip	Obtained during the story
+FALSE	Dale	Obtained during the story
+FALSE	Maleficent	Obtained during the story
+FALSE	Pete	Obtained during the story
+FALSE	Queen Minnie	Obtained during the story
+FALSE	Daisy Duck	Obtained during the story
+FALSE	Pluto	Obtained during the story
+FALSE	Moogles	Obtained during the story
+FALSE	Wreck-It Ralph	Obtained during the story
+FALSE	Simba	Obtained during the story
+FALSE	Stitch	Obtained during the story
+FALSE	Ariel	Defeat the Lightning Angler and open the large chest
+	Olympus
+FALSE	Hercules	Obtained during the story
+FALSE	Megara	Obtained during the story
+FALSE	Philoctetes	Obtained during the story
+FALSE	Pegasus	Obtained during the story
+FALSE	Zeus	Obtained during the story
+FALSE	Hermes	Obtained during the story
+FALSE	Apollo	Obtained during the story
+FALSE	Athena	Obtained during the story
+FALSE	Hades	Obtained during the story
+FALSE	Rock Titan	Obtained during the story
+FALSE	Ice Titan	Obtained during the story
+FALSE	Lava Titan	Obtained during the story
+FALSE	Tornado Titan	Obtained during the story
+	Twilight Town
+FALSE	Hayner	Obtained during the story
+FALSE	Pence	Obtained during the story
+FALSE	Olette	Obtained during the story
+FALSE	Scrooge McDuck	Obtained during the story
+FALSE	Little Chef	Obtained during the story
+FALSE	Huey	Obtained during the story
+FALSE	Dewey	Obtained during the story
+FALSE	Louie	Obtained during the story
+FALSE	Merlin	Obtained during the story
+	Toy Box
+FALSE	Sora	Obtained during the story
+FALSE	Donald Duck	Obtained during the story
+FALSE	Goofy	Obtained during the story
+FALSE	Woody	Obtained during the story
+FALSE	Buzz	Obtained during the story
+FALSE	Rex	Obtained during the story
+FALSE	Hamm	Obtained during the story
+FALSE	Little Green Men	Obtained during the story
+FALSE	Green Army Men
+	Kingdom of Corona
+FALSE	Rapunzel	Obtained during the story
+FALSE	Flynn Rider	Obtained during the story
+FALSE	Pascal	Obtained during the story
+FALSE	Maximus	Obtained during the story
+FALSE	Mother Gothel	Obtained during the story
+	Monstropolis
+FALSE	Sora	Obtained during the story
+FALSE	Donald Duck	Obtained during the story
+FALSE	Goofy	Obtained during the story
+FALSE	Sulley	Obtained during the story
+FALSE	Mike	Obtained during the story
+FALSE	Boo	Obtained during the story
+FALSE	Randall	Obtained during the story
+FALSE	CDA Agent	Obtained during the story
+	Arendelle
+FALSE	Elsa	Obtained during the story
+FALSE	Anna	Obtained during the story
+FALSE	Olaf	Obtained during the story
+FALSE	Kristoff	Obtained during the story
+FALSE	Sven	Obtained during the story
+FALSE	Marshmallow	Obtained during the story
+FALSE	Hans	Obtained during the story
+	The Caribbean
+FALSE	Sora	Obtained during the story
+FALSE	Donald Duck	Obtained during the story
+FALSE	Goofy	Obtained during the story
+FALSE	Jack Sparrow	Obtained during the story
+FALSE	Will Turner	Obtained during the story
+FALSE	Elizabeth Swann	Obtained during the story
+FALSE	Hector Barbossa	Obtained during the story
+FALSE	Tia Dalma	Obtained during the story
+FALSE	Joshamee Gibbs	Obtained during the story
+FALSE	Cutler Beckett	Obtained during the story
+FALSE	Davy Jones	Obtained during the story
+	San Fransokyo
+FALSE	Sora	Obtained during the story
+FALSE	Hiro Hamada	Obtained during the story
+FALSE	Baymax	Obtained during the story
+FALSE	Go Go Tamago	Obtained during the story
+FALSE	Honey Lemon	Obtained during the story
+FALSE	Wasabi	Obtained during the story
+FALSE	Fred	Obtained during the story
+FALSE	Dark Baymax	Obtained during the story
+	The Hundred Acre Wood
+FALSE	Winnie the Pooh	Obtained during the story
+FALSE	Piglet	Obtained during the story
+FALSE	Rabbit	Obtained during the story
+FALSE	Tigger	Obtained during the story
+FALSE	Roo	Obtained during the story
+FALSE	Lumpy	Obtained during the story
+FALSE	Gopher	Obtained during the story
+𝄌	Re Mind
+FALSE	Leon	Obtained during the Limitcut Episode
+FALSE	Aerith	Obtained during the Limitcut Episode
+FALSE	Yuffie	Obtained during the Limitcut Episode
+FALSE	Cid	Obtained during the Limitcut Episode
+FALSE	Fairy Godmother	Obtained during the Limitcut Episode
+FALSE	Xehanort	Obtained during the Limitcut Episode
+FALSE	? ? ?	Obtained after watching the secret ending
+FALSE	? ? ?	Obtained after watching the secret ending
+FALSE	? ? ?	Obtained after watching the secret ending
+FALSE	? ? ?	Obtained after watching the secret ending
+FALSE	? ? ?	Obtained after watching the secret ending
+FALSE	Yozora	Obtained during the Secret Episode
+
+=== Enemies ===
+	Know Thine Enemy	0/82 completed  
+
+✓	Enemy	Where to find it
+	Heartless
+FALSE	Shadow	Olympus
+FALSE	Neoshadow	Twilight Town
+FALSE	Fluttering	Kingdom of Corona
+FALSE	Flame Core	Olympus
+FALSE	Water Core	Olympus
+FALSE	Earth Core	Olympus
+FALSE	Dark Inferno	The Keyblade Graveyard
+FALSE	Soldier	Olympus
+FALSE	High Soldier	San Fransokyo
+FALSE	Air Soldier	Olympus
+FALSE	Large Body	Olympus
+FALSE	Helmed Body	Arendelle
+FALSE	Vermilion Samba	Twilight Town
+FALSE	Marine Ramba	Kingdom of Corona
+FALSE	Gold Beat	Toy Box
+FALSE	Malachite Bolero	Kingdom of Corona
+FALSE	Popcat	Olympus
+FALSE	Vitality Popcat	Toy Box
+FALSE	Magic Popcat	Toy Box
+FALSE	Focus Popcat	Toy Box
+FALSE	Munny Popcat	Twilight Town
+FALSE	Bizarre Archer	Olympus
+FALSE	Rock Troll	Olympus
+FALSE	Metal Troll	San Fransokyo
+FALSE	Satyr	Olympus
+FALSE	Mechanitaur	San Fransokyo
+FALSE	Toy Trooper	Toy Box
+FALSE	Pole Cannon	Toy Box
+FALSE	Marionette	Toy Box
+FALSE	Powerwild	Twilight Town
+FALSE	Pogo Shovel	Monstropolis
+FALSE	Parasol Beauty	Kingdom of Corona
+FALSE	Chief Puff	Kingdom of Corona
+FALSE	Puffball	Kingdom of Corona
+FALSE	Chaos Carriage	Kingdom of Corona
+FALSE	Winterhorn	Arendelle
+FALSE	Frost Serpent	Arendelle
+FALSE	Vaporfly	The Caribbean
+FALSE	Sea Sprite	The Caribbean
+FALSE	Anchor Raider	The Caribbean
+FALSE	Tireblade	San Fransokyo
+FALSE	Darkside	Dive to the Heart
+FALSE	Demon Tide	The Keyblade Graveyard
+FALSE	Demon Tower	Dark World
+FALSE	King of Toys	Toy Box
+FALSE	Grim Guardianess	Kingdom of Corona
+FALSE	Sköll	Arendelle
+FALSE	Raging Vulture	The Caribbean
+FALSE	Lightning Angler	The Caribbean
+FALSE	Darkubes	San Fransokyo
+FALSE	Lich	The Keyblade Graveyard
+FALSE	Catastrochorus	San Fransokyo
+FALSE	Cherry Flan	Olympus
+FALSE	Strawberry Flan	Toy Box
+FALSE	Orange Flan	Kingdom of Corona
+FALSE	Banana Flan	Monstropolis
+FALSE	Grape Flan	Arendelle
+FALSE	Honeydew Flan	San Fransokyo
+FALSE	Watermelon Flan	The Caribbean
+FALSE	Dark Inferno χ	Re Mind DLC (doesn't count towards the achievement)
+FALSE	Darkside	Re Mind DLC (doesn't count towards the achievement)
+	Nobodies
+FALSE	Dusk	Twilight Town
+FALSE	Sniper	Twilight Town
+FALSE	Reaper	Kingdom of Corona
+FALSE	Ninja	Arendelle
+FALSE	Gambler	The Caribbean
+FALSE	Berserker	Arendelle - Battlegate 9
+FALSE	Sorcerer	Twilight Town - Battlegate 3
+	Unversed
+FALSE	Flood	Monstropolis
+FALSE	Flowersnake	Monstropolis
+FALSE	Spiked Turtletoad	Monstropolis
+FALSE	Turtletoad	Monstropolis
+FALSE	Lump of Horror	Monstropolis
+	Others
+FALSE	Gigas: Power Class	Toy Box
+FALSE	Gigas: Speed Class	Toy Box
+FALSE	Gigas: Gunner Class	Toy Box
+FALSE	Beasts & Bugs	Toy Box
+FALSE	Patchwork Animals	Toy Box
+FALSE	Air Droids	Toy Box
+FALSE	Bouncy Pets	Toy Box
+FALSE	Supreme Smasher	Toy Box
+FALSE	Angelic Amber	Toy Box
+
+=== Game Records ===
+	One for the Books	0/58 completed  
+
+✓	Record	How to get it
+	Shotlocks
+FALSE	Kingdom Key / King of Hearts	Use a non-maxed shotlock
+FALSE	Kingdom Key / Ragnarok	Use a maxed shotlock
+FALSE	Hero's Origin / Drain Shock	Use a non-maxed shotlock
+FALSE	Hero's Origin / Atomic Deluge	Use a maxed shotlock
+FALSE	Shooting Star / Meteor Shower	Use a non-maxed shotlock
+FALSE	Shooting Star / Diving Barrage	Use a maxed shotlock on one enemy
+FALSE	Shooting Star / Cluster Cannonade	Use a maxed shotlock on multiple enemies
+FALSE	Favorite Deputy / Ghost Horde	Use a non-maxed shotlock
+FALSE	Favorite Deputy / Drill Dive	Use a maxed shotlock
+FALSE	Ever After / Shimmering Drops	Use a non-maxed shotlock
+FALSE	Ever After / Spectral Rays	Use a maxed shotlock
+FALSE	Happy Gear / Snakebite	Use a non-maxed shotlock
+FALSE	Happy Gear / Warp Trick	Use a maxed shotlock
+FALSE	Crystal Snow / Diamond Dust	Use a non-maxed shotlock
+FALSE	Crystal Snow / Frozen Crescents	Use a maxed shotlock
+FALSE	Wheel of Fate / Blade Storm	Use a non-maxed shotlock
+FALSE	Wheel of Fate / Flag Rampage	Use a maxed shotlock
+FALSE	Nano Gear / Cubic Stream	Use a non-maxed shotlock
+FALSE	Nano Gear / Zone Connector	Use a maxed shotlock
+FALSE	Hunny Spout / Hunny Burst	Use a non-maxed shotlock
+FALSE	Hunny Spout / Hunny Drizzle	Use a maxed shotlock
+FALSE	Hunny Spout / Sweet Surprise	Use a non-maxed shotlock
+FALSE	Grand Chef / Steam Spiral	Use a maxed shotlock
+FALSE	Grand Chef / Fruit Crusher	Use a non-maxed shotlock
+FALSE	Classic Tone / Phantom Rush	Use a maxed shotlock
+FALSE	Classic Tone / Noise Flux	Use a non-maxed shotlock
+FALSE	Starlight / Blades of the Round	Use a maxed shotlock
+FALSE	Starlight / Union Ragnarok	Use a non-maxed shotlock
+FALSE	Ultima Weapon / Infinity Circle	Use a maxed shotlock
+FALSE	Oathkeeper / Sunray Blast	Use a non-maxed shotlock (doesn't count towards the achievement)
+FALSE	Oathkeeper / Stellar Inception	Use a maxed shotlock (doesn't count towards the achievement)
+FALSE	Oblivion / Bladefury Eclipse	Use a non-maxed shotlock (doesn't count towards the achievement)
+FALSE	Oblivion / Stellar Inception	Use a maxed shotlock (doesn't count towards the achievement)
+	Attractions
+FALSE	Pirate Ship	Use this attraction once
+FALSE	Mad Tea Cups	Use this attraction once
+FALSE	Blaster Blaze	Use this attraction once
+FALSE	Magic Carousel	Use this attraction once
+FALSE	Splash Run	Use this attraction once
+	Links
+FALSE	Meow Wow Balloon	Story event after clearing Olympus
+FALSE	8-Bit Blast	Story event during Toy Box
+FALSE	King's Flare	Story event during Monstropolis
+FALSE	Plasma Encounter	Story event during San Fransokyo
+FALSE	Sea Spectacle	Large chest in The Caribbean
+	Missions - The Flantastic Seven
+FALSE	Cherry Flan	See Flantastic Seven
+FALSE	Strawberry Flan	See Flantastic Seven
+FALSE	Orange Flan	See Flantastic Seven
+FALSE	Banana Flan	See Flantastic Seven
+FALSE	Grape Flan	See Flantastic Seven
+FALSE	Watermelon Flan	See Flantastic Seven
+FALSE	Honeydew Flan	See Flantastic Seven
+	Minigames
+FALSE	Verum Rex: Beat of Lead	Repeat this minigame in Toy Box
+FALSE	Festival Dance	Repeat this minigame in Kingdom of Corona
+FALSE	Frozen Slider	Repeat this minigame in Arendelle
+FALSE	Flash Tracer: Course A	Repeat this minigame in San Fransokyo
+FALSE	Flash Tracer: Course B	Repeat this minigame in San Fransokyo
+FALSE	Tigger's Vegetable Spree	Repeat this minigame in the Hundred Acre Wood
+FALSE	Lumpy's Fruit Parade	Repeat this minigame in the Hundred Acre Wood
+FALSE	Pooh's Hunny Harvest	Repeat this minigame in the Hundred Acre Wood
+
+=== Flantastic Seven ===
+	Flanmeister			0/7 completed  
+
+✓	Flan	World	Area	Target score / Reward
+FALSE	Cherry	Olympus	Overlook	10,000 or more: x1 Sour Cherry
+20,000 or more: x3 Sour Cherry, Formchange Extender
+FALSE	Strawberry	Toy Box	Rest Area	8,500 or more: x1 Strawberry
+17,000 or more: x3 Strawberry, Attraction Extender
+FALSE	Orange	Kingdom of Corona	Hills	10,000 or more: x1 Blood Orange
+23,000 or more: x3 Blood Orange, Treasure Magnet
+FALSE	Banana	Monstropolis	Upper Level	10,000 or more: x1 Banana
+20,000 or more: x3 Banana, Grand Magic Extender
+FALSE	Grape	Arendelle	Mountain Ridge	10,000 or more: x1 Grape
+20,000 or more: x3 Grape, Unison Blizzard
+FALSE	Honeydew	San Frasokyo	South District	7,500 or more: x1 Melon
+15,000 or more: x3 Melon, Attraction Extender
+FALSE	Watermelon	The Caribbean	Fort	14,000 or more: x1 Watermelon
+28,000 or more: x3 Watermelon, Focus Syphon
+
+=== Ingredients ===
+	Cornucopia	0/59 completed  
+
+✓	Ingredient	Location
+FALSE	Veal	Moogle Shop, Olympus
+FALSE	Beef	Moogle Shop, Olympus
+FALSE	Quail	San Fransokyo
+FALSE	Filet Mignon	Monstropolis
+FALSE	Crab	The Caribbean
+FALSE	Scallop	Kingdom of Corona
+FALSE	Lobster	Kingdom of Corona
+FALSE	Sole	Moogle Shop, Kingdom of Corona
+FALSE	Eel	Moogle Shop, Kingdom of Corona
+FALSE	Sea Bass	Kingdom of Corona
+FALSE	Mussel	Kingdom of Corona
+FALSE	Cod	Kingdom of Corona
+FALSE	Pumpkin	Toy Box
+FALSE	Zucchini	Kingdom of Corona
+FALSE	Onion	Moogle Shop, Olympus
+FALSE	Tomato	Toy Box
+FALSE	Eggplant	Kingdom of Corona
+FALSE	Carrot	100 Acre Wood
+FALSE	Garlic	Toy Box
+FALSE	Celery	Moogle Shop, Olympus
+FALSE	Morel	Moogle Shop, Olympus
+FALSE	Porcini	Moogle Shop, Olympus
+FALSE	Chanterelle	Moogle Shop, Olympus
+FALSE	Portobello	Arendelle
+FALSE	Black Truffle	Moogle Shop, Olympus
+FALSE	King Oyster Mushroom	Moogle Shop, Olympus
+FALSE	Black Trumpet	Moogle Shop, Twilight Town
+FALSE	Miller Mushroom	Arendelle
+FALSE	Cloves	Moogle Shop, Olympus
+FALSE	Rosemary	Moogle Shop, Olympus
+FALSE	Thyme	Moogle Shop, Toy Box
+FALSE	Bay Leaf	Moogle Shop, Toy Box
+FALSE	Basil	Toy Box
+FALSE	Dill	Monstropolis
+FALSE	Parsley	Moogle Shop, Olympus
+FALSE	Saffron	Moogle Shop, Monstropolis
+FALSE	Apricot	Moogle Shop, Olympus
+FALSE	Gooseberry	Arendelle
+FALSE	Lemon	Olympus
+FALSE	Orange	Monstropolis
+FALSE	Raspberry	Arendelle
+FALSE	Pear	Olympus
+FALSE	Blackberry	Arendelle
+FALSE	Apple	Moogle Shop, Olympus
+FALSE	Cheese	Moogle Shop, Toy Box
+FALSE	Chocolate	Moogle Shop, Twilight Town
+FALSE	Caviar	Moogle Shop, Twilight Town
+FALSE	Butter	Moogle Shop, Twilight Town
+FALSE	Olive Oil	Moogle Shop, Toy Box
+FALSE	Cornichon	Moogle Shop, Twilight Town
+FALSE	Rice	Moogle Shop, Monstropolis
+FALSE	Honey	100 Acre Wood
+FALSE	Sour Cherry	Olympus (Flantastic Seven)
+FALSE	Strawberry	Toy Box (Flantastic Seven)
+FALSE	Blood Orange	Kingdom of Corona (Flantastic Seven)
+FALSE	Banana	Monstropolis (Flantastic Seven)
+FALSE	Grapes	Arendelle (Flantastic Seven)
+FALSE	Melon	San Fransokyo (Flantastic Seven)
+FALSE	Watermelon	The Caribbean (Flantastic Seven)
+
+=== Synthesis Materials ===
+	Synthesis Materials		0/60 completed  
+
+This is not an exhaustive list. For more details on where to get all material, I recommend checking the Kingdom Hearts Wiki.
+✓	Item	Source	Location
+FALSE	Blazing Shard	Flame Core, Bizarre Archer, and more	See Enemies
+FALSE	Blazing Stone	Flame Core, Vermilion Samba, and more	See Enemies
+FALSE	Blazing Gem	Vermilion Samba, Sea Sprite (Red)	See Enemies
+FALSE	Blazing Crystal	High Soldier	See Enemies
+FALSE	Frost Shard	Winterhorn, Arendelle	See Enemies
+FALSE	Frost Stone	Winterhorn, Frost Serpent (Wings), Sea Sprite (Blue)	See Enemies
+FALSE	Frost Gem	Frost Serpent (Wings), Sea Sprite (Blue)	See Enemies
+FALSE	Frost Crystal	Frost Serpent	See Enemies
+FALSE	Lightning Shard	Soldier, Bizarre Archer, and more	See Enemies
+FALSE	Lightning Stone	Gold Beat, Marionette, and more	See Enemies
+FALSE	Lightning Gem	Gold Beat, Sea Sprite (Yellow), and more	See Enemies
+FALSE	Lightning Crystal	Tireblade	See Enemies
+FALSE	Lucid Shard	Air Soldier, Puffball	See Enemies
+FALSE	Lucid Stone	Air Soldier, Malachite Bolero, and more	See Enemies
+FALSE	Lucid Gem	Malachite Bolero, Chief Puff, Vaporfly	See Enemies
+FALSE	Lucid Crystal	Anchor Raider	See Enemies
+FALSE	Pulsing Shard	Earth Core, Soldier, Powerwild	See Enemies
+FALSE	Pulsing Stone	Earth Core, Soldier, and more	See Enemies
+FALSE	Pulsing Gem	Satyr, Pogo Shovel, and more	See Enemies
+FALSE	Pulsing Crystal	Helmed Body	See Enemies
+FALSE	Writhing Shard	Shadow, Fluttering, and more	See Enemies
+FALSE	Writhing Stone	Shadow, Neoshadow, and more	See Enemies
+FALSE	Writhing Gem	Neoshadow, Fluttering, and more	See Enemies
+FALSE	Writhing Crystal	Mechanitaur	See Enemies
+FALSE	Betwixt Shard	Sniper, Reaper, and more	See Enemies
+FALSE	Betwixt Stone	Sniper, Reaper, and more	See Enemies
+FALSE	Betwixt Gem	Reaper, Ninja, and more	See Enemies
+FALSE	Betwixt Crystal	Ninja, Berserker, and more	See Enemies
+FALSE	Twilight Shard	Dusk, and other nobodies	See Enemies
+FALSE	Twilight Stone	Dusk, and other nobodies	See Enemies
+FALSE	Twilight Gem	Gambler, and other nobodies	See Enemies
+FALSE	Twilight Crystal	Gambler, and other nobodies	See Enemies
+FALSE	Mythril Shard	Synthesis
+Treasures	See Synthesis Recipes or Treasures
+FALSE	Mythril Stone	Synthesis
+Treasures	See Synthesis Recipes or Treasures
+FALSE	Mythril Gem	Synthesis
+Treasures	See Synthesis Recipes or Treasures
+FALSE	Mythril Crystal	Synthesis
+Treasures	See Synthesis Recipes or Treasures
+FALSE	Sinister Shard	Flood	See Enemies
+FALSE	Sinister Stone	Flowersnake	See Enemies
+FALSE	Sinister Gem	Flowersnake, Turtletoad	See Enemies
+FALSE	Sinister Crystal	Spiked Turtletoad	See Enemies
+FALSE	Soothing Shard	Water Core, Toy Trooper, and more	See Enemies
+FALSE	Soothing Stone	Water Core, Marine Rumba, and more	See Enemies
+FALSE	Soothing Gem	Marine Rumba, Sea Sprite (Rainbow), and more	See Enemies
+FALSE	Soothing Crystal	Spear Lizard	See Enemies
+FALSE	Wellspring Shard	Soldier, Large Body, and more	See Enemies
+FALSE	Wellspring Stone	Neoshadow, Large Body, and more	See Enemies
+FALSE	Wellspring Gem	Rock Troll, Metal Troll, and more	See Enemies
+FALSE	Wellspring Crystal	High Soldier, Helmed Body, Anchor Raider	See Enemies
+FALSE	Hungry Shard	Large Body, Popcat, and more	See Enemies
+FALSE	Hungry Stone	Earth Core (Tower), Popcat, and more	See Enemies
+FALSE	Hungry Gem	Frost Serpent (Tail)	See Enemies
+FALSE	Hungry Crystal	Mechanitaur, Frost Serpent (Tail), and more	See Enemies
+FALSE	Fluorite	 Treasures	See Treasures
+FALSE	Damascus	Treasures	See Treasures
+FALSE	Adamantite	 Treasures	See Treasures
+FALSE	Electrum	 Treasures	See Treasures
+FALSE	Evanescent Crystal	Berserker	See Enemies
+FALSE	Illusory Crystal	Demon Tower	See Enemies
+FALSE	Orichalcum	 Treasures	See Treasures
+FALSE	Orichalcum+	 Treasures	See Treasures
