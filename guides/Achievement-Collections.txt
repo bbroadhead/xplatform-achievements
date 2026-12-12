@@ -64,3 +64,51 @@ Capsule	Name	100% Badge	Achievements (complete/total)	Hours	Missable Achievement
 
 
 === RTS ===
+
+
+=== Racing ===
+
+
+=== Souls-like ===
+
+
+=== TRPG ===
+
+
+=== Assassin’s Creed ===
+
+
+=== Kairosoft ===
+
+
+=== Poke-like ===
+
+
+=== SaGa ===
+
+
+=== Witcher ===
+
+
+=== Sonic ===
+
+
+=== Open World ===
+
+
+=== Bethesda ===
+
+
+=== Lego ===
+
+
+=== Megaman ===
+
+
+=== CRPG ===
+
+
+=== Metal Gear ===
+
+
+=== Microsoft ===
