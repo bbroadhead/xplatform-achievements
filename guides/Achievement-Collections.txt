@@ -1,0 +1,66 @@
+=== Final Fantasy ===
+Capsule	Name	100% Badge	Achievements (complete/total)	Hours	Missable Achievements?
+	Final Fantasy I Pixel Remaster
+	Final Fantasy II Pixel Remaster
+	Final Fantasy III Pixel Remaster
+	Final Fantasy IV Pixel Remaster
+	Final Fantasy V Pixel Remaster
+	Final Fantasy VI Pixel Remaster
+	Final Fantasy VII (2013)
+	Final Fantasy VII (2026)
+	Final Fantasy Crisis Core
+	Final Fantasy VII Remake
+	Final Fantasy VII Rebirth
+	Final Fantasy VIII Remastered
+	Final Fantasy IX				Yes
+	Final Fantasy X/X-2				Yes
+	Final Fantasy XII: The Zodiac Age				No
+	Final Fantasy XIII
+	Final Fantasy XIII-2
+	Final Fantasy XIII: Lightning Returns
+	Final Fantasy XV		0/?
+	Final Fantasy XVI		0/?
+	Final Fantasy: Stranger of Paradise
+	World of Final Fantasy			Total Hours: 
+	Final Fantasy Tactics: The Ivalice Chronicles
+
+=== Dragon Quest ===
+
+
+=== Square-Enix ===
+
+
+=== NIS ===
+
+
+=== Tales Of ===
+
+
+=== Ys ===
+
+
+=== Trails ===
+
+
+=== Monster Hunter ===
+
+
+=== Capcom ===
+
+
+=== CD Projekt Red ===
+
+
+=== Incremental ===
+
+
+=== Idle ===
+
+
+=== Bullet Hell ===
+
+
+=== FPS ===
+
+
+=== RTS ===
