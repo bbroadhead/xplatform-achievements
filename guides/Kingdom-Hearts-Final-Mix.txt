@@ -941,3 +941,170 @@ FALSE	Oblivion	11	-1	20	2	Obtained from a chest in the Grand Hall of Hollow Bast
 FALSE	Diamond Dust	3	3	20	-	Defeat the Ice Titan in the Gold Match at Olympus Coliseum.
 FALSE	One-Winged Angel	8	-2	10	16	Defeat Sephiroth in the Platinum Match at Olympus Coliseum.
 FALSE	Ultima Weapon	14	2	40	2	Crafted through item synthesis. See More Tips.
+
+=== Staves ===
+	
+Master Magician				0/15 obtained  
+
+✓	Item	STR	MP	Price	How to get it
+FALSE	Mage's Staff	1	-	-	Default weapon.
+FALSE	Morning Star	2	-	300	Purchase from Item Shop in Traverse Town.
+FALSE	Shooting Star	4	-	750	Purchase from Item Shop in Traverse Town.
+FALSE	Magus Staff	3	1	1200	Purchase from Item Shop in Traverse Town.
+FALSE	Wisdom Staff	5	1	4000	Purchase from Item Shop in Traverse Town.
+FALSE	Warhammer	4	-1	450	Purchase from Item Shop in Traverse Town.
+FALSE	Silver Mallet	7	-1	1200	Purchase from Item Shop in Traverse Town.
+FALSE	Grand Mallet	9	-1	4000	Purchase from Item Shop in Traverse Town.
+FALSE	Lord Fortune	7	1	-	Speak to the Fairy Godmother in Traverse Town after acquiring all summons.
+FALSE	Violetta	11	-1	-	Examine the White Trinity in Olympus Coliseum.
+FALSE	Wizard's Relic	8	2	-	Dropped by Wizard Heartless.
+FALSE	Dream Rod	5	2	-	Speak to Merlin in Traverse Town after acquiring all third-level magic spells.
+FALSE	Meteor Strike	13	-	-	Obtained from a chest in the Giant Crevasse in End of the World.
+FALSE	Fantasista	3	3	-	Obtained through item synthesis.
+FALSE	Save the Queen	10	2	-	Win the Hades Cup solo (only Sora).
+
+=== Shields ===
+	
+Master Defender				0/15 obtained  
+
+✓	Item	STR	MP	Price	How to get it
+FALSE	Knight's Shield	1	-	-	Default weapon.
+FALSE	Mythril Shield	4	-	800	Purchase from Item Shop in Traverse Town.
+FALSE	Onyx Shield	6	-	2800	Purchase from Item Shop in Traverse Town.
+FALSE	Smasher	3	-	450	Purchase from Item Shop in Traverse Town.
+FALSE	Gigas Fist	7	-	1200	Purchase from Item Shop in Traverse Town.
+FALSE	Stout Shield	1	-	450	Purchase from Item Shop in Traverse Town.
+FALSE	Golem Shield	3	-	1200	Purchase from Item Shop in Traverse Town.
+FALSE	Adamant Shield	5	-	4000	Purchase from Item Shop in Traverse Town.
+FALSE	Herc's Shield	9	-	-	Defeat Hercules in the Hercules Cup.
+FALSE	Genji Shield	10	-	-	Defeat Yuffie in the Hades Cup.
+FALSE	Defender	13	1	-	Dropped by Defender Heartless.
+FALSE	Dream Shield	6	1	-	Speak to Merlin in Traverse Town after acquiring all seven Magic Arts from White Mushroom Heartless.
+FALSE	Mighty Shield	15	-	-	Obtained from a chest in the World Terminus of End of the World.
+FALSE	Seven Elements	4	3	-	Obtained through item synthesis.
+FALSE	Save the King	11	2	-	Win the Hades Cup in time trial mode.
+
+=== Magic & Summons ===
+	
+Magic & Summons		0/27 obtained  
+
+Please note that the magic system in this game works on an upgrade basis. This means that you don't unlock "Fira", for example; you unlock an enhancement of Fire. In this guide, I listed the unlock conditions in order of availability based on common playthrough progression. However, this game is not linear and has optional content, so the unlock order may vary for you (i.e. if you don't do Phil's Cup before Halloween Town, then you will unlock Gravity there, and Gravira when beating Phil's Cup).
+✓	Spell / Summon	Effect	How to get it
+FALSE	Fire	Shoots a small ball of flames	Story progression (Traverse Town, 1st visit)
+FALSE	Fira	Enhanced potency	Story progression (Agrabah)
+FALSE	Firaga	Enhanced potency	Story progression (Hollow Bastion)
+FALSE	Blizzard	Shoots a dispersed frost attack	Story progression (Wonderland)
+FALSE	Blizzara	Enhanced potency and range	Story progression (Agrabah)
+FALSE	Blizzaga	Enhanced potency and range	Defeat Behemoth in the Hades Cup
+FALSE	Thunder	Makes lightning rain from above in a wide area of effect	Story progression (Olympus Coliseum)
+FALSE	Thundara	Enhanced potency	Story progression (Atlantica)
+FALSE	Thundaga	Enhanced potency	Defeat Cerberus in the Hades Cup
+FALSE	Cure	Restores a party member's HP	Story progression (Deep Jungle)
+FALSE	Cura	Enhanced potency	Story progression (Neverland)
+FALSE	Curaga	Enhanced potency	Talk to Aerith three times after sealing the final keyhole (Hollow Bastion)
+FALSE	Gravity	Reduces the HP of affected enemies by a percentage of their current HP	Complete the Phil Cup
+FALSE	Gravira	Enhanced area of effect	Story progression (Halloween Town)
+FALSE	Graviga	Enhanced area of effect	Defeat Hades in the Hades Cup
+FALSE	Stop	Prevents affected enemies from taking action for a determined duration	Story progression (Monstro)
+FALSE	Stopra	Enhanced area of effect	Complete the third Torn Page of the 100 Acre Wood
+FALSE	Stopga	Enhanced area of effect	Defeat Phantom (see More Tips)
+FALSE	Aero	Casts a wind barrier that absorbs damage around a party member	Story progression (Traverse Town, 2nd visit)
+FALSE	Aerora	The barrier deals damage to enemies	Chest in Neverland (requires triggering a Yellow Trinity)
+FALSE	Aeroga	The barrier reflects certain enemy attacks	Return all 99 Dalmatians
+FALSE	Simba	Enables the use of Proud Roar, an attack than can be charged to deal damage in a wide area of effect	Story progression (Traverse Town, 1st visit)
+FALSE	Genie	Enables the use of Showtime, a series of random magical attacks on locked-on targets	Story progression (Agrabah)
+FALSE	Bambi	Bounces around Sora, dropping large quantities of MP prizes and materials	Complete the first Torn Page of the 100 Acre Wood
+FALSE	Dumbo	Shoots a jet of water from his trunk, dealing damage and pushing enemies	Story progression (Monstro)
+FALSE	Tinker Bell	Continually regens the party's HP and fully restores Sora's HP if he is defeated (only once per battle)	Story progression (Neverland)
+FALSE	Mushu	Rapidly shoots fire bullets	Story progression (Hollow Bastion)
+
+=== More Tips ===
+	
+More Tips
+	Leveling up tips - "Level Master" achievement
+	Before you start the game:
+Your choices during the beginning of the game affect how fast you level up. Depending on your answers to Tidus, Wakka and Selphie's questions during your visit to Destiny Islands in the Dive to the Heart, Sora will be assigned one of three profiles: Dawn, which means that you level up faster early on, but start slowing down after level 40; Midday, which means that you maintain a balanced pace from level 1 until level 100; and Dusk, which means that you need more EXP to level up until level 40, but from that point onwards, you level up faster than the other two options. Therefore, the optimal choice when going for level 100 is the Dusk profile. In order to get this profile, you can select the last answer for each question.
+
+Best level up method:
+The best known method to level up fast is to farm the Rock Titan battle in Olympus Coliseum. In order to fight this boss without doing the whole tournament, you need to beat the Hades Cup in Time Trial mode*. Then, the "Choose oponent" option will be available.
+
+Recommendations:
+- For Sora, turn on the Ars Arcanum ability. Other generic abilities like Critical Plus or MP Haste will also be benefitial. Don't equip any other ability that is activated by pressing Triangle/Y (like Strike Raid or Ragnarok), in order to avoid accidentally using those instead of Ars Arcanum. For Keyblades, I like using the Divine Rose or the Ultima Weapon (if available). Finally, I suggest setting a shortcut for the Aeroga spell.
+ - For Goofy: turn on the MP Gift ability and turn off any other ability that consumes MP. That way, he will only consume his MP to restore your MP. Other abilities like MP Haste are useful as well.
+ - Also, equip all the EXP accessories you have. You can equip them on Donald and Goofy (their effects apply to the entire party), and give Sora accesories that increase his power instead. You can get two EXP accesories from Synthesis, one from completing 100 Acre Wood and one from defeating the Unknown.
+
+Strategy:
+During this fight, make sure to keep Aeroga on all the time. This spell grants you 1 EXP for each hit dealt to the enemy. Start by hitting one of the Rock Titan's foot. Once he falls down, climb up his body until you reach the gap between its heads. Once you're there, you simply need to spam Ars Arcanum on its heads to deal lethal damage to the Titan. Each hit on its head will additionally grant you an extra 1 EXP. During the earlier levels,the Rock Titan is likely to stand up again, but you should be able to remain on top of it and continue hitting its heads without issues. If it knocks you down, simply hit its feet until it falls down again. If you have all 4 EXP accessories, you should be getting 8000 EXP per fight simply from defeating the boss, and an additional 100-200 EXP depending on how many Tech Points you got from Aeroga and hitting the heads.
+
+* If you need to level up before being able to that (or if you don't like fighting the Rock Titan), the second best method to level up fast is by defeating Heartless in three Traverse Town areas: Hallway > Red Room > Green Room (and then, back to the Hallway and repeat).
+	Recommendation for the "Unchanging Armor", "Undefeated", and "Speedster" achievements
+	For these three achievements, it is recommended to do a sepparate run on Beginner difficulty where you speedrun through the game without changing equipment and without using the option "Continue" in case you are defeated, thus getting these 3 trophies all at once. The game is easily beatable in less than 15 hours if you don't do side content (you can even skip some Disney worlds).
+	Unknown/Mysterious Man secret boss - "He Who Doesn't Exist" achievement
+	The Mysterious Man is a secret boss unlocked after sealing the Hollow Bastion keyhole. You can find him by going through a portal in the chapel area. This is one of the strongest enemies in the game, so prepare carefully! You can find a detailed videoguide here.
+	Phantom secret boss - "The Cloaked Shadow" achievement
+	The Phantom is a secret boss unlocked after sealing the Hollow Bastion keyhole. You can find it in Neverland, if you talk to Tinker Bell in the Cabin (Peter Pan must be in your party). You can find a detailed videoguide here.
+	Kurt Zisa secret boss - "The Sandy Blade" achievement
+	Kurt Zisa is a secret boss unlocked after sealing the Hollow Bastion keyhole. You can find it in Agrabah, if you talk to the Magic Carpet in Aladdin's House. You can find a detailed videoguide here.
+	Torn Pages location - "Pooh's Friend" achievement
+	To complete the 100 Acre Wood story, you will have to find 5 Torn Pages scattered throughout the worlds.
+
+1. Traverse Town, Dalmatians' House: Return 51 Dalmatians to Pongo and Perdita.
+2. Agrabah, Dark Chamber: Chest on a platform in the center of the area, accessible by swimming upstream from the Relic Chamber.
+3. Monstro, Chamber 6: Chest on a high platform, near the upper passage to Chamber 5. High Jump makes it easier to reach.
+4. Atlantica, Ariel's Grotto: Chest on the upper side of the area.
+5. Halloween Town, Research Lab: Examine the bookcase.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Kingdom Hearts Final Mix".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you haven't crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see only the Dalmatians located in Hollow Bastion, you should click on the filter icon next to the "World" column, clear the filter and select "Hollow Bastion" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	June 13, 2024	Initial release.
+1.01	June 19. 2024	Minor fixes in the Treasures tab.
+1.02	July 20. 2024	Added more links in Other guides, fixed some errors and other minor changes.
+1.03	July 22. 2024	Added the Magic & Summons tab. Added missing Treasures and removed a duplicate.
+-	-	-
+-	-	-
+-	-	-
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS Re: Chain of Memories Checklist
+
+KINGDOM HEARTS II FINAL MIX Checklist
+
+KINGDOM HEARTS Birth by Sleep FINAL MIX Checklist
+
+KINGDOM HEARTS Dream Drop Distance Checklist
+
+KINGDOM HEARTS 0.2 Birth by Sleep -A fragmentary passage- Checklist
+
+KINGDOM HEARTS III Re Mind Checklist
+
+[COMING SOON] KINGDOM HEARTS Melody of Memory Checklist
