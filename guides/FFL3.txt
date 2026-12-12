@@ -1,0 +1,2381 @@
+﻿==============================================================================
+                 __ _         _     __         _
+                /  |_|       | |   /  |       | |
+               | --|_ __  __ | |  | --|__  __ | |_ __   __ _ _
+               |  _| |  \|__\| |  |  _|__\|  \|   |__\ /__| | |
+               | | | | | | _ | |  | | | _ | | | --| _ |__ | | |
+               |_| |_|_|_|___|_|  |_| |___|_|_|\__|___|___|__ |
+                 _                   _    _   _           |__/
+                | |                 | |  | | | |
+                | | __  __  __ __   | |  | |_| |   __  __  __
+                | |/_ |/  |/_ |  \ /  |  |   |  \ / _|/_ |/_ |
+                | | __| | | __| | | | |  | --| | | | | __| __|
+                |_|___|__ |___|_|_|___|   \__|_|_|_| |___|___|
+                      |___|
+
+
+==============================================================================
+                            Final Fantasy Legend 3
+                                       by Spatvark (spatfaqs@hotmail.co.uk)
+==============================================================================
+
+
+
+
+                      / =============================== \
+                    <          [01] Introduction          >
+                      \ =============================== /
+
+
+When the Water Entity appeared, people all over the world wondered what it
+was; the water that sprung forth from its maw quickly began to flood the world
+though. Sent from a future of devastation, three children are brought up in a
+world where the oceans do not rule the world. When they come of age, they set
+of back to the future they came from to put an end to the Water Entity once
+and for all...
+
+
+Hardly one of the most played Final Fantasy games, FFL3 was actually the first
+RPG I ever played and for that, it will always hold a place in my heart.
+Simple to play, but hard to beat, FFL3 offers pure, unadulterated fun and is a
+welcome break to the angst and misery of its more famous siblings.
+
+
+So, here is my FAQ on Final Fantasy Legend Three!
+
+
+
+
+                      / =============================== \
+                    <           [02] Disclaimer           >
+                      \ =============================== /
+
+
+Listen up you mangy lot, this bit is important. You are free to use this FAQ
+for personal reference but if you plagiarize any sections, well... I'll have to
+come up with something evil to do to you...
+
+
+The only place allowed to host this FAQ is:
+
+
+GameFAQS - http://www.gamefaqs.com
+
+
+If you see it anywhere else, please contact me at: spatfaqs@hotmail.co.uk
+
+
+You can also contact me with any questions that pertain to Final Fantasy
+Legend 3 that AREN'T answered in this FAQ, or any corrections to mistakes I've
+made (this does not include typographical errors; I'm not THAT anal retentive
+about my work).
+
+
+Also, do not bother to email me and ask whether you can host this FAQ on your
+site, the answer is no. GameFAQs is the only place I particularly feel like
+trusting, while sites that have to go soliciting for FAQs strike me as
+desperate to get a reputation even a tenth of that GameFAQs has. So don't
+bother, I won't even reply to your emails.
+
+
+
+
+                      / =============================== \
+                    <        [03] Version History         >
+                      \ =============================== /
+
+
+v1.10 - Updated the Copyright. [09/01/09]
+
+
+v1.05 - Changed my email address.
+
+
+v1.00 - Completed the Weapon and Armour sections, and added the Transformation
+        section, all thanks to Devin Morgan. I also fiddled with the ASCII
+        presentation of the FAQ.
+
+
+v0.95 - Redid the ASCII title.
+
+
+v0.90 - The Equipment tables need to be worked on, but I'm saving that for a
+        later date, when I playtest the walkthrough.
+
+
+
+
+                      / =============================== \
+                    <            [04] Contents            >
+                      \ =============================== /
+
+
+    **>Introduction -------------------------------------- [01]
+    **>Disclaimer ---------------------------------------- [02]
+    **>Version History ----------------------------------- [03]
+    **>Contents ------------------------------------------ [04]
+    **>Characters ---------------------------------------- [05]
+      ==>Main ----------------------------------------------- [05a]
+      ==>Temporary Party Members ---------------------------- [05b]
+      ==>Others --------------------------------------------- [05c]
+    **>Controls ------------------------------------------ [06]
+    **>Tips ---------------------------------------------- [07]
+    **>Walkthrough --------------------------------------- [08]
+      ==>The Beginning -------------------------------------- [08a]
+        -->Waterhag --------------------------------------------- [08a.1]
+      ==>Back in Time --------------------------------------- [08b]
+        -->Lara ------------------------------------------------- [08b.1]
+        -->Dogra ------------------------------------------------ [08b.2]
+      ==>Return to the Present ------------------------------ [08c]
+        -->Ashura ----------------------------------------------- [08c.1]
+        -->Chaos ------------------------------------------------ [08c.2]
+      ==>To the Future! ------------------------------------- [08d]
+      ==>Traversing FloatLand ------------------------------- [08e]
+        -->Maitreya --------------------------------------------- [08e.1]
+      ==>Welcome to the PureLand! --------------------------- [08f]
+        -->Fenrir ----------------------------------------------- [08f.1]
+      ==>Rounding up the Talon Crew ------------------------- [08g]
+        -->Guha ------------------------------------------------- [08g.1]
+        -->Dahak ------------------------------------------------ [08g.2]
+        -->Jorgandr --------------------------------------------- [08g.3]
+      ==>Going to Hell -------------------------------------- [08h]
+      ==>Breaking the Barrier ------------------------------- [08i]
+        -->Agron ------------------------------------------------ [08i.1]
+      ==>The Final Battle ----------------------------------- [08j]
+        -->Balor ------------------------------------------------ [08j.1]
+        -->??? -------------------------------------------------- [08j.2]
+        -->Xagor ------------------------------------------------ [08j.3]
+    **>Items --------------------------------------------- [09]
+      ==>Usable Items --------------------------------------- [09a]
+      ==>Key Items ------------------------------------------ [09b]
+    **>Weapons ------------------------------------------- [10]
+      ==>Swords --------------------------------------------- [10a]
+      ==>Axes ----------------------------------------------- [10b]
+      ==>Knives --------------------------------------------- [10c]
+      ==>Staves --------------------------------------------- [10d]
+      ==>Nunchaku ------------------------------------------- [10e]
+      ==>Claws ---------------------------------------------- [10f]
+      ==>Spears --------------------------------------------- [10g]
+      ==>Guns ----------------------------------------------- [10h]
+      ==>Cannons -------------------------------------------- [10i]
+      ==>Bombs ---------------------------------------------- [10j]
+      ==>Skills --------------------------------------------- [10k]
+      ==>Bows ----------------------------------------------- [10l]
+      ==>Whips ---------------------------------------------- [10m]
+      ==>Hammers -------------------------------------------- [10n]
+      ==>Boomerangs ----------------------------------------- [10o]
+    **>Armour -------------------------------------------- [11]
+      ==>Shields -------------------------------------------- [11a]
+      ==>Helmets -------------------------------------------- [11b]
+      ==>Body Armour ---------------------------------------- [11c]
+      ==>Gloves --------------------------------------------- [11d]
+      ==>Shoes ---------------------------------------------- [11e]
+      ==>Accessories ---------------------------------------- [11f]
+    **>Magic --------------------------------------------- [12]
+      ==>White ---------------------------------------------- [12a]
+      ==>Black ---------------------------------------------- [12b]
+      ==>Lost ----------------------------------------------- [12c]
+    **>Transformations ------------------------------------[13]
+    **>Thanks -------------------------------------------- [14]
+    **>Legal Stuff --------------------------------------- [15]
+    **>Next Version -------------------------------------- [16]
+    **>Working On... ------------------------------------- [17]
+    **>Goodbye! ------------------------------------------ [18]
+
+
+
+
+                      / =============================== \
+                    <           [05] Characters           >
+                      \ =============================== /
+
+
+<--[05a] Main Characters---------------------------------------->
+
+
+Arthur:
+   » Human Male
+   » Fire Element
+        After being sent back in time ten years ago, Arthur was raised by the
+        Elder of the small village called Dharm. he is an excellent physical
+        fighter.
+
+
+Curtis:
+   » Mutant Male
+   » Air Element
+        Curtis was also sent back in time with his best friend, Arthur, he
+        specialises in attack magic.
+
+
+Gloria:
+   » Mutant Female
+   » Water Element
+        The third of the time-travellers, Gloria is very good at healing magic
+
+
+Sharon:
+   » Human Female
+   » Earth Element
+        The Elder's only grandchild, she grew up with the three time-travellers
+        and Myron, and is ever bit as good a fighter as Arthur.
+
+
+
+
+<--[05b] Temporary Party Members-------------------------------->
+
+
+Myron:
+   » Human Male
+   » Fire Element
+        Growing up with the party in Dharm, Myron decides to stay behind and
+        help protect their hometown.
+
+
+Lara:
+   » Mutant Female
+   » Earth Element
+        A villager from Elan in the past, who was saved by the party from
+        Dogra.
+
+
+Dion:
+   » Human Male
+   » Wind Element
+        Just a little boy when the party originally left Dharm, he grows up to
+        become a ferocious warrior.
+
+
+Faye:
+   » Human Female
+   » Water Element
+        Dion's sister, she has mystical powers, the only person who can draw
+        the legendary Xcalibr sword from where it's embedded in Zhakal.
+
+
+Borgin:
+   » Mutant Male
+   » Fire Element
+        The man who sent the party back in time when they were just children,
+        Borgin was amongst the first party to go to the PureLand. He helps out
+        in the final battle against Xagor.
+
+
+
+
+<--[05c] Others------------------------------------------------->
+
+
+Elder:
+        The man who founded the small village of Dharm and raised the main
+        party when he found them as children.
+
+
+Cronos:
+        A wise man living in the town of Elan, he helps the party look for
+        units in the present.
+
+
+Granny:
+        A powerful magician, Granny lives in the town of Elan and runs the
+        magic shop there.
+
+
+Dr Belski:
+        Living in Viper in the Future, Dr Belski is a pioneering medic,
+        capable of curing any wound at all. He has to patch up Dion a fair few
+        times.
+
+
+Dr Pulcer:
+        Living in a bunker under the sea, Dr Pulcer is the brains behind the
+        plan to get to PureLand and stop Xagor.
+
+
+Dr Quacer:
+        Part of the Original party that came to PureLand, Dr Quacer has
+        founded the town of Talonsburg, where he lives with Borgin.
+
+
+King Clamin:
+        Originally hailing from Elan, Clamin has settled down in PureLand,
+        ruling the cloud city of Cirrus. He holds the Pass Key needed to enter
+        the Underworld.
+
+
+Buzi:
+        One of the original Talon crew, the Sage Buzi carries lots of useful
+        potions around.
+
+
+Shar:
+        Another of the original Talon crew, the Mage Shar can create lost
+        magic using powerful stones.
+
+
+Juba:
+        A part of the original Talon crew, the Armourer Jubi can forge strong
+        armour with stones.
+
+
+Masa:
+        The last of the original Talon crew, the Blacksmith Masa can forge
+        weapons of mass destruction.
+
+
+Jupiah:
+        The last of the original Talon party, Jupiah met his demise before the
+        main party reached PureLand.
+
+
+Xagor:
+        The Water Entity that threatens the world is of Xagor's devising; it
+        wishes to see only PureLand live on.
+
+
+Sol:
+        The most powerful human in existance, only he can stop the Water
+        Entity, but he's been taken and imprisoned by Xagor.
+
+
+
+
+                      / =============================== \
+                    <            [06] Controls            >
+                      \ =============================== /
+
+
+D-pad:  Move
+A:      Confirm/Talk
+B:      Cancel/Jump
+Start:  Menu
+Select: Change character sprite
+
+
+
+
+                      / =============================== \
+                    <              [07] Tips              >
+                      \ =============================== /
+
+
+1) Jump EVERYWHERE. It reduces the amount of time you're on the floor, and
+   thus means you get into less random encounters.
+
+
+2) The quickest way to go down a floor is to simply jump into a hole.
+
+
+3) Enemies are incredibly easy to classify into groups, depending upon what
+   magic they're weak against. Plants and fire-creatures are weak against Ice,
+   sea-creatures are weak against Fire, etc. However, there are a few cases
+   that can be confusing. Simply experiment!
+
+
+4) Upgrade your equipment CONSTANTLY. It's expensive to do so, and while not
+   immediately apparent in your stats, your characters are virtually
+   guaranteed to now be better fighters.
+
+
+5) Each characters health affects their speed. The higher the HP, the faster
+   the speed. Keep this in mind for boss battles; keep your health up so you
+   can get your hits and further healing in first!
+
+
+6) Whenever you get a supporting character, it's a good idea to level the main
+   characters until they're the same level as the support. This is coz' the
+   support character is set at a fixed level which should get them through the
+   area that they're with you for, ergo, it's the level your characters should
+   be at to survive.
+
+
+7) When selecting battle options, press Start to be able to choose Parry or
+   Guard; you may just need them.
+
+
+8) Almost every enemy is weak to instant-kill moves such as Stone, Exit and
+   Fatal, but bear in mind that killing an enemy with Exit will not get you
+   any experience.
+
+
+
+
+                      / =============================== \
+                    <          [08] Walkthrough           >
+                      \ =============================== /
+
+
+<--[08a] The Beginning------------------------------------------>
+
+
+We begin... in a fight! Myron will be your strongest character, so have him
+attack a Diviner on his own. Arthur and Curtis should attack one of the
+Sprites while Gloria casts Ice on the other. In the second round, just twat
+the remaining enemies; there should only be one Diviner left.
+
+
+Once the fight is over, it turns out you were only using a Battle Simulator!
+Just read the text and scroll through; all the actions here are controlled by
+the game for a while.
+
+
+When you regain control, you should be standing atop the Talon, your ticket
+home... if only it worked! It seems it needs these things called units, and
+Elder has already given you one! So, you now need to head to the North Tower
+to get the spell, Float, but first, I recommend returning to Dharm. Level up
+using the simulator until you're at least matching Myron's level, and stock
+Cure and Ice spells onto Curtis and Gloria, they'll be your main magicians.
+Once you've done that, leave Dharm and head directly north from it to the
+lake. Go around it to the right and then up to the north coast. Head west and
+around the mountains to the tower.
+
+
+Inside the tower, head straight up the stairs on the first screen. Next, head
+left and down around the bend to get Shell from the chest. Head back to the
+stairs and go right this time to find the stairs up. Head straight left, round
+the back of the stairs, and open the chest from behind it. Jump over it and
+take the stairs up. Open the chest to find Float!
+
+
+Exit the tower and cast Float immediately. You'll be sucked into an upside-
+down cone for some reason, but mweh. West of Dharm is Elan, a cave that goes
+under the ground to a hidden village! Inside, are two key places; Cronos'
+house at the very bottom, and Granny's magic shop, which is hidden. To find
+the magic shop, head into the inn and take the stairs down. Enter the spring
+and two squares down on the extreme left side is a secret pathway, leading to
+the waterfall. Simply walk up where the water is coming down and you're in the
+shop!
+
+
+In Cronos' house, talk to the guy in the baggy robe and he'll give you the
+unit that allows the Talon to travel to the past. After getting new
+equipment, weapons and spells, leave Elan and cast Float again. Fly to where
+the Talon is being kept and you'll discover a Waterhag is blocking the way!
+
+
+[%%%]BOSS: Waterhag [08a.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 480
+
+
+Just throw everything you got at it. It's not strong against Ice, so make sure
+Gloria and Curtis cast those, while Arthur, Sharon and Myron attack. It
+shouldn't take more than two rounds to kill it off...
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Head inside, and when you get atop the Talon, Myron will leave you party to
+resume guarding Dharm from monsters. Enter, and then walk upwards to the
+console. The Past unit will automatically be installed, so select the warp
+option, and then Past!
+
+
+
+
+<--[08b] Back in Time ------------------------------------------>
+
+
+Head north-east of the Palace, and you'll find a strangely familiar-looking
+old man there. Talk to him and you'll discover he's a past version of Dharm's
+Elder! Cast Float and head south-west from the Palace to a the village of
+Lae. Head straight up from the entrance to find an item shop. Talk to the
+shopkeep, and it'll give you the Flushex unit. After grabbing Fire1 and Aero
+spells from the magic shop, leave and cast Float again.
+
+
+Go north to Elan and head straight for Cronos' house. He's a little kid now,
+but he tells you that Granny has gone off to save Lara in the cave, which
+you'll find south of the Palace, but you don't want to do that. Trust me,
+unless you've been levelling like mad, you WILL get slaughtered. Level up to
+about level 10 and then venture inside (though, having said that, I went and
+did my levelling on the first floor of the cave anyway =P).
+
+
+Inside, take the left path and follow it around to find a plume. Return to the
+entrance and take the right path this time. It'll take you to Granny; she'll
+say Lara was taken by Dogra and then shuffle back to Elan. Don't go down the
+stairs, but go to the left instead. The path will take you to a chest
+containing Iron nunchucks. Now, return to the stairs and down we go!
+
+
+Head right and then go all the way up to the top. Go left and take the stairs
+down. Follow the path to the right and down. Take the first turn to the left
+and take the stairs up. Follow the stairs and you'll find Lara...
+
+
+[%%%]BOSS: Lara [08b.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 430
+
+
+She'll be strong against all of your magic, but don't let that put you off.
+Just have Curtis and Gloria cast Fire1 while Arthur and Sharon attack. This
+really shouldn't pose any difficulties at level 10 or higher.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Follow the path down and go around the statue pyramid, up the steps and it's
+boss time!
+
+
+[%%%]BOSS: Dogra [08b.2][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 3,060
+
+
+Straight off, Arthur and Sharon concentrate on killing off the Witches while
+Lara casts Lit1 and Curtis and Gloria cast Aero on Dogra. Once the Witches are
+dead, use Arthur and Sharon as healers since the other three will do far more
+damage. This shouldn't take too long...
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Open the chest to find the Rover unit before heading back to Elan. Go to
+Cronos' house where you'll find Granny once more. She'll give you the spell
+Dive and tell you how to use it. Now, you do NOT want to go roaming around
+under the sea just yet. Any chests you find under the sea in the past will be
+opened in the present and the future, so it makes sense to wait until you get
+to the future before you start raiding the chests right? However, north of
+Elan is a small cove. Dive in here and you'll find an underwater city. Stock
+up on armour and weapons here before leaving.
+
+
+Head back to the Palace and plug in the Rover and Flushex units. Use the Past
+unit once more to be returned to the present...
+
+
+
+
+<--[08c] Return to the Present---------------------------------->
+
+
+Upon leaving the Palace, you're automatically taken to Dharm and a brief talk
+is held. Lara leaves your party here and you're told to go and see Cronos once
+more. He'll tell you that the Future unit is in the Tower, but suddenly a
+large building erupts from the ground in Lae's Bay. Cronos tells you that it's
+one of the four Water Entities. He'll give you a duplicate of the Tower Key so
+head over there.
+
+
+Go straight up to the second floor. To the left is a chest containing a B.Jack
+and the stairs are to the right. On the third floor, you can get an Air
+Stone and a TNT. On the fourth floor, try to take as few steps as possible
+since the enemies here are really nasty. Finally, on the fifth floor, head
+straight up to Ashura...
+
+
+[%%%]BOSS: Ashura [08c.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 3,600
+
+
+Ashura is aligned with fire, so casting Fire1 is right out of the window.
+Instead, have Gloria and Curtis cast Aero on him while Arthur and Sharon beat
+up on the Warriors. Once they're dead, use them to heal, or attack when no
+healing is necessary.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Once Ashura is toast, open the chest to get the Chaos Key. After resting at an
+inn of your choice, head over to Lae's Bay and dive to get inside Chaos'
+Castle. You'll want to do some levelling up in here before trying to reach the
+boss.
+
+
+Go left and take the up escalator. Press to the right as you zip upwards and
+you'll enter a hidden room. Open the chest to get an elixir. Take the
+escalator down and return to the up escalator. On the second floor, make your
+way to the far left side. Open the chest to get a Cure 2 before jumping over
+it to get to the down escalator on the other side. Now, it appears that you
+need to go down a level to be able to progress but that ain't so. Instead, try
+to walk up the down escalator that's two squares above a hole. You'll get
+turned so just jump away. Don't go straight for the stairs, head to the far
+right to find another secret room, containing an Earth element. NOW you can go
+up the stairs =P
+
+
+On the third floor, get on the down escalator from the top and hold right to
+get off straight away. Use the turnaround trick again and jump over the hole
+to get some gold gloves. Jump over the chest and leave via the door. Head
+straight up and the Chaos Key will be used to unlock the big door. Head right
+and up the stairs to get some Psi Armour. I'd equip it on your slowest mage,
+who is probably Gloria.
+
+
+In the main room again, exit via the bottom-left and then head right to get a
+Soft. Follow the path around the outside and take the stairs up. Keep on
+following the path, but make sure to get the Fire Shield, and equip it on the
+mage which DIDN'T get the Psi Armour, most likely to be Curtis. Go down the
+stairs and make your way along the path until you finally reach Chaos.
+
+
+[%%%]BOSS: Chaos [08c.2][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 4,020
+
+
+In my opinion, this is the toughest fight in the game. Between Quake, which
+does 150 damage to all characters, Crash which does 140 to one character,
+HeadBut which does 100 to one character and StonGaze which petrifies one
+character, Chaos makes you have to work real hard to defeat him.
+
+
+Start by using Arthur and Sharon as healers, while Curtis and Gloria bombard
+him with Aero; make sure that Arthur and Sharon are casting Cure EVERY round,
+including the first one. When one of your healers starts to run low on MP,
+switch roles so that Arthur and Sharon are attacking Chaos, while Curtis and
+Gloria are healing; Aero will do more damage than their weapons, but you need
+to have two healers to have a chance to survive this fight.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Once you've defeated him, grab the Future and Hover units for Talon and then
+make your way back out.
+
+
+Underwater, head north to a shipwreck, where you can find an Air Stone and
+TearGas before heading west to Muu. Stock up on Cure2 and Lit1 spells, as well
+as new equip (But don't get the Silver Shields, you'll get Gold in just a few
+minutes; the same goes for the Gold Swords, since Psi swords are five minutes
+away) for your party before heading further west to another shipwreck, where
+you'll find an Earth Stone and a Thunder Staff. Finally, head back to the
+Palace and board Talon, equipping the new units, before setting off for the
+Future.
+
+
+
+
+<--[08d] To the Future!----------------------------------------->
+
+
+Once you've left the Palace, cast Float and head west to Elan. Talk to Cronos
+and then talk to Granny, who'll give you the Morph spell, before stocking up
+on the new wares, including the aforementioned Gold Shields. Head for Muu,
+which is still beneath the sea, north of Elan. When you enter, cast the Morph
+spell so you take the appearance of a Waterhag, and thus can converse with the
+locals. Get two Psi Swords for Arthur and Sharon, and get Quake and Ice2
+spells for Curtis and Gloria. Get any other equip you need; you may want to
+take this time to earn a lot of GP since stuff's starting to get really
+expensive, and the fights in the future are far tougher as well, so you'll
+need the levels.
+
+
+South-east from Elan (or an easier way to find it is to go south from the
+Palace until you reach a tower, and then head due west) you'll find a
+graveyard, in the following formation:
+
+
+X X X X
+X X O X
+X X X X
+X X X X
+
+
+Use the tombstone in the O position to uncover a passageway leading to New
+Dharm. Go into the northern-most building and talk to Myron; he'll tell you
+to go and talk to Dion in Viper, giving you the password to get into the
+headquarters there: "ERAUQS"
+
+
+Head due north to Viper and get the Dragon Armour and Shields for everyone,
+excepting the person with the Psi Armour, before taking the right-hand tram
+and talking to the guard. Enter the building and talk to Dion, he'll give you
+the Rocket, and join the party, telling you to talk to Dr. Pulcer. Open the
+chests in the bottom-right corner for some goodies, including the awesome
+Berth unit, which is basically a free inn =D?
+
+
+Leave Viper and dive underwater, heading north to the Undersea Shelter. Talk
+to Dr. Pulcer and he'll give you the Radio, and inform you of the plan to get
+to FloatLand so you can defeat Maitreya and get the X-Plane unit needed to get
+to PureLand. Make sure to grab the Cure3 potion before leaving.
+
+
+Make sure to check out any sunken ships you haven't already to get extra
+goodies. Once you've done that, head back to the Palace, and take the
+northern-most position on the pier as you can before using the Rocket to get
+to FloatLand.
+
+
+
+
+<--[08e] Traversing FloatLand----------------------------------->
+
+
+Enter the village and stock up on the Cure3 and Fire2 magic, as well as some
+new armour as well. When you're ready, head north to the Northern Ruins.
+Inside, note the cloud-covered segments of floor; these work as conveyor
+belts like in Chaos' Castle, but you can't tell which way these will take you
+without actually getting on them.
+
+
+Make your way to the right-hand side and walk through the wall there. Use the
+cloud-belts to be carried south to a warp, but before using it, step on the
+cloud-belt to the left to be taken to a chest containing an Earth Stone, and
+then step once more upon the left-hand cloud-belt. This should take you back
+to the room you started in, so work your way to the warp once more and use it
+this time.
+
+
+Jump over the cloud-belts to go up two squares, and then one to the left. You
+should be able to see a chest within the wall to your left; from the top-left
+corner of the square you're standing on, head straight left to find another
+hidden room, containing a Fire Bomb within the chest. Leave the small room and
+you should come out right next to the warp to the next floor.
+
+
+In the bottom-left corner is another wall you can walk through, go into the
+warp there and follow the path to find an X-Fire Staff, before returning to
+the warp and opening the chest there to receive a Water Stone. Leave via the
+other passageway and go to the warp to get to the fourth floor.
+
+
+Head down to get a Water Stone and then make your way west to the stairs to
+the next floor. Open the chest to get a SMG Gun before heading left to get the
+Remote. Go back to the warp, but instead of using it, go directly south to
+find another hidden room, leading to a staircase.
+
+
+On the final floor, head up and then left to get a Light Stone, and then take
+the stairs back to the first floor. Get the ATM Cannon and then take the door
+to find yourself in the center of the first chamber. Head straight upwards to
+leave, and then head back to the village to heal and stock up on anything you
+might need.
+
+
+Once you've done that, head back towards the Northern Ruins, but continue past
+it, following the path until you reach a large set of mountains. Go up the
+first ladder, and then take the path to the right. Follow it around to find an
+Ice Shield before returning to the first ladder. This time, take the left-hand
+ladder, and when you get the choice, take the ladder downwards. Follow the
+path around to get an Air Stone, and then return to the ladder you came down,
+going up the ladder you previously ignored. Follow the path around until you
+reach Maitreya's Tower.
+
+
+Head straigt upwards to the second floor, and then circle to the right to get
+a Cure3 potion, and then head up to the third floor. Note how it looks exactly
+the same as the second floor; floors two to eight are all identical, except
+for chest placement. It is as follows:
+
+
+Floor 2: Right (Cure 3 Potion)
+Floor 3: None
+Floor 4: Left (Psi Gun)
+Floor 5: None
+Floor 6: Right (Earth Stone)
+Floor 7: None
+Floor 8: Right (Exit)
+
+
+On floor nine, talk to the monster and you'll all fall down to the eighth
+floor, except for Dion. He'll uncover a secret door leading to Maitreya...
+
+
+Once you've gained control of the party again, head up to the ninth floor, but
+ignore the secret door, instead going up to the tenth floor, where you'll find
+a Cure3 potion and Battle Armour. Go back down to the ninth floor and now use
+the secret door in the top-right corner. Follow the path around until you
+reach Maitreya.
+
+
+[%%%]BOSS: Maitreya [08e.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 6,100
+
+
+Start by having Arthur and Sharon attack Maitreya, while Curtis and Gloria
+both cast Quake to take out the Lamia's. Next round, have someone cast Spark
+on Maitreya to blind her, and then just beat up on her. She should be fairly
+easy if you're level 20+.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Grab the X-Plane unit and then use the Exit spell you got earlier to leave the
+tower quickly, and then use the Radio, followed by the Remote. Back on the
+mainland, Arthur quickly takes Dion to Viper where Dr. Quacer restores him,
+meaning you get Dion back in your party. Yay!
+
+
+Stock up on whatever you need and then leave Viper, boarding the Talon (stand
+underneath it and press A). Select Warp, and then X-Plane to get to Pureland!
+
+
+
+
+<--[08f] Welcome to the PureLand!------------------------------->
+
+
+Upon arriving, Dion will leave the party to try and find the advance party.
+Take Talon to the town just east of you, Darius, and make sure to grab the
+Star Bomb and Heal spell, located in chests. Stock up on new armour, though
+keep the Dragon Shoes for Curtis and Gloria, since it gives more magic. Once
+you're done there, leave Darius and get back aboard Talon and head west to a
+small village.
+
+
+Enter the house to the left and talk to Eitar, he'll tell you that Faye was
+taken to the dungeon to the north, but everyone in the town has been turned to
+stone by the monster in there. He also suggests getting some catnip from the
+tree to put the guards to sleep. Leave the house and loop around the top
+towards the west and into the small field. Go over the broken fence and grab
+some Catnip before leaving the town and heading north.
+
+
+When you enter, use the Catnip, and then head left. Follow the path along and
+stick to the outside to get to a chest containing Wizard Armour. Head right
+until you reach a staircase that's two cells wide, and then head up it to find
+the boss.
+
+
+[%%%]BOSS: Fenrir [08f.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 8,100
+
+
+He'll always start with a nasty unexpected attack, doing about 300-400 damage
+on one character. After that, have Curtis and Gloria bombard him with Fire2
+spells, while Arthur and Sharon heal, attacking only when they can be spared.
+Be ready to cast heal to remove Confuse, since that can absolutely destroy
+your chances.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Open the chest to get the Prison Key, and then head down, right and up. Grab
+the Fur Armour and then head right and up, to find a door which you unlock
+using the Prison Key. Go down the stairs to the prison and push the cat out of
+the way to get to Faye, who'll join the party. Head back to the village now.
+
+
+You'll find that everyone has become unpetrified with Fenrir's defeat. Talk to
+Eitar, and he'll suggest you go to Mt. Hazid to find Buzi, one of the original
+Talon crew members. Go to the north-west house and open the chest to get a
+Dark Stone. Leave the village and get back onto Talon, heading to Darius once
+more. Take a ship from there out to Knaya.
+
+
+Now Knaya, as they'll happily inform you, is the center of trade in PureLand,
+and they're really not kidding. You have the requisite tower mall, but you
+also have four market segments to the south of that, each one specialising in
+one group of items, i.e. Armour, Items, Magic and Weapons. Make sure to check
+out all the goods before deciding what you'll buy. You may well need to go GP
+farming as well, since it's only getting more and more expensive. Once you're
+ready, leave Knaya and use the Remote to call Talon, and then head south 'til
+you reach a bridge. Cross it, and continue to the west until you reach Mt.
+Hasbid.
+
+
+
+
+<--[08g] Rounding up the Talon Crew----------------------------->
+
+
+Head left and up the ladder, and then take the next ladder upwards you find to
+reach a Light Stone. Go back down the last ladder and head right across the
+water, and then go up the ladder. Ignore the next ladder up, instead using the
+bridge to go towards the left-hand side. Take both ladders up to find a Cool
+Accessory; equip it on the character with the least HP, and then go back down
+the last ladder and head east across the water. Ignore the ladder and continue
+east to get the Missile unit. Go back to the ladder you last ignored and go up
+it to find the boss and the Talon Crew member you came here looking for.
+
+
+[%%%]BOSS: Guha [08g.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 10,100
+
+
+I hope you got CureA spells for everyone, coz' you're gonna need them here.
+Guha hits real hard, especially with FireX, which does 200-400 damage to the
+entire party. Have Curtis and Gloria spam Lit2 while Faye attacks, and Arthur
+and Sharon are on healing duties. Be ready to cast Heal if Guha poisons or
+confuses one of the party. I had Earrings and Brooches on my party (one of
+each per character) so they were safe against Poison, but Faye got hit with it
+every time, which was annoying to say the least.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Open the chest to get the Durend, and equip it on Arthur immediately. It's one
+of the four legendary swords, so it'll be far better than virtually everything
+else you can get. Cast Exit to leave Mt. Hasbid and get on the Talon and then
+head north to the Cape Frost Cave. Talk to Shar and he'll say he'll join you
+if you get him the Tablet, from the South-West Ruins. Note that Buzi is now on
+the Talon, east of the Berth; you can buy Magic potions from him, which
+restore a character's MP, which is very useful, especially when preparing for
+a boss fight. Also, make sure to set the Talon to use the Missile weapon,
+since it's far stronger than the Cannon.
+
+
+Once in the ruins, head straight up to find the next boss.
+
+
+[%%%]BOSS: Dahak [08g.2][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 16,300
+
+
+God I hate this guy; he has a nasty habit of paralysing people. Have Arthur
+pummel Dahak with the Durend, Curtis and Gloria spamming Lit2, while Sharon
+casts CureA every turn and Faye attacks, unless Dahak singles out one person,
+in which case she should cast Cure3 on them.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Once Buzi comes to free Dahak of his imprisonment, head past where he was and
+grab the Tablet. Head back to the Cape Frost Cave and give it to Shar, but he
+needs some time to study it, so head back to the ruins.
+
+
+Inside, go down the stairs and follow the pathway to get back up. Head left
+and then up, until you reach a junction; go right first to get a Light Stone,
+and then double-back to the left. Open the chest on the raised platform to get
+a Fire Stone, and then head to the right to find stairs down.
+
+
+Take the path to the left and go down the stairs to the first of the waterfall
+rooms. The aim here is to push the four rocks so that they block the four
+waterfalls. Numbering the rocks 1 to 4, going from left to right, this is how
+you do it:
+
+
+1) Down, left, left, down.
+3) Down, down.
+4) Left, up, up, right, right, right, right, down, down, down, down
+2) Left, down, right, down.
+
+
+Once you've done that, go back the way you came to the ground floor. Head left
+until you reach a wall, and then go south and left to find the Smother skill,
+and then up to find Wizard Body Armour. From there, head south, east, south
+and then west to a set of stairs.
+
+
+Go along the right-hand path and take the stairs down to the second waterfall
+room. Going from left to right, starting at the top, number the rocks 1 to 4
+like so:
+
+
+1 2
+ 3
+4
+
+
+4) Down, down, left, left, down.
+1) Down, down, down, down, left, down.
+2) Right, right, down, down, down, down, down.
+3) Left, down, down, down, right, right, right, down.
+
+
+Leaving the waterfall room, head north then east to find a Drain sword, and
+then go west and then south, ignoring the stairs for the moment, to find a
+Warm Accessory, before returning to the stairs you should have spotted.
+
+
+Welcome to the final waterfall room, and this one is nasty, no doubt about it.
+
+
+1    4
+  2 3
+
+
+1) Down, down, left, down, down, down.
+2) Down, down, left, down, down.
+3) Left, left.
+4) Left, down, right, down four
+3) Up, right, right, down, right, down, down, down, left, left, down.
+
+
+Once you've done that, the party will leave the ruins, and the sea, or lake or
+whatever, will drain, leaving a desert behind. Get on the Talon and use the
+Berth before heading north. You'll get sucked into a sandstorm, where you'll
+find the next boss.
+
+
+[%%%]BOSS: Jorgandr [08g.3][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 4,000
+
+
+"4,000 HP? That it? Oh, this'll be so easy!" That's what you're thinking,
+right? HAH! Jorgandr is a right tough sod; he hits very hard and has uber
+defence. Spam Lit2 and have Arthur attack every round, since he should easily
+outdamage everyone else.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Unfortunately, the crash has totally destroyed the Talon, except for the
+Units. Buzi heads to the Cape Frost Cave to join Shar, telling you to head
+north to Talonsburg, so do as he says.
+
+
+Upon entering Talonsburg, enter the big building and you'll find Dr. Quacer.
+Talk to him and he'll attack the units to the Talon2; go into the small room
+to the left to get the Hover and Shield units. Once aboard the Talon2, go back
+to the Cape Frost Cave to recruit Shar and get Buzi back. I heavily recommend
+going to see what magic you can make from Shar before heading to the next
+town, but don't waste your Fire Stones with FireX for the moment.
+
+
+ /===============================================================\
+| Stone 1 | Stone 2 | Result | Description                        |
+ >---------------------------------------------------------------<
+| Air     | Air     | Exit 2 | Escape Dungeon/Kills enemies       |
+| Air     | Earth   | Wind   | Tornado damage on all enemies      |
+| Air     | Fire    | FireX  | Fire damage on all enemies         |
+| Air     | Water   | Flood  | Water damage on all enemies        |
+| Earth   | Earth   | LifeA  | Revive all characters              |
+| Fire    | Earth   | Shake  | Meteor on all enemies              |
+| Fire    | Fire    | Flare  | Magic damage on all enemies        |
+| Fire    | Water   | LitX   | Thunder damage on all enemies      |
+| Water   | Earth   | Cycle  | Cure all statuses                  |
+| Water   | Water   | LifeB  | Revive all characters with full HP |
+ \===============================================================/
+
+
+Now you've got the Talon2, and have the Hover unit equipped, head north from
+Talonsburg to the town of Cirrus, floating on a large cloud. Inside, head
+straight north to the castle, and talk to Juba; he'll join you on the Talon2.
+Next, talk to King Clamin; he'll tell you he'll only give you the Pass Key to
+the underworld if you have the Excalibur. Head to the left and get the Laser
+unit to the right for a Calm Potion, before leaving Cirrus and checking with
+Juba what equip you can buy/make from him.
+
+
+Next, head south-east to a small cave, containing a Sun Sword, a Cure3 Potion
+and a Light Stone, and then head north of Cirrus to find another cave. It has
+the exact same layout, but the chests are in different positions; this cave
+contains a Dark Stone, a Light Stone and a Light Body Armour. There's one more
+cave for us to visit before heading to Zhakal; this one's located south-west
+of Darius, this time containing an Elixir, a Fire Stone, and a Poison Claw.
+
+
+Returning to Darius, head north to find Zhakal. Inside, head straight north
+to find where the Xcalibr is embedded; Faye will draw it out, so equip it on
+Sharon. Go into the eastern-most house, and talk to Masa; he's the last of the
+old Talon crew members, and is a blacksmith. Check the two chests in the
+south-west corner of the house to get an Elixir and a Light Stone.
+
+
+
+
+<--[08h] Going to Hell------------------------------------------>
+
+
+Now that you have the Xcalibr, head back to Cirrus and talk to King Clamin
+again. He'll now give you the Pass Key, so our next destination is Porle,
+which is west of Zhakal. Talk to the fish thingy guarding the portal, and
+he'll let you through. Next, Dion emerges and joins the party as Faye leaves
+to wait aboard the Talon. Head down into the portal and get ready for one
+nasty area.
+
+
+In the Underworld, there are six mushrooms you can enter, all to the west of
+where you entered. Numbering them 1 to 6, goin from right to left, here are
+the contents:
+
+
+1) Heal Square.
+2) Cure3 Potion.
+3) Magic Potion.
+4) Dark Stone.
+5) Dark Stone, Emblem.
+6) Heal Square.
+
+
+Make sure you at least get both Dark Stones and the Emblem, one of the
+ingredients of the Emperor sword. Once you've done that, head north of
+mushrooms 1 and 2, to find a cave.
+
+
+The dark floor is toxic, so make sure to jump over it as much as possible.
+Start by heading up and then right to find an entrance, that looks kinda like
+an open snake's mouth. Head up and then right to get a Light Stone, and then
+continue through the wall to find a Samurai Helmet. Head back left until you
+reach a path going south. Follow it and get into the portal; walk as far north
+as you can and then go right into the wall, which'll take you to another chest
+containing a Dark Stone. Grab the E-Ray unit south of that and then go back to
+the portal. From here, head right and then up to get a Cure3 Potion, before
+going back south and then east. Use the portal and follow the path around to
+find the Muramas sword, but don't equip it, since it's cursed. Trace your
+path back to the first room of the cave. Head south-east to find a tower;
+enter to get a Cure3 Potion, and then head south-east again to find a tower
+containing Oil. The final tower is in the bottom-right corner, containing an
+Elixir. North-west of that is the exit.
+
+
+Head west then north, to find the Underworld Town. Upon entering, cast Morph
+to take the appearance of a Dwelg. Grab the new spells from the shop, and get
+ten Nukes, they'll be really useful a bit later. Go into the northern-most
+building and talk to the Boss Dwelg there, he'll let you past the Guard Dwelg
+in the West Tower, which is your next destination. You're probably going to
+have to go GP farming again to raise the cash needed for all the spells, equip
+and Nukes, so do so.
+
+
+When you're ready, leave the town and head west to a pair of twin towers. Now,
+this place is confusing as hell. Each tower has four floors, but there's also
+a switch in the tower that reverses gravity, meaning the floor becomes the
+ceiling, and vice versa. Therefore, there are actually sixteen rooms in the
+two towers, not counting the linking passageways. Assuming the first tower you
+enter is Tower A, here's how to get through the place:
+
+
+1a) Go straight up to the next floor.
+2a) Go straight up to the next floor.
+3a) Go straight up to the next floor.
+4a) Open the chest to get the Vulkan Cannon and then go back down a floor.
+3a) Go through the door, leading to the other tower.
+3b) Take the stairway going up.
+4b) Take the Dark Stone and then go back down a floor.
+3b) Now take the stairway going down.
+2b) Go straight down to the next floor.
+1b) Take the Cure3 porion and then go up to the next floor.
+2b) Go straight up to the next floor.
+3b) Step on the switch, reversing gravity.
+3bg) Take the stairs in the upper-left corner of the room.
+2bg) Go through the door at the bottom of the room, leading to the other tower.
+2ag) Take the stairs in the bottom-right corner of the room.
+1ag) Take the Fire Stone and then go back up to the next floor.
+2ag) Take the stairs in the upper-left corner of the room.
+3ag) Go straight up to the next floor.
+4ag) Take the Crystal and then cast exit.
+
+
+Finally out of there, head northwest until you find the Guard Dwelg. Morph and
+talk to it, and it'll unblock the ladder back to the Upperworld, coming out in
+the town of Donmac.
+
+
+
+
+<--[08i] Breaking the Barrier----------------------------------->
+
+
+Go into the south-eastern house and talk to the man there; he'll give you the
+Katana, the final piece of the Emperor. Go back into the Underworld and make
+your way to Porle. Exit and board the Talon, and talk to Masa twice, to get
+the Muramas uncursed into the Masmune, and to make the Emperor. Equip them on
+Curtis and Gloria, and we're pretty much all set to kick everything's arse.
+
+
+Back in Donmac, rest at the inn, and then leave. Head to the south-east and
+you'll find the Eastern Ruins. Inside, head to the right to get a Scarf
+Accessory, and then double back to go left. Follow the path and grab the Light
+Stone before heading to the right. Talk to Borgin, and he'll let you through
+to the stairs.
+
+
+Head right and then down to get a Magic Potion, before going up. Follow the
+path around the outside of the room to some stairs leading down to the next
+floor.
+
+
+Head right via the upper path, and follow it around to find a Dark Stone,
+before doubling back and taking the lower path this time.
+
+
+Follow the path around, but don't go up the ladder, instead using the stairs
+to teh south to get back to the previous floor. Check south to find another
+Dark Stone, and then go back to the bottom floor. Take the ladder and follow
+the path around to the boss.
+
+
+[%%%]BOSS: Agron [08i.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 28,000
+
+
+This is the first fight where Arthur and Sharon are actually more useful than
+Curtis and Gloria; make sure Arthur and Sharon have the stronger two legendary
+swords equipped; Masmune and Xcalibr, and have them attack every turn. Then,
+you can either have both Curtis and Gloria casting CureA every turn, or one of
+them attacking with a legendary sword while the other casts CureB every turn.
+
+
+This fight is meant to be difficult, but at level 30, I owned the hell out of
+him without even breaking a sweat.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Open the chest Agron leaves behind and then use exit to leave the ruins,
+before using the remote to call Talon. Attach the Soar unit and fly to the
+cave to the north-west of Mt. Goht, to find a Fire Stone, a Light Stone, and a
+Ribbon. Leave and fly south to the last of the identical caves; this one
+contains a Dark Stone, a Fire Stone and Metal. Get back on the Talon and talk
+to Juba; he'll make the Aegis Shield with the Metal and Oil you should now
+have.
+
+
+When you're ready, fly to Mt. Goht.
+
+
+
+
+<--[08j] The Final Battle--------------------------------------->
+
+
+Make your way through Mt. Goht until you reach the top of the mountain. Step
+on the Healing Square there and Talon will burst in, blowing the crap out of
+the mountain, revealing Xagor's Lair.
+
+
+Once inside, head to the right, and then down to a set of stairs to the next
+floor. Go around the u-bend to find a Light Stone and then jump down a hole to
+get back to the first floor. Head to the north end of the pool to get out, and
+then go left to a staircase. Take it and push the button to the right, and
+then continue on to the right, going downwards when you get the chance. Jump
+over the holes to get the two Ribbon Accessories, and then use the stairs in
+the north wall. Follow the path along to the right to get an Elixir potion,
+and then go back down a floor. Jump down into the top-right corner of the
+four-cell square hole in the center of the room, to land on the raised island
+in the pool. Take one step up onto the warp to get to the basement.
+
+
+Bearing in mind that the electricity here hurts you if you step on it, head as
+far north as you can go and then head left, following the path around. Ignore
+both staircases (the first one leads out of the castle, the second to an empty
+room) and continue along the outside until you reach a junction. Head south to
+find the last Ribbon Accessory, and then go back to the junction. Head to the
+right this time and you'll find the penultimate boss. Make sure that you have
+all of the legendary swords and ribbons equipped on your characters, though
+you can pretty much ignore Borgin =P
+
+
+[%%%]BOSS: Balor [08j.1][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 34,000
+
+
+Have Arthur and Sharon attack, while Curtis and Gloria switch between casting
+Flare and CureB; probably best to have one stick to casting Flare, and the
+other casting CureB. Have Borgin mop up the HP difference with CureA or
+casting White.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+Once Balor's defeated (which bloody well took long enough), it's time to stop
+Xagor from merging with Sol! Go up the stairs Balor was guarding and then walk
+through the wall in the little cul-de-sac just to the left of the stairs to
+get a Nuke Bomb. At this point, I suggest using Exit and getting your MP back
+before continuing on. Go back to the first room and head up the stairs to the
+next floor. Follow the path around for the next two floors, and you'll finally
+reach open air again. Make your way to the center to find...
+
+
+[%%%]BOSS: Sol [08j.2][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 39,000
+
+
+Uh... yeah, Sol. The guy you've been trying to save for almost half of the
+game is who you now need to beat the crap out of. Since he doesn't attack
+back, don't waste your MP or Nuke Bombs. Just pummel him until he loses
+control and Xagor takes over...
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+[%%%]BOSS: Xagor [08j.3][%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+HP: 50,000
+
+
+Xagor comes in several stages; its basic attack pattern doesn't change, but
+its appearance does change, ragged gashes appearing, not to mention the
+arrival of the Talon2 to aid you in battle. Basically though, Xagor is easy.
+Have Arthur and Sharon attack with their legendary swords, Curtis and Gloria
+casting Flare while Borgin heals everyone up. This will take a while, but it's
+really not too difficult.
+[%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%]
+
+
+And that's it, game over!
+
+
+
+
+                      / =============================== \
+                    <             [09] Items              >
+                      \ =============================== /
+
+
+<--[09a] Usable Items------------------------------------------->
+
+
+ \==============================================/
+  | Name  | Type     | Buy/Sell  | Description |
+ /===============================================================\
+| Antedot | Curative | 200/100   | Cures Pois status              |
+|---------|----------|-----------|--------------------------------|
+| Awake   | Curative | 200/100   | Cures Slep status              |
+|---------|----------|-----------|--------------------------------|
+| Calm    | Curative | 200/100   | Cures Conf status              |
+|---------|----------|-----------|--------------------------------|
+| Cure 1  | Curative | 50/25     | Recover 40 HP                  |
+|---------|----------|-----------|--------------------------------|
+| Cure 2  | Curative | 150/75    | Recover 100 HP                 |
+|---------|----------|-----------|--------------------------------|
+| Cure 3  | Curative | 300/150   | Recover 250 HP                 |
+|---------|----------|-----------|--------------------------------|
+| Elixir  | Curative | 3500/1750 | Recover all HP and MP          |
+|---------|----------|-----------|--------------------------------|
+| Eyedrop | Curative | 200/100   | Cures Dark status              |
+|---------|----------|-----------|--------------------------------|
+| Magic   | Curative | 1500/750  | Recover all MP                 |
+|---------|----------|-----------|--------------------------------|
+| Relax   | Curative | 200/100   | Cures Para status              |
+|---------|----------|-----------|--------------------------------|
+| Soft    | Curative | 200/100   | Cures Ston status              |
+|---------|----------|-----------|--------------------------------|
+| Tent    | Curative | 2000/1000 | Recover all HP and MP of party |
+|---------|----------|-----------|--------------------------------|
+| Throat  | Curative | 200/100   | Cures Mute status              |
+|---------|----------|-----------|--------------------------------|
+| Air     | M. Stone | N/A       | Mix to make Lost Magic         |
+|---------|----------|-----------|--------------------------------|
+| Earth   | M. Stone | N/A       | Mix to make Lost Magic         |
+|---------|----------|-----------|--------------------------------|
+| Fire    | M. Stone | N/A       | Mix to make Lost Magic         |
+|---------|----------|-----------|--------------------------------|
+| Water   | M. Stone | N/A       | Mix to make Lost Magic         |
+|---------|----------|-----------|--------------------------------|
+| Dark    | M. Stone | N/A       | Mix to make Weapons/Armour     |
+|---------|----------|-----------|--------------------------------|
+| Light   | M. Stone | N/A       | Mix to make Weapons/Armour     |
+|---------|----------|-----------|--------------------------------|
+| Attack  | R. Part  | 1500/750  | Increase Robot's AP            |
+|---------|----------|-----------|--------------------------------|
+| Defense | R. Part  | 1500/750  | Increase Robot's DP            |
+|---------|----------|-----------|--------------------------------|
+| HP      | R. Part  | 1500/750  | Increase Robot's max HP        |
+|---------|----------|-----------|--------------------------------|
+| Speed   | R. Part  | 1500/750  | Increase Robot's Agi           |
+ \===============================================================/
+
+
+
+
+<--[09b] Key Items---------------------------------------------->
+
+
+ \===================================================/
+  | Name     | Location               | Description |
+ /==========================================================================\
+| Catnip     | Village (Pureland)     | Puts Cats to sleep                   |
+|------------|------------------------|--------------------------------------|
+| Chaos Key  | S. Tower (Present)     | Opens Chaos' Castle                  |
+|------------|------------------------|--------------------------------------|
+| Crystal    | West Tower (Pureland)  | Part of the Emperor Sword            |
+|------------|------------------------|--------------------------------------|
+| Emblem     | Mushroom (Pureland)    | Part of the Emperor Sword            |
+|------------|------------------------|--------------------------------------|
+| Ifram Seed | Muu (Past)             | Plant in Ripesoil to grow Ifram Tree |
+|------------|------------------------|--------------------------------------|
+| Katana     | Donmac (Pureland)      | Part of the Emperor Sword            |
+|------------|------------------------|--------------------------------------|
+| Metal      | Cave South-west of Mt. | Part of the Aegis Shield             |
+|            | Goht (Pureland)        |                                      |
+|------------|------------------------|--------------------------------------|
+| Oil        | Underworld Cave        | Part of the Aegis Shield             |
+|            | (Pureland)             |                                      |
+|------------|------------------------|--------------------------------------|
+| Pass       | Cirrus (Pureland)      | Allows you to enter the Underworld   |
+|------------|------------------------|--------------------------------------|
+| Password   | New Dharm (Future)     | Allows entrance to Rebel HQ in Viper |
+|------------|------------------------|--------------------------------------|
+| Prison Key | Maze (Pureland)        | Unlocks prison cell in the Maze      |
+|------------|------------------------|--------------------------------------|
+| Radar      | Palace (Present)       | Detects Talon Units in time period   |
+|            |                        | you're in                            |
+|------------|------------------------|--------------------------------------|
+| Radio      | Undersea Shelter       | Use to talk to the Rebels            |
+|            | (Future)               |                                      |
+|------------|------------------------|--------------------------------------|
+| Remote     | Northern Ruins         | Calls the Talon                      |
+|            | (Floatland)            |                                      |
+|------------|------------------------|--------------------------------------|
+| Rocket     | Viper (Future)         | Takes party to Floatland             |
+|------------|------------------------|--------------------------------------|
+| Tablet     | SW. Ruins (Pureland)   | Need to be able to recruit Shar      |
+|------------|------------------------|--------------------------------------|
+| Tower Key  | Elan (Present)         | Opens S. Tower                       |
+ \==========================================================================/
+
+
+
+
+                      / =============================== \
+                    <            [10] Weapons             >
+                      \ =============================== /
+
+
+<--[10a] Swords------------------------------------------------->
+
+
+ \==================================================/
+  | Name  | Buy/Sell    | BP  | HP+ | Buy/Location |
+ /=========================================================================\
+| Long    | 200/100     |  10 |  10 | Dharm (Present)                       |
+|---------|-------------|-----|-----|---------------------------------------|
+| Battle  | 400/200     |  15 |  20 | Elan (Past/Present)                   |
+|---------|-------------|-----|-----|---------------------------------------|
+| Silver  | 700/350     |  25 |  40 | Muu (Past)                            |
+|---------|-------------|-----|-----|---------------------------------------|
+| Gold    | 1100/550    |  35 |  50 | Muu (Present)                         |
+|---------|-------------|-----|-----|---------------------------------------|
+| Laser   | 2400/1200   |  50 |  70 | Viper (Future)                        |
+|---------|-------------|-----|-----|---------------------------------------|
+| Psi     | 3400/1700   |  55 |  90 | Muu (Future)                          |
+|---------|-------------|-----|-----|---------------------------------------|
+| Drain   | N/A/2750    |  60 | 110 | SW. Ruins (Pureland)                  |
+|---------|-------------|-----|-----|---------------------------------------|
+| X-Plane | 4000/2000   |  65 |  90 | Village (Floatland)                   |
+|---------|-------------|-----|-----|---------------------------------------|
+| Dragon  | 5500/2750   |  70 | 100 | Darius/Knaya (Pureland)               |
+|---------|-------------|-----|-----|---------------------------------------|
+| Durend  | N/A         |  75 | 110 | Mt. Hasbid (Pureland)                 |
+|---------|-------------|-----|-----|---------------------------------------|
+| Emperor | N/A         |  75 | 130 | Combining Emblem, Katana, and Crystal |
+|---------|-------------|-----|-----|---------------------------------------|
+| Sun     | N/A/4250    |  90 | 120 | Cave north of Talonsburg (Pureland)   |
+|---------|-------------|-----|-----|---------------------------------------|
+| Masmune | N/A         | 100 | 140 | Uncurse the Muramas on the Talon      |
+|---------|-------------|-----|-----|---------------------------------------|
+| Muramas | N/A         | 100 | 140 | Underworld Cave (Pureland)            |
+|---------|-------------|-----|-----|---------------------------------------|
+| Xcalibr | N/A         | 170 | 150 | Zhakal (Pureland)                     |
+|---------|-------------|-----|-----|---------------------------------------|
+| Defense | 25000/12500 | 190 | 140 | Underworld Town (Pureland)            |
+ \=========================================================================/
+
+
+
+
+<--[10b] Axes--------------------------------------------------->
+
+
+ \=================================================/
+  | Name  | Buy/Sell   | BP  | HP+ | Buy/Location |
+ /==========================================================\
+| Battle  | 500/250    |  20 |  10 | Lae (Past)              |
+|---------|------------|-----|-----|-------------------------|
+| Tomhawk | 1700/850   |  45 |  60 | Elan (Future)           |
+|---------|------------|-----|-----|-------------------------|
+| Rune    | 13000/6500 | 100 | 120 | Knaya (Pureland), Talon |
+|---------|------------|-----|-----|-------------------------|
+| Para    | 18000/9000 | 150 | 130 | Talon                   |
+ \==========================================================/
+
+
+
+
+<--[10c] Knives------------------------------------------------->
+
+
+ \=================================================/
+  | Knives | Buy/Sell  | BP  | HP+ | Buy/Location |
+ /==========================================================\
+| Psi      | 600/300   |  17 |  30 | Elan (Past and Present) |
+|----------|-----------|-----|-----|-------------------------|
+| Adamant  | 3400/1700 |  50 |  80 | Muu (Future)            |
+ \==========================================================/
+
+
+
+
+<--[10d] Staves------------------------------------------------->
+
+
+ \=================================================/
+  | Name  | Buy/Sell   | BP  | HP+ | Buy/Location |
+ /=======================================================\
+| Bronze  | 50/25      |   6 |  20 | Dharm (Present)      |
+|---------|------------|-----|-----|----------------------|
+| Gold    | 400/200    |  10 |  30 | Elan (Past/Present)  |
+|---------|------------|-----|-----|----------------------|
+| Fire    | 500/250    |  15 |  50 | Lae/Muu (Past)       |
+|---------|------------|-----|-----|----------------------|
+| X-Plane | 1100/550   |  20 |  70 | Muu (Present)        |
+|---------|------------|-----|-----|----------------------|
+| Thunder | N/A/350    |  22 |  60 | Shipwreck (Present)  |
+|---------|------------|-----|-----|----------------------|
+| X-Fire  | N/A/550    |  45 | 110 | N. Ruins (Floatland) |
+|---------|------------|-----|-----|----------------------|
+| Fast    | 4000/2000  |  60 | 120 | Village (Floatland)  |
+|---------|------------|-----|-----|----------------------|
+| Wall    | 18000/9000 | 140 | 150 | Talon                |
+ \=======================================================/
+
+
+
+
+<--[10e] Nunchaku----------------------------------------------->
+
+
+ \==============================================/
+  | Name | Buy/Sell | BP  | HP+ | Buy/Location |
+ /===================================================\
+| Iron   | N/A/250  |  21 |  30 | Dogra's Cave (Past) |
+|--------|----------|-----|-----|---------------------|
+| Gold   | N/A/1200 |  40 |  70 | Shipwreck (Future)  |
+ \===================================================/
+
+
+
+
+<--[10f] Claws-------------------------------------------------->
+
+
+ \=================================================/
+  | Name  | Buy/Sell   | BP  | HP+ | Buy/Location |
+ /========================================================================\
+| CatClaw | 2400/1200  |  45 |  70 | Viper (Future)                        |
+|---------|------------|-----|-----|---------------------------------------|
+| Poison  | 18000/9000 | 140 | 130 | Cirrus (Pureland), cave SW. of Darius |
+ \========================================================================/
+
+
+
+
+<--[10g] Spears------------------------------------------------->
+
+
+ \=================================================/
+  | Name  | Buy/Sell   | BP  | HP+ | Buy/Location |
+ /=====================================================\
+| White   | N/A/6500   | 130 | 120 | Forge on the Talon |
+|---------|------------|-----|-----|--------------------|
+| Gungnir | 18000/9000 | 160 | 130 | Cirrus (Pureland)  |
+ \=====================================================/
+
+
+
+
+<--[10h] Guns--------------------------------------------------->
+
+
+ \================================================/
+  | Name | Buy/Sell   | BP  | HP+ | Buy/Location |
+ /==============================================================\
+| Fire   | N/A/2000   |  30 |  70 | N. Ruins (Floatland)         |
+|--------|------------|-----|-----|------------------------------|
+| Poison | 8500/4250  |  30 | 110 | Knaya (Pureland)             |
+|--------|------------|-----|-----|------------------------------|
+| SMG    | 3400/1700  |  40 |  80 | Muu/Viper (Future)           |
+|--------|------------|-----|-----|------------------------------|
+| Magnum | N/A/2000   |  40 | 110 | Shipwreck (Future)           |
+|--------|------------|-----|-----|------------------------------|
+| Psi    | 5500/2750  |  60 | 100 | Maitreya's Tower (Floatland) |
+|        |            |     |     | Darius (Pureland)            |
+|--------|------------|-----|-----|------------------------------|
+| Laser  | 13000/6500 |  90 | 120 | Knaya/Cirrus (Pureland)      |
+ \==============================================================/
+
+
+
+
+<--[10i] Cannons------------------------------------------------>
+
+
+ \==================================================/
+  | Name  | Buy/Sell    | BP  | HP+ | Buy/Location |
+ /==============================================================\
+| ATM     | 5500/2750   |  70 | 110 | N. Ruins (Floatland),      |
+|         |             |     |     | Darius/Knaya (Pureland)    |
+|---------|-------------|-----|-----|----------------------------|
+| Vulkan  | 8500/4250   |  80 | 120 | Knaya (Pureland), W. Tower |
+|         |             |     |     | (Pureland)                 |
+|---------|-------------|-----|-----|----------------------------|
+| Laser   | 18000/9000  |  90 | 140 | Talon                      |
+|---------|-------------|-----|-----|----------------------------|
+| Missile | 25000/12500 | 100 | 150 | Underworld Town (Pureland) |
+ \==============================================================/
+
+
+
+
+<--[10j] Bombs-------------------------------------------------->
+
+
+ \==================================================/
+  | Name  | Buy/Sell    | BP  | HP+ | Buy/Location |
+ /==========================================================================\
+| Napalm  | 500/250     |  10 |  30 | Elan (Past/Present)                    |
+|---------|-------------|-----|-----|----------------------------------------|
+| Grenade | 1100/550    |  30 |  50 | Muu (Past)                             |
+|---------|-------------|-----|-----|----------------------------------------|
+| TNT     | 1700/850    |  40 |  60 | Muu, S. Tower, and  Shipwreck          |
+|         |             |     |     | (Present)                              |
+|---------|-------------|-----|-----|----------------------------------------|
+| TearGas | 1700/850    |  60 | 110 | Elan (Future), Village (Floatland),    |
+|         |             |     |     | Shipwreck (Present)                    |
+|---------|-------------|-----|-----|----------------------------------------|
+| Star    | 5500/2750   |  60 | 110 | Village (Floatland), Darius (Pureland) |
+|---------|-------------|-----|-----|----------------------------------------|
+| Nuke    | 50000/25000 | 250 | 150 | Underworld Town (Pureland)             |
+ \==========================================================================/
+
+
+
+
+<--[10k] Skills------------------------------------------------->
+
+
+ \==================================================/
+  | Name  | Buy/Sell    | BP  | HP+ | Buy/Location |
+ /=====================================================================\
+| Punch   | 700/350     |   5 |  30 | Lae (Past)                        |
+|---------|-------------|-----|-----|-----------------------------------|
+| Kick    | 1700/850    |   6 |  50 | Muu (Present)                     |
+|---------|-------------|-----|-----|-----------------------------------|
+| Headbut | 2400/1200   |   7 |  60 | Elan (Future)                     |
+|---------|-------------|-----|-----|-----------------------------------|
+| X-Kick  | 5500/2750   |   8 |  90 | Muu (Future)                      |
+|---------|-------------|-----|-----|-----------------------------------|
+| Smother | 8500/4250   |   9 | 100 | Darius/Knaya (Pureland), SW Ruins |
+|         |             |     |     | (Pureland)                        |
+|---------|-------------|-----|-----|-----------------------------------|
+| Kneebut | 13000/6500  |  10 | 110 | Knaya (Pureland)                  |
+|---------|-------------|-----|-----|-----------------------------------|
+| Jyudo   | 25000/12500 |  11 | 120 | Knaya (Pureland)                  |
+|---------|-------------|-----|-----|-----------------------------------|
+| Karate  | 28000/14000 |  12 | 140 | Underworld Town (Pureland)        |
+ \=====================================================================/
+
+
+
+
+<--[10l] Bows--------------------------------------------------->
+
+
+ \=================================================/
+  | Name  | Buy/Sell   | BP  | HP+ | Buy/Location |
+ /=====================================================\
+| Long    | 100/50     |   7 |  10 | Dharm (Present)    |
+|---------|------------|-----|-----|--------------------|
+| Gold    | 700/350    |  25 |  50 | Muu (Past)         |
+|---------|------------|-----|-----|--------------------|
+| Elven   | 13000/6500 | 100 | 120 | Knaya (Pureland)   |
+|---------|------------|-----|-----|--------------------|
+| Samurai | N/A/9000   | 170 | 140 | Forge on the Talon |
+ \=====================================================/
+
+
+
+
+<--[10m] Whips-------------------------------------------------->
+
+
+ \================================================/
+  | Name | Buy/Sell   | BP  | HP+ | Buy/Location |
+ /====================================================\
+| Blitz  | 1700/850   | ?20 |  60 | Elan (Future)      |
+|--------|------------|-----|-----|--------------------|
+| Razor  | 700/350    |  27 |  30 | Lae (Past)         |
+|--------|------------|-----|-----|--------------------|
+| B-Jack | N/A/850    |  35 |  60 | S. Tower (Present) |
+|--------|------------|-----|-----|--------------------|
+| Saw    | 18000/9000 | ?50 | 130 | Cirrus (Pureland)  |
+ \====================================================/
+
+
+
+
+<--[10n] Hammers------------------------------------------------>
+
+
+ \===============================================/
+  | Name  | Buy/Sell | BP  | HP+ | Buy/Location |
+ /===================================================\
+| Battle  | 100/50   |   7 |  10 | Dharm (Present)    |
+|---------|----------|-----|-----|--------------------|
+| Petrify | N/A/6500 | 100 | 110 | Forge on the Talon |
+ \===================================================/
+
+
+
+
+<--[10o] Boomerangs--------------------------------------------->
+
+
+ \================================================/
+  | Name  | Buy/Sell  | BP  | HP+ | Buy/Location |
+ /====================================================\
+| Boomrng | 2400/1200 |  40 |  70 | Viper (Future)     |
+|---------|-----------|-----|-----|--------------------|
+| Ninja   | N/A/12500 | 220 | 150 | Forge on the Talon |
+ \====================================================/
+
+
+
+
+                      / =============================== \
+                    <             [11] Armour             >
+                      \ =============================== /
+
+
+This section is currently incomplete; it'll be done in a few weeks, when I
+work up the motivation to get to it XD
+
+
+<--[11a] Shields------------------------------------------------>
+
+
+ \=====================================================================/
+  | Name  | Buy/Sell   | Def/Mdef | HP+ | Effect       | Buy/Location |
+ /========================================================================\
+| Bronze  | 500/250    |   2/2    |  30 |              | Lae (Past)        |
+|---------|------------|----------|-----|--------------|-------------------|
+| Silver  | 1300/650   |   3/3    |  40 |              | Muu (Present)     |
+|---------|------------|----------|-----|--------------|-------------------|
+| Gold    | 1700/850   |   4/4    |  50 |              | Elan (Future)     |
+|---------|------------|----------|-----|--------------|-------------------|
+| Fire    | N/A/900    |   4/7    |  60 | Anti-Ice     | Chaos' Castle     |
+|         |            |          |     |              | (Present)         |
+|---------|------------|----------|-----|--------------|-------------------|
+| Dragon  | 3400/1700  |   5/7    |  70 |              | Viper (Future)    |
+|---------|------------|----------|-----|--------------|-------------------|
+| Ice     | 4000/2000  |   5/8    |  80 | Anti-Fire    | Maitreya's        |
+|         |            |          |     |              | Mountain          |
+|         |            |          |     |              | (Floatland)       |
+|---------|------------|----------|-----|--------------|-------------------|
+| X-Plane | 5500/2750  |   7/8    |  90 |              | Village           |
+|         |            |          |     |              | (Floatland)       |
+|---------|------------|----------|-----|--------------|-------------------|
+| Diamond | 8500/4250  |   7/10   | 100 | Anti-Thunder | Darius/Knaya      |
+|         |            |          |     |              | (Pureland)        |
+|---------|------------|----------|-----|--------------|-------------------|
+| Mirror  | 13000/6500 |   8/12   | 120 | Anti-Mute    | Knaya (Pureland)  |
+|---------|------------|----------|-----|--------------|-------------------|
+| Samurai | 18000/9000 |  10/12   | 130 | Anti-Petrify | Cirrus (Pureland) |
+|         |            |          |     |              | Talon             |
+|---------|------------|----------|-----|--------------|-------------------|
+| Aegis   | N/A/12500  |  10/13   | 150 | Anti-Petrify | Combine Oil and   |
+|         |            |          |     | Agility Up   | Metal             |
+|---------|------------|----------|-----|--------------|-------------------|
+| Speed   | N/A/N/A    |  11/15   | 150 | Agility Up   | 3 Light, 1 Dark   |
+|         |            |          |     |              | on Talon          |
+ \========================================================================/
+
+
+
+
+<--[11b] Helmets------------------------------------------------>
+
+
+ \======================================================================/
+  | Name  | Buy/Sell    | Def/Mdef | HP+ | Effect       | Buy/Location |
+ /========================================================================\
+| Leather | 50/25       |   1/1    |  10 |              | Dharm (Present)  |
+|---------|-------------|----------|-----|--------------|------------------|
+| Bronze  | 400/200     |   2/1    |  30 |              | Elan (Past and   |
+|         |             |          |     |              | Present)         |
+|---------|-------------|----------|-----|--------------|------------------|
+| Silver  | 1100/550    |   2/3    |  40 |              | Lae (Past)       |
+|---------|-------------|----------|-----|--------------|------------------|
+| Gold    | 1700/850    |   4/3    |  50 |              | Muu (Present)    |
+|---------|-------------|----------|-----|--------------|------------------|
+| Dragon  | 2400/1200   |   6/6    |  70 |              | Viper (Future)   |
+|---------|-------------|----------|-----|--------------|------------------|
+| Speed   | 4000/2000   |   6/8    | 100 | Agility Up   | Muu (Future)     |
+|---------|-------------|----------|-----|--------------|------------------|
+| X-Plane | 5500/2750   |   8/8    |  90 |              | Village          |
+|         |             |          |     |              | (Floatland)      |
+|---------|-------------|----------|-----|--------------|------------------|
+| Diamond | 8500/4250   |   9/10   | 100 | Anti-Thunder | Darius/Knaya     |
+|         |             |          |     |              | (Pureland)       |
+|---------|-------------|----------|-----|--------------|------------------|
+| Sandman | N/A/1250    |  10/10   |  60 | Anti-Sleep   | Shipwreck        |
+|         |             |          |     |              | (Future)         |
+|---------|-------------|----------|-----|--------------|------------------|
+| Mirror  | 13000/6250  |  10/12   | 130 | Anti-Mute    | Knaya (Pureland) |
+|---------|-------------|----------|-----|--------------|------------------|
+| Hecate  | 25000/12500 |  10/15   | 150 | Magic Up     | Underworld Town  |
+|         |             |          |     |              | (Pureland)       |
+|---------|-------------|----------|-----|--------------|------------------|
+| Samurai | 18000/9000  |  11/12   | 150 | Anti-Petrify | Cirrus           |
+|         |             |          |     |              | (Pureland)       |
+|         |             |          |     |              | Talon,           |
+|         |             |          |     |              | Underworld Cave  |
+|         |             |          |     |              | (Pureland)       |
+ \========================================================================/
+
+
+
+
+<--[11c] Body Armour-------------------------------------------->
+
+
+ \======================================================================/
+  | Name  | Buy/Sell    | Def/Mdef | HP+ | Effect       | Buy/Location |
+ /=========================================================================\
+| Leather | 200/100     |   2/2    |  10 |              | Dharm (Present)   |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Bronze  | 700/350     |   3/2    |  30 |              | Lae (Past)        |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Silver  | 1300/650    |   4/4    |  40 |              | Lae (Past)        |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Gold    | 2400/1200   |   5/5    |  50 |              | Elan (Future)     |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Mage    | 2600/1300   |   5/6    |  40 |              | Elan (Future)     |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Dragon  | 2400/1200   |   6/6    |  70 |              | Viper (Future)    |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Psi     | N/A/2150    |   7/7    | 100 | Agility Up   | Chaos' Castle     |
+|         |             |          |     |              | (Present)         |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Fur     | N/A/2750    |   8/9    |  50 |              | Maze (Pureland)   |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Speed   | 5500/2750   |   9/8    | 130 | Agility Up   | Village           |
+|         |             |          |     |              | (Floatland)       |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Battle  | N/A/2750    |  10/9    | 100 | HP Up        | Maitreya's Tower  |
+|         |             |          |     |              | (Floatland)       |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Diamond | 8500/4250   |  11/10   | 110 | Anti-Thunder | Knaya (Pureland)  |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Wizard  | 18000/9000  |  11/13   | 100 |              | Knaya/Maze/South- |
+|         |             |          |     |              | west Ruins        |
+|         |             |          |     |              | (Pureland)        |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Mirror  | 13000/6500  |  12/12   | 120 | Anti-Mute    | Knaya (Pureland)  |
+|         |             |          |     |              | Talon             |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Samurai | 18000/9000  |  13/13   | 130 | Anti-Petrify | Cirrus (Pureland) |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Power   | 25000/12500 |  15/12   | 140 | HP Up        | Underworld Town   |
+|         |             |          |     | Agility Up   | (Pureland)        |
+|---------|-------------|----------|-----|--------------|-------------------|
+| Light   | 25000/12500 |  15/15   | 150 | Defence Up   | Underworld Town   |
+|         |             |          |     |              | Cave North of     |
+|         |             |          |     |              | Cirrus (Pureland) |
+ \=========================================================================/
+
+
+
+
+<--[11d] Gloves------------------------------------------------->
+
+
+ \=====================================================================/
+  | Name  | Buy/Sell   | Def/Mdef | HP+ | Effect       | Buy/Location |
+ /=========================================================================\
+| Leather | N/A/25     |   1/1    |  10 |              | North Tower        |
+|         |            |          |     |              | (Present)          |
+|---------|------------|----------|-----|--------------|--------------------|
+| Bronze  | 400/200    |   2/1    |  30 |              | Elan (Past and     |
+|         |            |          |     |              | Present)           |
+|---------|------------|----------|-----|--------------|--------------------|
+| Silver  | 1100/550   |   3/2    |  40 |              | Muu (Past)         |
+|---------|------------|----------|-----|--------------|--------------------|
+| Gold    | 1700/850   |   4/3    |  50 |              | Muu (Past), Chaos' |
+|         |            |          |     |              | Castle (Present)   |
+|---------|------------|----------|-----|--------------|--------------------|
+| Dragon  | 2400/1200  |   5/4    |  70 |              | Muu (Present)      |
+|---------|------------|----------|-----|--------------|--------------------|
+| Iron    | 4000/2000  |   6/5    | 100 |              | Muu (Future)       |
+|---------|------------|----------|-----|--------------|--------------------|
+| Diamond | 8500/4250  |   7/7    | 120 | Anti-Thunder | Knaya (Pureland)   |
+|---------|------------|----------|-----|--------------|--------------------|
+| Mirror  | N/A/6500   |   8/9    | 140 | Anti-Mute    | 1 Light, 1 Dark on |
+|         |            |          |     |              | Talon              |
+|---------|------------|----------|-----|--------------|--------------------|
+| Samurai | 18000/9000 |   9/11   | 150 | Anti-Petrify | Cirrus (Pureland)  |
+|---------|------------|----------|-----|--------------|--------------------|
+| Power   | 18000/9000 |   9/15   | 150 | HP Up        | Talon              |
+ \=========================================================================/
+
+
+
+
+<--[11e] Shoes-------------------------------------------------->
+
+
+ \=====================================================================/
+  | Name  | Buy/Sell   | Def/Mdef | MP+ | Effect       | Buy/Location |
+ /==========================================================================\
+| Leather | 50/25      |   1/1    |  10 |              | Dharm (Present)     |
+|---------|------------|----------|-----|--------------|---------------------|
+| Bronze  | 500/250    |   2/2    |  30 |              | Elan (Past/Present) |
+|---------|------------|----------|-----|--------------|---------------------|
+| Iron    | 1100/550   |   3/3    |  50 |              | Muu (Past)          |
+|---------|------------|----------|-----|--------------|---------------------|
+| Gold    | 1700/850   |   4/4    |  70 |              | Muu (Present)       |
+|---------|------------|----------|-----|--------------|---------------------|
+| Geta    | 2400/1200  |   5/6    | 100 | Agility Up   | Viper (Future)      |
+|---------|------------|----------|-----|--------------|---------------------|
+| Dragon  | 3400/1700  |   6/7    |  90 | MP Up        | Muu (Future)        |
+|---------|------------|----------|-----|--------------|---------------------|
+| Diamond | 5500/2750  |   7/8    | 110 | Anti-Thunder | Darius/Knaya        |
+|         |            |          |     |              | (Pureland)          |
+|---------|------------|----------|-----|--------------|---------------------|
+| Hecate  | 13000/6500 |   8/9    | 130 | Anti-Mute    | Knaya (Pureland)    |
+|---------|------------|----------|-----|--------------|---------------------|
+| Speed   | N/A/9000   |   9/10   | 150 | Agility Up   | 2 Light, 1 Dark on  |
+|         |            |          |     |              | Talon               |
+|---------|------------|----------|-----|--------------|---------------------|
+| Hermes  | 18000/9000 |   9/15   | 150 | Agility Up   | Underworld Town     |
+|         |            |          |     |              | (Pureland)          |
+ \==========================================================================/
+
+
+
+
+<--[11f] Accessories-------------------------------------------->
+
+
+ \=====================================================================/
+  | Name  | Buy/Sell   | Def/Mdef | MP+ | Effect       | Buy/Location |
+ /=========================================================================\
+| Belt    | 100/50     |   1/3    |  20 |              | Dharm (Present)    |
+|---------|------------|----------|-----|--------------|--------------------|
+| Plume   | 200/100    |   1/3    |  30 | Anti-Sleep   | Elan (Past and     |
+|         |            |          |     |              | Present), Dogra's  |
+|         |            |          |     |              | Cave (Past)        |
+|---------|------------|----------|-----|--------------|--------------------|
+| Pendant | 700/350    |   1/7    |  50 | Anti-Curse   | Muu (Past)         |
+|---------|------------|----------|-----|--------------|--------------------|
+| Brooch  | 1600/800   |   1/8    |  70 | Anti-Poison  | Elan (Future)      |
+|---------|------------|----------|-----|--------------|--------------------|
+| Shades  | 3400/1700  |   1/9    | 110 | Anti-Dark    | Muu (Future)       |
+|---------|------------|----------|-----|--------------|--------------------|
+| Earring | 5500/2750  |   1/10   |  80 | Anti-Para    | Village            |
+|         |            |          |     |              | (Floatland)        |
+|         |            |          |     |              | Darius/Knaya       |
+|         |            |          |     |              | (Pureland)         |
+|---------|------------|----------|-----|--------------|--------------------|
+| Cool    | N/A/2750   |   1/10   | 100 | Anti-Fire    | Mt. Hasbid         |
+|         |            |          |     |              | (Pureland)         |
+|---------|------------|----------|-----|--------------|--------------------|
+| Warm    | N/A/4250   |   1/12   | 120 | Anti-Ice     | Southwest Ruins    |
+|         |            |          |     |              | (Pureland)         |
+|---------|------------|----------|-----|--------------|--------------------|
+| Scarf   | 8500/4250  |   1/12   | 130 | Anti-Petrify | Knaya (Pureland)   |
+|         |            |          |     |              | Eastern Ruins      |
+|         |            |          |     |              | (Pureland)         |
+|---------|------------|----------|-----|--------------|--------------------|
+| Bangle  | 18000/9000 |   1/14   | 140 | Anti-Mute    | Talon              |
+|---------|------------|----------|-----|--------------|--------------------|
+| Armlet  | N/A/9000   |   2/14   | 150 | Anti-Fatal   | 1 Light, 2 Dark on |
+|         |            |          |     |              | Talon              |
+|---------|------------|----------|-----|--------------|--------------------|
+| Ribbon  | N/A/N/A    |   2/15   | 150 | MP Up        | Cave Northwest of  |
+|         |            |          |     |              | Mt Goht (Pureland) |
+|         |            |          |     |              | Xagor's Lair       |
+|         |            |          |     |              | (Pureland)         |
+ \=========================================================================/
+
+
+
+
+                      / =============================== \
+                    <             [12] Spells             >
+                      \ =============================== /
+
+
+<--[12a] White-------------------------------------------------->
+
+
+ \===========================================================/
+  | Name | Cost  | MP | Does                 | Buy/Location |
+ /=========================================================================\
+| Cure1  | 400   | 8  | Recover 30% of HP    | Dharm (Present), Elan (Past  |
+|        |       |    |                      | and Present)                 |
+|--------|-------|----|----------------------|------------------------------|
+| Cure2  | 1700  | 16 | Recover 60% of HP    | Muu (Present), Elan and New  |
+|        |       |    |                      | Dharm (Future)               |
+|--------|-------|----|----------------------|------------------------------|
+| Cure3  | 5500  | 24 | Recover 100% of HP   | Village (Floatland), Darius  |
+|        |       |    |                      | and Knaya (Pureland)         |
+|--------|-------|----|----------------------|------------------------------|
+| Shell  | 400   | 8  | Raise def by 10      | Dharm (Present), North Tower |
+|        |       |    |                      | (Present)                    |
+|--------|-------|----|----------------------|------------------------------|
+| Spark  | 700   | 12 | Blind enemy          | Elan (Past and Present), Lae |
+|        |       |    | Cure Blind status    | (Past)                       |
+|--------|-------|----|----------------------|------------------------------|
+| Conf   | 1700  | 16 | Confuse enemy        | Muu (Past/Present)           |
+|        |       |    | Cure Conf status     |                              |
+|--------|-------|----|----------------------|------------------------------|
+| Stone  | 3400  | 20 | Petrify enemy        | Elan/New Dharm (Future)      |
+|        |       |    | Cure Petrify status  |                              |
+|--------|-------|----|----------------------|------------------------------|
+| Fast   | 5500  | 24 | Raises agility       | Muu (Future), Village        |
+|        |       |    |                      | (Floatland)                  |
+|--------|-------|----|----------------------|------------------------------|
+| Heal   | 8500  | 28 | Cure statuses        | Viper (Future), Darius/Knaya |
+|        |       |    |                      | (Pureland)                   |
+|--------|-------|----|----------------------|------------------------------|
+| Life   | 18000 | 32 | Revive one character | Cirrus (Pureland), Talon     |
+|--------|-------|----|----------------------|------------------------------|
+| Wall   | 18000 | 32 | Block enemy magic    | Knaya (Pureland)             |
+|--------|-------|----|----------------------|------------------------------|
+| Aero   | 700   | 12 | Wind on one enemy    | Lae and Muu (Past)           |
+|--------|-------|----|----------------------|------------------------------|
+| Quake  | 3400  | 20 | Earth on all enemies | Muu/Viper (Future)           |
+|--------|-------|----|----------------------|------------------------------|
+| Weak   | 8500  | 28 | Wind on one enemy    | Knaya (Pureland)             |
+|--------|-------|----|----------------------|------------------------------|
+| Magma  | 25000 | 36 | Earth on all enemies | Underworld Town (Pureland)   |
+|--------|-------|----|----------------------|------------------------------|
+| White  | 25000 | 36 | Holy on one enemy    | Underworld Town (Pureland)   |
+ \=========================================================================/
+
+
+
+
+<--[12b] Black-------------------------------------------------->
+
+
+ \===============================================================/
+  | Name | Cost  | MP | Does                     | Buy/Location |
+ /=========================================================================\
+| Fire1  | 700   | 12 | Fire on one enemy        | Lae and Muu (Past)       |
+|--------|-------|----|--------------------------|--------------------------|
+| Fire2  | 5500  | 24 | Fire on enemies          | Village (Floatland),     |
+|        |       |    |                          | Darius/Knaya (Pureland)  |
+|--------|-------|----|--------------------------|--------------------------|
+| Ice1   | 400   | 8  | Ice on one enemy         | Dharm (Present), Elan    |
+|        |       |    |                          | (Past/Present)           |
+|--------|-------|----|--------------------------|--------------------------|
+| Ice2   | 3400  | 20 | Ice on enemies           | Muu/Viper (Future)       |
+|--------|-------|----|--------------------------|--------------------------|
+| Lit1   | 1700  | 16 | Thunder on one enemy     | Muu (Present), Elan and  |
+|        |       |    |                          | New Dharm (Future)       |
+|--------|-------|----|--------------------------|--------------------------|
+| Lit2   | 8500  | 28 | Thunder on enemies       | Knaya (Pureland)         |
+|--------|-------|----|--------------------------|--------------------------|
+| Sleep  | 400   | 8  | Put enemy to sleep       | Dharm (Present)          |
+|--------|-------|----|--------------------------|--------------------------|
+| Venom  | 700   | 12 | Poison enemy             | Elan (Past/Present), Lae |
+|        |       |    | Cure Pois status         | (Past)                   |
+|--------|-------|----|--------------------------|--------------------------|
+| Para   | 1700  | 16 | Paralyze enemy           | Muu (Past/Present)       |
+|        |       |    | Cure Para status         |                          |
+|--------|-------|----|--------------------------|--------------------------|
+| Mute   | 3400  | 20 | Silence enemy            | Elan/New Dharm (Future)  |
+|--------|-------|----|--------------------------|--------------------------|
+| Erase  | 5500  | 24 | Nullifies Defense spells | Muu (Future), Village    |
+|        |       |    |                          | (Floatland)              |
+|--------|-------|----|--------------------------|--------------------------|
+| Drain  | 18000 | 32 | Absorb enemy's HP        | Cirrus (Pureland)        |
+|--------|-------|----|--------------------------|--------------------------|
+| Virus  | 18000 | 32 | Virus attack on enemies  | Cirrus (Pureland), Talon |
+|--------|-------|----|--------------------------|--------------------------|
+| Exit   | 8500  | 28 | Escape dungeon           | Viper (Future),          |
+|        |       |    |                          | Maitreya's Tower         |
+|        |       |    |                          | (Floatland), Darius and  |
+|        |       |    |                          | Knaya (Pureland)         |
+|--------|-------|----|--------------------------|--------------------------|
+| Fatal  | 25000 | 36 | Kill enemy               | Underworld Town          |
+|        |       |    |                          | (Pureland)               |
+|--------|-------|----|--------------------------|--------------------------|
+| Nuke   | 25000 | 36 | Explosion on enemies     | Underworld Town          |
+|        |       |    |                          | (Pureland)               |
+ \=========================================================================/
+
+
+
+
+<--[12c] Lost--------------------------------------------------->
+
+
+ \=================================================================/
+  | Name | Cost  | MP | Does                       | Buy/Location |
+ /==========================================================================\
+| Dive   | N/A   |  0 | Dive in water              | Elan (Past)             |
+|--------|-------|----|----------------------------|-------------------------|
+| Float  | N/A   |  0 | Float above land/water     | North Tower (Present)   |
+|--------|-------|----|----------------------------|-------------------------|
+| Morph  | N/A   | 16 | Change appearance          | Elan (Future)           |
+|--------|-------|----|----------------------------|-------------------------|
+| CureA  | 10000 |  8 | Recovers 30% of party's HP | Knaya (Pureland),Talon  |
+|--------|-------|----|----------------------------|-------------------------|
+| CureB  | 61800 | 24 | Recovers 60% of party's HP | Cirrus (Pureland),Talon |
+|--------|-------|----|----------------------------|-------------------------|
+| Pure   | 10000 |  8 | Cure Curse                 | Knaya (Pureland)        |
+|--------|-------|----|----------------------------|-------------------------|
+| Cycle  | N/A   | 32 | Cure statuses              | Water + Earth on Talon  |
+|--------|-------|----|----------------------------|-------------------------|
+| LifeA  | N/A   | 40 | Revive all characters      | Earth + Earth on Talon  |
+|--------|-------|----|----------------------------|-------------------------|
+| LifeB  | N/A   | 56 | Revive all characters      | Water + Water on Talon  |
+|        |       |    | with full HP               |                         |
+|--------|-------|----|----------------------------|-------------------------|
+| Exit2  | N/A   | 48 | Escape dungeon             | Air + Air on Talon      |
+|--------|-------|----|----------------------------|-------------------------|
+| Flood  | N/A   | 16 | Water on all enemies       | Air + Water on Talon    |
+|--------|-------|----|----------------------------|-------------------------|
+| Wind   | N/A   | 24 | Wind on all enemies        | Air + Earth on Talon    |
+|--------|-------|----|----------------------------|-------------------------|
+| FireX  | N/A   | 32 | Fire on all enemies        | Air + Fire on Talon     |
+|--------|-------|----|----------------------------|-------------------------|
+| Shake  | N/A   | 40 | Meteor on all enemies      | Fire + Earth on Talon   |
+|--------|-------|----|----------------------------|-------------------------|
+| LitX   | N/A   | 48 | Thunder on all enemies     | Fire + Water on Talon   |
+|--------|-------|----|----------------------------|-------------------------|
+| Flare  | N/A   | 56 | Magic on all enemies       | Fire + Fire on Talon    |
+ \==========================================================================/
+
+
+
+
+                      / =============================== \
+                    <        [13] Transformations         >
+                      \ =============================== /
+
+
+NOTE: This is not a part of the game I am particularly knowledgeable about,
+      however, since Devin Morgan removed his FFL3 FAQ from GameFAQS, he has
+      allowed me to adapt parts of it for this FAQ, including this section on
+      transformations.
+
+
+In the universe of FFL3, there are six different Species: Humans, Mutants,
+Beasts, Monsters, Cyborgs and Robots. Each have their own strengths and
+weaknesses, and any of the party members can transform into any of the six
+Species.
+
+
+» Humans increase their stats with both equipment and level.
+
+
+» Mutants are much the same, but are far better at magic, hence having more MP
+  than Humans, but they are also weaker at physical attacks.
+
+
+» Beasts stats are raised by level and by eating the meat of stronger beasts
+  to further transform. They are best equipped with Skills, as opposed to
+  normal weapons.
+
+
+» Monsters stats are fixed, including HP and MP, and can only be increased by
+  eating the meat of stronger monsters. They cannot use weapons, but they are
+  adept at magic, and also have the innate skills of the type of monster they
+  are.
+
+
+» Cyborgs stats are increased by equipment and the installation of other
+  parts. Equipping Weapons and Shields will increase their Attack and HP,
+  whilst adding Helmets and Body Armour will suppliment their Defence and HP.
+  Gloves and Boots increase MP and HP. When a character turns into a Cyborg,
+  they only keep about 30% of their HP and MP, 70% of the Attack, Agility and
+  Magic, and 20% of their Defence.
+
+
+» Robots rely upon Parts bought in stores and the installation of parts from
+  stronger robots. All of their base stats are lowered when turned into a
+  Robot, and they cannot use Magic, except for Dive and Float.
+
+
+To change into the different Species, a character must either eat the Meat
+left by an enemy, or install the left over Parts, discovered after winning a
+random battle. The resulting race is determined by what Species the character
+currently is, and whether it is Meat or a Part that is causing the change. The
+diagram below shows the order of progression; eating Meat will move the
+character one Species to the left, and installing a Part will move the
+character one Species to the right.
+
+
+     Monster <---> Beast <---> Human / Mutant <---> Cyborg <---> Robot
+
+
+However, within the four "enemy" Species (Monster, Beast, Cyborg and Robot),
+there are many sub-species. To find out which of the sub-species the character
+will turn into, three things needs to be taken into account: the Element of
+the character (their base Element if Human/Mutant, or the Element of the
+"enemy" Sub-Species they are), the Element of the enemy from which the part or
+Meat came from, and the level of the character.
+
+
+By combining the character's Element and the Meat/Part's Element, a third
+Element is produced; the table below shows the possible combinations:
+
+
+                             /===============================\
+                            ||    Element of Meat or Part    ||
+                            ||-------------------------------||
+                            || Earth | Water | Fire  | Air   ||
+           /=================================================||
+          |         | Earth || Earth | Fire  | Air   | Water ||
+          | Old     | Water || Air   | Water | Earth | Fire  ||
+          | Element | Fire  || Water | Air   | Fire  | Earth ||
+          |         | Air   || Fire  | Earth | Water | Air   ||
+           \=================================================/
+
+
+Once you've worked out what the resulting Element will be, combined with the
+knowledge of which Species the character will become, we can then use the
+level to find out which Sub-Species the character will become by checking the
+following tables:
+
+
+                 /===========================================\
+                ||                  Element                  ||
+   Monsters     ||-------------------------------------------||
+                || Earth    | Water    | Fire     | Air      ||
+ /===========================================================||
+|       | 1-2   || Worm     | Turtle   | F.Drake  | Raven    ||
+|       | 3-4   || Wolf     | Ray      | Wisper   | Big Eye  ||
+|       | 5-6   || Fungus   | Starfish | Baby     | Gargoyle ||
+|       | 7-8   || LandWorm | Adamant  | F.Liz    | Amprex   ||
+|       | 9-10  || Scorpion | Angler   | Fireball | Evil Eye ||
+|       | 11-12 || Mushroom | Pentagon | DualMask | Ghost    ||
+|       | 13-14 || GigaWorm | Igasaur  | Salamand | Griffon  ||
+|       | 15-16 || GreyWolf | DrainRay | Tire     | BabyWyrm ||
+| Level | 17-18 || Snake    | Octopus  | Young    | Remora   ||
+|       | 19-20 || BlackCat | Squid    | D.Bone   | Typhoon  ||
+|       | 21-22 || Hunter   | BulbFish | Wheel    | Wyrm Kid ||
+|       | 23-24 || Serpent  | Ammonite | EvilMask | Specter  ||
+|       | 25-26 || MummyCat | Amoeba   | D.Fossil | Tempest  ||
+|       | 27-28 || Romulus  | BoltRay  | FireFan  | Wyrm     ||
+|       | 29-30 || Hydra    | Kraken   | Kraken   | Hydra    ||
+|       | 31-99 || Sei Ryu  | Sei Ryu  | Garuda   | Garuda   ||
+ \===========================================================/
+
+
+                 /===========================================\
+                ||                  Element                  ||
+   Beasts       ||-------------------------------------------||
+                || Earth    | Water    | Fire     | Air      ||
+ /===========================================================||
+|       | 1-2   || Silver   | Orc Orc  | Diviner  | Sprite   ||
+|       | 3-4   || Fighter  | SeaMonk  | Broomer  | Nymph    ||
+|       | 5-6   || Kelpie   | Mad Boar | Thoth    | Familiar ||
+|       | 7-8   || Mustang  | Pirate   | Witch    | Fairy    ||
+|       | 9-10  || Warrior  | SaltMonk | Magician | Pixie    ||
+|       | 11-12 || Centaur  | Werepig  | Horns    | Fiend    ||
+|       | 13-14 || Nitemare | Viking   | Wizard   | Sylph    ||
+|       | 15-16 || Liz Man  | Brooder  | Watcher  | Thanos   ||
+| Level | 17-18 || Medusa   | Fish Man | Osiris   | Loki     ||
+|       | 19-20 || Lamia    | Merman   | Hermit   | Soarx    ||
+|       | 21-22 || Liz Duke | Big Head | Mage     | Siren    ||
+|       | 23-24 || Naga     | Nix      | Set      | Mephisto ||
+|       | 25-26 || Scylla   | Selkie   | Sorcerer | Succubus ||
+|       | 27-28 || Liz King | Dagon    | Warlock  | Sphinx   ||
+|       | 29-30 || Echidna  | Gillman  | Gillman  | Echidna  ||
+|       | 31-99 || Anubis   | Anubis   | Anubis   | Aeshma   ||
+ \===========================================================/
+
+
+                 /========================\
+                ||          Element       ||
+   Cyborgs      ||------------------------||
+                || Earth/Water | Fire/Air ||
+ /========================================||
+|       | 1-2   || Hooligan    | Quacky   ||
+|       | 3-4   || Thief       | Talker   ||
+|       | 5-6   || Headless    | Stranger ||
+|       | 7-8   || Burgler     | Imposter ||
+|       | 9-10  || Brigand     | Busybody ||
+|       | 11-12 || Duke        | LoonyGuy ||
+|       | 13-14 || Outlaw      | Cracker  ||
+|       | 15-16 || Soldier     | Rumorer  ||
+| Level | 17-18 || Dullahan    | Ronin    ||
+|       | 19-20 || Terrorist   | Samurai  ||
+|       | 21-22 || Command     | Tattler  ||
+|       | 23-24 || Brain       | Hatamoto ||
+|       | 25-26 || HiredGun    | Daimyo   ||
+|       | 27-28 || SS          | Virago   ||
+|       | 29-30 || Shogun      | Shogun   ||
+|       | 31-99 || Removed     | Removed  ||
+ \========================================/
+
+
+                 /========================\
+                ||          Element       ||
+   Robots       ||------------------------||
+                || Earth/Water | Fire/Air ||
+ /========================================||
+|       | 1-2   || Orb Rat     | Flower   ||
+|       | 3-4   || Tomtom      | Trixter  ||
+|       | 5-6   || AirMaid     | Cosmos   ||
+|       | 7-8   || Jerrit      | IronRose ||
+|       | 9-10  || Maitie      | Con Man  ||
+|       | 11-12 || Iron Lady   | Reaper   ||
+|       | 13-14 || Spectrat    | Cactus   ||
+|       | 15-16 || Guard       | Beguiler ||
+| Level | 17-18 || Valkyrie    | Bazooka  ||
+|       | 19-20 || Keeper      | 75mm     ||
+|       | 21-22 || Monitor     | Swindler ||
+|       | 23-24 || Iken        | 105mm    ||
+|       | 25-26 || Searcher    | 150mm    ||
+|       | 27-28 || Alert       | Hustler  ||
+|       | 29-30 || 210mm       | 210mm    ||
+|       | 31-99 || Venus       | Venus    ||
+ \========================================/
+
+
+For example, you've just won a random battle, and a Hunter drops its Meat,
+which you give to a level 26 Curtis, who is still a Mutant:
+
+
+1) Mutant (Base Species) + Monster (Meat Species) = Beast (Resulting Species)
+
+
+2) Air (Character Element) + Earth (Meat Element) = Fire (Resulting Element)
+
+
+3) Check Beast table; Fire (Element) + 26 (Level) = Sorcerer
+
+
+
+
+                      / =============================== \
+                    <             [14] Thanks             >
+                      \ =============================== /
+
+
+This list is gonna be pretty short methinks =P
+
+
+Devin Morgan - For allowing me to use data from his FAQ/Walkthrough when he
+               removed it from GameFAQs.
+My Brother -   for introducing me into the world of emulators six years ago,
+               in the form of VGB, a Gameboy emulator. First game I played on
+               it? Final Fantasy Legend 1, which I hated, but I had the second
+               sequel with it as well...
+DJellybean -   for clueing me in for the basics of FAQ presentation.
+Phoenix 1911 - I stole the copyright stuff from him coz' it sounded all
+               professional and stuff XD
+GameFAQS -     for hosting this FAQ.
+
+
+
+
+                      / =============================== \
+                    <          [15] Legal Stuff           >
+                      \ =============================== /
+
+
+This unofficial document is protected by the international Copyright law. All
+content within is created and owned by Peter Carter. Absolutely no profit must
+be made from this work; it may not be reproduced, in part or in whole, and/or
+altered in any way or under any circumstances without the prior consent from
+the author, except for personal and private use. All copyrights and trademarks
+contained within are owned by their respective holders. No copyright
+infringement was intended during the creation of this document.
+
+
+Copyright 2005-2009 Peter Carter.
+
+
+
+
+                      / =============================== \
+                    <          [16] Next Version          >
+                      \ =============================== /
+
+
+Well, to be honest, I'm not sure if there will be a next edition of this FAQ,
+being that it is virtually complete. It really depends on what you guys and
+girls think SHOULD be in here that I've missed out.
+
+
+
+
+                      / =============================== \
+                    <         [17] Working On...          >
+                      \ =============================== /
+
+
+Fallout 1.
+
+
+
+
+                      / =============================== \
+                    <            [17] Goodbye!            >
+                      \ =============================== /
+
+
+GOODBYE!
+
+
+And that's all for now folks!
