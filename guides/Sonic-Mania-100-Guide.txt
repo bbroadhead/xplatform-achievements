@@ -1,0 +1,85 @@
+﻿Sonic Mania (Steam) — 100% Achievement Guide
+BLUF: Steam’s Sonic Mania has 18 achievements. None are permanently missable: after completing the game, use Level Select for cleanup, use Time Attack for most zone-specific challenges, and save the two Blue Spheres medal achievements for last. The Encore DLC does not add Steam achievements. steampowered.com+1
+Recommended completion order
+1. Play through Mania Mode normally as Sonic, working on Chaos Emeralds and entering Blue Spheres whenever convenient.
+2. Finish the game for See You Next Game.
+3. Clean up the 14 zone/miscellaneous achievements via Level Select or Time Attack.
+4. Collect all seven Chaos Emeralds for Magnificent Seven.
+5. Finish all 32 Blue Spheres courses at least once for Full Medal Jacket.
+6. Replay the remaining non-gold courses perfectly for No Way? No Way!
+---
+Critical rules before starting
+· For Blue Spheres, enter a checkpoint with 25+ rings, then jump into the star ring that appears above it. There are 32 courses. Completing every course earns silver; completing each with every ring collected earns gold. playstationtrophies.org+1
+· In a Blue Spheres course, collecting the last blue sphere ends the stage immediately. Therefore, collect all rings first, then finish the final remaining blue spheres. Leave a small non-convertible group—often a 2×2 group—as your final spheres. playstationtrophies.org+1
+· Once you earn silver on a course, it generally will not reappear until you have cleared the other courses; after all 32 have silver, the game cycles courses still missing gold. playstationtrophies.org+1
+· The safest achievement-cleanup setup is a completed save file, so you can freely use Level Select. Most zone achievements work in Time Attack, but achievements requiring a boss encounter—especially Triple Trouble and Collect ’Em All—should be done in Mania Mode. steamcommunity.com+1
+---
+Achievement checklist
+Progression and collectibles
+☐ See You Next Game
+Requirement: Beat the game with any ending. Method: Complete Titanic Monarch Zone Act 2. No Emeralds or particular character are required. vgtimes.com+1
+☐ Magnificent Seven
+Requirement: Collect all seven Chaos Emeralds. Method: Find a Giant Ring in stages, enter the UFO chase Special Stage, and catch the UFO before time expires. Collect blue spheres to build speed and rings to extend time. You can revisit levels after completion to farm attempts. playstationtrophies.org+1
+☐ Full Medal Jacket
+Requirement: Collect all silver medallions in Blue Spheres. Method: Clear each of the 32 Blue Spheres courses by collecting all blue spheres without hitting a red sphere. Rings are not required for silver. playstationtrophies.org+1
+☐ No Way? No Way!
+Requirement: Collect all gold medallions in Blue Spheres. Method: Perfect all 32 courses: collect every blue sphere and every ring. Complete Full Medal Jacket first, then focus on the remaining gold courses. playstationtrophies.org+1
+Blue Spheres tips
+· Surrounding a filled blue-sphere formation—normally at least 3×3—turns its interior into rings.
+· Do difficult routes early while your speed is lower.
+· Avoid leaving a large ring-converted square until last: the stage may finish before you collect the rings.
+· Take breaks. The later courses are memory and execution tests more than speed tests. playstationtrophies.org+1
+---
+General achievements
+☐ Superstar
+Requirement: Spin a Star Post 10 times by going fast. Easy method: Green Hill Zone Act 1. Build speed through the S-shaped terrain and hit a checkpoint at high speed. Do not jump into the stars until the post has finished spinning. steamcommunity.com
+☐ That’s a Two-fer
+Requirement: Uncover two item boxes with one Goal Plate. Best location: Green Hill Zone Act 1, Mania Mode. At the Act-end Goal Plate, bounce it around before the act ends; two hidden monitor locations can be triggered by the same plate. Avoid an uncontrolled AI Tails companion, which can interfere. playstationtrophies.org+1
+---
+Zone-specific cleanup
+☐ Now It Can’t Hurt You Anymore — Green Hill Zone
+Requirement: Burn a log bridge. Method: Get a Fire Shield, then touch/run across the spiked log bridge. Sonic can do this in Act 2; Knuckles has a particularly quick opportunity in Act 1. Do not be Super—the Fire Shield effect will not burn the bridge in that state. playstationtrophies.org+1
+☐ Triple Trouble — Chemical Plant Zone Act 2
+Requirement: Get a 3-chain combo. Method: During the Puyo Puyo boss, create one move that causes three consecutive
+Method: During the Puyo Puyo boss, create one move that causes three consecutive clears. You may alternatively use Mean Bean Mode after it is unlocked through medal progress. Build connected color groups so a first clear drops pieces into a second and then third clear. vgtimes.com+1
+☐ The Most Famous Hedgehog in the World — Studiopolis Zone
+Requirement: Have Shutterbug take 10 photos. Method: Find a camera-flying Shutterbug enemy and remain nearby while dodging its attacks until it photographs you enough times. The counter is reportedly 10 photos on Steam/Xbox achievement text, so wait for the unlock rather than leaving after only a few pictures. vgtimes.com+1
+☐ Window Shopping — Flying Battery Zone Act 2
+Requirement: Fly through a ship window. Method: Take upper routes through the act. Late in the stage, find two windows and enter the right-hand window; the wind carries you through the other one. Tails or Knuckles makes recovering from missed upper-path jumps easier. vgtimes.com+1
+☐ Crate Expectations — Press Garden Zone Act 1
+Requirement: Find the hidden room and destroy all breakable crates as Sonic. Method: Use Sonic only. Take upper routes to reach the Fire Shield. Use Sonic’s Fire Shield dash to break the orange-edged crates and access the hidden area; clear the breakable crates there. Break them from top to bottom to reduce the chance of being crushed. vgtimes.com+1
+☐ King of Speed — Stardust Speedway Zone Act 2
+Requirement: Reach the tower in under one minute. Method: Use Time Attack with Sonic. Take high routes, keep momentum, and learn the spring maze: take right paths early, then use the upper-right route at the key late fork rather than the lower dead-end route. Retries in Time Attack are the practical way to learn it. vgtimes.com+1
+☐ Boat Enthusiast — Hydrocity Zone Act 1
+Requirement: Find and ride all boats. Method: Favor the upper/middle routes. Ride the boats as they appear; the achievement may unlock after the third, but continue through the route to ensure you have ridden them all. If it does not unlock, replay in Time Attack and stay on the boat route. vgtimes.com+1
+☐ The Password is “Special Stage” — Mirage Saloon Zone Act 2
+Requirement: Find the barrel that leads to a Special Ring. Method: Near the beginning, take the lower path and push the upright barrel so you fall beneath it. Follow the carbonated-water spray route to the Giant Ring. vgtimes.com+1
+☐ Secret Sub — Oil Ocean Zone Act 2
+Requirement: Find the secret submarine. Method: Around the central area with the Fire Shield in the oil, drop through the oil and follow the secret lower path right/down. At the apparent dead end, pass underneath the wall by jumping through the lower opening, then enter the submarine. vgtimes.com+1
+☐ Without a Trace — Lava Reef Zone
+Requirement: Defeat a Rexon with the Walker Legs. Method: Find the walking mechanical legs over lava, stand on them, and let them crush a Rexon. This can be obtained in Lava Reef Act 1 or Act 2; it is often easiest to simply take the route containing the walkers. vgtimes.com+1
+☐ Collect ’Em All — Metallic Madness Zone Act 2
+Requirement: Activate and destroy eight simultaneous Eggmins. Method: During the Gachapon boss, repeatedly hit the dispenser control to spawn enemies. You need all eight active at once before the final boss defeat; damaging enemies is acceptable, but do not kill them before all eight have appeared. Play solo or keep AI Tails out of the way, because accidental kills can ruin the attempt. This is one of the most execution- and luck-dependent achievements. vgtimes.com+1
+☐ Professional Hedgehog — Titanic Monarch Zone Act 1
+Requirement: Beat the act without taking a single hit. Method: The easiest approach is to collect all Chaos Emeralds first and use a Super character in Mania Mode. Super form protects against ordinary damage, but instant-death hazards, crushing, pits, and time-outs can still fail the run. A lost shield while not Super counts as being hit. If you fail, exit and reselect the stage rather than relying on an in-stage restart. playstationtrophies.org+1
+---
+Final “am I missing anything?” checklist
+Before expecting 100%, verify that Steam shows all of these:
+· ☐ See You Next Game
+· ☐ Superstar
+· ☐ That’s a Two-fer
+· ☐ Magnificent Seven
+· ☐ Full Medal Jacket
+· ☐ No Way? No Way!
+· ☐ Now It Can’t Hurt You Anymore
+· ☐ Triple Trouble
+· ☐ The Most Famous Hedgehog in the World
+· ☐ Window Shopping
+· ☐ Crate Expectations
+· ☐ King of Speed
+· ☐ Boat Enthusiast
+· ☐ The Password is “Special Stage”
+· ☐ Secret Sub
+· ☐ Without a Trace
+· ☐ Collect ’Em All
+· ☐ Professional Hedgehog
