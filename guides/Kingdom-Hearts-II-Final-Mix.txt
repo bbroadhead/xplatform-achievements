@@ -1,0 +1,1357 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+		 IMPORTANT
+		The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+
+
+
+		 MAKE A COPY 
+
+
+
+
+
+		GUIDE BY	VERSION	LAST UPDATE
+		xenodusk	1.02	July 20, 2024
+
+		If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Jiminy's Journal
+	Ansem Reports		Character Files
+	The Heartless		The Nobodies
+	Treasures		Puzzle Pieces
+	Missions		Minigames
+	Limits
+Synthesis & Collection
+	Synthesis Recipes		Synthesis Lists
+	Synthesis Materials
+Gummi Ship
+	Gummi Missions		Gummi Ship Blueprints
+Other
+	Mushroom XIII		Underworld Cups
+	More Tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/51 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	KINGDOM HEARTS II Master	Obtain all trophies. (PS3/PS4 only)
+FALSE		Gold	Critical Competitor	Clear game on Critical.
+FALSE		Silver	Proud Player	Clear game on Proud.
+FALSE		Silver	Ambitious Adventurer	Clear the game and watch the ending sequence.
+FALSE		Silver	Level Master	Get Sora to Level 99.
+FALSE		Bronze	My Hero	Get rescued by the King.
+FALSE		Silver	Lingering Will	Defeat the Lingering Will.
+FALSE		Silver	One-Winged Angel	Defeat Sephiroth.
+FALSE		Gold	To Rule Them All	Defeat all Organization XIII Replica Data.
+FALSE		Silver	Mushroom Master	Satisfy every member of Mushroom XIII.
+FALSE		Bronze	Rookie	Win the Pain and Panic Cup.
+FALSE		Bronze	Novice Hero	Win the Cerberus Cup.
+FALSE		Bronze	Artisan Hero	Win the Titan Cup.
+FALSE		Bronze	True Hero	Win the Goddess of Fate Cup.
+FALSE		Bronze	Coliseum Competitor	Win the Pain and Panic Paradox Cup.
+FALSE		Bronze	Coliseum Star	Win the Cerberus Paradox Cup.
+FALSE		Bronze	Hero of the Coliseum	Win the Titan Paradox Cup.
+FALSE		Silver	Coliseum Champion	Win the Hades Paradox Cup.
+FALSE		Bronze	Summer's End	Complete Roxas's episode.
+FALSE		Bronze	A Timeless World	Complete the Timeless River episode.
+FALSE		Bronze	Above Honor	Complete the Land of Dragons episodes.
+FALSE		Bronze	A Budding Romance	Complete the Beast's Castle episodes.
+FALSE		Bronze	Hail the Hero	Complete the Olympus Coliseum episodes.
+FALSE		Bronze	Lifting the Curse	Complete the Port Royal episodes.
+FALSE		Bronze	What Friends Are For	Complete the Agrabah episodes.
+FALSE		Bronze	The Gift of Love	Complete the Halloween Town episodes.
+FALSE		Bronze	Return of the King	Complete the Pride Lands episodes.
+FALSE		Bronze	Electric Spark	Complete the Space Paranoids episodes.
+FALSE		Bronze	Always Together	Complete the 100 Acre Wood episode.
+FALSE		Bronze	Kindred Spirits	Complete the Atlantica episodes.
+FALSE		Bronze	A Taste of the Past	Complete the Twilight Town episodes.
+FALSE		Bronze	Reunion	Reunite with Riku and Kairi.
+FALSE		Bronze	Searcher	Collect all Ansem Reports in Jiminy's Journal.
+FALSE		Bronze	Professor	Collect all Character entries in Jiminy's Journal.
+FALSE		Bronze	Heartless Highbrow	Collect all Heartless entries in Jiminy's Journal.
+FALSE		Bronze	Nobody Know-It-All	Collect all Nobody entries in Jiminy's Journal.
+FALSE		Bronze	Treasure Hunter	Collect all Treasures in Jiminy's Journal.
+FALSE		Bronze	Puzzler	Complete all Puzzles in Jiminy's Journal.
+FALSE		Bronze	Navigator	Collect all Maps in Jiminy's Journal.
+FALSE		Bronze	Conqueror	Collect all Mission entries in Jiminy's Journal.
+FALSE		Bronze	Minigame Maniac	Collect all Minigame entries in Jiminy's Journal.
+FALSE		Bronze	Limit Master	Collect all Limit entries in Jiminy's Journal.
+FALSE		Bronze	Craftsman	Collect all Synthesis Note entries in Jiminy's Journal.
+FALSE		Bronze	Seeker	Collect all Character Link entries in Jiminy's Journal.
+FALSE		Bronze	Pro Skater	Obtain 5,000 points with skateboard tricks.
+FALSE		Bronze	Struggle Champion	Win by obtaining all of the opponent's orbs.
+FALSE		Bronze	Corroded by Darkness	Activate Antiform 13 times.
+FALSE		Bronze	Veteran Pilot	Obtain an S rank on a gummi ship mission.
+FALSE		Bronze	Ace Pilot	Obtain an S rank on a gummi ship mission for all routes.
+FALSE		Bronze	Top Gun	Obtain an S rank on a gummi ship EX mission for all routes.
+FALSE		Silver	Gummi Ship Collector	Obtain all blueprints.
+
+=== Mushroom XIII ===
+	Mushroom Master			0/13 completed  
+
+✓	Mushroom	World	Area	Mission requirement
+FALSE	I	The World That Never Was	Memory's Skyscraper	Complete with a score of 70 or more
+FALSE	II	Halloween Town	Christmas Tree Plaza 	Complete with a score of 80 or more
+FALSE	III	Beast's Castle	Bridge	Complete with a score of 450 or more
+FALSE	IV	Land of the Dragons	Palace Gate	Complete with a score of 85 or more
+FALSE	V	Agrabah	The Cave of Wonders: Treasure Room	Complete within 10 seconds
+FALSE	VI	Olympus Coliseum	Underworld Caverns: Atrium	Complete within 45 seconds
+FALSE	VII	Twilight Town	Tunnelway	Complete within 10 seconds
+FALSE	VIII	Twilight Town	Mysterious Tower	Complete with a score of 85 or more
+FALSE	IX	Hollow Bastion	Castle Gate	Complete with a score of 75 or more
+FALSE	X	Port Royal	Isla de Muerta: Moonlight Nook	Complete within 55 seconds
+FALSE	XI	Timeless River	Waterway	Complete within 19 seconds
+FALSE	XII	Twilight Town	The Old Mansion	Complete with a score of 40 or more
+FALSE	XIII	Hollow Bastion	Great Maw	Find it after completing the other mushrooms
+
+=== Underworld Cups ===
+	Underworld Cups			0/8 obtained  
+
+✓	Tournament	Unlock requirements	Target Score	Reward
+FALSE	Pain and Panic	Complete the story of Disney Castle	2000	Protect Belt, Serenity Gem
+FALSE	Cerberus	Complete the first visit to Agrabah, Halloween Town, and the Pride Lands	1000	Rising Dragon, Serenity Crystal
+FALSE	Titan	Complete the second visit to Olympus Coliseum	5000	Genji Shield, Skillful Ring
+FALSE	Goddess of Fate	Complete the Pain and Panic, Cerberus, and Titan cups, and complete the story of The World That Never Was	3000	Fatal Crest, Orichalcum+
+FALSE	Paradox: Pain and Panic	Complete the Pain and Panic, Cerberus, Titan, and Goddess of Fate cups	2500	-
+FALSE	Paradox: Cerberus	Unlock the Paradox: Pain and Panic cup, and raise Valor, Wisdom, and Master Forms to level 5	1300	-
+FALSE	Paradox: Titan	Unlock the Paradox: Cerberus cup, and raise Summons to level 5	10000	-
+FALSE	Paradox: Hades	Complete the second visit to Space Paranoids, clear all previous cups, and raise all Drive Forms and Summons to level 7	15000	-
+
+=== Ansem Reports ===
+	Searcher	0/13 obtained  
+
+✓	Item	How to get it
+FALSE	Secret Ansem Report 1	Obtained during the main story (in Hollow Bastion, 2nd visit).
+FALSE	Secret Ansem Report 2	Obtained during the main story (in Twilight Town, 1st visit).
+FALSE	Secret Ansem Report 3	Obtained during the main story (in The World That Never Was).
+FALSE	Secret Ansem Report 4	Obtained during the main story (in Beast Castle, 2nd visit).
+FALSE	Secret Ansem Report 5	Obtained during the main story (in Olympus Coliseum, 1st visit).
+FALSE	Secret Ansem Report 6	Obtained during the main story (in Port Royal, 2nd visit).
+FALSE	Secret Ansem Report 7	Obtained during the main story (in Hollow Bastion, 1st visit).
+FALSE	Secret Ansem Report 8	Obtained during the main story (in The World That Never Was).
+FALSE	Secret Ansem Report 9	Obtained during the main story (in The World That Never Was).
+FALSE	Secret Ansem Report 10	Obtained during the main story (in Twilight Town, 2nd visit).
+FALSE	Secret Ansem Report 11	Obtained during the main story (in The World That Never Was).
+FALSE	Secret Ansem Report 12	Obtained during the main story (in The World That Never Was).
+FALSE	Secret Ansem Report 13	Obtained during the main story (in The World That Never Was).
+
+=== Characters ===
+	Professor	0/241 completed  
+
+✓	Journal Entry	How to obtain it
+	Other
+FALSE	Sora	Obtained during the story.
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Kairi	Obtained during the story.
+FALSE	Kairi	Obtained during the story.
+FALSE	Ansem	Obtained during the story.
+FALSE	Riku	Obtained during the story.
+FALSE	Riku	Obtained during the story.
+FALSE	Selphie	Obtained during the story.
+FALSE	Stitch	Obtained during the story.
+FALSE	Peter Pan	Obtained during the story.
+FALSE	Chicken Little	Obtained during the story.
+FALSE	Pete	Obtained during the story.
+FALSE	Maleficent	Obtained during the story.
+FALSE	Jiminy Cricket	Obtained during the story.
+FALSE	Moogles	Obtained during the story.
+FALSE	King Mickey	Obtained during the story.
+FALSE	King Mickey	Obtained during the story.
+FALSE	Pluto	Obtained during the story.
+FALSE	Naminé	Obtained during the story.
+FALSE	DiZ	Obtained during the story.
+FALSE	Ansem the Wise	Obtained during the story.
+FALSE	Xehanort	Obtained during the story.
+FALSE	Organization XIII	Obtained during the story.
+FALSE	Xemnas	Obtained during the story.
+FALSE	Organization XIII	Obtained during the story.
+FALSE	Xigbar	Obtained during the story.
+FALSE	Organization XIII	Obtained during the story.
+FALSE	Xaldin	Obtained during the story.
+FALSE	Vexen	Defeat Vexen's Absent Silhoutte in Agrabah.
+FALSE	Lexaeus	Defeat Lexaeus's Absent Silhoutte in Twitlight Town.
+FALSE	Zexion	Defeat Zexion's Absent Silhoutte in Olympus Coliseum.
+FALSE	Organization XIII	Obtained during the story.
+FALSE	Saïx	Obtained during the story.
+FALSE	Axel	Obtained during the story.
+FALSE	Organization XIII	Obtained during the story.
+FALSE	Demyx	Obtained during the story.
+FALSE	Organization XIII	Obtained during the story.
+FALSE	Luxord	Obtained during the story.
+FALSE	Marluxia	Defeat Marluxia's Absent Silhoutte in Beast's Castle.
+FALSE	Larxene	Defeat Larxene's Absent Silhoutte in Port Royal.
+FALSE	Roxas	Obtained during the story.
+FALSE	Lingering Will	Defeat Lingering Will in Disney Castle.
+	Twilight Town
+FALSE	Sora	Obtained during the story.
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Roxas	Obtained during the story.
+FALSE	Pence	Obtained during the story.
+FALSE	Hayner	Obtained during the story.
+FALSE	Olette	Obtained during the story.
+FALSE	Seifer	Obtained during the story.
+FALSE	Rai (Raijin)	Obtained during the story.
+FALSE	Fuu (Fujin)	Obtained during the story.
+FALSE	Setzer	Defeat Setzer at Struggle in Twilight Town (to fight him, you must defeat Hayner 10 times).
+FALSE	Vivi	Obtained during the story.
+FALSE	Yen Sid	Obtained during the story.
+	Hollow Bastion
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Leon	Obtained during the story.
+FALSE	Cid	Obtained during the story.
+FALSE	Cloud	Obtained during the story.
+FALSE	Aerith	Obtained during the story.
+FALSE	Tifa	Obtained during the story.
+FALSE	Yuffie	Obtained during the story.
+FALSE	Merlin	Obtained during the story.
+FALSE	Scrooge McDuck	Obtained during the story.
+FALSE	Huey	Obtained during the story.
+FALSE	Dewey	Obtained during the story.
+FALSE	Louie	Obtained during the story.
+FALSE	Sephiroth	Obtained during the story.
+FALSE	Yuna	Obtained during the story.
+FALSE	Rikku	Obtained during the story.
+FALSE	Paine	Obtained during the story.
+	Beast's Castle
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	The Beast	Obtained during the story.
+FALSE	The Beast	Obtained during the story.
+FALSE	The Beast	Obtained during the story.
+FALSE	Belle	Obtained during the story.
+FALSE	Belle	Obtained during the story.
+FALSE	Cogsworth	Obtained during the story.
+FALSE	Lumiere	Obtained during the story.
+FALSE	Mrs. Potts	Obtained during the story.
+FALSE	Chip	Obtained during the story.
+FALSE	The Wardrobe	Obtained during the story.
+FALSE	Xaldin	Obtained during the story.
+FALSE	Xaldin	Obtained during the story.
+	Olympus Coliseum
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Hercules	Obtained during the story.
+FALSE	Hercules	Obtained during the story.
+FALSE	Philoctetes	Obtained during the story.
+FALSE	Megara	Obtained during the story.
+FALSE	Pegasus	Obtained during the story.
+FALSE	Auron	Obtained during the story.
+FALSE	Pain	Obtained during the story.
+FALSE	Panic	Obtained during the story.
+FALSE	Hades	Obtained during the story.
+FALSE	Cerberus	Obtained during the story.
+FALSE	The Hydra	Obtained during the story.
+FALSE	Demyx	Obtained during the story.
+FALSE	Pete	Obtained during the story.
+	Agrabah
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Aladdin	Obtained during the story.
+FALSE	The Magic Carpet	Obtained during the story.
+FALSE	Iago	Obtained during the story.
+FALSE	Abu	Obtained during the story.
+FALSE	Princess Jasmine	Obtained during the story.
+FALSE	Genie	Obtained during the story.
+FALSE	Jafar	Obtained during the story.
+FALSE	Jafar	Obtained during the story.
+FALSE	The Peddler	Obtained during the story.
+	The Land of Dragons
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Ping	Obtained during the story.
+FALSE	Mulan	Obtained during the story.
+FALSE	Mushu	Obtained during the story.
+FALSE	Captain Li Shang	Obtained during the story.
+FALSE	Yao	Obtained during the story.
+FALSE	Chien-Po	Obtained during the story.
+FALSE	Ling	Obtained during the story.
+FALSE	The Emperor	Obtained during the story.
+FALSE	Shan-Yu	Obtained during the story.
+FALSE	Xigbar	Obtained during the story.
+	100 Acre Wood
+FALSE	Sora	Obtained during the story.
+FALSE	Winnie the Pooh	Obtained during the story.
+FALSE	Tigger	Obtained during the story.
+FALSE	Piglet	Obtained during the story.
+FALSE	Rabbit	Obtained during the story.
+FALSE	Eeyore	Obtained during the story.
+FALSE	Owl	Obtained during the story.
+FALSE	Kanga	Obtained during the story.
+FALSE	Roo	Obtained during the story.
+FALSE	Gopher	Obtained during the story.
+	Pride Lands
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Simba	Obtained during the story.
+FALSE	Timon	Obtained during the story.
+FALSE	Pumbaa	Obtained during the story.
+FALSE	Nala	Obtained during the story.
+FALSE	Mufasa	Obtained during the story.
+FALSE	Rafiki	Obtained during the story.
+FALSE	Scar	Obtained during the story.
+FALSE	The Ghost of Scar	Obtained during the story.
+FALSE	Shenzi	Obtained during the story.
+FALSE	Banzai	Obtained during the story.
+FALSE	Ed	Obtained during the story.
+FALSE	Pete	Obtained during the story.
+	Atlantica
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Ariel	Obtained during the story.
+FALSE	Ariel	Obtained during the story.
+FALSE	King Triton	Obtained during the story.
+FALSE	King Triton	Obtained during the story.
+FALSE	Sebastian	Obtained during the story.
+FALSE	Flounder	Obtained during the story.
+FALSE	Prince Eric	Obtained during the story.
+FALSE	Vanessa	Obtained during the story.
+FALSE	Ursula	Obtained during the story.
+FALSE	Jetsam	Obtained during the story.
+FALSE	Flotsam	Obtained during the story.
+	Disney Castle
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Queen Minnie	Obtained during the story.
+FALSE	Daisy Duck	Obtained during the story.
+FALSE	Chip	Obtained during the story.
+FALSE	Dale	Obtained during the story.
+FALSE	Brooms	Obtained during the story.
+	Timeless River
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Pete (?)	Obtained during the story.
+FALSE	Pete	Obtained during the story.
+FALSE	Horace Horsecollar	Obtained during the story.
+FALSE	Clarabelle Cow	Obtained during the story.
+FALSE	Clara Cluck	Obtained during the story.
+FALSE	King Mickey (?)	Obtained during the story.
+FALSE	King Mickey	Obtained during the story.
+FALSE	Pete	Obtained during the story.
+FALSE	Maleficent	Obtained during the story.
+	Halloween Town
+FALSE	Sora	Obtained during the story.
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Jack Skellington	Obtained during the story.
+FALSE	Jack Skellington	Obtained during the story.
+FALSE	Sally	Obtained during the story.
+FALSE	Dr. Finkelstein	Obtained during the story.
+FALSE	Zero	Obtained during the story.
+FALSE	The Mayor	Obtained during the story.
+FALSE	Lock	Obtained during the story.
+FALSE	Shock	Obtained during the story.
+FALSE	Barrel	Obtained during the story.
+FALSE	Santa Claus	Obtained during the story.
+FALSE	Bathtub	Obtained during the story.
+FALSE	Reindeer	Obtained during the story.
+FALSE	Oogie Boogie	Obtained during the story.
+FALSE	The Experiment	Obtained during the story.
+FALSE	Maleficent	Obtained during the story.
+	Port Royal
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Captain Jack Sparrow	Obtained during the story.
+FALSE	Will Turner	Obtained during the story.
+FALSE	Elizabeth Swann	Obtained during the story.
+FALSE	Captain Barbossa	Obtained during the story.
+FALSE	Undead Pirate A	Obtained during the story.
+FALSE	Undead Pirate B	Obtained during the story.
+FALSE	Undead Pirate C	Obtained during the story.
+FALSE	Pete	Obtained during the story.
+FALSE	Luxord	Obtained during the story.
+	Space Paranoids
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Tron	Obtained during the story.
+FALSE	Sark	Obtained during the story.
+FALSE	MCP	Obtained during the story.
+FALSE	Hostile Program	Obtained during the story.
+	The World That Never Was
+FALSE	Sora	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Xemnas	Obtained during the story.
+FALSE	Xigbar	Obtained during the story.
+FALSE	Saix	Obtained during the story.
+FALSE	Luxord	Obtained during the story.
+FALSE	Roxas	Obtained during the story.
+FALSE	King Mickey	Obtained during the story.
+FALSE	Ansem the Wise	Obtained during the story.
+
+=== Heartless & Nobodies ===
+	Heartless Highbrow & Nobody Know-It-All	0/93 completed  
+
+✓	Enemy	Where to find it
+	Heartless
+FALSE	Shadow	Twilight Town
+FALSE	Soldier	Twilight Town
+FALSE	Large Body	Beast's Castle
+FALSE	Silver Rock	Agrabah
+FALSE	Emerald Blues	Halloween Town
+FALSE	Crimson Jazz	Hollow Bastion
+FALSE	Air Pirate	Port Royal
+FALSE	Trick Ghost	Olympus Coliseum
+FALSE	Rabid Dog	Olympus Coliseum
+FALSE	Hook Bat	Beast's Castle
+FALSE	Bookmaster	Hollow Bastion
+FALSE	Minute Bomb	Disney Castle
+FALSE	Hammer Frame	Timeless River
+FALSE	Bulky Vendor	Various: See Below
+FALSE	Fortuneteller	Agrabah
+FALSE	Cannon Gun	Port Royal
+FALSE	Rapid Thruster	The Land of Dragons
+FALSE	Driller Mole	Halloween Town
+FALSE	Lance Soldier	Beast's Castle
+FALSE	Morning Star	Hollow Bastion
+FALSE	Fiery Globe	Agrabah
+FALSE	Icy Cube	Agrabah
+FALSE	Fat Bandit	Agrabah
+FALSE	Luna Bandit	Agrabah
+FALSE	Gargoyle Knight	Beast's Castle
+FALSE	Gargoyle Warrior	Beast's Castle
+FALSE	Wight Knight	Halloween Town
+FALSE	Graveyard	Halloween Town
+FALSE	Toy Soldier	Halloween Town
+FALSE	Aeroplane	Timeless River
+FALSE	Hot Rod	Timeless River
+FALSE	Assault Rider	The Land of Dragons
+FALSE	Nightwalker	The Land of Dragons
+FALSE	Bolt Tower	The Land of Dragons
+FALSE	Magnum Loader	Hollow Bastion
+FALSE	Strafer	Space Paranoids
+FALSE	Devastator	Space Paranoids
+FALSE	Living Bone	Pride Lands
+FALSE	Shaman	Pride Lands
+FALSE	Aerial Knocker	Pride Lands
+FALSE	Tornado Step	Olympus Coliseum
+FALSE	Crescendo	Olympus Coliseum
+FALSE	Creeper Plant	Olympus Coliseum
+FALSE	Armored Knight	Hollow Bastion
+FALSE	Surveillance Robot	Hollow Bastion
+FALSE	Neoshadow	The Land of Dragons
+FALSE	Spring Metal	Radiant Garden
+FALSE	Aerial Viking	Radiant Garden
+FALSE	Magic Phantom	Radiant Garden
+FALSE	Beffudler	Radiant Garden
+FALSE	Runemaster	Radiant Garden
+FALSE	Iron Hammer	Radiant Garden
+FALSE	Mad Ride	Radiant Garden
+FALSE	Camo Cannon	Radiant Garden
+FALSE	Reckless	Radiant Garden
+FALSE	Lance Warrior	Radiant Garden
+FALSE	Necromancer	Radiant Garden
+FALSE	Aerial Champ	Radiant Garden
+FALSE	Volcanic Lord	Agrabah
+FALSE	Blizzard Lord	Agrabah
+FALSE	Thresholder	Beast's Castle
+FALSE	Possessor	Beast's Castle
+FALSE	Shadow Stalker	Beast's Castle
+FALSE	Dark Thorn	Beast's Castle
+FALSE	Illuminator	Port Royal
+FALSE	Grim Reaper	Port Royal
+FALSE	Groundshaker	Pride Lands
+FALSE	Prison Keeper	Halloween Town
+FALSE	Storm Rider	The Land of Dragons
+FALSE	No. 1	The World That Never Was
+FALSE	No. 2	Halloween Town
+FALSE	No. 3	Beast's Castle
+FALSE	No. 4	The Land of Dragons
+FALSE	No. 5	Agrabah
+FALSE	No. 6	Olympus Coliseum
+FALSE	No. 7	Twilight Town
+FALSE	No. 8	Twilight Town
+FALSE	No. 9	Radiant Garden
+FALSE	No. 10	Port Royal
+FALSE	No. 11	Timeless River
+FALSE	No. 12	Twilight Town
+FALSE	No. 13	Radiant Garden
+	Nobodies
+FALSE	Dusk	Twilight Town
+FALSE	Creeper	Twilight Town
+FALSE	Dragoon	Beast's Castle
+FALSE	Assassin	Twilight Town
+FALSE	Samurai	Hollow Bastion
+FALSE	Sniper	The Land of Dragons
+FALSE	Dancer	Hollow Bastion
+FALSE	Berserker	Twilight Town
+FALSE	Gambler	Port Royal
+FALSE	Sorcerer	The World That Never Was
+FALSE	Twilight Thorn	Twilight Town
+
+=== Treasures ===
+	Treasure Hunter		0/301 completed  
+
+✓	Reward	Area	Where to find it
+	Twilight Town
+FALSE	Potion	Old Mansion
+FALSE	Mythril Shard	Old Mansion
+FALSE	Potion	The Woods
+FALSE	Mythril Shard	The Woods
+FALSE	Hi-Potion	The Woods
+FALSE	Hi-Potion	Tram Common
+FALSE	AP Boost	Tram Common
+FALSE	Tent	Tram Common
+FALSE	Mythril Shard	Tram Common
+FALSE	Potion	Tram Common
+FALSE	Mythril Shard	Tram Common
+FALSE	Potion	Tram Common
+FALSE	Tent	Central Station
+FALSE	Hi-Potion	Central Station
+FALSE	Mythril Shard	Central Station
+FALSE	Potion	Mysterious Tower
+FALSE	Hi-Potion	Mysterious Tower
+FALSE	Ether	Mysterious Tower
+FALSE	Ether	Entryway
+FALSE	Mythril Shard	Entryway
+FALSE	Tower Map	Sorcerer's Loft
+FALSE	Mythril Stone	Wardrobe
+FALSE	Mythril Gem	Underground Concourse
+FALSE	Orichalcum	Underground Concourse
+FALSE	AP Boost	Underground Concourse
+FALSE	Mythril Crystal	Underground Concourse
+FALSE	Orichalcum	Tunnelway
+FALSE	Mythril Crystal	Tunnelway
+FALSE	Orichalcum+	Sunset Terrace
+FALSE	Mythril Shard	Sunset Terrace
+FALSE	Mythril Crystal	Sunset Terrace
+FALSE	AP Boost	Sunset Terrace
+FALSE	Mythril Crystal	Mansion: Foyer
+FALSE	Mythril Stone	Mansion: Foyer
+FALSE	Serenity Crystal	Mansion: Foyer
+FALSE	Mythril Crystal	Mansion: Dining Room
+FALSE	Mythril Stone	Mansion: Dining Room
+FALSE	Orichalcum	Mansion: Library
+FALSE	Ultimate Recipe	Mansion: Basement Corridor
+	Hollow Bastion
+FALSE	Drive Recovery	Borough
+FALSE	AP Boost	Borough
+FALSE	Hi-Potion	Borough
+FALSE	Mythril Shard	Borough
+FALSE	Dark Shard	Borough
+FALSE	Castle Perimeter Map	Postern
+FALSE	Mythril Gem	Postern
+FALSE	AP Boost	Postern
+FALSE	Mythril Stone	Corridors
+FALSE	Mythril Crystal	Corridors
+FALSE	Dark Crystal	Corridors
+FALSE	AP Boost	Corridors
+FALSE	Skill Recipe	Ansem's Study
+FALSE	Ukulele Charm	Ansem's Study
+FALSE	Moon Recipe	Restoration Site
+FALSE	AP Boost	Restoration Site
+FALSE	Torn Pages	Crystal Fissure
+FALSE	The Great Maw Map	Crystal Fissure
+FALSE	Energy Crystal	Crystal Fissure
+FALSE	AP Boost	Crystal Fissure
+FALSE	Gull Wing	Postern
+FALSE	Cosmic Chain	Heartless Manufactory
+FALSE	AP Boost	Cavern of Remembrance: Depths
+FALSE	Power Crystal	Cavern of Remembrance: Depths
+FALSE	Frost Crystal	Cavern of Remembrance: Depths
+FALSE	Manifest Illusion	Cavern of Remembrance: Depths
+FALSE	AP Boost	Cavern of Remembrance: Depths
+FALSE	Remembrance Gem	Cavern of Remembrance: Depths
+FALSE	Serenity Gem	Cavern of Remembrance: Mining Area
+FALSE	AP Boost	Cavern of Remembrance: Mining Area
+FALSE	Serenity Crystal	Cavern of Remembrance: Mining Area
+FALSE	Manifest Illusion	Cavern of Remembrance: Mining Area
+FALSE	Serenity Gem	Cavern of Remembrance: Mineshaft
+FALSE	Dark Remembrance Map	Cavern of Remembrance: Mining Area
+FALSE	Serenity Crystal	Cavern of Remembrance: Engine Chamber
+FALSE	Remembrance Crystal	Cavern of Remembrance: Engine Chamber
+FALSE	AP Boost	Cavern of Remembrance: Engine Chamber
+FALSE	Manifest Illusion	Cavern of Remembrance: Engine Chamber
+FALSE	AP Boost	Cavern of Remembrance: Mineshaft
+FALSE	AP Boost	Cavern of Remembrance: Mineshaft
+FALSE	Depths of Remembrance Map	Cavern of Remembrance: Mineshaft
+FALSE	Power Boost	Cavern of Remembrance: Mineshaft
+FALSE	Magic Boost	Cavern of Remembrance: Mineshaft
+FALSE	Garden of Assemblage Map	Garden of Assemblage
+FALSE	Lost Illusion	Garden of Assemblage
+FALSE	Proof of Nonexistence	Garden of Assemblage
+	Beast's Castle
+FALSE	AP Boost	Courtyard
+FALSE	Hi-Potion	Courtyard
+FALSE	Mythril Shard	Courtyard
+FALSE	Castle Map	Belle's Room
+FALSE	Mega-Recipe	Belle's Room
+FALSE	Mythril Shard	The East Wing
+FALSE	Tent	The East Wing
+FALSE	Hi-Potion	The West Hall
+FALSE	Mythril Shard	The West Hall
+FALSE	Power Shard	The West Hall
+FALSE	Mythril Shard	The West Hall
+FALSE	AP Boost	The West Hall
+FALSE	Bright Stone	The West Hall
+FALSE	Basement Map	Dungeon
+FALSE	AP Boost	Dungeon
+FALSE	Mythril Shard	Secret Passage
+FALSE	Hi-Potion	Secret Passage
+FALSE	Lucid Shard	Secret Passage
+FALSE	Mythril Shard	The West Wing
+FALSE	Tent	The West Wing
+FALSE	Blazing Shard	The Beast's Room
+	Olympus Coliseum
+FALSE	Power Boost	Underworld Entrance
+FALSE	Mythril Shard	Cave of the Dead: Passage
+FALSE	Mythril Stone	Cave of the Dead: Passage
+FALSE	Ether	Cave of the Dead: Passage
+FALSE	AP Boost	Cave of the Dead: Passage
+FALSE	Hi-Potion	Cave of the Dead: Passage
+FALSE	Underworld Map	Cave of the Dead: Inner Chamber
+FALSE	Mythril Shard	Cave of the Dead: Inner Chamber
+FALSE	Lucid Shard	Underworld Caverns: Entrance
+FALSE	AP Boost	Underworld Caverns: Entrance
+FALSE	Mythril Shard	Underworld Caverns: Entrance
+FALSE	Bright Shard	Underworld Caverns: The Lost Road
+FALSE	Ether	Underworld Caverns: The Lost Road
+FALSE	Mythril Shard	Underworld Caverns: The Lost Road
+FALSE	Mythril Stone	Underworld Caverns: The Lost Road
+FALSE	Lucid Stone	Underworld Caverns: Atrium
+FALSE	AP Boost	Underworld Caverns: Atrium
+FALSE	Caverns Map	Underworld Caverns: The Lock
+FALSE	Mythril Shard	Underworld Caverns: The Lock
+FALSE	AP Boost	Underworld Caverns: The Lock
+	Agrabah
+FALSE	Dark Shard	Agrabah
+FALSE	Mythril Shard	Agrabah
+FALSE	Hi-Potion	Agrabah
+FALSE	AP Boost	Agrabah
+FALSE	Mythril Stone	Agrabah
+FALSE	Mythril Shard	Agrabah
+FALSE	Serenity Shard	Agrabah
+FALSE	Mythril Gem	Bazaar
+FALSE	Power Shard	Bazaar
+FALSE	Hi-Potion	Bazaar
+FALSE	AP Boost	Bazaar
+FALSE	Mythril Shard	Bazaar
+FALSE	Skill Ring	Palace Walls
+FALSE	Mythril Stone	Palace Walls
+FALSE	Power Stone	The Cave of Wonders: Entrance
+FALSE	Mythril Shard	The Cave of Wonders: Entrance
+FALSE	Mythril Stone	The Cave of Wonders: Valley of Stone
+FALSE	AP Boost	The Cave of Wonders: Valley of Stone
+FALSE	Mythril Shard	The Cave of Wonders: Valley of Stone
+FALSE	Hi-Potion	The Cave of Wonders: Valley of Stone
+FALSE	Cave of Wonders Map	The Cave of Wonders: Chasm of Challenges
+FALSE	AP Boost	The Cave of Wonders: Chasm of Challenges
+FALSE	AP Boost	The Cave of Wonders: Treasure Room
+FALSE	Serenity Gem	The Cave of Wonders: Treasure Room
+FALSE	Torn Pages	Ruined Chamber
+FALSE	Ruins Map	Ruined Chamber
+	The Land of Dragons
+FALSE	Dark Shard	Bamboo Grove
+FALSE	Ether	Bamboo Grove
+FALSE	Mythril Shard	Bamboo Grove
+FALSE	Hi-Potion	Checkpoint
+FALSE	Mythril Shard	Checkpoint
+FALSE	Lightning Shard	Mountain Trail
+FALSE	Recovery Recipe	Mountain Trail
+FALSE	Ether	Mountain Trail
+FALSE	Mythril Shard	Mountain Trail
+FALSE	AP Boost	Village Cave
+FALSE	Dark Shard	Village Cave
+FALSE	Frost Shard	Ridge
+FALSE	AP Boost	Ridge
+FALSE	Torn Pages	Throne Room
+FALSE	Palace Map	Throne Room
+FALSE	AP Boost	Throne Room
+FALSE	Queen Recipe	Throne Room
+FALSE	AP Boost	Throne Room
+FALSE	Ogre Shield	Throne Room
+FALSE	Mythril Crystal	Throne Room
+FALSE	Orichalcum	Throne Room
+	100 Acre Wood
+FALSE	100 Acre Wood Map	Pooh Bear's House
+FALSE	AP Boost	Pooh Bear's House
+FALSE	Mythril Stone	Pooh Bear's House
+FALSE	Defense Boost	Piglet's House
+FALSE	AP Boost	Piglet's House
+FALSE	Mythril Gem	Piglet's House
+FALSE	Draw Ring	Rabbit's House
+FALSE	Mythril Crystal	Rabbit's House
+FALSE	AP Boost	Rabbit's House
+FALSE	Magic Boost	Kanga's House
+FALSE	AP Boost	Kanga's House
+FALSE	Orichalcum	Kanga's House
+FALSE	Mythril Gem	The Spooky Cave
+FALSE	AP Boost	The Spooky Cave
+FALSE	Orichalcum	The Spooky Cave
+FALSE	Guard Recipe	The Spooky Cave
+FALSE	Mythril Crystal	The Spooky Cave
+FALSE	AP Boost	The Spooky Cave
+FALSE	Cosmic Ring	Starry Hill
+FALSE	Style Recipe	Starry Hill
+	Pride Lands
+FALSE	Savannah Map	Gorge
+FALSE	Dark Gem	Gorge
+FALSE	Mythril Stone	Gorge
+FALSE	Frost Gem	Elephant Graveyard
+FALSE	Mythril Stone	Elephant Graveyard
+FALSE	Bright Stone	Elephant Graveyard
+FALSE	AP Boost	Elephant Graveyard
+FALSE	Mythril Shard	Elephant Graveyard
+FALSE	Pride Rock Map	Pride Rock
+FALSE	Mythril Stone	Pride Rock
+FALSE	Serenity Crystal	Pride Rock
+FALSE	Energy Stone	Wildebeest Valley
+FALSE	AP Boost	Wildebeest Valley
+FALSE	Mythril Gem	Wildebeest Valley
+FALSE	Mythril Stone	Wildebeest Valley
+FALSE	Lucid Gem	Wildebeest Valley
+FALSE	Mythril Shard	Wastelands
+FALSE	Serenity Gem	Wastelands
+FALSE	Mythril Stone	Wastelands
+FALSE	Serenity Gem	Jungle
+FALSE	Mythril Stone	Jungle
+FALSE	Serenity Crystal	Jungle
+FALSE	Oasis Map	Oasis
+FALSE	Torn Pages	Oasis
+FALSE	AP Boost	Oasis
+	Disney Castle
+FALSE	Mythril Shard	Courtyard
+FALSE	Star Recipe	Courtyard
+FALSE	AP Boost	Courtyard
+FALSE	Mythril Stone	Courtyard
+FALSE	Blazing Stone	Courtyard
+FALSE	Blazing Shard	Courtyard
+FALSE	Mythril Shard	Courtyard
+FALSE	Torn Pages	Library
+	Timeless River
+FALSE	Cornerstone Hill Map	Cornerstone Hill
+FALSE	Frost Shard	Cornerstone Hill
+FALSE	Mythril Shard	Pier
+FALSE	Hi-Potion	Pier
+FALSE	Mythril Stone	Waterway
+FALSE	AP Boost	Waterway
+FALSE	Frost Stone	Waterway
+	Halloween Town
+FALSE	Mythril Shard	Graveyard
+FALSE	Serenity Gem	Graveyard
+FALSE	Halloween Town Map	Dr. Finkelstein's Lab
+FALSE	Mythril Stone	Halloween Town Square
+FALSE	Energy Shard	Halloween Town Square
+FALSE	Lightning Shard	The Hinterlands
+FALSE	Mythril Stone	The Hinterlands
+FALSE	AP Boost	The Hinterlands
+FALSE	Mega-Potion	Candy Cane Lane
+FALSE	Mythril Gem	Candy Cane Lane
+FALSE	Lightning Stone	Candy Cane Lane
+FALSE	Mythril Stone	Candy Cane Lane
+FALSE	Christmas Town Map	Santa's House
+FALSE	AP Boost	Santa's House
+	Port Royal
+FALSE	Naval Map	Rampart
+FALSE	Mythril Stone	Rampart
+FALSE	Dark Shard	Rampart
+FALSE	Dark Stone	Town
+FALSE	AP Boost	Town
+FALSE	Mythril Shard	Town
+FALSE	Mythril Gem	Town
+FALSE	Bright Shard	Isla de Muerta: Cave Mouth
+FALSE	Mythril Shard	Isla de Muerta: Cave Mouth
+FALSE	AP Boost	Isla de Muerta: Powder Store
+FALSE	AP Boost	Isla de Muerta: Powder Store
+FALSE	Mythril Shard	Isla de Muerta: Moonlight Nook
+FALSE	Serenity Gem	Isla de Muerta: Moonlight Nook
+FALSE	Power Stone	Isla de Muerta: Moonlight Nook
+FALSE	Feather Charm	Ship Graveyard: The Interceptor's Hold
+FALSE	AP Boost	Ship Graveyard: Seadrift Keep
+FALSE	Orichalcum	Ship Graveyard: Seadrift Keep
+FALSE	Meteor Staff	Ship Graveyard: Seadrift Keep
+FALSE	Serenity Gem	Ship Graveyard: Seadrift Row
+FALSE	King Recipe	Ship Graveyard: Seadrift Row
+FALSE	Mythril Crystal	Ship Graveyard: Seadrift Row
+	Space Paranoids
+FALSE	Pit Cell Area Map	Pit Cell
+FALSE	Mythril Crystal	Pit Cell
+FALSE	Dark Crystal	Canyon
+FALSE	Mythril Stone	Canyon
+FALSE	Mythril Gem	Canyon
+FALSE	Frost Crystal	Canyon
+FALSE	Power Crystal	I/O Tower: Hallway
+FALSE	AP Boost	I/O Tower: Hallway
+FALSE	I/O Tower Map	I/O Tower: Communications Room
+FALSE	Gaia Belt	I/O Tower: Communications Room
+FALSE	AP Boost	Central Computer Mesa
+FALSE	Orichalcum+	Central Computer Mesa
+FALSE	Cosmic Arts	Central Computer Mesa
+FALSE	Central Computer Core Map	Central Computer Mesa
+	The World That Never Was
+FALSE	Mythril Stone	Fragment Crossing
+FALSE	Mythril Crystal	Fragment Crossing
+FALSE	AP Boost	Fragment Crossing
+FALSE	Orichalcum	Fragment Crossing
+FALSE	Mythril Crystal	Memory's Skyscraper
+FALSE	AP Boost	Memory's Skyscraper
+FALSE	Mythril Stone	Memory's Skyscraper
+FALSE	Dark City Map	The Brink of Despair
+FALSE	Orichalcum+	The Brink of Despair
+FALSE	Mythril Gem	Nothing's Call
+FALSE	Orichalcum	Nothing's Call
+FALSE	Cosmic Belt	Twilight's View
+FALSE	Mythril Gem	Naught's Skyway
+FALSE	Orichalcum	Naught's Skyway
+FALSE	Mythril Crystal	Naught's Skyway
+FALSE	Mythril Stone	Ruin and Creation's Passage
+FALSE	AP Boost	Ruin and Creation's Passage
+FALSE	Mythril Crystal	Ruin and Creation's Passage
+FALSE	Orichalcum	Ruin and Creation's Passage
+
+=== Puzzles ===
+	Puzzler		0/144 completed  
+
+✓	Puzzle	Area	Where to find it
+	Twilight Town
+FALSE	Daylight	Market Street: Station Heights
+FALSE	Daylight	Market Street: Tram Common
+FALSE	Frontier	Market Street: Tram Common
+FALSE	Frontier	Station Plaza
+FALSE	Sunset	Sunset Terrace
+FALSE	Sunset	Sunset Terrace
+FALSE	Sunset	Sunset Hill
+FALSE	Sunset	Sunset Hill
+FALSE	Sunset	The Old Mansion
+FALSE	Daylight	Mansion: Foyer
+FALSE	Daylight	Mansion: Foyer
+FALSE	Sunset	Mansion: The White Room
+FALSE	Daylight	Mansion: Computer Room (Data)
+FALSE	Daylight	Mansion: Pod Room
+FALSE	Sunset	The Tower
+FALSE	Awakening	Tower: Wardrobe
+FALSE	Sunset	Tower: Wardrobe
+FALSE	Sunset	Tunnelway
+FALSE	Sunset	Underground Concourse
+FALSE	Sunset	Underground Concourse
+	Hollow Bastion
+FALSE	Sunset	Ansem's Study
+FALSE	Daylight	Postern
+FALSE	Frontier	Postern
+FALSE	Duality	Bailey
+FALSE	Awakening	Borough
+FALSE	Sunset	Borough
+FALSE	Heart	Marketplace
+FALSE	Awakening	Marketplace
+FALSE	Sunset	Corridors
+FALSE	Daylight	Heartless Manufactory
+FALSE	Awakening	Merlin's House
+FALSE	Sunset	Bailey
+FALSE	Sunset	Cavern of Remembrance: Depths
+FALSE	Sunset	Cavern of Remembrance: Depths
+FALSE	Sunset	Cavern of Remembrance: Mining Area
+FALSE	Sunset	Cavern of Remembrance: Mining Area
+FALSE	Sunset	Cavern of Remembrance: Mining Area
+FALSE	Sunset	Cavern of Remembrance: Mining Area
+FALSE	Sunset	Cavern of Remembrance: Mineshaft
+FALSE	Sunset	Cavern of Remembrance: Mineshaft
+FALSE	Sunset	Cavern of Remembrance: Mineshaft
+FALSE	Sunset	Cavern of Remembrance: Mineshaft
+FALSE	Sunset	Cavern of Remembrance: Mineshaft
+	Beast's Castle
+FALSE	Sunset	Entrance Hall
+FALSE	Awakening	The Beast's Room
+FALSE	Daylight	The West Hall
+FALSE	Heart	The West Wing
+FALSE	Awakening	Undercroft
+FALSE	Awakening	Undercroft
+FALSE	Awakening	Secret Passage
+FALSE	Awakening	Secret Passage
+FALSE	Sunset	Bridge
+	Olympus Coliseum
+FALSE	Heart	Cave of the Dead: Entrance
+FALSE	Heart	Underworld Caverns: Entrance
+FALSE	Daylight	Underworld Caverns: Entrance
+FALSE	Duality	The Lock
+FALSE	Daylight	Cave of the Dead: Passage
+FALSE	Daylight	Underworld Caverns: The Lost Road
+FALSE	Daylight	Underworld Caverns: The Lost Road
+FALSE	Duality	Underworld Caverns: The Lost Road
+FALSE	Heart	Underworld Caverns: Atrium
+	Agrabah
+FALSE	Duality	Agrabah
+FALSE	Frontier	Agrabah
+FALSE	Frontier	Bazaar
+FALSE	Sunset	Bazaar
+FALSE	Daylight	The Cave of Wonders: Entrance
+FALSE	Daylight	The Cave of Wonders: Treasure Room
+FALSE	Sunset	The Cave of Wonders: Treasure Room
+FALSE	Frontier	The Cave of Wonders: Valley of Stone
+FALSE	Daylight	The Cave of Wonders: Chasm of Challenges
+FALSE	Daylight	The Cave of Wonders: Chasm of Challenges
+FALSE	Daylight	The Cave of Wonders: Chasm of Challenges
+FALSE	Daylight	Sandswept Ruins
+FALSE	Daylight	Sandswept Ruins
+FALSE	Sunset	Sandswept Ruins
+	The Land of Dragons
+FALSE	Heart	Encampment
+FALSE	Sunset	Encampment
+FALSE	Frontier	Mountain Trail
+FALSE	Heart	Village
+FALSE	Awakening	Village
+FALSE	Daylight	Village
+FALSE	Awakening	Ridge
+FALSE	Awakening	Ridge
+FALSE	Daylight	Throne Room
+FALSE	Daylight	Throne Room
+	100 Acre Wood
+FALSE	Daylight	Starry Hill
+FALSE	Daylight	Pooh Bear's House
+FALSE	Daylight	Rabbit's House
+FALSE	Daylight	Piglet's House
+FALSE	Daylight	Kanga's House
+FALSE	Daylight	The Spooky Cave
+	Pride Lands
+FALSE	Sunset	Pride Rock
+FALSE	Daylight	The King's Den
+FALSE	Daylight	Wildebeest Valley
+FALSE	Daylight	Wildebeest Valley
+FALSE	Daylight	Elephant Graveyard
+FALSE	Daylight	Elephant Graveyard
+FALSE	Daylight	Wastelands
+FALSE	Daylight	Wastelands
+FALSE	Daylight	Jungle
+FALSE	Daylight	Oasis
+	Atlantica
+FALSE	Frontier	Triton's Throne
+FALSE	Frontier	Triton's Throne
+FALSE	Duality	Undersea Courtyard
+	Disney Castle
+FALSE	Daylight	Colonnade
+FALSE	Heart	Courtyard
+FALSE	Heart	Courtyard
+FALSE	Duality	Courtyard
+FALSE	Duality	Gummi Hangar
+	Timeless River
+FALSE	Duality	Pier
+FALSE	Frontier	Pier
+FALSE	Heart	Waterway
+	Halloween Town
+FALSE	Duality	Halloween Town Square
+FALSE	Sunset	Curly Hill
+FALSE	Duality	The Hinterlands
+FALSE	Daylight	Yuletide Hill
+FALSE	Daylight	Santa's House
+FALSE	Frontier	Santa's House
+FALSE	Daylight	Toy Factory: Shipping and Receiving
+FALSE	Sunset	Toy Factory: Shipping and Receiving
+	Port Royal
+FALSE	Heart	Rampart
+FALSE	Sunset	Harbor
+FALSE	Duality	Town
+FALSE	Frontier	Town
+FALSE	Daylight	The Black Pearl
+FALSE	Daylight	The Black Pearl
+FALSE	Daylight	The Black Pearl: Captain's Stateroom
+FALSE	Sunset	Ship Graveyard: The Interceptor's Hold
+FALSE	Heart	Isla de Muerta: Powder Storage
+FALSE	Duality	Isla de Muerta: Powder Storage
+FALSE	Sunset	Ship Graveyard: Seadrift Keep
+FALSE	Daylight	Ship Graveyard: Seadrift Keep
+FALSE	Sunset	Ship Graveyard: Seadrift Row
+	Space Paranoids
+FALSE	Sunset	Canyon
+FALSE	Daylight	Canyon
+FALSE	Sunset	Solar Sailer Simulation
+FALSE	Sunset	Central Computer Core
+	The World That Never Was
+FALSE	Sunset	Memory's Skyscraper
+FALSE	Sunset	Crooked Ascension
+FALSE	Sunset	Twilight's View
+FALSE	Daylight	Naught's Skyway
+FALSE	Sunset	Proof of Existence
+FALSE	Sunset	Ruin and Creation's Passage
+FALSE	Sunset	Ruin and Creation's Passage
+
+=== Missions ===
+	Conqueror		0/118 completed  
+
+✓	Mission / Category	Area	Condition
+	Twilight Town
+FALSE	Event Quest	Sandlot	Inspect the Absent Silhouette.
+FALSE	Mail Delivery	Market Street: Station Heights	Try again.
+FALSE	Mail Delivery	Market Street: Station Heights	Complete within 14 seconds.
+FALSE	Cargo Climb	Market Street: Station Heights	Try again.
+FALSE	Cargo Climb	Market Street: Station Heights	Complete within 15 seconds.
+FALSE	Grandstander	Market Street: Station Heights	Try again.
+FALSE	Grandstander	Market Street: Station Heights	Complete with 100 points or more.
+FALSE	Poster Duty	Market Street: Tram Common	Try again.
+FALSE	Poster Duty	Market Street: Tram Common	Complete within 30 seconds.
+FALSE	Bumble-Buster	Market Street: Tram Common	Try again.
+FALSE	Bumble-Buster	Market Street: Tram Common	Complete within 10 seconds.
+FALSE	Junk Sweep	Market Street: Tram Common	Try again.
+FALSE	Junk Sweep	Market Street: Tram Common	Complete with less than 6 points.
+FALSE	The Struggle: Hayner	Sandlot	Give it a try.
+FALSE	The Struggle: Hayner	Sandlot	Win by a margin of 100 or more points.
+FALSE	The Struggle: Setzer	Sandlot	Give it a try.
+FALSE	The Struggle: Setzer	Sandlot	Win with 150 or more points.
+FALSE	The Struggle: Seifer	Sandlot	Give it a try.
+FALSE	The Struggle: Seifer	Sandlot	Win with 200 points.
+FALSE	SB Street Rave	Market Street: Station Heights	Give it a try.
+FALSE	SB Street Rave	Market Street: Station Heights	Finish with 1,000 or more points.
+FALSE	Mushroom XIII: No. 7	Tunnelway	Challenge to a duel.
+FALSE	Mushroom XIII: No. 7	Tunnelway	Complete within 10 seconds.
+FALSE	Mushroom XIII: No. 8	The Tower	Challenge to a duel.
+FALSE	Mushroom XIII: No. 8	The Tower	Complete with a score of 85 or more.
+FALSE	Mushroom XIII: No. 12	The Old Mansion	Challenge to a duel.
+FALSE	Mushroom XIII: No. 12	The Old Mansion	Complete with a score of 40 or more.
+	Hollow Bastion
+FALSE	Event Quest	Postern	Meet the three girls again.
+FALSE	Event Quest	Dark Depths	Meet Sephiroth again.
+FALSE	SB Freestyle	Marketplace	Give it a try.
+FALSE	SB Freestyle	Marketplace	Finish with 200 or more points.
+FALSE	Cavern of Remembrance	Postern	Enter the Cavern of Remembrance.
+FALSE	Cavern of Remembrance	Cavern of Remembrance	Investigate the depths of the Cavern.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Xemnas again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Xigbar again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Xaldin again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Vexen again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Lexaeus again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Zexion again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Saïx again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Axel again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Demyx again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Luxord again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Marluxia again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Larxene again.
+FALSE	Cavern of Remembrance	Garden of Assemblage	Fight Roxas again.
+FALSE	Mushroom XIII: No. 9	Castle Gate	Challenge to a duel.
+FALSE	Mushroom XIII: No. 9	Castle Gate	Complete with a score of 75 or more.
+FALSE	Mushroom XIII: No. 13	The Great Maw	Challenge to a duel.
+	Beast's Castle
+FALSE	Event Quest	Beast's Room	Inspect the Absent Silhouette.
+FALSE	Mushroom XIII: No. 3	Bridge	Challenge to a duel.
+FALSE	Mushroom XIII: No. 3	Bridge	Complete with a score of 450 or more.
+	Olympus Coliseum
+FALSE	Event Quest	Cave of the Dead: Inner Chamber	Inspect the Absent Silhouette.
+FALSE	Phil's Training	Olympus Coliseum	Try Practice Mode.
+FALSE	Phil's Training	Olympus Coliseum	Try Maniac Mode.
+FALSE	Phil's Training	Olympus Coliseum	Complete with a score of 1,000 or more.
+FALSE	The Underdrome: Pain and Panic	Underworld Entrance	Give it a try.
+FALSE	The Underdrome: Pain and Panic	Underworld Entrance	Win with a score of 2,000 or more.
+FALSE	The Underdrome: Cerberus	Underworld Entrance	Give it a try.
+FALSE	The Underdrome: Cerberus	Underworld Entrance	Win with a score of 1,000 or more.
+FALSE	The Underdrome: Titan	Underworld Entrance	Give it a try.
+FALSE	The Underdrome: Titan	Underworld Entrance	Win with a score of 5,000 or more.
+FALSE	The Underdrome: Goddess of Fate	Underworld Entrance	Give it a try.
+FALSE	The Underdrome: Goddess of Fate	Underworld Entrance	Win with a score of 3,000 or more.
+FALSE	The Paradox Battles: Pain and Panic	Hades' Chamber	Give it a try.
+FALSE	The Paradox Battles: Pain and Panic	Hades' Chamber	Win with a score of 2,500 or more.
+FALSE	The Paradox Battles: Cerberus	Hades' Chamber	Give it a try.
+FALSE	The Paradox Battles: Cerberus	Hades' Chamber	Win with a score of 1,300 or more.
+FALSE	The Paradox Battles: Titan	Hades' Chamber	Give it a try.
+FALSE	The Paradox Battles: Titan	Hades' Chamber	Win with a score of 10,000 or more.
+FALSE	The Paradox Battles: Hades	Hades' Chamber	Give it a try.
+FALSE	The Paradox Battles: Hades	Hades' Chamber	Win with a score of 15,000 or more.
+FALSE	Mushroom XIII: No. 6	Underworld Caverns: Atrium	Challenge to a duel.
+FALSE	Mushroom XIII: No. 6	Underworld Caverns: Atrium	Complete within 45 seconds.
+	Agrabah
+FALSE	Event Quest	Cave of Wonders: Chasm of Challenges	Redo the Cave of Wonders: Chasm of Challenges.
+FALSE	Event Quest	Peddler's Shop	Inspect the Absent Silhouette.
+FALSE	Magic Carpet	Ruined Chamber	Try again.
+FALSE	Magic Carpet	Ruined Chamber	Finish with a score of 65 or more.
+FALSE	SB Sand Glider	Peddler's Shop	Give it a try.
+FALSE	SB Sand Glider	Peddler's Shop	Finish with 10 or more points.
+FALSE	Mushroom XIII: No. 5	Cave of Wonders: Treasure Room	Challenge to a duel.
+FALSE	Mushroom XIII: No. 5	Cave of Wonders: Treasure Room	Complete within 10 seconds.
+	100 Acre Wood
+FALSE	A Blustery Rescue	Piglet's House	Try again.
+FALSE	A Blustery Rescue	Piglet's House	Finish with a score of 18,000 or more.
+FALSE	Hunny Slider	Rabbit's House	Try again.
+FALSE	Hunny Slider	Rabbit's House	Finish with a score of 8,000 or more.
+FALSE	Balloon Bounce	Kanga's House	Try again.
+FALSE	Balloon Bounce	Kanga's House	Finish with a score of 2,000 or more.
+FALSE	The Expotition	Spooky Cave	Try again.
+FALSE	The Expotition	Spooky Cave	Finish within 90 seconds.
+FALSE	The Hunny Pot	Starry Hill	Try again.
+FALSE	The Hunny Pot	Starry Hill	Finish with a score of 8,000 or more.
+	Atlantica
+FALSE	A Musical Challenge	Undersea Courtyard	Perform "Swim This Way" again.
+FALSE	A Musical Challenge	Undersea Courtyard	Perform "Part of Your World" again.
+FALSE	A Musical Challenge	Undersea Courtyard	Perform "Under the Sea" again.
+FALSE	A Musical Challenge	Undersea Courtyard	Perform "Ursula's Revenge" again.
+FALSE	A Musical Challenge	Undersea Courtyard	Perform "A New Day is Dawning" again.
+	Halloween Town
+FALSE	Gift Wrapping	Shipping and Receiving	Try again.
+FALSE	Gift Wrapping	Shipping and Receiving	Finish with a score of 150 or more.
+FALSE	SB Workshop Rave	Yuletide Hill	Give it a try.
+FALSE	SB Workshop Rave	Yuletide Hill	Finish with 1,000 or more points.
+FALSE	Mushroom XIII: No. 2	Christmas Tree Plaza	Challenge to a duel.
+FALSE	Mushroom XIII: No. 2	Christmas Tree Plaza	Complete with a score of 80 or more.
+	Port Royal
+FALSE	Event Quest	Isla de Muerta: Rock Face	Inspect the Absent Silhouette.
+FALSE	SB Time Attack	Rampart	Give it a try.
+FALSE	SB Time Attack	Rampart	Finish within 40 seconds.
+FALSE	Mushroom XIII: No. 10	Isla de Muerta: Midnight Nook	Challenge to a duel.
+FALSE	Mushroom XIII: No. 10	Isla de Muerta: Midnight Nook	Complete within 55 seconds.
+	Space Paranoids
+FALSE	Light Cycle	Pit Cell	Try again.
+FALSE	Light Cycle	Pit Cell	Finish with 30 or more points.
+	The Land of Dragons
+FALSE	Mushroom XIII: No. 4	Palace Gate	Challenge to a duel.
+FALSE	Mushroom XIII: No. 4	Palace Gate	Complete with a score of 85 or more.
+	Disney Castle
+FALSE	Event Quest	Hall of the Cornerstone	Investigate the mysterious entranceway.
+	Timeless River
+FALSE	Mushroom XIII: No. 11	Waterway	Challenge to a duel.
+FALSE	Mushroom XIII: No. 11	Waterway	Complete within 19 seconds.
+	The World That Never Was
+FALSE	Event Quest	-	Complete all worlds and defeat Xemnas.
+FALSE	Mushroom XIII: No. 1	Memory's Skyscraper	Challenge to a duel.
+FALSE	Mushroom XIII: No. 1	Memory's Skyscraper	Complete with a score of 70 or more.
+
+=== Minigames ===
+	Minigame Maniac		0/40 completed  
+
+✓	Minigame	Area	Score
+	Twilight Town
+FALSE	Mail Delivery	Market Street: Station Heights
+FALSE	Cargo Climb	Market Street: Station Heights
+FALSE	Grandstander	Market Street: Station Heights
+FALSE	Poster Duty	Market Street: Tram Common
+FALSE	Bumble-Buster	Market Street: Tram Common
+FALSE	Junk Sweep	Market Street: Tram Common
+FALSE	SB Street Rave	Market Street: Station Heights
+FALSE	Mushroom XIII: No. 7	Tunnelway
+FALSE	Mushroom XIII: No. 8	The Tower
+FALSE	Mushroom XIII: No. 12	The Old Mansion
+	Hollow Bastion
+FALSE	SB Freestyle	Marketplace
+FALSE	Mushroom XIII: No. 9	Castle Gate
+	Olympus Coliseum
+FALSE	Phil's Training	Olympus Coliseum
+FALSE	The Underdrome: Pain and Panic	Underworld Entrance
+FALSE	The Underdrome: Cerberus	Underworld Entrance
+FALSE	The Underdrome: Titan	Underworld Entrance
+FALSE	The Underdrome: Goddess of Fate	Underworld Entrance
+FALSE	The Paradox Battles: Pain and Panic	Hades' Chamber
+FALSE	The Paradox Battles: Cerberus	Hades' Chamber
+FALSE	The Paradox Battles: Titan	Hades' Chamber
+FALSE	The Paradox Battles: Hades	Hades' Chamber
+FALSE	Mushroom XIII: No. 6	Underworld Caverns: Atrium
+	Agrabah
+FALSE	Magic Carpet	Ruined Chamber
+FALSE	SB Sand Glider	Peddler's Shop
+FALSE	Mushroom XIII: No. 5	Cave of Wonders: Treasure Room
+	100 Acre Wood
+FALSE	A Blustery Rescue	Piglet's House
+FALSE	Hunny Slider	Rabbit's House
+FALSE	Balloon Bounce	Kanga's House
+FALSE	The Expotition	Spooky Cave
+FALSE	The Hunny Pot	Starry Hill
+	Halloween Town
+FALSE	Gift Wrapping	Shipping and Receiving
+FALSE	SB Workshop Rave	Yuletide Hill
+FALSE	Mushroom XIII: No. 2	Christmas Tree Plaza
+	Port Royal
+FALSE	SB Time Attack	Rampart
+FALSE	Mushroom XIII: No. 10	Isla de Muerta: Midnight Nook
+	Space Paranoids
+FALSE	Light Cycle	Pit Cell
+	Beast's Castle
+FALSE	Mushroom XIII: No. 3	Bridge
+	The Land of Dragons
+FALSE	Mushroom XIII: No. 4	Palace Gate
+	Timeless River
+FALSE	Mushroom XIII: No. 11	Waterway
+	The World That Never Was
+FALSE	Mushroom XIII: No. 1	Memory's Skyscraper
+
+=== Limits ===
+	Limit Master		0/21 completed  
+
+✓	Character	Limit	Required skill / Condition
+FALSE	Donald	Fantasia	Fantasia
+FALSE	Donald	Flare Force	Flare Force
+FALSE	Goofy	Twister Fusion	Tornado Fusion
+FALSE	Goofy	Teamwork	Teamwork
+FALSE	Beast	Howling Moon	Howling Moon
+FALSE	Auron	Overdrive	Overdrive
+FALSE	Mulan	Dragonblaze	Dragonblaze
+FALSE	Aladdin	Trick Fantasy	Trick Fantasy
+FALSE	Jack	Applause, Applause	Applause, Applause
+FALSE	Jack Sparrow	Treasure Isle	Bluff
+FALSE	Simba	King's Pride	King's Pride
+FALSE	Tron	Complete Compilement	Complete Compilement
+FALSE	Riku	Eternal Session	Eternal Session
+FALSE	Sora	Trinity Limit	Trinity Limit
+FALSE	Peter Pan	Never Land	Summon Peter Pan
+FALSE	Chicken Little	FPS Mode	Summon Chicken Little
+FALSE	Stitch	Ohana	Summon Stitch
+FALSE	"Valor" Genie	Sonic Rave	Summon Genie, shift to "Valor" Genie (select Drive? in the command menu), and use Sonic
+FALSE	"Wisdom" Genie	Strike Raid	Summon Genie, change "Wisdom" Genie (select Drive? in the command menu), and use Strike
+FALSE	"Master" Genie	Final Arcana	Summon Genie, change "Master" Genie (select Drive? in the command menu), and use Arcana
+FALSE	"Final" Genie	Infinity	Summon Genie, change "Final" Genie (select Drive? in the command menu), and use Infinity
+
+=== Synthesis Materials ===
+	Synthesis Materials		0/60 completed  
+
+This is not an exhaustive list. For more details on where to get all material, I recommend checking the Kingdom Hearts Wiki.
+✓	Item	Source	Location
+FALSE	Blazing Shard	Hammer Frame	Beast's Castle
+FALSE	Blazing Stone	Tornado Step	Olympus Coliseum
+FALSE	Blazing Gem	Fiery Globe	Agrabah
+FALSE	Blazing Crystal	Crimson Jazz	Beast's Castle
+FALSE	Frost Shard	Lance Soldier	Beast's Castle
+FALSE	Frost Stone	Hot Rod	Timeless River
+FALSE	Frost Gem	Fortune Teller	Agrabah
+FALSE	Frost Crystal	Living Bone	Pride Lands
+FALSE	Lightning Shard	Bolt Tower	The Land of Dragons
+FALSE	Lightning Stone	Emerald Blues	The Land of Dragons
+FALSE	Lightning Gem	Surveillance Robot	Radiant Garden
+FALSE	Lightning Crystal	Devastator	Space Paranoids
+FALSE	Lucid Shard	Trick Ghost	Halloween Town
+FALSE	Lucid Stone	Graveyard	Halloween Town
+FALSE	Lucid Gem	Bookmaster	Radiant Garden
+FALSE	Lucid Crystal	Neoshadow	The Land of Dragons
+FALSE	Power Shard	Large Body	Beast's Castle
+FALSE	Power Stone	Luna Bandit	Agrabah
+FALSE	Power Gem	Shaman	Pride Lands
+FALSE	Power Crystal	Morning Star	Radiant Garden
+FALSE	Dark Shard	Soldier	Radiant Garden
+FALSE	Dark Stone	Assault Rider	The Land of Dragons
+FALSE	Dark Gem	Gargoyle Knight	Beast's Castle
+FALSE	Dark Crystal	Air Pirate	The Land of Dragons
+FALSE	Dense Shard	Creeper	The World That Never Was
+FALSE	Dense Stone	Sniper	The World That Never Was
+FALSE	Dense Gem	Samurai	The World That Never Was
+FALSE	Dense Crystal	Berserker	The World That Never Was
+FALSE	Twilight Shard	Gambler	Twilight Town
+FALSE	Twilight Stone	Dancer	Twilight Town
+FALSE	Twilight Gem	Assassin	Twilight Town
+FALSE	Twilight Crystal	Sorcerer	The World That Never Was
+FALSE	Mythril Shard	-	Synthesis
+FALSE	Mythril Stone	-	Synthesis
+FALSE	Mythril Gem	-	Synthesis
+FALSE	Mythril Crystal	-	Synthesis
+FALSE	Remembrance Shard	Iron Hammer	Cavern of Remembrance
+FALSE	Remembrance Stone	Lance Warrior	Cavern of Remembrance
+FALSE	Remembrance Gem	Mad Bumper	Cavern of Remembrance
+FALSE	Remembrance Crystal	Reckless	Cavern of Remembrance
+FALSE	Tranquility Shard	Mushroom XIII	Multiple worlds (see Heartless & Nobodies)
+FALSE	Tranquility Stone	Mushroom XIII	Multiple worlds (see Heartless & Nobodies)
+FALSE	Tranquility Gem	Mushroom XIII	Multiple worlds (see Heartless & Nobodies)
+FALSE	Tranquillity Crystal	Mushroom XIII	Multiple worlds (see Heartless & Nobodies)
+FALSE	Bright Shard	Hook Bat	The Land of Dragons
+FALSE	Bright Stone	Wight Knight	Halloween Town
+FALSE	Bright Gem	Aerial Knocker	Pride Lands
+FALSE	Bright Crystal	Crescendo	Olympus Coliseum
+FALSE	Energy Shard	Gargoyle Warrior	Beast's Castle
+FALSE	Energy Stone	Hammer Frame	Beast's Castle
+FALSE	Energy Gem	Fortune Teller	Agrabah
+FALSE	Energy Crystal	Book Master	Hollow Bastion
+FALSE	Serenity Shard	Bulky Vendor	See below
+FALSE	Serenity Stone	Bulky Vendor	See below
+FALSE	Serenity Gem	Bulky Vendor	See below
+FALSE	Serenity Crystal	Bulky Vendor	See below
+FALSE	Manifest Illusion	Lingering Will
+Treasure Chests
+Synthesis List (all Rank A)
+Complete the "Frontier" puzzle	-
+FALSE	Lost Illusion	Vexen, Lexaeus, Zexion, Marluxia, Larxene
+Treasure Chests
+Synthesis List (all Rank S)	-
+FALSE	Orichalcum	Bulky Vendor
+Treasure Chests	-
+FALSE	Orichalcum+	Treasure Chests	-
+
+=== Synthesis Recipes ===
+	Synthesis Recipes		0/59 completed  
+
+See Synthesis Materials for information on where to get them.
+✓	Recipe	Materials	How to unlock it
+FALSE	Mega-Potion	Mythril Shard x2, Power Shard x1, Blazing Shard x1, Lucid Shard x1	Obtain the Mega Recipe in a chest at Belle's Room (Beast's Castle)
+FALSE	Mega-Ether	Mythril Shard x2, Power Shard x1, Blazing Shard x1, Lucid Shard x1, Serenity Stone x1	Create a Mega-Potion
+FALSE	Elixir	Mythril Stone x3, Power Stone x1, Dark Stone x1	Obtain a Star Recipe in a chest in the Courtyard (Disney Castle)
+FALSE	Megalixir	Mythril Stone x3, Power Stone x1, Dark Stone x1, Serenity Gem x1	Create an Elixir
+FALSE	Drive Recovery	Mythril Shard x3, Dark Shard x3, Frost Shard x1, Lightning Shard x1	Obtain a Recovery Recipe in a chest at the Mountain Trail (Land of the Dragons)
+FALSE	High Drive Recovery	Mythril Shard x3, Dark Shard x3, Frost Shard x1, Lightning Shard x1, Serenity Shard x1	Create a Drive Recovery
+FALSE	AP Boost	Mythril Gem x1, Power Crystal x3, Dark Crystal x3, Frost Crystal x3	Obtain a Skill Recipe in a chest in Ansem's Study (Hollow Bastion)
+FALSE	Magic Boost	Mythril Gem x1, Power Crystal x3, Dark Crystal x3, Frost Crystal x3, Serenity Crystal x1	Create an AP Boost
+FALSE	Defense Boost	Mythril Crystal x1, Blazing Crystal x3, Lightning Crystal x3, Lucid Crystal x3	Obtain the Guard Recipe in a chest at The Spooky Cave (100 Acre Wood)
+FALSE	Power Boost	Mythril Crystal x1, Blazing Crystal x3, Lightning Crystal x3, Lucid Crystal x3, Serenity Crystal x1	Create a Defense Boost
+FALSE	Mythril Shard	Dense Stone x1, Dense Shard x3, Twilight Stone x1, Twilight Shard x3	Obtain tweny types of materials
+FALSE	Mythril Stone	Dense Stone x1, Dense Shard x3, Twilight Stone x1, Twilight Shard x3, Serenity Shard x1	Create a Mythril Shard
+FALSE	Mythril Gem	Dense Crystal x1, Dense Gem x2, Twilight Crystal x1, Twilight Gem x2	Raise Moguri rank to Level 8
+FALSE	Mythril Crystal	Dense Crystal x1, Dense Gem x2, Twilight Crystal x1, Twilight Gem x2, Serenity Stone x1	Create a Mythril Gem
+FALSE	Serenity Crystal	Tranquility Crystal x1, Remembrance Crystal x1, Bright Crystal x5	Raise Moguri rank to Level 8
+FALSE	Manifest Illusion	Tranquility Crystal x1, Remembrance Crystal x1, Bright Crystal x5, Serenity Gem x1	Create a Serenity Crystal
+FALSE	Firaga Bangle	Mythril Shard x5, Blazing Stone x1, Blazing Shard x1	Obtain five types of materials
+FALSE	Firagun Bangle	Mythril Shard x5, Blazing Stone x1, Blazing Shard x1, Serenity Shard x1	Create a Firaga Bangle
+FALSE	Blizzaga Armlet	Mythril Shard x5, Frost Stone x1, Frost Shard x1	Obtain five types of materials
+FALSE	Blizzagun Armlet	Mythril Shard x5, Frost Stone x1, Frost Shard x1, Serenity Shard x1	Create a Blizzaga Armlet
+FALSE	Thundaga Trinket	Mythril Shard x5, Lightning Stone x1, Lightning Shard x1	Obtain five types of materials
+FALSE	Thundagun Trinket	Mythril Shard x5, Lightning Stone x1, Lightning Shard x1, Serenity Shard x1	Create a Thundaga Trinket
+FALSE	Midnight Anklet	Mythril Shard x5, Lucid Stone x1, Lucid Shard x1	Obtain five types of materials
+FALSE	Chaos Anklet	Mythril Shard x5, Lucid Stone x1, Lucid Shard x1, Serenity Shard x1	Create a Midnight Anklet
+FALSE	Acrisius	Mythril Stone x5, Blazing Stone x1, Frost Stone x1, Lightning Stone x1	Obtain tweny types of materials
+FALSE	Acrisius+	Mythril Stone x5, Blazing Stone x1, Frost Stone x1, Lightning Stone x1, Serenity Stone x1	Create a Acrisius
+FALSE	Power Band	Mythril Stone x5, Power Stone x1, Dark Stone x1, Lucid Stone x1	Obtain tweny types of materials
+FALSE	Buster Band	Mythril Stone x5, Power Stone x1, Dark Stone x1, Lucid Stone x1, Serenity Stone x1	Create a Power Band
+FALSE	Petite Ribbon	Mythril Crystal x3, Orichalcum x1, Dense Stone x1, Dense Shard x1	Obtain a Style Recipe in a chest at the Starry Hill (100 Acre Wood)
+FALSE	Ribbon	Mythril Crystal x3, Orichalcum x1, Dense Stone x1, Dense Shard x1, Serenity Gem x1	Create a Petite Ribbon
+FALSE	Shock Charm	Lost Illusion x1, Remembrance Gem x1, Remembrance Stone x3, Tranquility Gem x1, Tranquility Stone x3	Obtain the Cloaked Thunder by defeating Larxene's Absent Silhouette
+FALSE	Shock Charm+	Lost Illusion x1, Remembrance Gem x1, Remembrance Stone x3, Tranquility Gem x1, Tranquility Stone x3, Serenity Crystal x1	Create a Shock Charm
+FALSE	Garnet Ring	Mythril Stone x3, Power Stone x1, Power Shard x1, Dark Shard x1	Obtain five types of materials
+FALSE	Diamond Ring	Mythril Stone x3, Power Stone x1, Power Shard x1, Dark Shard x1, Serenity Shard x1	Create a Garnet Ring
+FALSE	Mythril Ring	Mythril Stone x3, Power Stone x1, Dark Stone x1, Dark Shard x1	Obtain five types of materials
+FALSE	Orichalcum Ring	Mythril Stone x3, Power Stone x1, Dark Stone x1, Dark Shard x1, Serenity Shard x1	Create a Mythril Ring
+FALSE	Soldier Earring	Mythril Gem x3, Dark Gem x1, Frost Gem x1, Lucid Gem x1	Obtain tweny types of materials
+FALSE	Fencer Earring	Mythril Gem x3, Dark Gem x1, Frost Gem x1, Lucid Gem x1, Serenity Stone x1	Create a Soldier Earring
+FALSE	Mage Earring	Mythril Gem x3, Power Gem x1, Blazing Gem x1, Lightning Gem x1	Obtain tweny types of materials
+FALSE	Slayer Earring	Mythril Gem x3, Power Gem x1, Blazing Gem x1, Lightning Gem x1, Serenity Stone x1	Create a Mage Earring
+FALSE	Expert's Ring	Mythril Crystal x3, Dark Crystal x1, Dark Gem x1, Dark Stone x1, Dark Shard x1	Obtain tweny types of materials
+FALSE	Master's Ring	Mythril Crystal x3, Dark Crystal x1, Dark Gem x1, Dark Stone x1, Dark Shard x1, Serenity Gem x1	Create a Expert's Ring
+FALSE	Moon Amulet	Orichalcum x3, Mythril Crystal x1, Twilight Stone x1, Twilight Shard x1	Obtain the Moon Recipe in a chest at the Restoration Site (Hollow Bastion)
+FALSE	Star Charm	Orichalcum x3, Mythril Crystal x1, Twilight Stone x1, Twilight Shard x1, Serenity Gem x1	Create a Moon Amulet
+FALSE	Draw Ring	Manifest Illusion x1, Remembrance Shard x3, Bright Gem x3, Bright Stone x5, Bright Shard x9	Obtain Rare Document by completing the "Duality" Puzzle in Jiminy's Journal
+FALSE	Lucky Ring	Manifest Illusion x1, Remembrance Shard x3, Bright Gem x3, Bright Stone x5, Bright Shard x9, Serenity Crystal x1	Create a Draw Ring
+FALSE	Shadow Archive	Lost Illusion x1, Manifest Illusion x1, Remembrance Crystal x1, Serenity Gem x3	Obtain the Book of Shadows by defeating Zexion's Absent Silhouette
+FALSE	Shadow Archive+	Lost Illusion x1, Manifest Illusion x1, Remembrance Crystal x1, Serenity Gem x3, Serenity Crystal x1	Create a Shadow Archive
+FALSE	Full Bloom	Lost Illusion x1, Manifest Illusion x1, Tranquility Crystal x1, Serenity Gem x3	Obtain Eternal Blossom by defeating Marluxia's Absent Silhouette
+FALSE	Full Bloom+	Lost Illusion x1, Manifest Illusion x1, Tranquility Crystal x1, Serenity Gem x3, Serenity Crystal x1	Create a Full Bloom
+FALSE	Centurion	Lost Illusion x1, Remembrance Crystal x1, Remembrance Gem x3, Remembrance Stone x5, Remembrance Shard x7	Obtain Strength Beyond Strength by defeating Lexaeus's Absent Silhouette
+FALSE	Centurion+	Lost Illusion x1, Remembrance Crystal x1, Remembrance Gem x3, Remembrance Stone x5, Remembrance Shard x7, Serenity Crystal x1	Create a Centurion
+FALSE	Save the Queen	Orichalcum x1, Dense Crystal x3, Dense Gem x5, Dense Stone x7, Dense Shard x9	Obtain the Queen Recipe in a chest at the Throne Room (Land of the Dragons)
+FALSE	Save the Queen+	Orichalcum x1, Dense Crystal x3, Dense Gem x5, Dense Stone x7, Dense Shard x9, Serenity Crystal x1	Create a Save the Queen
+FALSE	Frozen Pride	Lost Illusion x1, Tranquility Crystal x1, Tranquility Gem x3, Tranquility Stone x5, Tranquility Shard x7	Obtain Road to Discovery by defeating Vexen's Absent Silhouette
+FALSE	Frozen Pride+	Lost Illusion x1, Tranquility Crystal x1, Tranquility Gem x3, Tranquility Stone x5, Tranquility Shard x7, Serenity Crystal x1	Create a Frozen Pride
+FALSE	Save the King	Orichalcum x1, Twilight Crystal x3, Twilight Gem x5, Twilight Stone x7, Twilight Shard x9, Serenity Crystal x1	Obtain the King Recipe in a chest at the Ship Graveyard: Seadrift Row (Port Royal)
+FALSE	Save the King+	Orichalcum x1, Twilight Crystal x3, Twilight Gem x5, Twilight Stone x7, Twilight Shard x9	Create a Save the King
+FALSE	Ultima Weapon	Orichalcum+ x13, Orichalcum x1, Mythril Crystal x1, Dense Crystal x1, Twilight Crystal x1, Serenity Crystal x3, Energy Crystal x1	Obtain an Ultimate Recipe in a chest at the Mansion: Basement Corridor (Twilight Town)
