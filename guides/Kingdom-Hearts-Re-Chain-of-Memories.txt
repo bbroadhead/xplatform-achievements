@@ -1,0 +1,740 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+		 IMPORTANT
+		The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+
+
+
+		 MAKE A COPY 
+
+
+
+
+
+		GUIDE BY	VERSION	LAST UPDATE
+		xenodusk	1.03	August 1, 2024
+
+		If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+Jiminy's Journal
+	Card Index		Characters
+	Minigames
+D Report
+	Card Index		Characters
+Other
+	Sora's Sleights		More Tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/48 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	CHAIN OF MEMORIES Complete Master	Obtained all trophies. (PS3/PS4 only)
+FALSE		Gold	Game Clear: Proud with Sora	Clear Proud Mode with Sora and watched the ending.
+FALSE		Silver	Game Clear: Proud with Riku	Clear Proud Mode with Riku and watched the ending
+FALSE		Silver	Undefeated	Clear game without using a continue.
+FALSE		Silver	Natural Player Sora	Clear Sora's Story on Standard.
+FALSE		Bronze	Natural Player Riku	Clear Riku's Story on Standard.
+FALSE		Silver	Novice Player Sora	Clear Sora's Story on Beginner.
+FALSE		Silver	Novice Player Riku	Clear Riku's Story on Beginner.
+FALSE		Gold	Veggie Master	Get a score of 150 points or higher in the Veggie Panic mini-game.
+FALSE		Silver	Ace Pilot	Get a score of 500 points or higher in the Balloon Glider mini-game.
+FALSE		Bronze	High Jumper	Get a score of 120 points or higher in Tigger's Tigger's Jump-a-Thon mini-game.
+FALSE		Bronze	Sky Diver	Get a score of 2,000 points or higher in the Whirlwind Plunge mini-game
+FALSE		Bronze	Bee Buster	Clear all 70 bees within 1 minute and 40 seconds in the Bumble-Rumble mini-game.
+FALSE		Bronze	A Slumber to Remember	Clear Sora's story mode.
+FALSE		Bronze	Sleight Master	Obtain all of Sora's sleights.
+FALSE		Bronze	Card of Memories	Clear Castle Oblivion 1F.
+FALSE		Bronze	Woven Memories	Clear Castle Oblivion 5F.
+FALSE		Silver	The Truth	Clear Castle Oblivion 13F.
+FALSE		Bronze	Road to Dawn	Clear Riku's story mode.
+FALSE		Bronze	Hard Hitter	Obtain all attack bonuses for Riku.
+FALSE		Bronze	Confronting with Darkness	Clear Castle Oblivion B12F.
+FALSE		Bronze	Challenge from the Inner Darkness	Clear Castle Oblivion B8F.
+FALSE		Bronze	Overcoming the Darkness	Clear Castle Oblivion B1F.
+FALSE		Bronze	Complete Record	Completed all of Jiminy's Journal.
+FALSE		Bronze	Card Master Sora	Collect all Card Collection entries in Jiminy's Journal.
+FALSE		Bronze	Storyteller Sora	Collect all Story entries in Jiminy's Journal.
+FALSE		Bronze	Character Professor Sora	Collect all Character entries in Jiminy's Journal.
+FALSE		Bronze	Mini-game Maniac Sora	Collect all Mini-game entries in Jiminy's Journal.
+FALSE		Bronze	Record Keeper Riku	Complete all D Report entries.
+FALSE		Bronze	Card Master Riku	Collect all Card Collection entries in D Report.
+FALSE		Bronze	Storyteller Riku	Collect all Story entires in the D Report.
+FALSE		Bronze	Character Professor Riku	Collect all Character entries in the D Report.
+FALSE		Bronze	Novice Deck Builder	Edit a card deck for the first time.
+FALSE		Bronze	Expert Deck Builder	Edit a card deck 500 times.
+FALSE		Bronze	Premium Card Maker	Make 20 cards become Premium Cards.
+FALSE		Bronze	No Escape	Clear the game without escaping from a single battle.
+FALSE		Bronze	Level Counter Limit: Sora	Sora has reached the highest level.
+FALSE		Bronze	Level Counter Limit: Riku	Riku has reached the highest level.
+FALSE		Bronze	Card Breaker	Break an enemies card 1,500 times.
+FALSE		Bronze	Tightrope Walker	Replenish HP when you have less than 5% HP.
+FALSE		Bronze	Interceptor	Strike an enemy before entering battle 150 times.
+FALSE		Bronze	Duel Master	Win 100 duels.
+FALSE		Bronze	Battle Card Collector	Obtain over 300 battle cards.
+FALSE		Bronze	Moogle Mogul	Get over 10,000 Moogle Points.
+FALSE		Bronze	Regular Customer	Use over 20,000 Moogle Points at Moogle Shops.
+FALSE		Bronze	Room Creator	Sythesize 300 rooms.
+FALSE		Bronze	Treasure Hunter	Open 10 chests from hidden rooms.
+FALSE		Bronze	Ace Striker	Hit an enemy with an object.
+
+=== Sora's Sleights ===
+	Sleight Master		0/83 completed  
+
+✓	Sleight	Combination	How to obtain it
+	Attack Sleights
+FALSE	Sliding Dash	3 attack cards of the same type
+Total value 10-15	Reach level 2
+FALSE	Stun Impact	3 attack cards of the same type
+Total value 20-23	Reach level 7
+FALSE	Strike Raid	3 attack cards
+Total value 24-26	Reach level 12
+FALSE	Blitz	3 attack cards of differing types
+Total value 10-15	Reach level 17
+FALSE	Zantetsuken	3 attack cards
+Total value 0 or 27	Reach level 22
+FALSE	Sonic Blade	3 attack cards of differing types
+Total value 20-23	Reach level 27
+FALSE	Ars Arcanum	3 attack cards
+Total value 1-6	Reach level 42
+FALSE	Ragnarok	3 attack cards
+Total value 7-9	Reach level 52
+FALSE	Trinity Limit	Attack card + Donald + Goofy	Reach Floor 13
+	Magic Sleights
+FALSE	Fira	Fire + Fire	Unlock the Fire card
+FALSE	Firaga	Fire + Fire + Fire	Unlock the Fire card
+FALSE	Blizzara	Blizzard + Blizzard	Received by default
+FALSE	Blizzaga	Blizzard + Blizzard + Blizzard	Received by default
+FALSE	Thundara	Thunder + Thunder	Unlock the Thunder card
+FALSE	Thundaga	Thunder + Thunder + Thunder	Unlock the Thunder card
+FALSE	Cura	Cure + Cure	Received by default
+FALSE	Curaga	Cure + Cure + Cure	Received by default
+FALSE	Gravira	Gravity + Gravity	Unlock the Gravity card
+FALSE	Graviga	Gravity + Gravity + Gravity	Unlock the Gravity card
+FALSE	Stopra	Stop + Stop	Unlock the Stop card
+FALSE	Stopga	Stop + Stop + Stop	Unlock the Stop card
+FALSE	Aerora	Aero + Aero	Unlock the Aero card
+FALSE	Aeroga	Aero + Aero + Aero	Unlock the Aero card
+FALSE	Warpinator	Stop + Gravity + Aero	Treasure chest in any bounty room in Twilight Town
+FALSE	Warp	Stop + Aero + Aero	Treasure chest in Room of Rewards in Agrabah
+FALSE	Blizzard Raid	Blizzard + attack card + attack card	Treasure chest in any bounty room in Olympus Coliseum
+FALSE	Synchro	Cure + Gravity + Aero	Treasure chest in Room of Rewards in Wonderland
+FALSE	Fire Raid	Fire + attack card + attack card	Treasure chest in any bounty room in Monstro
+FALSE	Aqua Splash	Blizzard + Fire + Aero	Treasure chest in Room of Rewards in Monstro
+FALSE	Terror	Summon card + Summon card + Jack
+Simba + Mushu + Item card	Earned at the start of Halloween Town
+FALSE	Gifted Miracle	Summon card + Magic card + Jack
+Bambi + Blizzard + Item card	Treasure chest in any bounty room in Halloween Town
+FALSE	Bind	Gravity + Stop + Magic card	Treasure chest in Room of Rewards in Halloween Town
+FALSE	Shock Impact	Simba + Attack card + Attack card	Treasure chest in any bounty room in Atlantica
+FALSE	Homing Blizzara	Aero + Blizzard + Magic card	Treasure chest in any bounty room in Atlantica
+FALSE	Quake	Gravity + Simba + Magic card	Treasure chest in Room of Rewards in Atlantica
+FALSE	Teleport	Magic card + Magic card + Peter Pan
+Stop + Aero + Item card	Treasure chest in any bounty room in Neverland
+FALSE	Thunder Raid	Thunder + Attack card + Attack card	Treasure chest in Room of Rewards in Neverland
+FALSE	Confuse	Genie + Tinker Bell + Summon card	Find Pigglet in the 100 Acre Wood
+FALSE	Firaga Burst	Fire + Fire + Gravity	Clear Balloon Glider in the 100 Acre Wood
+FALSE	Reflect Raid	Cloud + Attack card + Attack card	Treasure chest in any bounty room in Hollow Bastion
+FALSE	Magnet Spiral	Gravity + Gravity + Attack card	Defeat Riku in Floor 8
+FALSE	Lethal Frame	Stop + Attack card + Attack card	Reach level 32
+FALSE	Tornado	Aero + Gravity + Summon card	Reach level 37
+FALSE	Freeze	Blizzard + Blizzard + Stop	Defeat Vexen in Floor 10
+FALSE	Judgment	Aero + Attack card + Attack card	Treasure chest in any bounty room in Destiny Islands
+FALSE	Holy	Mega-Ether + Megalixir + Item card	Reach level 47
+FALSE	Raging Storm	Aero + Fire + Fire	Treasure chest in any bounty room in Castle Oblivion
+FALSE	Mega Flare	Mushu + Fire + Fire	Reach level 57
+	Summon Sleights
+FALSE	Proud Roar LV2	Simba + Simba	Unlock the Simba card
+FALSE	Proud Roar LV3	Simba + Simba + Simba	Unlock the Simba card
+FALSE	Showtime LV2	Genie + Genie	Unlock the Genie card
+FALSE	Showtime LV3	Genie + Genie + Genie	Unlock the Genie card
+FALSE	Cross-slash	Cloud + Cloud	Unlock the Cloud card
+FALSE	Cross-slash+	Cloud + Stop + Attack card	Clear Veggie Panic in the 100 Acre Wood
+FALSE	Omnislash	Cloud + Cloud + Cloud	Unlock the Cloud card
+FALSE	Splash LV2	Dumbo + Dumbo	Unlock the Dumbo card
+FALSE	Splash LV3	Dumbo + Dumbo + Dumbo	Unlock the Dumbo card
+FALSE	Twinkle LV2	Tinker Bell + Tinker Bell	Unlock the Tinker Bell card
+FALSE	Twinkle LV3	Tinker Bell + Tinker Bell + Tinker Bell	Unlock the Tinker Bell card
+FALSE	Paradise LV2	Bambi + Bambi	Unlock the Bambi card
+FALSE	Paradise LV3	Bambi + Bambi + Bambi	Unlock the Bambi card
+FALSE	Idyll Romp	Bambi + Attack card + Attack card	Clear Tigger's Jump-a-Thon in the 100 Acre Wood
+FALSE	Flare Breath LV2	Mushu + Mushu	Unlock the Mushu card
+FALSE	Flare Breath LV3	Mushu + Mushu + Mushu	Unlock the Mushu card
+	Friend Sleights
+FALSE	Magic LV2	Donald + Donald	Received by default
+FALSE	Magic LV3	Donald + Donald + Donald	Received by default
+FALSE	Stardust Blitz	Donald + Fire	Treasure chest in Room of Rewards in Twilight Town
+FALSE	Goofy Tornado LV2	Goofy + Goofy	Received by default
+FALSE	Goofy Tornado LV3	Goofy + Goofy + Goofy	Received by default
+FALSE	Goofy Smash	Goofy + Attack card	Received by default
+FALSE	Wild Crash	Goofy + Donald + Attack card	Received by default
+FALSE	Lucky Bounty LV2	Pluto + Pluto	Unlocked during the story
+FALSE	Lucky Bounty LV3	Pluto + Pluto + Pluto	Unlocked during the story
+FALSE	Sandstorm LV2	Aladdin + Aladdin	Unlocked during the story
+FALSE	Sandstorm LV3	Aladdin + Aladdin + Aladdin	Unlocked during the story
+FALSE	Surprise! LV2	Jack + Jack	Unlocked during the story
+FALSE	Surprise! LV3	Jack + Jack + Jack	Unlocked during the story
+FALSE	Spiral Wave LV2	Ariel + Ariel	Unlocked during the story
+FALSE	Spiral Wave LV3	Ariel + Ariel + Ariel	Unlocked during the story
+FALSE	Hummingbird LV2	Peter Pan + Peter Pan	Unlocked during the story
+FALSE	Hummingbird LV3	Peter Pan + Peter Pan + Peter Pan	Unlocked during the story
+FALSE	Furious Volley LV2	The Beast + The Beast	Unlocked during the story
+FALSE	Furious Volley LV3	The Beast + The Beast + The Beast	Unlocked during the story
+
+=== Card Index (Sora) ===
+	Card Master Sora		0/152 completed  
+
+✓	Card	Location	How to obtain it
+	Attack Cards
+FALSE	Kingdom Key	All floors	Received by default
+FALSE	Three Wishes	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Agrabah
+FALSE	Crabclaw	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Atlantica
+FALSE	Pumpkinhead	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Halloween Town
+FALSE	Fairy Harp	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Neverland
+FALSE	Wishing Star	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Monstro
+FALSE	Spellbinder	100 Acre Wood	Treasure chest in Tigger's Playground
+FALSE	Metal Chocobo	Olympus Coliseum	Treasure chest in Room of Rewards (1st reward)
+FALSE	Olympia	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Olympus Coliseum
+FALSE	Lionheart	Traverse Town	Treasure chest in Room of Rewards (1st reward)
+FALSE	Lady Luck	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Wonderland
+FALSE	Divine Rose	All floors	Breakable objects, treasure chests and Moogle Shop
+after arriving in Hollow Bastion
+FALSE	Oathkeeper	Destiny Islands	Story progression (Floor 12)
+FALSE	Oblivion	Castle Oblivion 12F	Story progression (Floor 12)
+FALSE	Ultima Weapon	Castle Oblivion	Breakable objects and treasure chests in Castle Oblivion after clearing Riku's story
+FALSE	Diamond Dust	All floors	Breakable objects, treasure chests and Moogle Shop after the first battle with Marluxia
+FALSE	One-Winged Angel	All floors	Breakable objects, treasure chests and Moogle Shop after the first battle with Marluxia
+FALSE	Star Seeker	Castle Oblivion	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Total Eclipse	Olympus Coliseum	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Midnight Roar	Neverland	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Maverick Flare	Traverse Town	Treasure chest in any bounty room after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Two Become One	Destiny Islands	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Bond of Flame	Halloween Town	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+	Magic Cards
+FALSE	Fire	Castle Oblivion 1F	Defeat Axel
+FALSE	Blizzard	Traverse Town	Clear the tutorial
+FALSE	Thunder	Castle Oblivion 6F	Defeat Larxene
+FALSE	Cure	Traverse Town	Received by default
+FALSE	Gravity	Agrabah	Treasure chest in any bounty room
+FALSE	Stop	Wonderland	Treasure chest in any bounty room
+FALSE	Aero	Castle Oblivion 7F	Defeat Riku
+	Summon Cards
+FALSE	Simba	Traverse Town	Clear the Room of Beginnings
+FALSE	Genie	Agrabah	Clear the Room of Truth
+FALSE	Bambi	100 Acre Wood	Clear the story of this world
+FALSE	Dumbo	Monstro	Clear the Room of Truth
+FALSE	Tinker Bell	Neverland	Clear the Room of Truth
+FALSE	Mushu	Hollow Bastion	Treasure chest in Room of Rewards (1st reward)
+FALSE	Cloud	Olympus Coliseum	Clear the Room of Truth
+	Item Cards
+FALSE	Potion	Traverse Town	Received by default
+FALSE	Hi-Potion	Olympus Coliseum	Clear the Room of Guidance
+FALSE	Mega-Potion	Castle Oblivion 11F	Defeat Riku
+FALSE	Ether	Agrabah	Clear the Room of Guidance
+FALSE	Mega-Ether	100 Acre Wood	Clear the Whirlwind Plunge mini-game
+FALSE	Elixir	100 Acre Wood	Clear the Bumble-Rumble mini-game
+FALSE	Megalixir	Destiny Islands	Treasure chest in Room of Rewards (1st reward)
+	Friend Cards
+FALSE	Donald	All floors	Pick it up during battle
+FALSE	Goofy	All floors	Pick it up during battle
+FALSE	Aladdin	Agrabah	Pick it up during battle
+FALSE	Ariel	Atlantica	Pick it up during battle (available after clearing the Room of Guidance)
+FALSE	Jack	Halloween Town	Pick it up during battle
+FALSE	Peter Pan	Neverland	Pick it up during battle (available after clearing the Room of Beginnings)
+FALSE	The Beast	Hollow Bastion	Pick it up during battle (available after clearing the Room of Guidance)
+FALSE	Pluto	All floors	Pick it up during battle (available when running out of cards; Tip: create a deck with only 3 cards and use sleights to run out of cards)
+	Enemy Cards
+FALSE	Shadow	All early floors	Randomly dropped at the end of a battle with this Heartless
+FALSE	Soldier	Traverse Town, Wonderland, Twilight Town	Randomly dropped at the end of a battle with this Heartless
+FALSE	Powerwild	Olympus Coliseum	Randomly dropped at the end of a battle with this Heartless
+FALSE	Bouncywild	Olympus Coliseum	Randomly dropped at the end of a battle with this Heartless
+FALSE	Large Body	Olympus Coliseum, Wonderland	Randomly dropped at the end of a battle with this Heartless
+FALSE	Fat Bandit	Agrabah	Randomly dropped at the end of a battle with this Heartless
+FALSE	Sea Neon	Atlantica	Randomly dropped at the end of a battle with this Heartless
+FALSE	Bandit	Agrabah	Randomly dropped at the end of a battle with this Heartless
+FALSE	Pirate	Neverland	Randomly dropped at the end of a battle with this Heartless
+FALSE	Red Nocturne	Traverse Town, Wonderland	Randomly dropped at the end of a battle with this Heartless
+FALSE	Blue Rapsody	Traverse Town, Olympus Coliseum	Randomly dropped at the end of a battle with this Heartless
+FALSE	Yellow Opera	Agrabah, Monstro, Neverland	Randomly dropped at the end of a battle with this Heartless
+FALSE	Green Requiem	Agrabah, Monstro	Randomly dropped at the end of a battle with this Heartless
+FALSE	Wizard	Hollow Bastion, Castle Oblivion	Randomly dropped at the end of a battle with this Heartless
+FALSE	Air Soldier	Monstro, Twiilight Town	Randomly dropped at the end of a battle with this Heartless
+FALSE	Barrel Spider	Agrabah, Neverland	Randomly dropped at the end of a battle with this Heartless
+FALSE	Wight Knight	Halloween Town	Randomly dropped at the end of a battle with this Heartless
+FALSE	Air Pirate	Neverland	Randomly dropped at the end of a battle with this Heartless
+FALSE	Gargoyle	Halloween Town	Randomly dropped at the end of a battle with this Heartless
+FALSE	Search Ghost	Halloween Town, Atlantica	Randomly dropped at the end of a battle with this Heartless
+FALSE	Aquatank	Atlantica	Randomly dropped at the end of a battle with this Heartless
+FALSE	Screwdiver	Atlantica	Randomly dropped at the end of a battle with this Heartless
+FALSE	Wyvern	Hollow Bastion, Castle Oblivion	Randomly dropped at the end of a battle with this Heartless
+FALSE	Defender	Hollow Bastion, Castle Oblivion	Randomly dropped at the end of a battle with this Heartless
+FALSE	White Mushroom	All floors	Randomly dropped at the end of a battle with this Heartless
+FALSE	Black Fungus	All floors	Randomly dropped at the end of a battle with this Heartless
+FALSE	Creeper Plant	Wonderland, Destiny Islands	Randomly dropped at the end of a battle with this Heartless
+FALSE	Tornado Step	Monstro, Destiny Islands	Randomly dropped at the end of a battle with this Heartless
+FALSE	Crescendo	Wonderland, Destiny Islands	Randomly dropped at the end of a battle with this Heartless
+FALSE	Neoshadow	Castle Oblivion	Randomly dropped at the end of a battle with this Heartless
+FALSE	Guard Armor	Traverse Town	Clear Traverse Town
+FALSE	Hades	Olympus Coliseum	Clear Olympus Coliseum
+FALSE	Trickmaster	Wonderland	Clear Wonderland
+FALSE	Jafar	Agrabah	Clear Agrabah
+FALSE	Ursula	Atlantica	Clear Atlantica
+FALSE	Oogie Boogie	Halloween Town	Clear Halloween Town
+FALSE	Parasite Cage	Monstro	Clear Monstro
+FALSE	Hook	Neverland	Clear Neverland
+FALSE	Malificent	Hollow Bastion	Clear Hollow Bastion
+FALSE	Darkside	Destiny Islands	Clear Destiny Islands
+FALSE	Riku Replica	Castle Oblivion	During Castle Oblivion
+FALSE	Card Soldier	Wonderland	During Wonderland
+FALSE	Ansem	Twilight Town	Treasure chest in any bounty room after clearing Riku's story
+FALSE	Xemnas	Wonderland	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Xigbar	Hollow Bastion	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Xaldin	Monstro	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Vexen	Twilight Town	Clear Twilight Town
+FALSE	Lexaeus	Castle Oblivion	Treasure chest in any bounty room after clearing Riku's story
+FALSE	Zexion	Destiny Islands	Treasure chest in any bounty room after clearing Riku's story
+FALSE	Saïx	Traverse Town	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Axel	Castle Oblivion	During Castle Oblivion
+FALSE	Demyx	Atlantica	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Luxord	Agrabah	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+FALSE	Marluxia	Castle Oblivion	During Castle Oblivion
+FALSE	Larxene	Castle Oblivion	During Castle Oblivion
+FALSE	Roxas	Twilight Town	Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes
+	Map Cards
+FALSE	Tranquil Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Teeming Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Feeble Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Almighty Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Sleeping Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Looming Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Premium Room	All floors	Randomly dropped at the end of battle
+FALSE	White Room	All floors	Randomly dropped at the end of battle
+FALSE	Black Room	All floors	Randomly dropped at the end of battle
+FALSE	Bottomless Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Roulette Room	All floors	Randomly dropped at the end of battle
+FALSE	Martial Waking	All floors	Randomly dropped at the end of battle
+FALSE	Sorcerous Waking	All floors	Randomly dropped at the end of battle
+FALSE	Alchemic Waking	All floors	Randomly dropped at the end of battle
+FALSE	Meeting Ground	All floors	Randomly dropped at the end of battle
+FALSE	Stagnant Space	All floors	Randomly dropped at the end of battle
+FALSE	Strong Initiative	All floors	Randomly dropped at the end of battle
+FALSE	Lasting Daze	All floors	Randomly dropped at the end of battle
+FALSE	Calm Bounty	All floors	Randomly dropped at the end of battle
+FALSE	Guarded Trove	All floors	Randomly dropped at the end of battle
+FALSE	False Bounty	All floors	Randomly dropped at the end of battle
+FALSE	Moment's Reprieve	All floors	Randomly dropped at the end of battle
+FALSE	Mingling Worlds	All floors	Randomly dropped at the end of battle
+FALSE	Moogle Room	All floors	Randomly dropped at the end of battle
+FALSE	Key to Rewards	All floors	Randomly dropped at the end of battle
+FALSE	Key of Beginnings	All floors	Received during the story
+FALSE	Key of Guidance	All floors	Received during the story
+FALSE	Key to Truth	All floors	Received during the story
+FALSE	Random Joker	All floors	Randomly dropped at the end of battle
+	World Cards
+FALSE	Traverse Town	Castle Oblivion 1F	Received by default
+FALSE	Agrabah	Castle Oblivion 1F	Clear Floor 1
+FALSE	Olympus Coliseum	Castle Oblivion 1F	Clear Floor 1
+FALSE	Wonderland	Castle Oblivion 1F	Clear Floor 1
+FALSE	Monstro	Castle Oblivion 1F	Clear Floor 1
+FALSE	Halloween Town	Castle Oblivion 1F	Clear Floor 1
+FALSE	Atlantica	Castle Oblivion 6F	Clear Floor 6
+FALSE	Neverland	Castle Oblivion 6F	Clear Floor 6
+FALSE	Hollow Bastion	Castle Oblivion 6F	Clear Floor 6
+FALSE	100 Acre Wood	Castle Oblivion 6F	Clear Floor 6
+FALSE	Twilight Town	Castle Oblivion 10F	Clear Floor 10
+FALSE	Destiny Islands	Castle Oblivion 11F	Clear Floor 11
+	Gimmick Cards
+FALSE	Gimmick Card	-	Pick it up during certain boss fights (this is the only missable card in the game, so make sure to pick it up at least once)
+	Special Cards
+FALSE	Gold Card	Any floor	Treasure chest in any bounty room after collecting every other card in the game (this card doesn't count towards the achievement)
+FALSE	Platinum Card	Any floor	Treasure chest in any bounty room after collecting every other card in the game (this card doesn't count towards the achievement)
+
+=== Card Index (Riku) ===
+	Card Master Riku		0/59 completed  
+
+✓	Card	Location	How to obtain it
+	Battle Cards
+FALSE	Soul Eater	-	Received by default
+FALSE	Potion	Twilight Town	Reach Twilight Town
+FALSE	Hi-Potion	-	Received by default
+FALSE	The King	-	Received by default
+FALSE	Gimmick Card	-	Pick it up during certain boss fights (this is the only missable card in the game, so make sure to pick it up at least once)
+	Enemy Cards
+FALSE	Shadow	Twilight Town	Reach Twilight Town
+FALSE	Large Body	Wonderland	Reach Wonderland
+FALSE	Powerwild	Olympus Coliseum	Reach Olympus Coliseum
+FALSE	Fat Bandit	Agrabah	Reach Agrabah
+FALSE	Search Ghost	Monstro	Reach Monstro
+FALSE	Sea Neon	Atlantica	Reach Atlantica
+FALSE	Wight Knight	Halloween Town	Reach Halloween Town
+FALSE	Pirate	Neverland	Reach Neverland
+FALSE	Defender	Hollow Bastion	Reach Hollow Bastion
+FALSE	Darkball	Atlantica	Reach Atlantica
+FALSE	Guard Armor	Traverse Town	Clear Traverse Town
+FALSE	Parasite Cage	Monstro	Clear Monstro
+FALSE	Trickmaster	Wonderland	Clear Wonderland
+FALSE	Darkside	Destiny Islands	Defeat Darkside in Destiny Islands
+FALSE	Hades	Olympus Coliseum	Clear Olympus Coliseum
+FALSE	Jafar-Genie	Agrabah	Clear Agrabah
+FALSE	Oogie Boogie	Halloween Town	Clear Halloween Town
+FALSE	Ursula	Atlantica	Clear Atlantica
+FALSE	Hook	Neverland	Clear Neverland
+FALSE	Dragon Maleficent	Hollow Bastion	Clear Hollow Bastion
+FALSE	Lexaeus	Castle Oblivion	During Castle Oblivion
+FALSE	Zexion	Destiny Islands	Clear Destiny Islands
+	Map Cards
+FALSE	Tranquil Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Teeming Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Feeble Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Almighty Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Sleeping Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Looming Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Black Room	All floors	Randomly dropped at the end of battle
+FALSE	Bottomless Darkness	All floors	Randomly dropped at the end of battle
+FALSE	Roulette Room	All floors	Randomly dropped at the end of battle
+FALSE	Martial Waking	All floors	Randomly dropped at the end of battle
+FALSE	Meeting Ground	All floors	Randomly dropped at the end of battle
+FALSE	Stagnant Space	All floors	Randomly dropped at the end of battle
+FALSE	Strong Initiative	All floors	Randomly dropped at the end of battle
+FALSE	Lasting Daze	All floors	Randomly dropped at the end of battle
+FALSE	Moment's Reprieve	All floors	Randomly dropped at the end of battle
+FALSE	Mingling Worlds	All floors	Randomly dropped at the end of battle
+FALSE	Key of Beginnings	All floors	Received during the story
+FALSE	Key of Guidance	All floors	Received during the story
+FALSE	Key to Truth	All floors	Received during the story
+FALSE	Random Joker	All floors	Randomly dropped at the end of battle
+	World Cards
+FALSE	Traverse Town	Defeat Ansem at the B12F Exit Hall	Clear Basement Floor 12
+FALSE	Agrabah	Defeat Ansem at the B12F Exit Hall	Clear Basement Floor 12
+FALSE	Olympus Coliseum	Defeat Riku Replica at the B8F Exit Hall	Clear Basement Floor 8
+FALSE	Wonderland	Defeat Riku Replica at the B8F Exit Hall	Clear Basement Floor 8
+FALSE	Monstro	Defeat Ansem at the B12F Exit Hall	Clear Basement Floor 12
+FALSE	Halloween Town	Defeat Riku Replica at the B8F Exit Hall	Clear Basement Floor 8
+FALSE	Atlantica	Defeat Riku Replica at the B8F Exit Hall	Clear Basement Floor 8
+FALSE	Neverland	Defeat Ansem at the B12F Exit Hall	Clear Basement Floor 12
+FALSE	Hollow Bastion	Begin the story	Received by default
+FALSE	Twilight Town	Reach the B2F Entrance Hall	Clear Basement Floor 3
+FALSE	Destiny Islands	Defeat Lexaeus at the B4F Exit Hall	Clear Basement Floor 4
+FALSE	Castle Oblivion	Reach the B2F Exit Hall	Clear Basement Floor 2
+
+=== Characters (Sora) ===
+	Character Professor Sora		0/104 completed  
+
+✓	Character	Location	How to obtain it
+	Characters I
+FALSE	Sora	-	Received during the story
+FALSE	Donald Duck	-	Received during the story
+FALSE	Goofy	-	Received during the story
+FALSE	Jiminy Cricket	-	Received during the story
+FALSE	Pluto	-	Received during the story
+FALSE	Riku	-	Received during the story
+FALSE	Kairi	-	Received during the story
+	Characters II
+FALSE	Naminé	-	Received during the story
+FALSE	Riku Replica	-	Received during the story
+FALSE	Vexen	-	Received during the story
+FALSE	Axel	-	Received during the story
+FALSE	Marluxia	-	Received during the story
+FALSE	Larxene	-	Received during the story
+	Others
+FALSE	Simba	Traverse Town	Clear the Room of Beginnings
+FALSE	Dumbo	Monstro	Clear the Room of Truth
+FALSE	Bambi	100 Acre Wood	Clear the story of this world
+FALSE	Mushu	Hollow Bastion	Treasure chest in Room of Rewards
+FALSE	The Moogles	All floors	Use a Moogle Room card
+	Traverse Town
+FALSE	Leon	-	Received during the story
+FALSE	Yuffie	-	Received during the story
+FALSE	Aerith	-	Received during the story
+FALSE	Cid	-	Received during the story
+	Wonderland
+FALSE	Alice	-	Received during the story
+FALSE	The Queen of Hearts	-	Received during the story
+FALSE	The White Rabbit	-	Received during the story
+FALSE	Card of Hearts	-	Received during the story
+FALSE	Card of Spades	-	Received during the story
+FALSE	The Chesire Cat	-	Received during the story
+	Olympus Coliseum
+FALSE	Hercules	-	Received during the story
+FALSE	Philoctetes	-	Received during the story
+FALSE	Hades	-	Received during the story
+FALSE	Cloud	-	Received during the story
+	Agrabah
+FALSE	Aladdin	-	Received during the story
+FALSE	Genie	-	Received during the story
+FALSE	Jasmine	-	Received during the story
+FALSE	Iago	-	Received during the story
+FALSE	Jafar	-	Received during the story
+FALSE	Jafar-Genie	-	Received during the story
+	Halloween Town
+FALSE	Sora	-	Received during the story
+FALSE	Donald Duck	-	Received during the story
+FALSE	Goofy	-	Received during the story
+FALSE	Jack	-	Received during the story
+FALSE	Sally	-	Received during the story
+FALSE	Dr. Finkelstein	-	Received during the story
+FALSE	Oogie Boogie	-	Received during the story
+	Monstro
+FALSE	Pinocchio	-	Received during the story
+FALSE	Geppetto	-	Received during the story
+	Atlantica
+FALSE	Ariel	-	Received during the story
+FALSE	Sebastian	-	Received during the story
+FALSE	Flounder	-	Received during the story
+FALSE	Ursula	-	Received during the story
+	Neverland
+FALSE	Peter Pan	-	Received during the story
+FALSE	Tinker Bell	-	Received during the story
+FALSE	Wendy	-	Received during the story
+FALSE	Hook	-	Received during the story
+	Hollow Bastion
+FALSE	The Beast	-	Received during the story
+FALSE	Belle	-	Received during the story
+FALSE	Maleficent	-	Received during the story
+FALSE	Dragon Maleficent	-	Received during the story
+	100 Acre Wood
+FALSE	Winnie the Pooh	-	Received during the story
+FALSE	Piglet	-	Received during the story
+FALSE	Owl	-	Received during the story
+FALSE	Roo	-	Received during the story
+FALSE	Eeyore	-	Received during the story
+FALSE	Tigger	-	Received during the story
+FALSE	Rabbit	-	Received during the story
+	Destiny Islands
+FALSE	Tidus	-	Received during the story
+FALSE	Wakka	-	Received during the story
+FALSE	Selphie	-	Received during the story
+	The Heartless
+FALSE	Shadow	All early floors	Encounter this enemy in any battle
+FALSE	Soldier	Traverse Town, Wonderland, Twilight Town	Encounter this enemy in any battle
+FALSE	Large Body	Olympus Coliseum, Wonderland	Encounter this enemy in any battle
+FALSE	Red Nocturne	Traverse Town, Wonderland	Encounter this enemy in any battle
+FALSE	Blue Rapsody	Traverse Town, Olympus Coliseum	Encounter this enemy in any battle
+FALSE	Yellow Opera	Agrabah, Monstro, Neverland	Encounter this enemy in any battle
+FALSE	Green Requiem	Agrabah, Monstro	Encounter this enemy in any battle
+FALSE	Powerwild	Olympus Coliseum	Encounter this enemy in any battle
+FALSE	Bouncywild	Olympus Coliseum	Encounter this enemy in any battle
+FALSE	Air Soldier	Monstro, Halloween Town	Encounter this enemy in any battle
+FALSE	Bandit	Agrabah	Encounter this enemy in any battle
+FALSE	Fat Bandit	Agrabah	Encounter this enemy in any battle
+FALSE	Barrel Spider	Agrabah, Neverland	Encounter this enemy in any battle
+FALSE	Search Ghost	Halloween Town, Atlantica	Encounter this enemy in any battle
+FALSE	Sea Neon	Atlantica	Encounter this enemy in any battle
+FALSE	Screwdiver	Atlantica	Encounter this enemy in any battle
+FALSE	Aquatank	Atlantica	Encounter this enemy in any battle
+FALSE	Wight Knight	Halloween Town	Encounter this enemy in any battle
+FALSE	Gargoyle	Halloween Town	Encounter this enemy in any battle
+FALSE	Pirate	Neverland	Encounter this enemy in any battle
+FALSE	Air Pirate	Neverland	Encounter this enemy in any battle
+FALSE	Darkball	Destiny Islands, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Defender	Hollow Bastion, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Wyvern	Hollow Bastion, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Wizard	Hollow Bastion, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Neoshadow	Castle Oblivion	Encounter this enemy in any battle
+FALSE	White Mushroom	All floors	Use a White Room card
+FALSE	Black Fungus	All floors	Use a Black Room card
+FALSE	Creeper Plant	Wonderland, Destiny Islands	Encounter this enemy in any battle
+FALSE	Tornado Step	Monstro, Destiny Islands	Encounter this enemy in any battle
+FALSE	Crescendo	Wonderland, Destiny Islands	Encounter this enemy in any battle
+FALSE	Guard Armor	Traverse Town	Clear Traverse Town
+FALSE	Parasite Cage	Monstro	Clear Monstro
+FALSE	Trickmaster	Wonderland	Clear Wonderland
+FALSE	Darkside	Destiny Islands	Clear Destiny Islands
+
+=== Characters (Riku) ===
+	Character Professor Riku		0/56 completed  
+
+✓	Character	Location	How to obtain it
+	Characters I
+FALSE	Riku	-	Received during the story
+FALSE	Riku (Halloween Town)	-	Received during the story
+FALSE	The King	-	Received during the story
+FALSE	The King (Halloween Town)	-	Received during the story
+FALSE	Sora	-	Received during the story
+FALSE	Kairi	-	Received during the story
+FALSE	Naminé	-	Received during the story
+FALSE	Riku Replica	-	Received during the story
+FALSE	DiZ	-	Received during the story
+FALSE	Ansem	-	Received during the story
+FALSE	Vexen	-	Received during the story
+FALSE	Lexaeus	-	Received during the story
+FALSE	Zexion	-	Received during the story
+FALSE	Axel	-	Received during the story
+FALSE	Marluxia	-	Received during the story
+FALSE	Larxene	-	Received during the story
+	Characters II
+FALSE	Maleficent	-	Received during the story
+FALSE	Jafar-Genie	-	Received during the story
+FALSE	Ursula	-	Received during the story
+FALSE	Hades	-	Received during the story
+FALSE	Oogie Boogie	-	Received during the story
+FALSE	Hook	-	Received during the story
+	The Heartless
+FALSE	Shadow	All early floors	Encounter this enemy in any battle
+FALSE	Soldier	Traverse Town, Wonderland, Twilight Town	Encounter this enemy in any battle
+FALSE	Large Body	Olympus Coliseum, Wonderland	Encounter this enemy in any battle
+FALSE	Red Nocturne	Traverse Town, Wonderland	Encounter this enemy in any battle
+FALSE	Blue Rapsody	Traverse Town, Olympus Coliseum	Encounter this enemy in any battle
+FALSE	Yellow Opera	Agrabah, Monstro, Neverland	Encounter this enemy in any battle
+FALSE	Green Requiem	Agrabah, Monstro	Encounter this enemy in any battle
+FALSE	Powerwild	Olympus Coliseum	Encounter this enemy in any battle
+FALSE	Bouncywild	Olympus Coliseum	Encounter this enemy in any battle
+FALSE	Air Soldier	Monstro, Halloween Town	Encounter this enemy in any battle
+FALSE	Bandit	Agrabah	Encounter this enemy in any battle
+FALSE	Fat Bandit	Agrabah	Encounter this enemy in any battle
+FALSE	Barrel Spider	Agrabah, Neverland	Encounter this enemy in any battle
+FALSE	Search Ghost	Halloween Town, Atlantica	Encounter this enemy in any battle
+FALSE	Sea Neon	Atlantica	Encounter this enemy in any battle
+FALSE	Screwdiver	Atlantica	Encounter this enemy in any battle
+FALSE	Aquatank	Atlantica	Encounter this enemy in any battle
+FALSE	Wight Knight	Halloween Town	Encounter this enemy in any battle
+FALSE	Gargoyle	Halloween Town	Encounter this enemy in any battle
+FALSE	Pirate	Neverland	Encounter this enemy in any battle
+FALSE	Air Pirate	Neverland	Encounter this enemy in any battle
+FALSE	Darkball	Destiny Islands, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Defender	Hollow Bastion, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Wyvern	Hollow Bastion, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Wizard	Hollow Bastion, Castle Oblivion	Encounter this enemy in any battle
+FALSE	Neoshadow	Castle Oblivion	Encounter this enemy in any battle
+FALSE	Black Fungus	All floors	Use a Black Room card
+FALSE	Creeper Plant	Wonderland, Destiny Islands	Encounter this enemy in any battle
+FALSE	Tornado Step	Monstro, Destiny Islands	Encounter this enemy in any battle
+FALSE	Crescendo	Wonderland, Destiny Islands	Encounter this enemy in any battle
+FALSE	Guard Armor	Traverse Town	Clear Traverse Town
+FALSE	Parasite Cage	Monstro	Clear Monstro
+FALSE	Trickmaster	Wonderland	Clear Wonderland
+FALSE	Darkside	Destiny Islands	Clear Destiny Islands
+
+=== Minigames ===
+	Mini-game Maniac Sora		0/6 completed  
+
+✓	Minigame	World	Target Score
+FALSE	Monstro's Belly Brawl	Monstro	-
+FALSE	Balloon Glider	100 Acre Wood	500 points or higher
+FALSE	Whirlwind Plunge	100 Acre Wood	2000 points or higher
+FALSE	Bumble-Rumble	100 Acre Wood	Clear all 70 bees within 1 minute and 40 seconds
+FALSE	Tigger's Jump-a-Thon	100 Acre Wood	120 points or higher
+FALSE	Veggie Panic	100 Acre Wood	150 points or higher
+
+=== More Tips ===
+	
+more tips
+	Leveling up tips - "Level Counter Limit: Sora" achievement
+	There are two main locations that are usually recommended to level up Sora: Castle Oblivion and Destiny Islands. The enemies of the former option offer higher EXP rewards, but battles in this area are more complex and harder to finish efficiently (there are many enemies that are immune or resistant to Megaflare). For this reason, my favorite spot to level up Sora is Destiny Islands.
+
+Recommendations:
+ - Required cards: Red Nocturne enemy card; then, in order, put Mushu > Fire > Fire (make sure that the 3 of them add up to a value of 10 or higher), Mushu > Fire > Fire, and maybe a third stack of Mushu > Fire > Fire.
+ - The room that provided me with the most EXP per second was Looming Darkness.
+ - I also recommend postponing this achievement until you have collected every enemy card in the game. You will have to fight a lot of enemies to collect all enemy cards, so it would be a waste of experience if you did that after reaching the maximum level.
+
+Strategy:
+This leveling method is actually very simple. Start a battle, activate the Red Nocturne enemy card, and then spam the Megaflare sleight (Mushu + Fire + Fire). In Destiny Islands, there are no enemies that are immune to Fire magic, so this powerful spell will obliterate multiple waves of enemies. It's just that easy.
+	Leveling up tips - "Level Counter Limit: Riku" achievement
+	Unlike Sora, Riku doesn't have a method for leveling up fast, since his moveset is more limited than Sora's and he lacks a nuke skill like Megaflare. Castle Oblivion is the best place to level up Riku, since it features the best EXP rewards (and also the best card deck for Riku), and enemies don't have any particular resistance to Riku's attacks.
+
+Recommendations:
+ - Use the Feeble Darkness map card to create rooms where it's easier to do card breaks. Martial Waking is less recommended because Riku's cards are already high in value, and enemies cards are high-value as well, so the difference in card breaks won't be as noticeable.
+ - Find a good show to watch or an interesting podcast to listen to while you grind Riku's EXP. It will take a while, so I strongly suggest finding something cool to have on the side while you repeat the same process for hours.
+ - Save frequently. You don't want to lose progress if you accidentally die.
+
+Strategy:
+After the start of the battle, you want to focus on dealing card breaks to the enemy to fill Riku's DP Gauge (if you're good at it, you will be able to quickly do it by perfoming Rapid Breaks) and enter Dark Mode. Once you're in Dark Mode, use Lexaeus' enemy card. This card lets you obliterate enemies with the finishing blow of a combo. Once this card is active, you want to jump and attack enemies. When Riku attacks in the air while in Dark Mode, he deals a spinnig slash that counts as a finishing blow of a combo, so it can trigger Lexaeus card effect. You just want to repeatedly jump and attack enemies to erase them from existence. Repeat this process over and over until you eventually hit level 99.
+
+This video explains an alternative method. I haven't personally tested it, but you may find it helpful if you are tired of following the same process all the time.
+	Mini-game achievement tips
+	Some of the 100 Acre Wood mini-games can be somewhat tricky, so here are sometips that will hopefully help you complete the requirements for their respective achievements.
+ - Veggie Panic: For this one, there's not much I can say. Be extra careful when Pooh is running around the field. You can actually hit more than one vegetable when you throw the keyblade if they are properly aligned when you hit the button.
+ - Balloon Glider: For this mini-game, slow and steady wins the race. There is no timer, so be extra careful and pick up every orb on your way up. Don't mash the raising button or you may accidentally touch an upper branch.
+ - Tigger's Jump-a-Thon: This mini-game is extremely easy if you take a notebook and write down the pattern followed by Tigger, updating it after each round.
+ - Whirlwind Plunge: This one should be fairly easy. Follow the paths with the orbs and use the Dodge button if you need to quickly move around the screen.
+ - Bumble-Rumble: The secret to succeed in this mini-game is the "Honey Storm" sleight. This sleight will take out an entire round of bees (10 bees at a time). It can be used by stacking Wind + Honey. Now, we only have 1 Wind card, so in order to avoid losing it by using it at the start of our reserved cards, we will use Attack card + Wind + Honey (we have plenty of attack cards to spare). Basically, what we need to do is: stack Attack + Wind + Honey > use the stacked cards > Recharge > repeat until the mini-game is complete.
+	"Moogle Mogul" and "Regular Customer" achievements
+	If you haven't unlocked these achievements by the time you're done with the rest, you can get them more easily as follows:
+1. Save your game (create a saving room if necessary).
+2. Empty your active deck (you need to add at least one attack card).
+3. Create a Moogle Room.
+4. Sell all your cards.
+If you have collected many cards throughout your playthrough, you should have a lot more than 10,000 Moogle Points. If you are still missing some and you don't have any more cards, break stuff in the 100 Acre Wood can get you many more points.
+
+As for the Regular Costumer achievement, depending on how much you have spent during your journey, you may need many Moogle Room cards, since each Moogle has limited stock. Use Roulette Rooms cards to farm more Moogle Room cards if you need them.
+	"Undefeated" and "No Escape" achievements
+	Like in Kingdom Hearts Final Mix, there are a couple of trophies that require finishing the game under certain conditions. This time around, said conditions are not using the "Continue" option after falling in battle, and not running away from any battle.
+
+While in KH1 I recommended doing a sepparate run on Beginner mode to complete these kind of achievements, in Re:CoM it is actually very easy to complete everything in a single playthrough. Since we do not have a time limit nor a equiment limit like in KH1, you can do a Proud mode run where you don't use "Continue" nor run away from any battle. For the latter, you simply need to avoid fleeing from an encounter by running against the battle arena wall. To avoid using "Continue", simply select "Return to title screen" in case you are defeated. This isn't a big deal considering that most story bosses from Castle Oblivion come after a room with a save point. Simply make sure to save somewhat regularly while you explore the worlds to avoid losing much progress in case you are defeated.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Kingdom Hearts Re:Chain of Memories".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you haven't crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see only the Dalmatians located in Hollow Bastion, you should click on the filter icon next to the "World" column, clear the filter and select "Hollow Bastion" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	June 27, 2024	Initial release.
+1.01	July 20, 2024	Added more links in Other guides and changed the format of the Index.
+1.02	July 28, 2024	Removed the Story sheets (they were only cluttering the tabs, and none of the entries are really missable), added More Tips, and fixed some errors.
+1.03	August 1, 2024	Added More Tips and fixed some errors.
+-	-	-
+-	-	-
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS FINAL MIX Checklist
+
+KINGDOM HEARTS II FINAL MIX Checklist        
+
+KINGDOM HEARTS Birth by Sleep FINAL MIX Checklist
+
+KINGDOM HEARTS Dream Drop Distance Checklist
+
+KINGDOM HEARTS 0.2 Birth by Sleep -A fragmentary passage- Checklist
+
+KINGDOM HEARTS III Re Mind Checklist
+
+[COMING SOON] KINGDOM HEARTS Melody of Memory Checklist
