@@ -1,0 +1,159 @@
+﻿Sonic Adventure 2 (Steam) — 100% Achievement Guide
+BLUF
+Steam has 15 achievements for Sonic Adventure 2. Three are tied to the Sonic Adventure 2: Battle DLC: Level 4!, Karate Master, and Emblem Mania. For a true 15/15 completion, make sure the DLC is owned and installed before starting. strategywiki.org+2
+Nothing is permanently missable. Story stages can be replayed through Stage Select, so the practical goal is to complete the stories, collect upgrades, then clean up missions, emblems, Chao content, and Battle Mode.
+---
+Recommended Completion Order
+1. Install the Battle DLC if you want all 15 achievements.
+2. Finish Hero Story and Dark Story.
+3. While playing, enter the Chao Garden, hatch a Chao, and name it.
+4. Finish Last Story.
+5. Collect every character upgrade and complete all five missions in every stage.
+6. Earn A-ranks across every story stage.
+7. Clear Boss Attack and kart-racing requirements.
+8. Complete the Chao-related achievements and Chao emblems.
+9. Complete Battle Mode’s Level 4 stages.
+10. Use Extras → Emblem Results to identify the remaining gaps until you reach all 180 Emblems. fandom.com+1
+---
+Achievement Checklist
+Story and basic achievements
+Achievement Requirement Efficient method
+Hello World Clear the first stage on either side in Story Mode. Automatic during the opening of Hero or Dark Story.
+HERO! Clear Hero Story. Finish Sonic, Tails, and Knuckles’ story path.
+DARK! Clear Dark Story. Finish Shadow, Eggman, and Rouge’s story path.
+Beyond Good
+And Evil Clear Last Story. Unlocks after completing both Hero and Dark Story; finish Cannon’s Core and the final battles.
+Chao! Name a Chao for the first time. Go to any Chao Garden, hatch a Chao, use the Chao Doctor/classroom naming function, and assign a name. These requirements are the Steam achievement descriptions. strategywiki.org+1
+---
+Mission and A-rank achievements
+Achievement Requirement What it really means
+Mission
+Complete Earn all five A-ranks in any one story stage. Pick an easier stage and complete Missions 1–5 with an A.
+You Are The
+Legend Earn an A-rank in all Story Mode stages. A-rank all five missions in every stage, including Cannon’s Core.
+Best approach for A-ranks
+Do not try to force every A-rank during your first story playthrough. First, obtain all character upgrades; several later missions—especially Lost Chao missions—are much easier or impossible without them.
+General scoring guidance:
+· Sonic/Shadow stages: A-ranks are usually score-based. Maintain momentum, destroy enemies in chains with homing attacks, use ramps/tricks, and open item capsules. Simply reaching the goal quickly is often not enough.
+· Tails/Eggman mech stages: Balance speed with enemy destruction and capsule pickups. Do not rush past easy score opportunities.
+· Knuckles/Rouge treasure stages: Find Emerald pieces quickly and avoid hints when possible. Fewer hints and faster finds produce better scores.
+· Mission 2: Usually a time-limit objective.
+· Mission 3: Lost Chao; often requires upgrades.
+· Mission 4: 100 Rings.
+· Mission 5: Hard Mode / alternate objective.
+For the full achievement, use a stage-by-stage A-rank reference rather than guessing thresholds; the score/time requirements vary substantially by stage. steamcommunity.com+3
+Suggested first stage for Mission Complete
+Try City Escape, Green Forest, or another stage you already know well. Do not choose a treasure-hunting stage unless you are comfortable locating Emerald pieces quickly without hints.
+---
+Boss Attack and kart achievements
+Achievement Requirement Method
+Boss Attack Clear all three Boss Attack modes. Complete Hero, Dark, and All Boss Attack.
+Speedy
+Racer Finish first in an Expert kart race. Practice the Expert race until you can consistently avoid walls and preserve speed.
+Boss Attack unlocks progressively: Hero/Dark become available after their respective story completion, while the All course becomes available after Last Story. fandom.com+1
+Kart-racing advice
+For Speedy Racer, you need first place on Expert—not merely completion. Prioritize clean driving over risky shortcuts:
+· Avoid walls; collisions ruin your race.
+· Use drift/turn control conservatively.
+· Learn the track’s sharp corners before trying to optimize.
+· For the 180-emblem goal, also clear the other kart-race difficulty requirements, not only Expert. strategywiki.org+1
+---
+Chao Achievement Guide
+1. Chao Raiser
+Requirement: Raise all five Chao stats—Swim, Fly, Run, Power, and Stamina—to at least Level 10 on one Chao.
+Easy method
+1. Hatch a Chao.
+2. Take it to the garden repeatedly with a Hero or Dark character.
+3. Give it Chaos Drives and animals from stages.
+4. Check the Chao Doctor chart occasionally.
+5. Raise each of the five main stats to Level 10.
+Do not neglect Stamina; it is the common stat players leave below Level 10. The achievement specifically requires all five properties at Level 10. strategywiki.org+1
+---
+2. Heaven or Hell
+Requirement: Raise both:
+· one Hero Chao using Hero characters, and
+· one Dark Chao using Dark characters.
+Recommended method
+Use two different Chao:
+· Raise one only with Sonic, Tails, or Knuckles until it evolves Hero.
+· Raise another only with Shadow, Eggman, or Rouge until it evolves Dark.
+Avoid mixing Hero and Dark characters on the same Chao if you want predictable alignment. This achievement is best handled naturally while working toward your Chao-race and karate requirements. strategywiki.org+1
+---
+3. Karate Master — Battle DLC
+Requirement: Defeat every opponent in the Super tournament in 1P Chao Karate.
+This is likely the longest single grind in the achievement list. You must clear the lower Karate tournaments to unlock Super, then beat all Super opponents. xboxachievements.com+1
+Recommended Chao build
+Raise one dedicated Chao extensively:
+· Run: high priority; controls attack speed.
+· Power: high priority; improves damage and attacks.
+· Stamina: high priority; improves durability.
+· Swim/Fly: still raise them, especially if aiming for all Chao races and a broadly capable Chao.
+For a reliable Super-tournament clear, build the Chao toward Level 99 in all five stats if you are willing to grind. A Chao with strong stat grades and high levels is substantially more consistent than one trained only to the minimum achievement requirements. xboxachievements.com+2
+---
+Battle DLC Multiplayer Achievement
+Level 4!
+Requirement: Complete every “Level 4” stage in the three Battle Mode types:
+Action Race
+· Final Rush
+· Final Chase
+Treasure Hunter
+· Death Chamber
+· Mad Space
+Shooting Battle
+· Eternal Engine
+· Lost Colony
+Both players must finish the match normally; quitting out does not count. The winner does not matter. These are local Battle Mode stages, so arrange a second local input/player as needed. playstationtrophies.org+1
+---
+Emblem Mania — All 180 Emblems
+Requirement: Obtain all 180 Emblems. This is the final DLC achievement and will usually be your last unlock. strategywiki.org+1
+180-Emblem Master Checklist
+Use this as your no-miss checklist:
+Source Emblems
+Clear all five missions in all stages 155
+A-rank every mission for each of the six main character groups 6
+Clear Hero, Dark, and Last Story 3
+Clear Hero, Dark, and All Boss Attack 3
+Finish first in each kart-racing difficulty group 3
+Win the six Jewel Races 6
+Clear all four Chao Karate tournaments 4
+Total 180 playstationtrophies.org+1
+Important Emblem Notes
+· The 155 stage-mission emblems are the largest part of the grind. They come from the five missions in each stage.
+· The six character-group A-rank emblems are earned by completing all missions with A-ranks for Sonic, Tails, Knuckles, Shadow, Eggman, and Rouge.
+· Cannon’s Core is included in the all-stage A-rank requirement for You Are The Legend, but it does not add a separate seventh character-group completion emblem.
+· For Chao races, the emblem-relevant goal is the six difficult Jewel Races. The Beginner races unlock additional race content; Jewel races are the central late-game Chao-race set and have five levels each. chao-island.com+1
+· For Chao Karate, complete Beginner, Standard, Expert, and Super. Super also unlocks Karate Master.
+---
+Final 15/15 Checklist
+Base-game achievements
+· Hello World
+· Chao!
+· Chao Raiser
+· HERO!
+· DARK!
+· Boss Attack
+· Mission Complete
+· Heaven or Hell
+· Beyond Good And Evil
+· Speedy Racer
+· Emblem Collector — 90 Emblems
+· You Are The Legend — all Story Mode A-ranks
+Battle DLC achievements
+· Level 4!
+· Karate Master
+· Emblem Mania — 180 Emblems
+Steam lists 15 total achievements, while the achievement reference separates the last three as Battle DLC achievements. strategywiki.org+1
+---
+Lowest-risk “do not miss anything” plan
+1. Finish both main stories and Last Story.
+2. Name a Chao immediately.
+3. Begin raising:
+· one Hero Chao,
+· one Dark Chao,
+· one heavily trained all-purpose race/karate Chao.
+4. Obtain every character upgrade.
+5. Complete every stage’s five missions.
+6. A-rank every stage mission.
+7. Clear Boss Attack, kart difficulties, Jewel Races, and all Karate tournaments.
+8. Finish the six Level 4 Battle Mode maps.
+9. Check Emblem Results after every major category until it reads 180.
