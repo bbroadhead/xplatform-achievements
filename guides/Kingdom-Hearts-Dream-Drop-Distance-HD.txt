@@ -1377,3 +1377,178 @@ FALSE		Pro Linker	Proof you have linked with your Spirits at least 50 times.
 FALSE		Stat Builder	Proof you have maxed out every stat-boosting ability.
 FALSE		Ribbit Reaper	Proof you have defeated Lord Kyroo.
 FALSE		Keyblade Conqueror	Proof you have obtained every Keyblade.
+
+=== Keyblades ===
+	Keyblades			0/26 completed  
+
+✓	Keyblade	Sora	Riku	How to get it
+FALSE	Kingdom Key	FALSE	-	Received by default
+FALSE	Way to the Dawn	-	FALSE	Received by default
+FALSE	Skull Noise	FALSE	FALSE	Complete the story of Traverse Town (1st visit)
+FALSE	Guardian Bell	FALSE	FALSE	Complete the story of La Cité des Cloches
+FALSE	Ferris Gear	FALSE	-	Complete the story of Prankster's Paradise
+FALSE	Ocean's Rage	-	FALSE	Complete the story of Prankster's Paradise
+FALSE	Dual Disc	FALSE	FALSE	Complete the story of The Grid
+FALSE	Knockout Punch	FALSE	FALSE	Complete the story of Traverse Town (2nd visit)
+FALSE	All for One	FALSE	FALSE	Complete the story of Country of the Musketeers
+FALSE	Counterpoint	FALSE	FALSE	Complete the story of Symphony of Sorcery
+FALSE	Divewing	FALSE	FALSE	Complete every Dive with an "A" rank
+FALSE	End of Pain	FALSE	FALSE	Complete all Special Portals
+FALSE	Sweet Dreams	FALSE	FALSE	Complete all Flick Rush cups
+FALSE	Unbound	FALSE	FALSE	Complete all Secret Portals
+FALSE	Ultima Weapon	FALSE	FALSE	Defeat Julius (see More Tips)
+
+=== Moogle Shops ===
+	Moogle Shops		0/17 visited  
+
+✓	World	Area	Character
+FALSE	Traverse Town	First District	Sora & Riku
+FALSE	Traverse Town	Fourth District	Sora & Riku
+FALSE	La Cité des Cloches	Town	Sora & Riku
+FALSE	La Cité des Cloches	Court of Miracles	Sora
+FALSE	The Grid	City	Sora & Riku
+FALSE	The Grid	Rectifier 2F	Sora & Riku
+FALSE	Prankster's Paradise	Amusement Park	Sora
+FALSE	Prankster's Paradise	Ocean Depths	Sora
+FALSE	Prankster's Paradise	Monstro: Mouth	Riku
+FALSE	Country of the Musketeers	Training Yard	Sora
+FALSE	Country of the Musketeers	Grand Lobby	Sora & Riku
+FALSE	Symphony of Sorcery	Chamber	Sora & Riku
+FALSE	The World That Never Was	Avenue to Dreams	Sora
+FALSE	The World That Never Was	Nightmarish Abyss	Sora
+FALSE	The World That Never Was	Delusive Beginning	Riku
+FALSE	The World That Never Was	Verge of Chaos	Riku
+FALSE	The World That Never Was	Memory's Skyscraper	Riku
+
+=== More Tips ===
+	
+OTHER GUIDES
+	Leveling up tips
+	This game doesn't have an achievement for reaching the maximum level like previous entries, but it does have an achievement for reaching a cumulative level of 100 between Sora and Riku. That means that it will unlock once both of their levels add up to 100 (i.e. you can have Sora at level 31 and Riku at level 69, or have them both at level 50, etc.). You will obtain a lot of EXP while doing the Special Portals and other tasks if you're going for 100% completion, so I recommend leaving level-grinding until you're nearly done.
+
+Method 1: Symphony of Sorcery + Megaflare
+ - Keyblade: Your keyblade with the highest Magic stat (Counterpoint from the story, or End of Pain / Ultima Weapon if you have them)
+ - Required commands: Megaflare x2, Thundaga x2, Sacrifice (Riku only)
+ - Required support abilities: EXP Boost (and maybe Second Chance and Once More for safety)
+ - Recommended Spirits for stat abilities: Majik Lapin (Magic Haste x5, Magic Boost x3), Ryu Dragon (Reload Boost, Fire Boost x2), Thunderaffe (Thunder Boost x3)
+ - Disable the following abilities: Treasure Magnet (to avoid drawing HP orbs to yourself)
+ - Location: Tower
+ 
+Head outside Yen Sid's tower. First, we want to get our HP down to 25% or lower to trigger the Reload Boost and EXP Boost abilities. Riku can thankfully do this easily with the Sacrifice command, whereas Sora will have to get beat up by enemies (make sure that none of your Spirits can heal you).
+
+Once you're at low HP (your HP bar will be beeping with red lights), go to the Tower area. A wave of Nightmare enemies spawns right at the door, and another wave spawns if you get close to further part of the area. Depending on your abilities and magic stat, you will need 1 or 2 Megaflares to wipe out all enemies. Alternatively, if you have Ryu Dragon and Majik Lapin on your team, you can use their Dual Attack (Comet) with Sora as a replacement for Megaflare, but that option is less efficient since recharging their Link bars takes a while (or a lot of Dream Candy). I also recommended to equip 2 Thundagas because they can help you clear out any remaining enemies in case you didn't defeat them all with Megaflare.
+
+There are two variants of this method:
+ - Option 1: Enter the Tower area > spawn enemies > use Megaflare (defeating 1 wave) > get back inside the tower (Tower Entrance area) > repeat (remember to use Sacrifice/get hit if your HP ever gets above 25%).
+ - Option 2: Enter the Tower area > spawn enemies > go to the back of the area (2nd wave spawns) > use Megaflare (defeating both waves) > get back inside the tower (Tower Entrance area) > repeat.
+
+I usually prefer the first option, specially with Sora, since in the second option, you risk absorbing some HP orbs and healing yourself while going back inside the tower. With Riku, since you have Sacrifice to quickly lose HP, you don't have to worry about getting HP orbs.
+
+Method 2: EXP Walker
+ - Required abilities: EXP Walker
+
+Those of you who read my Birth by Sleep guide may already know this method. It is a very passive way of obtaining EXP. Basically, the EXP Walker ability gives you 1 EXP for each step you take. So, what many people did in the past was wrap their controller joysticks with a rubberband in a way that the character was endlessly running in circles. I have never used this myself, but I know many people have. Now that the game is available on PC, there is probably some way of doing this that is less harmful for your controller (maybe a keyboard macro for AWSD?). I don't know, I'm not a fan of this method, but I wanted to lay it down here for those interested.
+	"Star Combatant" achievement requirements
+	In order to achieve 100% completion in the Combat section of the Reports, you need to do the following:
+ - Defeat at least one of every type of Nightmare
+ - Complete all Special and Secret Portals with Sora and Riku
+ - Achieve Level 20 in Flick Rush
+	"Storyteller" achievement requirements
+	In order to achieve 100% completion in the Story section of the Reports, you need to do the following:
+ - Complete the story
+ - Unlock the secret message and secret ending (see below)
+ - Create every kind of Spirit
+	"Item Collector" achievement requirements
+	In order to achieve 100% completion in the Item section of the Reports, you need to do the following:
+ - Collect at least one of every Command
+ - Collect at least one of every kind of Dream Piece
+ - Collect at least one of every kind of Training Toy
+ - Collect all Spirit Recipes
+	How to unlock the Secret Ending
+	In order to unlock the secret ending, you must first beat the game and provide specific answers to the 3 questions asked to Riku after the final boss fight. The correct answers are the following:
+ 1. Losing something that's important.
+ 2. My close friends.
+ 3. To recover something important.
+
+Additionally, you need to gather the golden letters spelling out "Secret Message Unlocked" during the ending credits, and, depending on the difficulty level you chose, you will need to obtain a certain amount of in-game trophies to unlock the secret ending:
+ - Beginner: obtain 13 in-game trophies.
+ - Standard: obtain 7 in-game trophies.
+ - Proud: obtain 5 in-game trophies.
+ - Critical: no more requirements.
+	Flick Rush strategies
+	If you are struggling to beat the Flick Rush cups or to achieve a ★ Rank rating, here are a couple of popular strategies that work very well against all opponents.
+
+Method 1: Mega Flare + Elixir
+ - Required Spirits: 2 Spirits with Mega Flare (like Ryu Dragon, Tyranto Rex, Tatsu Blaze, Eaglider, Hebby Repp, and more Fire-based Spirits), 1 Spirit with Elixir (Catanuki, Ducky Goose, Frootz Cat, Me Me Bunny, Meow Wow)
+
+The strategy basically consists on using Mega Flare to deal damage to the entire enemy party, and using Elixir to heal all your party members. Mega Flare and Elixir are Evolved cards, which means that you obtain them after successfully blocking an enemy's attack.
+
+Start with a Mega Flare user > block an enemy's attack (stack multiple cards to make sure that you overcome the opponent's value) > use Mega Flare (stack multiple cards to make it harder for the enemy to block you) > repeat until you run out of cards > swap to the other Mega Flare user > repeat the procedure. If your Spirits get hit, swap to the Elixir user > block an enemy's attack > use Elixir to heal your party (you can use Elixir while the enemy is defending, since they won't be able to attack you and interrupt your move). This is by far the most popular strategy since it lets you deal massive damage while taking minor risks to your party's health. As long as you use your cards carefully, you should have no trouble getting ★ Ranks.
+
+Method 2: All-out Catanukis (credit to /u/Cactuar_Zero)
+ - Required Spirits: 3 Catanukis with Badger, Civet or Teakettle disposition (Raccoon doesn't work)
+
+This strategy basically consists on using Tummy Bounce to deal damage and Elixir to heal your party. Tummy Bounce deals great damage and has a long animation, allowing your bars to recharge while you're attacking. If you don't have any Tummy Bounce cards, wait until the opponent attacks and then block their attack using your 4 current cards. Whenever you have a Tummy Bounce, use it first and then strengthen it as much as possible with other cards. If your Spirits get damaged, use Elixir to heal them. If you play your cards right, you should be able to beat even the most difficult cups with this strategy.
+
+Additional tips:
+ - When blocking, always use the highest value card at your disposal first. The value of the Evolved card you get for successfully blocking is determined by the value of the first card used to defend yourself. For example, if you use a 6-value card to block with Ryu Dragon instead of a 3-value card, you will get a 12-value Mega Flare instead of 6-value Mega Flare.
+ - Don't play your cards mindlessly. Remember that the amount of successful attacks and blocks contributes to your rank rating, so throwing cards around in a frenzy won't help.
+	Julius secret boss
+	Julius is the only secret boss in this game. It is unlocked for both Sora and Riku after beating the game. To face him, go to the Fountain Plaza (Traverse Town).
+
+Julius is generally regarded as one of the easiest optional bosses in the series, so you shouldn't worry too much about him. Using Balloon-type spells to deal damage and Curaga when needed is the most popular strategy. Even though Sora and Riku fight alone, their Spirits' stat abilities are still active during the fight. To learn proper strategies as well as his movements, I recommend checking out the KHWiki. After beating him, you unlock the Ultima Weapon.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Kingdom Hearts Dream Drop Distance HD".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you haven't crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see only the Dalmatians located in Hollow Bastion, you should click on the filter icon next to the "World" column, clear the filter and select "Hollow Bastion" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	August 13, 2024	Initial release.
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS FINAL MIX Checklist
+
+KINGDOM HEARTS Re: Chain of Memories Checklist
+
+KINGDOM HEARTS II FINAL MIX Checklist
+
+KINGDOM HEARTS Birth by Sleep FINAL MIX Checklist
+
+KINGDOM HEARTS 0.2 Birth by Sleep -A fragmentary passage- Checklist
+
+KINGDOM HEARTS III Re Mind Checklist
+
+[COMING SOON] KINGDOM HEARTS Melody of Memory Checklist
