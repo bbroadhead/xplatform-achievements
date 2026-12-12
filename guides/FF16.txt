@@ -1,0 +1,609 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+	 IMPORTANT
+	 MAKE A COPY OF THIS DOCUMENT
+
+	The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+	CLICK HERE TO MAKE A COPY
+
+
+
+
+
+
+
+
+	GUIDE BY	VERSION	LAST UPDATE
+	xenodusk	1.00	Sep 17, 2024
+
+	If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Side Quests		Eikon Abilities
+	Notorious Marks		Chronolith Trials
+	Curiosities		Letters
+	Renown Rewards		World Areas
+	DLC Achievements
+	Fallen Bits		Mysidian Quests
+	Other
+	More Tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/69 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	The Chronicler	And thus did our journey end…
+FALSE		Bronze	Awoken	Rise from your reverie.
+FALSE		Bronze	With Great Power	Inherit a power unknown.
+FALSE		Bronze	Acceptance	Accept your fate.
+FALSE		Bronze	Lawless	Defy your fate.
+FALSE		Bronze	Legacy	Turn the corner.
+FALSE		Bronze	Twilight Rose	Revisit the past.
+FALSE		Bronze	From Stone to Sand	Exact revenge.
+FALSE		Bronze	Twin Flames	Unite the flames.
+FALSE		Bronze	The Promise	Become one.
+FALSE		Bronze	A Vessel Complete	Collect the final piece.
+FALSE		Bronze	Ashes to Ashes	Escape the Darkness.
+FALSE		Gold	Falling Star	Fulfill a legacy.
+FALSE		Bronze	Punisher	Punish 10 enemies (excluding battles in the Hall of Virtue).
+FALSE		Bronze	You're Not the Boss of Me	Defeat a boss without taking damage.
+FALSE		Bronze	Made to Be Broken	Defeat 20 enemies while semi-primed (excluding battles in the Hall of Virtue).
+FALSE		Silver	It's Over 50,000	Deal an enemy 50,000 damage while it is staggered (excluding battles in the Hall of Virtue and while fully primed as Ifrit).
+FALSE		Bronze	Sheeeeeeeeeeeeeeeift	Land 15 Shift Strikes or Shift Shots combined (excluding battles in Hall of Virtue).
+FALSE		Bronze	Packing Heat	Execute and land 2 Heatwave Counters in a single battle (excluding those in Hall of Virtue).
+FALSE		Bronze	Fatal Attraction	Defeat 5 enemies in the air after using Deadly Embrace (excluding battles in Hall of Virtue).
+FALSE		Bronze	Never Coming Down	Land Gouge, Wicked Wheel, and Rook’s Gambit in midair before landing (excluding battles in the Hall of Virtue).
+FALSE		Bronze	I Am the Thunder	Discharge 50 Blind Justice lightning balls (excluding battles in the Hall of Virtue).
+FALSE		Bronze	Rod to Redemption	Lure an enemy into striking a Lightning Rod 3 times before it dissipates (excluding battles in Hall of Virtue).
+FALSE		Bronze	Untouchable	Land Titanic Block to fend off 10 enemy attacks (excluding battles in Hall of Virtue).
+FALSE		Bronze	Beat Rocking Blocks	Land the third punch of a Titanic Counter twice in a single battle (excluding battles in Hall of Virtue).
+FALSE		Bronze	100 Mfps	Land 100 total hits with Lv. 2 or higher Megaflare (excluding battles in Hall of Virtue).
+FALSE		Bronze	Such Dodge, So Mega	Execute a Precision Dodge 3 times while charging a single Megaflare (excluding battles in Hall of Virtue).
+FALSE		Bronze	Oh, Snap!	Inflict Permafrost on 10 enemies by perfectly dodging attacks with Cold Snap (excluding battles in Hall of Virtue).
+FALSE		Bronze	Cold-blooded	Simultaneously defeat three or more enemies frozen using Frostbite, Permafrost, or Diamond Dust (excluding battles in Hall of Virtue).
+FALSE		Bronze	Every Damn Sinew	Land a Lv. 2 or higher Zantetsuken five times (excluding battles in Hall of Virtue).
+FALSE		Bronze	Fistful of Steel	Execute 3 Steel Counters in a single battle (excluding battles in Hall of Virtue).
+FALSE		Bronze	Yes, Eikon	Master all of a single Eikon’s abilities and feats.
+FALSE		Gold	Masterclass	Upgrade all feats and abilities to their maximum.
+FALSE		Bronze	With Two Ds	Upgrade consumable potency and inventory slots to their maximum.
+FALSE		Silver	And They Opened Up My Mind	Collect six signboards.
+FALSE		Bronze	Think, Mark!	Defeat 10 notorious marks.
+FALSE		Silver	Hunter, Hunted	Clear the Hunt Board.
+FALSE		Bronze	Trial Run	Complete a chronolith trial.
+FALSE		Silver	For the Hoard	Obtain all curiosities.
+FALSE		Bronze	Dressed to the Fives	Craft or upgrade 5 pieces of gear.
+FALSE		Silver	Half Past Twilight	Craft the legendary sword Gotterdammerung.
+FALSE		Bronze	The Pen is Mightier	Open 10 letters at the reading table.
+FALSE		Bronze	The More You Know	Help Harpocrates attain a knowledge level of 5.
+FALSE		Silver	Careful Whisper	Obtain all available items from your patrons.
+FALSE		Bronze	You Can Pet the Dog	Pet Torgal 5 times.
+FALSE		Bronze	A Fine Hound	Execute and land 5 Precision Sics (excluding battles in Hall of Virtue).
+FALSE		Bronze	When You Ride Alone	Ride Ambrosia for the first time.
+FALSE		Bronze	Here Be Rosfields	Visit all areas on the world and local maps.
+FALSE		Bronze	Eureka	Spend 36,000 gil at the Tub & Crown.
+FALSE		Gold	Fantasy, Finally	Complete the game on "Final Fantasy" mode.
+echoes of the Fallen DLC
+FALSE		Bronze	A Crystal Darkly	Brave the dusk.
+FALSE		Bronze	The Only Way Is Up	Enter the spire.
+FALSE		Bronze	Repercussion	Silence the echoes.
+FALSE		Bronze	OMG	Defeat Omega on "Final Fantasy" mode.
+FALSE		Bronze	Bit Fit	Obtain all Fallen bits.
+FALSE		Bronze	My Reward Is with Me	Obtain the Omega Weapon.
+The Rising Tide DLC
+FALSE		Bronze	The Calm	Find again what was lost.
+FALSE		Bronze	Homecoming	Enter Mysidia.
+FALSE		Bronze	Flow	Awake the storm.
+FALSE		Bronze	Flood	Restore the flow of time.
+FALSE		Bronze	Explain That	Tamed the tides.
+FALSE		Bronze	Though Breakest the Head	Defeat Leviathan in "Final Fantasy" mode.
+FALSE		Bronze	Tideslinger	Land 300 Tidal Attacks combined (excluding battles in the Hall of Virtue)
+FALSE		Bronze	Supersoaker	Strike three or more enemies with Tidal attacks while using unlimited ammunition following a Quick Refill.
+FALSE		Bronze	Deus Ex	Channel the heavens.
+FALSE		Bronze	A Most Worth Vessel	Acquire and master all Leviathan and Ultima abilities.
+FALSE		Bronze	The End Can Wait	Complete 10 Mysidian quests.
+FALSE		Bronze	Still Breathing	Complete the Trial by Water.
+FALSE		Bronze	Occasio Calva	Complete Kairos Gate.
+
+=== Side Quests ===
+	Side Quests			0/76 completed  
+
+✓	Quest	Location	Main story progress	Reward
+FALSE	Food for Thought	The Ale Hall (Hideaway)	Hide, Hideaway	500 Gil, 10 Wyrrite, 5 EXP
+FALSE	Make Do and Mend	The Furrows (Hideaway)	Hide, Hideaway	1 Meteorite, 1 Gil Bug, 5 EXP
+FALSE	A Place for Everyone	The Ale Hall (Hideaway)	The Hunter and the Hunted	1 Gil Bug, 100 Ability Points, 20 EXP
+FALSE	Moving Heaven and Earth	The Furrows (Hideaway)	The Hunter and the Hunted	10 Valley Madder, 20 Sharp Fang, 30 Bloody Hide, 18 EXP
+FALSE	What a Bird Wants	Three Reeds (Rosaria)	Homecoming	10 Sharp Fang, 5 Bloody Hide, 18 EXP
+FALSE	Crystalline Lifeline	Martha's Rest (Rosaria)	Holding On	10 Wyrrite, 10 Magicked Ash, 1,000 Gil, 18 EXP
+FALSE	False Friends	Martha's Rest (Rosaria)	Holding On	10 Magicked Ash, 1 Meteorite, 100 Ability Points, 20 EXP
+FALSE	Beast Against Beast	Greenheaves (Rosaria)	Holding On	10 Wyrrite, 1 Meteorite, 1,000 Gil, 20 EXP
+FALSE	Needs of the Many	Entrance (Hideaway)	Righting Wrongs	30 Wyrrite, 30 Sharp Hang, 1 Meteorite, 20 EXP
+FALSE	Red Letter Day	The Bunks (Hideaway)	Righting Wrongs	20 Wyrrite, 10 Sharp Fang, 20 EXP
+FALSE	Welcoming Committee	Lostwing (Sanbreque)	Righting Wrongs	1 Gil Bug, 15 EXP
+FALSE	Dying on the Vine	Lostwing (Sanbreque)	Righting Wrongs	10 Sharp Fang, 1 Black Blood, 15 EXP
+FALSE	While the Cat's Away	Martha's Rest (Rosaria)	Righting Wrongs	10 Wyrrite, 5 Steelsilk, 20 EXP
+FALSE	The Want Beyond the Wall	Northreach (Sanbreque)	The Dame	20 Steelsilk, 20 Bloody Hide, 1,000 Gil, 18 EXP
+FALSE	Friend of the People	Northreach (Sanbreque)	The Dame	25 Magicked Ash, 1,000 Gil, 18 EXP
+FALSE	Pride Comes Before a Fall	Northreach (Sanbreque)	The Dame	1 Meteorite, 1,100 Gil, 20 EXP
+FALSE	Playthings	Royal Meadows (Sanbreque)	The Dame	20 Magicked Ash, 18 EXP
+FALSE	All Bark	Royal Meadows (Sanbreque)	The Dame	30 Magicked Ash, 150 Ability Points, 20 EXP
+FALSE	Caulk and Bawl	The Pier (Hideaway)	The Gathering Storm	1 Badge of Might +1, 250 Ability Points, 250 EXP, 10 Renown
+FALSE	The Fruits of Her Labors	The Backyard (Hideaway)	The Gathering Storm	1 Martelle Apples, 600 Gil, 250 EXP, 10 Renown
+FALSE	The White-Winged Wonder	Martha's Rest (Rosaria)	The Gathering Storm	1 Ambrosia's Tack, 60 Sharp Fang, 250 EXP, 20 Renown
+Unlocks the Chocobo mount
+FALSE	A Culinary Pilgrimage	The Ale Hall (Hideaway)	Here Be Monsters	1 Badge of Mettle +1, 130 EXP, 10 Renown
+FALSE	Blacksmith's Blues	The Counter (Hideaway)	Here Be Monsters	1 Drakeslayer's Belt Design Draft, 250 EXP, 10 Renown
+FALSE	Cut from the Cloth	Boarding Deck (Hideaway)	After the Storm	50 Steelsilk, 500 Ability Points, 800 Gil, 350 EXP, 15 Renown
+FALSE	The Root of the Problem	The Backyard (Hideaway)	After the Storm	1 Morganbard Extract, 1 Black Blood, 350 EXP, 15 Renown
+FALSE	Do No Harm	The Infirmary (Hideaway)	Bolts from the Blue	40 Sharp Fang, 40 Steelsilk, 200 EXP, 15 Renown
+FALSE	The Weight of Command	Boarding Deck (Hideaway)	Bolts from the Blue	1 The Breath of Fire, 40 Sharp Fang, 40 Steelsilk, 350 EXP, 15 Renown
+FALSE	Carving Out a Niche	The Dalimil Inn (Dhalmekia)	Riddle of the Sands	1 Golden Coin, 200 EXP, 800 Gil, 10 Renown
+FALSE	Hot Water	The Dalimil Inn (Dhalmekia)	Riddle of the Sands	1 The Breath of Inferno, 1 Scarletite, 700 EXP, 270 Ability Points, 25 Renown
+FALSE	For Great Justice	Lostwing (Sanbreque)	Out of the Shadow	50 Wyrrite, 50 Sharp Fang, 1 Black Blood, 500 EXP, 260 Ability Points, 20 Renown
+FALSE	Use Your Loaf	The Dalimil Inn (Dhalmekia)	Out of the Shadow	1 Goblin Coin, 300 EXP, 800 Gil, 10 Renown
+FALSE	Weird Science	Mid's Dungeon (Hideaway)	Out of the Shadow	1 Treated Potion Satchel, 1 Black Blood, 900 EXP, 40 Renown
+FALSE	Blacksmith's Blues II	Reading Table (Hideaway)	Out of the Shadow	1 Excalibur Design Draft, 1 Meteorite, 900 EXP, 30 Renown
+FALSE	A Bone to Pick	Reading Table (Hideaway)	Out of the Shadow	1 Cavall's Fang, 50 Sharp Fang, 500 EXP, 800 Gil, 20 Renown
+FALSE	Payback	Reading Table (Hideaway)	Out of the Shadow	1 Cid's Goblit, 25 Wyrrite, 50 Sharp Fang, 1 Meteorite, 130 EXP, 20 Renown
+FALSE	Get Cart	Laetny's Cleft (Dhalmekia)	Onward	80 Wyrrite, 500 EXP, 800 Gil, 20 Renown
+FALSE	Onward to Discovery	Boklad (Dhalmekia)	Onward	1 The Breath of Earth, 20 Wyrrrite, 900 EXP, 280 Ability Points, 30 Renown
+FALSE	Live and Let Live	Boklad (Dhalmekia)	Onward	20 Wyrrite, 1 Meteorite, 900 EXP, 800 Gil, 30 Renown
+FALSE	Bearer of Good News	Boklad (Dhalmekia)	Onward	40 Wyrrite, 1 Black Blood, 300 EXP, 15 Renown
+FALSE	Smooth Like Butler	Reading Table (Hideaway)	Things Fall Apart	1 The Breath of Light, 1 Steelsilk, 25 Bloody Hide, 900 EXP, 1,000 Gil, 35 Renown
+FALSE	An Eye for the Eye	The Rear Stacks (Hideaway)	Things Fall Apart	1 Continental Censer, 1 Meteorite, 900 EXP, 35 Renown
+FALSE	Not to Be Outdone	The Ale Hall (Hideaway)	Things Fall Apart	25 Sharp Fang, 75 Bloody Hide, 700 EXP, 25 Renown
+FALSE	On Balance	The Shelves (Hideaway)	Things Fall Apart	1 Black Blood, 2 Gil Bug, 900 EXP, 800 Gil, 25 Renown
+FALSE	Please Sir, Can I Have Some Morbol	The Backyard (Hideaway)	A Song of Hope	1 Invigorated Morganbeard Extract, 1 Goblin Coin, 1200 EXP, 45 Renown
+FALSE	Tears of Mercy	The Infirmary (Hideaway)	A Song of Hope	20 Sharp Fang, 40 Magicked Ash, 400 EXP, 1,200 Gil, 25 Renown
+FALSE	Blacksmith's Blues III	The Mess (Hideaway)	A Song of Hope	1 Ouroboroas Design Draft, 100 Bloody Hide, 900 EXP, 35 Renown
+FALSE	Rekindling the Flame	Martha's Rest (Rosaria)	Cloak and Dagger	40 Steelsilk, 80 Bloody Hide, 1 Meteorite, 700 EXP, 800 Gil, 25 Renown
+FALSE	For Great Justice II	Lostwing (Sanbreque)	Cloak and Dagger	1 Hanged Man Signboard, 1 The Breath of Wind, 1 Meteorite, 1,200 EXP, 45 Renown
+FALSE	Bad Blood	The Krozjit Echoes (Dhalmekia)	Cloak and Dagger	100 Magicked Ash, 1 Meteorite, 900 EXP, 25 Renown
+FALSE	Skin Trade	Tabor (Dhalmekia)	Cloak and Dagger	100 Bloody Hide, 1 Meteorite, 900 EXP, 25 Renown
+FALSE	Carved in Stone	Tabor (Dhalmekia)	Cloak and Dagger	1 Goblin Coin, 400 EXP, 1,000 Gil, 20 Renown
+FALSE	Trading Places	Boklad (Dhalmekia)	Cloak and Dagger	50 Wyrrite, 1 Meteorite, 1 Black Blood, 700 EXP, 1,200 Gil, 50 Renown
+FALSE	Even Weirder Science	Mid's Dungeon (Hideaway)	Across the Narrow	1 Expanded Potion Satchel, 1 Goblin Coin, 4,800 EXP, 50 Renown
+FALSE	Self-Determination	Reading Table (Hideaway)	Across the Narrow	100 Wyrrite, 25 Sharp Fang, 1 Meteorite, 1,600 EXP, 30 Renown
+FALSE	Blacksmith's Blues IV	The Mess (Hideaway)	Across the Narrow	1 Gotterdammerung Design Draft, 1 Ragnarok, 4,800 EXP, 50 Renown
+FALSE	Phoenix, Heal Thyself	The Infirmary (Hideaway)	Across the Narrow	150 Magicked Ash, 1 Meteorite, 3,600 EXP, 500 Ability Points, 30 Renown
+FALSE	Rekindling the Flame II	Martha's Rest (Rosaria)	Across the Narrow	1 Martha's Rest Signboard, 100 Wyrrite, 1 Meteorite, 4,800 EXP, 1,200 Gil, 50 Renown
+FALSE	Under New Management	Northreach (Sanbreque)	Across the Narrow	15 Steelsilk, 15 Bloody Hide, 1 Meteorite, 2,800 EXP, 1,500 Gil, 30 Renown
+FALSE	Lines in the Sand	The Dalimil Inn (Dhalmekia)	Across the Narrow	120 Magicked Ash, 1 Meteorite, 2,800 EXP, 30 Renown
+FALSE	Duty Undying	Tabor (Dhalmekia)	Across the Narrow	1 The Breath of Ice, 2,800 EXP, 30 Renown
+FALSE	Trading Places II	Boklad (Dhalmekia)	Across the Narrow	1 Crimson Caravan's Signboard, 1 The Breath of Fire, 4,800 EXP, 400 Ability Points, 1,500 Gil, 50 Renown
+FALSE	Laid to Rest	Eistla (Waloed)	Brotherhood	20 Clutchmiune, 1 Meteorite, 2,800 EXP, 1,200 Gil, 30 Renown
+FALSE	Three's Company	The Ale Hall (Hideaway)	Back to Their Origin	1 The Triunity Accord, 1 The Breath of Darkness, 9,600 EXP, 50 Renown
+FALSE	Nobody's Tool	Boarding Deck (Hideaway)	Back to Their Origin	1 The Breath of Darkness, 1 Meteorite, 9,600 EXP, 50 Renown
+FALSE	Trial and Error	Boarding Deck (Hideaway)	Back to Their Origin	1 The Breath of Lightning, 7,200 EXP, 800 Gil, 40 Renown
+FALSE	Aiming High	The Atrium (Hideaway)	Back to Their Origin	1 Model Airship, 5,600 EXP, 500 Ability Points, 30 Renown
+FALSE	Litany of Errors	The Atrium (Hideaway)	Back to Their Origin	1 The Breath of Ice, 9,600 EXP, 1,000 Ability Points, 40 Renown
+FALSE	More than Words	Reading Table (Hideaway)	Back to Their Origin	1 Charred Sparring Sword, 1 Cavall's Fang +1, 5,600 EXP, 30 Renown
+FALSE	An Inconvenient Truth	Reading Table (Hideaway)	Back to Their Origin	1 Scholar's Bonnet, 5,600 EXP, 30 Renown
+FALSE	A Tail to Tell	Reading Table (Hideaway)	Back to Their Origin	1 Stolas Quill, 1 Bahamut's Mercy, 9,600 EXP, 30 Renown
+FALSE	Silver Linings	The Ale Hall (Hideaway)	Back to Their Origin	1 Winter Mead, 5,600 EXP, 30 Renown
+FALSE	Under New Management II	Northreach (Sanbreque)	Back to Their Origin	1 Veil Signboard, 1 Orichalcum, 1 Meteorite, 7,200 EXP, 40 Renown
+FALSE	Lines in the Sand II	The Dalimil Inn (Dhalmekia)	Back to Their Origin	1 Briar's Kiss Signboard, 1 The Breath of Light, 1 Meteorite, 7,200 EXP, 40 Renown
+FALSE	Duty Undying II	Tabor (Dhalmekia)	Back to Their Origin	1 Clayhearth Signboard, 1 Orichalcum, 9,600 EXP, 1,000 Ability Points, 1,500 Gil, 50 Renown
+FALSE	Where There's a Will	Boarding Deck (Hideaway)	Back to Their Origin	1 Rusted Battlehelm, 7,200 EXP, 40 Renown
+FALSE	Priceless	Reading Table (Hideaway)	Back to Their Origin	1 Snow Daisy Garland, 1 Shiva's Kiss, 7,200 EXP, 40 Renown
+
+=== Eikon Abilities ===
+	Eikon Abilities & Feats				0/62 completed  
+
+✓	Ability	Eikon	Base AP Cost	Upgrade AP Cost	Mastery AP Cost
+FALSE	Taunt	-	40	-	-
+FALSE	Burning Blade	-	25	-	180
+FALSE	Downthrust	-	30	-	150
+FALSE	Lunge	-	25	-	200
+FALSE	Melee Attack	-	-	-	-
+FALSE	Dodge	-	-	-	-
+FALSE	Jump	-	-	-	-
+FALSE	Precision Dodge	-	-	-	500
+FALSE	Swift Recovery	-	10	-	-
+FALSE	Stomp	-	15	-	170
+FALSE	Charged Magic	-	20	-	250
+FALSE	Magic Burst	-	-	-	300
+FALSE	Magic	-	-	-	-
+FALSE	Aerial Attack	-	-	-	-
+FALSE	Phoenix Shift	Phoenix	-	-	375
+FALSE	Rising Flames	Phoenix	-	500	1000
+FALSE	Scarlet Cyclone	Phoenix	-	475	1000
+FALSE	Heatwave	Phoenix	120	620	1000
+FALSE	Flames of Rebirth	Phoenix	1695	2390	4250
+FALSE	Limit Break	Ifrit	-	1000	2000
+FALSE	Will o' the Wykes	Ifrit	100	600	1000
+FALSE	Ignition	Ifrit	120	525	1000
+FALSE	Deadly Embrace	Garuda	-	-	450
+FALSE	Wicked Wheel	Garuda	-	525	1000
+FALSE	Gouge	Garuda	-	575	1000
+FALSE	Rook's Gambit	Garuda	120	660	1000
+FALSE	Aerial Blast	Garuda	1540	2005	4000
+FALSE	Blind Justice	Ramuh	-	-	500
+FALSE	Pile Drive	Ramuh	-	660	1000
+FALSE	Thunderstorm	Ramuh	-	575	1000
+FALSE	Lightning Rod	Ramuh	120	525	1000
+FALSE	Judgment Bolt	Ramuh	2300	3140	5500
+FALSE	Titanic Block	Titan	-	-	800
+FALSE	Upheaval	Titan	-	525	1000
+FALSE	Windup	Titan	-	660	1000
+FALSE	Raging Fists	Titan	120	600	1000
+FALSE	Earthen Fury	Titan	1895	2525	4500
+FALSE	Wings of Light	Bahamut	-	-	750
+FALSE	Flare Breath	Bahamut	-	600	1000
+FALSE	Impulse	Bahamut	-	450	1000
+FALSE	Satellite	Bahamut	100	700	1000
+FALSE	Gigaflare	Bahamut	2730	3250	6000
+FALSE	Cold Snap	Shiva	-	-	3000
+FALSE	Ice Age	Shiva	-	600	1000
+FALSE	Mesmerize	Shiva	-	525	1000
+FALSE	Rime	Shiva	110	550	1000
+FALSE	Diamond Dust	Shiva	1940	2575	4500
+FALSE	Arm of Darkness	Odin	-	-	5000
+FALSE	Gungnir	Odin	-	625	1000
+FALSE	Heaven’s Cloud	Odin	-	575	1000
+FALSE	Rift Slip	Odin	100	700	1000
+FALSE	Dancing Steel	Odin	1845	2420	4250
+	"The Rising Tide" DLC Eikons (main game spoilers)
+FALSE	Serpent's Cry	Leviathan
+(Rising Tide DLC)	-	-	1000
+FALSE	Deluge	Leviathan
+(Rising Tide DLC)	-	210	1000
+FALSE	Cross Swell	Leviathan
+(Rising Tide DLC)	-	240	1000
+FALSE	Abyssal Tear	Leviathan
+(Rising Tide DLC)	150	250	1000
+FALSE	Tsunami	Leviathan
+(Rising Tide DLC)	300	750	6000
+FALSE	Ascension	Ultima
+(Rising Tide DLC)	-	-	2500
+FALSE	Proselytize	Ultima
+(Rising Tide DLC)	-	480	1500
+FALSE	Dominion	Ultima
+(Rising Tide DLC)	-	520	1500
+FALSE	Voice of God	Ultima
+(Rising Tide DLC)	100	500	1500
+FALSE	Ultimate Demise	Ultima
+(Rising Tide DLC)	1500	3500	7000
+
+=== Hunts ===
+	
+Notorius Marks				0/32 completed  
+
+✓	Notorious Marks	Lv.	Location	Unlock	Rewards
+	C-Rank Marks
+FALSE	Ahriman	25	Sorrowise (Rosaria)	During the "The Gathering Storm" main quest	x10 Magicked Ash, x1 Meteorite, x10 Renown, x5,000 gil
+FALSE	The Angel of Death (Aruna)	27	Claireview (Sanbreque)	First available during the "After the storm" main quest	x1 Clouded Eye, x10 Renown, x6,200 gil
+FALSE	Soul Stingers	32	The Fields of Corava (Dhalmekia)	First available during the "Out of the Shadow" main quest	x10 Renown, x5,500 gil
+FALSE	Grimalkin	32	The Sickle (Dhalmekia)	First available during the "Out of the Shadow" main quest	x1 Grimalkin Hide, x10 Renown, x6,100 gil
+FALSE	The Pack	33	The Gilded Path (Dhalmekia)	First available during the "Things Fall Apart" main quest	x20 Sharp Fang, x50 Boody Hide, x10 Magicked Ash, x10 Renown, x5,800 gil
+	B-Rank Marks
+FALSE	Belphegor	30	Broken Hilt (Rosaria)	First available during the "After the storm" main quest	x2 Dragon Talon, x20 Renown, x8,000 gil
+FALSE	Sekhret	31	Greensheaves (Rosaria)	First available during the "After the storm" main quest	x1 Minotaur Mane, x20 Renown, x8,200 gil
+FALSE	Severian	31	Sorrowise (Rosaria)	First available during the "After the storm" main quest	x1 Electrum, x20 Renown, x8,500 gil
+FALSE	A Hill to Die On (Fastitocalon)	34	Velkroy Desert (Dhalmekia)	First available during the "Riddle of the Sands" main quest	x2 Scarletite, x20 Renown, x10,000 gil
+FALSE	The Ten of Clubs	35	The Fields of Corava (Dhalmekia)	First available during the "Things Fall Apart" main quest	x1 Scarletite, x1 Meteorite, x20 Renown, x9,200 gil
+FALSE	Dozmare	28	Caer Norvent River Gate (Sanbreque)	During the "Blacksmith’s Blues" side quest	x1 Scarletite, x1 Meteorite, x20 Renown, x8,500 gil
+FALSE	Bomb King	33	The Crock (Sanbreque)	During the "Weird Science" side quest	x1 Bomb Ember, x20 Renown, x9,000 gil
+FALSE	Carrot	35	The Whispering Waters (Rosaria)	During the "Please Sir, Can I Have Some Morbol" side quest	x1 Morbol Tendril, x1 Morbol Flower, x20 Renown, x10,000 gil
+FALSE	The Man in Black (Holy Trumpitour)	36	Cellar Passage (Sanbreque)	During the "For Great Justice II" side quest	x1 Scarletite, x1 Meteorite, x20 Renown, x9,800 gil
+	A-Rank Marks
+FALSE	Muddy Murder (Flan Prince)	38	Hawk’s Cry Cliff (Rosaria)	First available during the "Bolts from the Blue" main quest	x1 Gelatinous Mass, x30 Renown, x12,000 gil
+FALSE	The Nine of Knives	38	The Jaw (Dhalmekia)	First available during the "Out of the Shadow" main quest	x25 Wyrrite, x2 Meteorite, x30 Renown, x10,500 gil
+FALSE	The Mageth Brothers	38	Quietsands (Rosaria)	First available during the "Things Fall Apart" main quest	x2 Meteorite, x30 Renown, x13,000 gil
+FALSE	Dread Comet	38	The Fields of Corava (Dhalmekia)	First available during the "Cloak and Dagger" main quest	x1 Comet Feather, x30 Renown, x13,000 gil
+FALSE	Gobermouch	38	Eistla (Waloed)	First available during the "Brotherhood" quest	x1 Primitive Battlehorn, x30 Renown, x15,000 gil
+FALSE	Bygul	40	Kritten Hollow (Waloed)	First available during the "Brotherhood" quest	x1 Coeurl Whisker, x1 Meteorite, x35 Renown, x16,000 gil
+FALSE	Agni	40	Halfcombe (Waloed)	First available during the "Brotherhood" quest	x1 Stone Tongue, x35 Renown, x15,500 gil
+FALSE	Usher to the Underworld (Thanatos)	42	Titan’s Wake (Dhalmekia)	First available during the "Brotherhood" quest	x1 Darksteel, x45 Renown, x17,000 gil
+FALSE	The Blood Moon (Terminus)	40	The Crock (Sanbreque)	First available during the "Brotherhood" quest	x2 Meteorite, x35 Renown, x9,800 gil
+FALSE	The Wailing Banshee (Gizamaluk)	41	Garnick (Waloed)	During the "An Inconvenient Truth" side quest	x1 Clouded Eye, x20 Sharp Fang, x10 Magicked Ash, x45 Renown, x9,700 gil
+FALSE	The Grim Reaper (Prince of Death)	40	Royal Meadows (Sanbreque)	During the "Under New Management II" side quest	x1 Darksteel, x45 Renown, x15,000 gil
+FALSE	Knight of the Splendent Heart	42	Royal Meadows (Sanbreque)	During the "Under New Management II" side quest	x2 Meteorite, x35 Renown, x17,000 gil
+FALSE	Kuza Beast	40	Balmung Dark (Waloed)	During the "Nobody’s Tool" side quest	x1 Behemoth Shackle, x2 Meteorite, x35 Renown, x15,000 gil
+	S-Rank Marks
+FALSE	The Breaker of Worlds (Atlas)	45	Cressida (Rosaria)	First available during the "Out of the Shadow" main quest	     x1 Fallen Iron, x1 Orichalcum, x50 Renown, x20,000 gil
+FALSE	Ruin Reawakened (Svarog)	50	Mornebrume (Sanbreque)	First available during the "Things Fall Apart" main quest	x1 Orichalcum, x1 Fallen Enigma, x1 Amber, x1 Empty Shard, x60 Renown, x30,000 gil
+FALSE	Pandemonium	45	Wolfdarr (Waloed)	First available during the "Across the Narrow" quest	x1 Stained Loincloth, x50 Renown, x20,000 gil
+FALSE	The Masterless Marauder (Behemoth King)	47	Vidargraes (Waloed)	During the "Nobody’s Tool" side quest	x1 Behemoth Shackle, x1 Orichalcum, x55 Renown, x20,000 gil
+FALSE	The Tricephalic Terror (Gorgimera)	45	Velkroy Desert (Dhalmekia)	First available during the "Across the Narrow" quest	x1 Orichalcum, x50 Renown, x20,000 gil
+
+=== Chronolith Trials ===
+	Chronolith Trials			0/8 completed  
+
+✓	Trial	Eikon	Location	Reward
+FALSE	The Hand of Hyperion - Trial by Fire	Phoenix	Greensheaves (Rosaria)	The Favor of Fire (Flames of Rebirth)
+FALSE	The Hand of Dione - Trial by Wind	Garuda	Dracos Deep (Dhalmekia)	The Will of Wind (Aerial Blast)
+FALSE	The Hand of lapetus - Trial by Thunder	Ramuh	Norven Valley (Sanbreque)	The Favor of Lightning (Judgment Bolt)
+FALSE	The Hand of Titan - Trial by Earth	Titan	Velkroy Desert (Dhalmekia)	The Favor of Earth (Earthen Fury)
+FALSE	The Hand of Mimas - Trial by Light	Bahamut	Royal Meadows (Sanbreque)	The Favor of Light (Gigaflare)
+FALSE	The Hand of Rhea - Trial by Ice	Shiva	The Angry Gap (Waloed)	The Will of Ice (Diamond Dust)
+FALSE	The Hand of Enceladus - Trial by Darkness	Odin	Vidargraes (Waloed)	The Will of Darkness (Dancing Steel)
+FALSE	The Hand of Tethys - Trial by Water	Leviathan	Languor Falls (Mysidia)	The Serpent's Worth (Tsunami)
+*The Rising Tide DLC only
+
+=== Curiosities ===
+	Curiosities	0/25 completed  
+
+This guide covers only the curiosities required for the "For the Hoard" achivement, the ones that can be showcased in Clive's Chambers. There are other curiosities, like Orchestrion Rolls and key items, that can be obtained in chests, shops, and side quests, but they are not included in this list.
+✓	Item	How to get it
+FALSE	The Oath	Obtained during the main story
+FALSE	Hanged Man Signboard	Obtained during the main story
+FALSE	Martha's Rest Signboard	Obtained during the main story
+FALSE	Veil Signboard	Obtained during the main story
+FALSE	Guardians Scarf	Obtained during the main story
+FALSE	Briar's Kiss Signboard	Complete the "Lines in the Sand II" side quest
+FALSE	Crimson Caravans Signboard	Complete the "Trading Places II" side quest
+FALSE	Clayhearth Signboard	Complete the "Duty Undying II" side quest
+FALSE	Rusted Battlehelm	Complete the "Where There's a Will" side quest
+FALSE	Snow Daisy Garland	Complete the "Priceless" side quest
+FALSE	Cid's Goblet	Complete the "Payback" side quest
+FALSE	Model Airship	Complete the "Aiming High" side quest
+FALSE	The Triunity Accord	Complete the "Three's Company" side quest
+FALSE	Stolas Quill	Complete the "A Tail to Tell" side quest
+FALSE	Scholar's Bonnet	Complete the "An Inconvenient Truth" side quest
+FALSE	Winter Mead	Complete the "Silver Linings" side quest
+FALSE	Medicine Chest	Speak with Tarja after reaching the "Back to Their Origin" main story quest
+FALSE	Continental Censer	Complete the "An Eye for an Eye" side quest
+FALSE	Martelle Apples	Complete the "The Fruits of Her Labors" side quest
+FALSE	Ambrosia's Tack	Complete the "The White-Winged Wonder" side quest
+FALSE	Charred Sparring Sword	Complete the "More than Words" side quest
+FALSE	The Circle of Malius	Complete every trial at the first seven Chronoliths
+FALSE	Dusk Shard	Complete the main story of the Echoes of the Fallen DLC
+*Not required for the achievement
+FALSE	Haven Signboard	Complete the main story of The Rising Tide DLC
+*Not required for the achievement
+FALSE	First Rain Talisman	Complete the "The Water of Life" side quest in The Rising Tide DLC
+*Not required for the achievement
+
+=== Letters ===
+	Letters		0/48 completed  
+
+✓	Letter	Main story progress	Unlock requirement
+FALSE	The Republic's Play	Home, Sweet Home	Story progress
+FALSE	A Bird by Any Other Name	The Gathering Storm	Story progress and "The White Winged Wonder" side quest
+FALSE	An Apple a Day	The Gathering Storm	Story progress and "The Fruits of Her Labor" side quest
+FALSE	A Flame None Brighter	Here Be Monsters	Story progress
+FALSE	All Quiet in the Dominion	Here Be Monsters	Story progress
+FALSE	Homecoming	Bolts from the Blue	Story progress
+FALSE	A Desert Alliance	Riddle of the Sands	Story progress
+FALSE	Off the Record	Main Quest: "Out of the Shadow"	Story progress
+FALSE	A Bad Feeling...	Out of the Shadow	Story progress
+FALSE	About Blackthorne	Out of the Shadow	Story progress
+FALSE	About the Other Day	Out of the Shadow	Complete the "Payback" side quest
+FALSE	A Request for Assistance	Out of the Shadow	Story progress
+FALSE	Greetings from the Crimson Caravan	Onward	Story progress
+FALSE	Cursebreaker Intelligence	Things Fall Apart	Story progress
+FALSE	Quite the Mess	Things Fall Apart	Story progress
+FALSE	Word from Northreach	Things Fall Apart	Story progress
+FALSE	Dramatis Personae	Things Fall Apart	Story progress
+FALSE	How Fares the Rest	Things Fall Apart	Story progress
+FALSE	The Flames Burn Bright	Things Fall Apart	Story progress
+FALSE	A Humble Request	Things Fall Apart	Story progress
+FALSE	On Our Own Terms	Things Fall Apart	Complete the "An Eye for an Eye" side quest
+FALSE	Duty	Cloak and Dagger	Story progress
+FALSE	Starting Over	Cloak and Dagger	Complete the "For Great Justice II" side quest
+FALSE	A Riddle	A Song of Hope	Story progress
+FALSE	A Healer's Place	A Song of Hope	Complete the "Tears of Mercy" side quest
+FALSE	Captain Dorys	Across the Narrow	Story progress
+FALSE	A Tail Makes Four	Across the Narrow	Story progress
+FALSE	The Courage to Fight	Across the Narrow	Complete the "Rekindling the Flame II" side quest
+FALSE	In Loss There Will Be Found	Across the Narrow	Complete the "Trading Places II" side quest
+FALSE	Telamon Made	Across the Narrow	Complete the "Even Weirder Science" side quest
+FALSE	A New Life	Back to Their Origin	Story progress
+FALSE	In a Mood	Back to Their Origin	After talking to Jill, during the "Back to Their Origin" main quest
+FALSE	In Search of a Lost Tome	Back to Their Origin	After talking to Jill, during the "Back to Their Origin" main quest
+FALSE	A Fine Hound	Back to Their Origin	Complete the "More Than Words" side quest
+FALSE	A New Day	Back to Their Origin	Complete the "Lines in the Sand II" side quest
+FALSE	My Beloved Sons	Back to Their Origin	During the "Where There's A Will" side quest
+FALSE	Concern for Jill	Back to Their Origin	Complete the "Cut from the Cloth" and "Where There's A Will" side quests
+FALSE	The Wages of Fate	Back to Their Origin	Complete the "Where There's A Will" side quest
+FALSE	Treasure Hunt	Back to Their Origin	Complete the "Aiming High" side quest
+FALSE	That Which Conquers All	Things Fall Apart	Complete the "Under New Management II" side quest
+FALSE	Greatest Gift	Things Fall Apart	Complete the "Priceless" side quest
+FALSE	The Triunity	Things Fall Apart	Complete the "Three's Company" side quest
+FALSE	A Hideaway Welcome	Things Fall Apart	Complete the "Silver Linings" side quest
+FALSE	A Note of Thanks	A Song of Hope	Complete the "Duty Undying II" side quest
+FALSE	Making Amends	A Song of Hope	Complete the "An Inconvenient Truth" side quest
+FALSE	Whole Again	A Song of Hope	Complete the "An Inconvenient Truth" side quest
+FALSE	Before We Depart	Cloak and Dagger	Complete the "A Tail to Tell" side quest
+FALSE	Safe Returns	Cloak and Dagger	Complete the "A Tail to Tell" side quest
+
+=== Renown Rewards ===
+	Renown Rewards		0/16 completed  
+
+✓	Donation	Requirement	Rewards
+FALSE	Talk of the Treehouse	15 Renown	20x Valley Madder, 20x Bloody Hide,
+20x Steelsilk, 400x Ability Points
+FALSE	Respect	45 Renown	1x Meteorite
+FALSE	Pillow Talk	85 Renown	1x Berserker Ring
+FALSE	A Swelling Chorus	135 Renown	1x A Rose is a Rose orchestrion roll
+1x Empty Shard
+FALSE	A Prayer for Safe Travels	205 Renown	1x Cleric’s Medalion +1
+FALSE	Safe Passage	295 Renown	1x Dire Wolf Jess
+FALSE	A Token	410 Renown	25x Briar Clam Shell, 15x Desert Rose, 800x Ability Points
+FALSE	The Bearer’s Plight	550 Renown	2x Meteorite
+FALSE	A Light from the Heavens	715 Renown	1x High Cleric’s Medallion
+FALSE	A Pall Lifted	905 Renown	40x Sharp Fang, 30x Bloody Hide, 30x Steelsilk, 1500 Ability Points
+FALSE	Newfound Purpose	1120 Renown	1x No Risk, No Reward orchestrion roll
+1x Amber
+FALSE	A Gift	1360 Renown	1x Talisman of Priming
+FALSE	A Fitting Performance	1635 Renown	20x Clutchmine, 50x Wyrrite, 50x Magicked Ash, 2500x Ability Points
+FALSE	Faith Undying	1965 Renown	1x Ring of the Swiftshot
+FALSE	Continental Acclaim	2365 Renown	1x Genji Gloves
+FALSE	Unsigned	2850 Renown	1x To Sail Forbidden Seas orchestrion roll
+1x Fallen Enigma
+
+=== World Areas ===
+	Locations	0/68 completed  
+
+✓	Location	Unlock condition
+FALSE	The Hideaway	Story progress
+	The Imperial Province of Rosaria
+FALSE	Three Reeds	Story progress
+FALSE	Martha's Rest	Story progress
+FALSE	Sorrowise	Story progress
+FALSE	Greensheaves	Story progress
+FALSE	The Broken Hilt	Story progress
+FALSE	Eastpool	Story progress
+FALSE	The Dim	Story progress
+FALSE	Hawk's Cry Cliff	Story progress
+FALSE	Amber	Story progress
+FALSE	Shallop Rock	Story progress
+FALSE	Auldhyl	Story progress
+FALSE	The Auldhyl Docks	Story progress
+FALSE	Bewit Bridge	Story progress
+FALSE	Quietsands	Story progress
+FALSE	The Silken Strand	Story progress
+FALSE	The Lazarus District	Story progress
+FALSE	Cressida	Story progress
+FALSE	Mist	During the "More than Words" side quest
+FALSE	Mann's Hill	During the "Priceless" side quest
+	The Holy Empire of Sanbreque
+FALSE	Orabelle Downs	Story progress
+FALSE	Lostwing	Story progress
+FALSE	Norvent Valley	Story progress
+FALSE	Glorieuse	Story progress
+FALSE	The Dragon's Aery	Story progress
+FALSE	Claireview	Story progress
+FALSE	The Weeping Rent	Accessible anytime after the "Righting Wrongs" main quest
+FALSE	The Old Road	During the "Tears of Mercy" side quest
+FALSE	Advent	During the "Even Weirder Science" side quest
+FALSE	Northreach	Story progress
+FALSE	Royal Meadows	Story progress
+FALSE	Moore	Story progress
+FALSE	Orison Rise	Story progress
+FALSE	The Imperial Chase	During the "Weirder Science" side quest
+FALSE	Mornebrume	During Ruin Reawakened (Svarog) board hunt
+	The Dhalmekian Republic
+FALSE	The Velkroy Desert	Story progress
+FALSE	The Northern Velkroy Desert	Story progress
+FALSE	The Dalimil Inn	Story progress
+FALSE	The Southern Velkroy Desert	Story progress
+FALSE	Dozenov Terraces	Story progress
+FALSE	The Jaw	Story progress
+FALSE	The Sickle	During Grimalkin board hunt
+FALSE	The Fields of Corava	During Soul Stingers board hunt
+FALSE	Laetny's Cliff	Story progress
+FALSE	The Steps of the Forgotten	Story progress
+FALSE	The Boklad Markets	Story progress
+FALSE	Krozjit Echoes	Story progress
+FALSE	Rymasov Flat	Story progress
+FALSE	Tabor	Story progress
+FALSE	The Gilded Path	Story progress
+FALSE	Drakos Deep	During the "Trading Places" side quest
+FALSE	Abandoned Fishing Village	During the "Trading Places" side quest
+FALSE	Dravodz	During the "Blacksmith's Blues III" side quest
+FALSE	The Dravozd Warrens	During the "Blacksmith's Blues IV" side quest
+FALSE	Cerdra's Thread	During the "Trading Places II" side quest
+FALSE	Titan's Wake	During the "Duty Undying" side quest
+FALSE	Kretov	During the "Duty Undying" side quest
+	The Kingdom of Waloed
+FALSE	Skaithfarr	Story progress
+FALSE	The Angry Gap	Story progress
+FALSE	Eistla	Story progress
+FALSE	Halfcombe	Story progress
+FALSE	The Edge of Infinity	Accessible anytime after the "Footfalls in Ash" main quest
+FALSE	The Mothers' Mines	Story progress
+FALSE	The Great Southern Gate	Story progress
+FALSE	Kritten Hollow	Story progress
+FALSE	Vidargraes	Story progress
+FALSE	Balmung Dark	During the "More than Words" side quest
+FALSE	Mikkelburg	During the "Duty Undying II" side quest
+
+=== Fallen Bits ===
+	Fallen Bits	0/6 completed  
+
+✓	Item	How to get it
+FALSE	Escapement Bit	Chest at the beginning of the tower, after the group of enemies
+FALSE	 Nourishment Bit	Chest on the second floor of the tower
+FALSE	 Bombardment Bit	Obtained automatically after the Omicron mini-boss
+FALSE	 Disengagement Bit	Chest after defeating the Assault Unit OGR mini-boss
+FALSE	 Assailment Bit	Chest on the fourth floor of the tower
+FALSE	 Revivement Bit	Obtained automatically after the Asterios mini-boss
+
+=== Mysidian Quests ===
+	Mysidian Quests		0/11 completed  
+
+✓	Quest	Unlock condition	Reward
+FALSE	It's the Thought that Counts	Reach Witanhall for the first time	    1x Reflection of Earth, 5,600 EXP
+FALSE	The Pursuit of Knowledge	Reach Witanhall for the first time	1x Ageless Tallow, 25x Bloody Hide, 5,600 EXP
+FALSE	Roles of Honor	Obtain Leviathan's powers	1x Silver Penning, 7,200 EXP
+FALSE	Bird of Passage	Obtain Leviathan's powers	25x Wyrrite, 5,600 EXP
+FALSE	What Ails You	Obtain Leviathan's powers	1x Serpent Ring Design Draft, 1x Adder Stone, 5,600 EXP
+FALSE	The Uninvited Guest	Obtain Leviathan's powers	1x Ageless Millet, 5,600 EXP
+FALSE	Reign of Pain	Complete the DLC story	1x Orichalcum, 9,600 EXP
+FALSE	Lost in the Woods	Complete the DLC story	1x Orichalcum, 9,600 EXP
+FALSE	Beyond the Grave	Complete the DLC story	25x Magicked Ash, 1x Silver Penning, 5,600 EXP
+FALSE	Last Licks	Complete the DLC story	1x Reflection of Darkness (Arm of Darkness), 9,600 EXP, 7,500 gil
+FALSE	The Water of Life	Complete the "Last Licks" Mysidian quest	1x First Rain Talisman, 9,600 EXP, 10,000 gil
+
+=== More Tips ===
+	
+Additional tips
+	"With Two Ds" achievement
+	You can upgrade your inventory slots and consumable potency when acquiring certain curiosities. If you do all side quests, you will unlock this naturally. If you don't go for 100% completion, however, these are the curiosities you need to unlock this achievement:
+ - Morganbeard Extract (potency upgrade): complete the "Root of the Problem" side quest.
+ - Treated Potion Satchel (capacity upgrade): complete the "Letting Off Steam III" sub-quest and the "Weird Science" side quest.
+ - Invigorated Morgabeard Extract (potency upgrade): complete the "Please Sir, Can I Have Some Morbol" side quest.
+ - Expanded Potion Satchel (capacity upgrade): complete the "Even Weirder Science" side quest.
+	"Half Past Twilight" achievement
+	In orther to obtain the Gotterdammerung (the best weapon in your first playthrough), you need to complete the Blacksmith's Blues I-IV side quests. After completing the fourth quest, you will be able to craft this weapon, which requires:
+ - 3x Orichalcum: "The Breaker of Worlds", "Ruin Reawakened", and "The Tricephalic Terror" S-Rank Hunts; "Under New Management II" and "Duty Undying II" side quests (there are a total of 5 orichalcums; you can use 2 of them to craft the Ouroboros Belt and The Sons of Ouroboros vambraces).
+ - 2x Darksteel: "Usher to the Underworld" and "The Grim Reaper" A-Rank Hunts.
+ - 1x Primitive Battlehorn: "Gobermouch" A-Rank Hunt.
+	"Eureka" achievement
+	In orther to unlock this achievement, you need to spend 36,000 gil worth of drinks on the tavern (either for you or for the entire bar). You can do this after reaching the "Cid the Outlaw" main quest. You can save before spending any gil on this and reload your save after spending it.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Click here to make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Final Fantasy XVI".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you have crossed-out yet, change the filter on the checkbox column to only show the ones with the value "FALSE".
+
+This is not limited to checkboxes. For example, if you want to see which items you can use to heal yourself, you should click on the filter icon next to the "Effect" column, clear the filter and select "Healing" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	September 17, 2024	Initial release.
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS series
+
+FINAL FANTASY series
+
+VOICE OF CARDS series
