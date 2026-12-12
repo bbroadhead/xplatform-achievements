@@ -1,0 +1,527 @@
+﻿The bosses in Eternal Blue are significantly tougher than those in its predecessor. If you're having trouble, grinding a few levels is a viable strategy, as boss fights in this game do not use level scaling. For trophy hunters, Lunar Eternal Blue is a little bit easier to obtain all the trophies, as there is only one missable trophy, which is collecting all the bromides. Unlike the original game, there is a larger time window to get them. 
+Be warned, this game lacks an auto-save feature. Make a habit of saving manually at every opportunity, and always keep multiple backup saves. If you encounter a Game Over, you’ll revert to your last save.
+  
+
+Main Story Table of Contents
+* Intro
+* Blue Spire
+* Lapra Village
+* Dalton
+* Starlight Forest
+* Illusion Woods
+* Takkar
+* Ghost Manor
+* Bandit Bukke
+* Nota and Carnival
+* Mystic Ruins
+* Zulan & Zulan Mountains
+* Meribia
+* Taben's Peak
+* Meribia Sewers
+* Vane
+* Sluice Forest
+* Azado
+* Pentagulia
+* White Dragon Cave
+* Horam
+* Blue Dragon Cave
+* Zaback Mines
+* Neo-Vane
+* Black Dragon Cave
+* Raculi
+* Serak Palace
+* Red Dragon Cave
+* Althena Fortress
+* Zophar's Keep
+Epilogue Table of Contents
+* About the Epilogue
+* Finding Your Friends
+* Side Quest
+* Optional Dungeons
+* Echoes of the Past
+* Dragon Ruins
+* Water Ruins
+* Star Dragon Tower
+Intro
+Advertisement. Keep scrolling for more
+* Objective
+   * Exit south to the world's map.
+   * Pass through the valley to the southeast.
+   * Partway through the valley, you'll see an anime cutscene.
+   * Get through the passage until you exit to the world's map again.
+   * Head to the house northeast to find Grandpa's House.
+   * Approach Gwyn for a scene.
+   * Talk to Leo, then Gwyn, and then Leo again. 
+   * Climb the ladder to see an event at the blue spire.
+   * Check the basement and open the chest to get the Ancient Dagger.
+   * Talk to Gwyn and he'll join your party.
+   * Leave and head to the Blue Spire (North).
+* Tip 1: Unlike most RPGs, Lunar doesn't feature traditional inns for healing. Instead, you can fully restore your party's HP and MP by examining the statue of Athena found in towns.
+* Tip 2: Use AI battle to acquire another trophy. Then hold down the trigger buttons to adjust the battle speed for another trophy. (You will not get this trophy if you have already earned it in Lunar Silver Star Story).
+* Treasure (Desert Pass): Herb, 100 Silver 
+Blue Spire
+* Objective
+   * Examine the statue to insert the eye jewel. 
+   * Navigate through the Blue Spire. There are chalice switches around here that must be activated for the warp to work. 
+   * Once you have activated the warp, you can head to the higher floors, reach the top for an event and an anime scene. 
+   * After the scene, with the extra party member, you can easily wipe out enemies. Do so if you want to grind, but you won't be able to take advantage of this moment when you head to the gardens. 
+   * If you exit the gardens, there is a boss fight.
+   * Then leave the Blue Spire for another boss fight. 
+   * Return to Gwyn's House for an event.
+   * After the event scene, take the boat to a pier to the west to find a new town.
+      * Press the right face button to disembark.
+* Bug Trivia: During the boss fight, there is a possible way to end the boss fight if Hiro and Gwyn are K.O. This will softlock the game, because the boss doesn't move, and if the last party member is too far away, the game is basically softlocked. In the PSX version, Ruby will finish off the boss to prevent the softlock. 
+* Treasure:  Angel Tear x2, Healing Nut, Star Light x2, Herb, 72 Silver
+* Boss Tip: Bosses have different starting animations for their attacks. You can use this gimmick to anticipate some of their attacks.  
+* Boss Tip 2: In Lunar 2, many bosses have powerful AOEs that can quickly overwhelm your party. I would suggest you adjust your parties' positioning to spread out from each other. If you want to adjust positions during battles, you can move characters by using the Defend command. Keeping your characters spaced apart will reduce the number of party members hit by AOEs, making healing more sustainable. This strategy will apply to nearly every major boss encounter in the game.
+Larpa Village
+* Objective
+   * In Larpa Village, there will be some items hidden around. This applies to most towns.
+      * Items will be in red chests, not barrels or crates. Some are found inside buildings. We have a list for these at the bottom of the section.
+   * To continue the story, head inside the sanctuary and talk to the priest by the Althena Statue.
+   * Leave and head to the pub, talk to the person by the northeast corner.
+   * Play a game of dice, then select the second choice to stop. Talk to him again for an event. 
+   * Talk to Ronfar near his house in the west corner of the map. 
+   * Talk to Ronfar by the bed. Then talk to him again, and he will open a secret passage.
+   * Move through the passage, and you will end up in the sanctuary. 
+   * Go near the Althena Statue for an event. 
+   * Return to Ronfar's place to rest for the night.
+   * During this moment, you can get one of the bromides, head outside, and talk to the person above the Athena statue on the east side of town. You will get Lucia's Bromide. Collecting all the bromides will unlock a trophy.
+   * Head inside the house that is right above the Althena Statue. Talk to the woman with her baby for an event.
+   * Go to the Mayor's house and talk to the mayor upstairs.
+   * Talk to Lucia to the left of the weapon shop.
+   * Leave the village and go through the left desert passage.
+   * Note: During combat, when using Ronfar, if you correctly guess the outcome of his Destiny Dice ability a total of 5 times, you'll unlock the Lucky Gambler trophy.
+      * Ronfar learns Destiny Dice at level 13.
+   * Make your way to the town of Dalton.
+* Treasure (Town): Herb, Angel Tear, Saucepan Lid, Healing Nut
+* Treasure (Hidden Passage): 500 Silver
+* Treasure (West Desert Pass): 300 Silver
+* About Bromides: Bromides are usually found by talking to specific NPCs or examining objects at a specific time; they're easily missable.
+* Bromide (1/22): Lucia's Bromide 1 - After resting up at Ronfar's Place, talk to the man above the Althena Statue.
+  
+
+Dalton
+* Objective
+   * Watch the event as you arrive in town.
+   * You will need to sneak into the Destiny, which can be done by going through the house above the weapon shop.
+   * While going through the Destiny, enemies must be defeated to get through.
+      * There is an Althena statue on the Destiny that can be used to heal for free. Head to it if you need HP or MP.
+      * There are no items in the Destiny.
+   * Find Lucia in the cell room and rescue her. Then click on the switch afterwards.
+   * Exit the Destiny, then leave Dalton.
+   * Head north to the forest.
+* Treasure:  Herb, Star Light, Dagger
+Starlight Forest
+* Objective
+   * Navigate through the forest until you reach the tower.
+   * Talk to Lucia for an event.
+   * Talk to Lucia again.
+   * Leave and head to another forest to the north. 
+* Treasure:  Herb, 600 Silver
+Advertisement. Keep scrolling for more
+Illusion Woods
+* Objective
+   * Talk to the man in front to go into the forest.
+   * Navigate through the forest until you see an event at the caravan.
+   * While navigating through the forest, you can examine bushes to uncover treasures or a path to another screen.
+      * If you need HP or MP, you can head back to the Althena statue at the entrance. The enemies will not respawn.
+   * After the anime scene, talk to the troupe leader, Giban.
+   * Talk to Jean in the left part of the forest.
+   * Select all three choices and then talk to Jean again.
+   * After the event, enter the springs on the right side of the caravan.
+   * Enter the male side (left) for an event.
+   * Then talk to Jean by the caravan. Place the ladder and head down the tunnel, move to the end for a boss fight.
+   * After the boss fight, talk to Jean.
+   * During this part, you can get another bromide, talk to the girl who was guarding the exit earlier, and she will give you Jean's Bromide 2. 
+   * Leave the forest through the north exit.
+   * Enter the town to the north. 
+* Treasure:  Herb x3, Star Light, Snake Crest, 146 Silver, Chain Mail, Life Jewel (Hot Springs)
+* Bromide (2/22): Jean's Bromide 2 - After the boss fight, talk to the girl by the exit. 
+Takkar
+* Objective
+   * You can buy some weapon/armor upgrades here.
+   * Head to the pub and talk to the hooded figure.
+   * Then talk to the guard who is guarding the north pass.
+   * Follow the hooded figure to the east exit. 
+* Treasure:  Star Light, Holy Water, Passion Fruit
+Takkar Mountain / Ghost Manor
+* Objective
+   * Navigate through the valley until you enter the mansion.
+   * The mansion is a small maze with a boss fight at the end.
+   * Once you have defeated the boss, leave the hill, and you will end up in the north part of Takkar.
+      * If you head to Takkar from the North, you can't enter the city, but there is a merchant you can use.
+   * On the world's map, head to the cave in the western part of the map.
+* Treasure: Purity Ring, Wind Ring, Holy Water, Angel's Tear, 302 Silver, Star Light, Herb, Star Light
+Bandit Butte
+* Objective
+   * Note: Lemina's main weapon is a magical staff. Staves do not raise her stats in any way; instead, each staff casts a spell whenever she uses her regular attack. This means every staff you find has a unique spell tied to it. Because of this, it’s highly recommended that you do not sell any staff you acquire, as each one offers a unique spell that can be useful.
+   * Navigate through the cave, which will lead to a valley and outside.
+   * From the world's map, head west to the city that is located near the river.
+* Treasure: Shiro Crest, Star Light, Wind Staff
+Nota and Carnival
+* Objective
+   * Like most cities in Lunar Eternal Blue, there are some treasures placed around that you can grab.
+   * New equipment are available in this city.
+   * To continue with the main story, try to cross the bridge for an event scene.
+   * After this, you will have to leave Nota.
+   * Head north and slightly east to find the Carnival.
+   * Grab the items around the Carnival, then talk to Giban in the northwest corner. 
+      * One of the items is in a far north tent-car.
+   * Then head into the middle car.
+   * Then talk to the person by the flying propeller.
+* Treasure (Nota): Gauss' Necklace, Silver Light, Herb
+* Treasure (Carnival): Holy Water, Angel's Tears
+Advertisement. Keep scrolling for more
+Mystic Ruins
+* Objective
+   * Examine the magic crest in the center for an event.
+   * When you regain control after the event, head inside the mystic ruins.
+   * This dungeon is filled with moving platforms, but each platform only moves in a certain route.
+      * Note that there are doors to the left and right that are a bit hard to spot.
+   * Exit the dungeon to end up on the world's map.
+   * Head west back to Nota, the city by the river.
+   * In Nota, you can now access the west side of the map. Previously inaccessible treasures are now available, along with shops offering improved gear.
+   * Exit out through the west part of Nota and then travel north to the village of Zulan.
+* Treasure (Mystic Ruins): Healing Nut, Dream Crest, Star Light x2, Flame Staff
+* Treasure (Nota, West Half): Life Jewel, Peasant Clothes, Herb
+Zulan & Zulan Mountains
+* Objective
+   * Head to the house in the northwest corner and speak with the mayor on the second floor. 
+   * Exit out through the west exit, it will take you to the mountains. 
+   * While navigating through the mountains, you'll encounter an event around the halfway point.
+      * During this event, your HP and MP will be healed for free.
+   * Afterwards, talk to Jean, then Ronfar, and finally Lemia.
+   * If you move to the top, there will be a boss fight ahead. 
+   * After the boss fight, talk to the woman at the northwest corner.
+   * After the event scene, take the southwest exit to the world map. 
+   * Head to the city to the south.
+* Treasure (Zulan): Plate Armor, Star Light
+* Treasure (Zulan Mountains): 2000 Silver, Healing Nut, Power Crest, Water Staff, Barrier Ring, Phoenix Ring
+Meribia
+* Objective
+   * Before moving on with the main story, there are some bromides and items to collect in Meribia.
+   * Head into Ramus's Store, and talk to the grandpa by the counter. Talk to him FOUR TIMES and you will get Lemina's Bromide 3.
+      * Ramus's Store is the building left of the bridge in the center.
+   * Then check the barrel in the northwest corner of Ramus's Store to get Lemina's Bromide 2.
+  
+
+   * Head to the pub, it's the house to the right. Talk to the man in the northwest corner, and he will give you Jessica's Bromide.
+   * To continue with the main story, head to the castle in the NE. It's been remodeled into a dojo.
+   * After the event scene, talk to Lunn.
+   * When you finish wrapping up in Meribia, head back to the world map and east to Taben's Peak.
+* Treasure: Life Jewel, Herb, Earth Crest, Dagger
+* Bromide (3/22): Lemina's Bromide 3 - Talk to Ramus' Grandpa at his store four times.
+* Bromide (4/22): Lemina's Bromide 2 - Examine the barrel in the northwest corner in Ramus' Store. 
+* Bromide (5/22): Jessica's Bromide - In the pub, talk to the man in the upper left corner. 
+Taben's Peak
+* Objective
+   * Examine the barricade to the east. 
+   * Then head north for an event scene. 
+   * Reach the summit for an event scene.
+   * Talk to all your friends in the cell until you rest up for the next day.
+   * Exit the cell and look for Nall. Talk to him for an event. 
+   * Then head to the balcony for an event scene. Talk to Nall afterwards.
+   * Afterwards, leave Taben's Peak. You can talk to the kids by the elevator for a shortcut to instantly go down.
+   * Return to Meribia. Head to the sewers, which can be found by going through Ramus' Store.
+* Treasure: Life Jewel, Herb, Legendary Lid, Thunder Staff, Luck Ring, Spirit Mace (for Ronfar)
+* Treasure (Summit): Cute Ribbon, Herb
+Advertisement. Keep scrolling for more
+Meribia Sewers
+* Objective
+   * Navigate through the sewers, there is a forced enemy encounter right at the end.
+   * Once you have defeated cult members, exit the sewers and return to Taben's Peak.
+   * Ride the elevator to go to the summit.
+   * After talking to Nall, look for Lucia on the balcony.
+   * Then leave Taben's Peak, as you're about to head down, you will get the White Dragon Wings. 
+   * Note: The White Dragon Wings now only allow you to instantly exit dungeons and towns, unlike in the previous game, where they also let you teleport to previously visited locations. 
+   * When you head down, take the east exit, then enter the city to the east. 
+* Treasure: Star Light x3, Steel Shield, Dew Ring, Quake Staff, Soul Bandanna, Silver Light, Steel Helm, Healing Nut, Silk Dress
+Vane
+* Objective
+   * As you enter Vane, an event will appear that will prevent you from entering the city.
+   * Head to the world's map and go south to the transmission springs.
+   * Talk to the man holding a pitchfork to get Mia's Bromide. 
+   * Use the transmission springs to warp into the Cave of Trials. 
+   * Make your way to the end of the dungeon—there’s one treasure chest here, but Lemina won’t let you take it just yet.
+   * When you reach Vane, Lemina won't let you take treasures here yet either.
+   * Head inside the Magic Guild to the north, then go near the throne room for an event.
+   * Talk to Borgan and Miria until an event occurs.
+   * Head to the roof and speak with Lemina to trigger an event. Afterward, you’ll be able to collect all the treasures in Vane, including the one inside the Cave of Trials. 
+   * While exploring Vane, head to the library in the southeast corner. If you check the bookshelf on the far right in the top row, you will get Lemina's Bromide 1. 
+   * Note: The treasure found in the Cave of Trials is the Thieves' Staff. When equipped, it gives Lemina a chance to randomly steal items from enemies during battle. Successfully stealing an item will also earn you a trophy.
+      * Once you have gathered everything in Vane, leave and go south until you enter a forest. 
+* Treasure (Vane): Lemina's Purse, Gorgon's Doll, Seal Crest, Thunder Crest, Silver Light, Angel Ring
+* Treasure (Cave of Trials): Thieves' Staff
+* Bromide (6/22): Mia's Bromide - Talk to the man holding the pitchfold at the tranmission spring.
+* Bromide (7/22): Lemina's Bromide - Examine the bookshelf in the top row, far right in the Vane Library.
+* Bromide Note: This is the final bromide you can obtain during the main story. If you haven't missed anything up to this point, the remaining bromides can be collected during the epilogue without any special requirements or time-sensitive conditions.
+  
+
+Sluice Forest
+* Objective
+   * Navigate through the forest, there will be an event when you reach the springs.
+   * During nighttime, talk to your friends, then go to the springs for an event.
+   * Exit the forest and go Southeast to the city of Azado.
+* Treasure: Vigor Ring, Star Light, Warrior Crest
+Azado
+* Objective
+   * Enter the temple to the far north and talk to the head priest by the Althena Statue.
+   * Around the middle-right section of town, speak to the blonde kid standing near the red house to trigger an event.
+   * Talk to the Priest Balse twice. 
+   * During the evening, sneak into the Destiny that is parked in the southwest corner of town.
+   * Talk to General Leo.
+   * Navigate through town until you reach the same red house where you previously spoke to the blonde kid.
+   * Go to the temple and talk to the priest guarding the entrance.
+   * Watch the event as you head upstairs. From there, sneak into the inner chambers of the temple by taking the staircase in the southwest corner.
+   * Navigate through the top to trigger a boss battle. 
+   * After the fight, leave the temple and return to the Destiny.
+   * When you regain control, leave and look for Lucia on the ship's deck.
+* Treasure (Town): Safety Helmet, Life Jewel, Angel Ring
+* Treasure (Temple): Silver Light x2, Healing Ring, Healing Crest, Healing Nut
+Pentagulia
+Advertisement. Keep scrolling for more
+* Objective
+   * All your friends will temporarily go their separate ways. You can visit each of the towers to witness event scenes featuring your companions and their respective rivals.
+   * To progress with the main story, make your way to the top of the tower and speak with Leo for a series of events.
+   * During the events, Hiro will participate in a fight he cannot win.
+   * After more events, you'll begin a new dungeon area.
+   * Once you reach the midpoint of the dungeon, it branches into four paths. Each of your friends is located at the end of one of these sections. You can find Ronfar in the upper-left quadrant, Jean in the bottom-left, and Lemina in the bottom-right.
+   * When everyone is gathered, return to the middle part of the dungeon and examine the Althena Statue to find a hidden passage.
+   * Head further for an event scene, then talk to Lucia at the center.
+   * Follow Lucia to the Balcony to leave Pentagulia.
+   * Talk to Nall for an event scene. 
+   * Talk to all your friends until the party is full again. Use the elevator to leave Taben's Peak.
+   * Head for the east exit and enter the Destiny.
+   * Talk to Leo to engage in a boss fight.
+   * After the event, you'll gain control of the Destiny. Use it to sail toward the snowy mountains in the northwest—this is where you'll find the White Dragon Cave.
+* Treasure (White Tower): Healing Ring, Platinum Blade, Life Jewel
+* Treasure (Red Tower): Hellfire Staff, Silver Light
+* Treasure (Blue Tower): Jewel Gauntlet, Ritual Hairpin
+* Treasure (Black Tower): Jewel Gauntlet, Ritual Hairpin
+White Dragon Cave
+* Objective
+   * Make your way through the Dragon Cave. It’s highly recommended to level Lemina to at least 32—at this level, she learns Erase Magic, which can clear out the elemental field. This spell is incredibly handy for the upcoming boss fight.
+   * Once you defeat the boss near the end of the dungeon, go near the crystal for an event.
+   * After the event scene, you'll receive the White Dragon Crest. Equipping it grants access to White Dragon Protect, the same spell Alex uses that makes the party immune to a single hit. This ability is incredibly useful during tough boss battles, as it guarantees protection from powerful or deathblow attacks.
+   * Leave the Cave and on the world's map, sail with Destiny directly south of the snow area. You will find the town of Horam.
+* Treasure: Star Light, Snake Ring, Endurance Ring, Wind Crest, Chiro Crest, Angel Ring, Ice Staff, Vitality Vial
+* Note: This dungeon has an enemy called Chiro - Lunar's equivalent of the 'Metal Slime' from Dragon Quest. These elusive foes will typically flee from battle immediately, but if you're quick enough to defeat one, you'll be rewarded with massive silver and EXP gains. As a bonus, taking down a Chiro for the first time also unlocks a trophy. This trophy can also be earned in Lunar Silver Star Story.
+  
+
+Horam
+* Objective
+   * Head into the dojo and talk to the master for an event.
+   * After this event, you will receive an invitation letter. 
+   * Head outside and board the Destiny, head to the arena just further south.
+   * Show your invitation letter to gain entry. Head toward the arena (which is called 'Zen Zone' in game) and talk to the NPC on the right side to trigger a battle sequence. You can approach the arena whenever you're ready to duel. Between each round, be sure to use the Althena Statue to fully restore your health.
+   * Be sure to save, just in case. After clearing three rounds, speak to Lunn at the center of the arena to initiate a one-on-one fight with him.
+      * Giving Jean a Healing Ring and two Warrior Crests can help. Also having a supply of Healing Nuts is useful. Healing Nuts and Warrior Crests can be bought in Horam.
+   * Afterwards, head outside and board the Destiny. Use it to reach the Blue Dragon Cave, which is northeast of the arena. 
+* Treasure: Star Light, Protection Ring, Rubber Boots, Blue Pajamas, Life Jewel
+Blue Dragon Cave
+* Objective
+   * Navigate through the dungeon, and at the end of the cave, there is a boss fight. Similar to the boss in the White Dragon Cave, there is a big difficulty spike with these bosses. This one in particular can cause mute.
+   * Talk to the Blue Dragon at the end of the cave. You will also receive the Blue Dragon Crest.
+   * Exit the cave and board the Destiny. Follow the river upstream—it’ll lead you all the way south. Continue heading south until you reach a point where you can disembark. 
+   * Once you arrive, the Althena Fortress will block further use of the Destiny. From there, head to the mines located on the left side.
+* Treasure: Hurricane Staff, Holy Water, Anti-Magic Ring, Revenge Crest, Angel Tear, Angel Ring, Plasma Ring, Gold Hairpin, Star Light
+Zaback Mines and Zaback
+* Objective
+   * Navigate through the mines until you reach the final screen. There’s an exit located to the south, and in that same area, you’ll also find the entrance to the Black Dragon Cave in the northeast corner. Make a note of this location—you’ll need to return here later in the story.
+   * Once you arrive in the town of Zaback, head to the house located at the far west side of the map. Inside, you’ll find a teleportation circle. Use it, and the next story scene will bring you to Neo-Vane.
+* Treasure: Silver Light, Passion Fruit, Fresh Ring, Angel's Tear, Rusty Dagger, Star Light, 92 Silver, Earth Ring
+* Treasure (Zaback): Peasant Clothes, Passion Fruit, Life Jewel
+Advertisement. Keep scrolling for more
+Neo-Vane
+* Objective
+   * Explore the town to collect treasures and visit the nearby shops to purchase new equipment and upgrades for your party.
+   * To progress with the story, enter the cave located in the northwest section of the map.
+   * You'll encounter Ronfar and Jean around the midpoint of the cave. Continue forward until you come across a barrier—Lemina will step in to unseal it. Once it's removed, proceed deeper toward the throne room, where a boss battle awaits.
+   * After defeating the boss, head to the back room to speak with Lemina's mother. Then speak with Borgan.
+   * Leave Neo-Vane using the southern warp. Make your way back to the Zaback Mines. From there, enter the Black Dragon Cave located in the northeast corner of the final area.
+* Treasure (Vane): Luck Ring, Life Jewel, Herb
+* Treasure (Cave): Healing Ring, Clear Ring, Earth Staff, Star Light, Silver Light x2, Red Pajamas (in the Guild after the boss fight)
+Black Dragon Cave
+* Objective
+   * Like the other Dragon Caves, there's a deadly boss waiting at the end. This one is particularly tough due to its high resistance to physical attacks, so be prepared to rely more on magic to get through the fight.
+   * Once you’ve defeated the boss, step onto the platform to reach the Black Dragon. After the conversation, you’ll receive the Black Dragon Crest.
+   * Manually backtrack out of the mines and return to the Destiny. With the ship now usable again, sail southeast and disembark on the nearby landmass. There, you’ll come across a small village.
+* Treasure: Healing Nut, Lightning Staff, Angel Ring, Force Ring, Star Dagger, 312 Silver, Stardust Ring (barely visible on the right side of one of the maps), Angel's Tear, Passion Fruit, Hunter Crest, Star Light
+Raculi
+* Objective
+   * Look for Leo by the hilltop near the Athena statue.
+   * After talking to him, head to the house located in the northeast corner and find him again. Then, talk to Leo for an event scene.
+   * Talk to Leo again.
+   * Head to the World Map and make your way to the palace located in the northwest.
+* Treasure: Silver Light, Yellow Pajamas, Passion Fruit
+Serak Palace
+* Objective
+   * Navigate through the palace, which is designed with three separate floors. When you reach the large chest at the end, you'll obtain the Althena Aura.
+   * Return to the start of the palace and go to the center to enter the altar room.
+   * Talk to Mauri.
+   * When you have control over Ronfar, talk to the fake Mauri (The 4th one) and select the second option to initiate a boss fight.
+      * The boss fight will end after defeating four heads.
+   * Talk to the fake Mauri again to start another boss fight. 
+   * Then talk to Mauri by the Althena Statue.
+   * Then, go north, and before going to the cave, an event will appear. Once ready, head inside the cave.
+* Treasure: Holy Hairpin, Psycho Gauntlet, Master Helm, Miracle Clothes, Tiger Wrap, Life Jewel x2, Star Light, Silver Light
+Red Dragon Cave
+* Objective
+   * Navigate through the Red Dragon Cave.
+   * Unlike the other Dragon Fiends, there isn’t much of a gimmick to this fight. Just remember to Erase Magic whenever the fire element is on the field. Using White Dragon Protect (equip the White Dragon Crest) can also be useful whenever the boss has swirling fire at its feet.
+   * Once you reach the end, examine the crystal for an event, and you will receive the Red Dragon Crest.
+   * As you leave the cave, an event scene will take place.
+   * Return to the Destiny and head toward Althena's Fortress. Travel east and aim for the large pool of water near the center of the map, then head northwest. Once you're close enough, an event scene will trigger.
+   * Talk to the uninvited guest.
+   * Then go inside Althena's fortress.
+* Treasure: Holy Hairpin, Healing Nut, Life Jewel, Dyne's Armor, Tiger Armlet, Passion Fruit, Ogre Crest, Star Light x2, Holy Water, Water Ring, Angel's Tear x2, Shield Ring, Angel Ring
+Advertisement. Keep scrolling for more
+Althena's Fortress
+* Objective
+   * Althena's Fortress is a lengthy dungeon, but a very simple dungeon. It is divided into two parts: the fortress section and the tower section.
+   * In the fortress section, you'll see an anime cutscene part-way through. There is an Althena Statue at the beginning of the tower section.
+   * After defeating the boss at the start of the tower, navigate through the tower part of the dungeon and proceed to the final room for an event scene. There is no boss at the top of the tower.
+   * After the events at the top of the tower, talk to Lucia. Afterward, return to the Destiny helm for another event scene.
+      * You'll have to go down the tower manually, but a scene will take you through the fortress area automatically, so you don't have to backtrack yourself.
+   * After the scene on the Destiny, talk to all your friends. A long event scene will follow.
+   * After the event scenes, you will find yourself in Vane. Head over to the Magic Guild. You can talk to Ramus to buy items from him.
+   * Talk to Miria. Then look for your friends and talk to them.
+      * Jean and Lunn, outside in the northwest corner.
+      * Ronfar and Mauri in the Library.
+      * Lemina in the Cave of Trials.
+   * When you're ready to continue the story, talk to Miria to advance the plot.
+   * Once you're ready, head to the rooftop and speak with Leo. As you're about to leave, an uninvited guest will appear. Talk to him to trigger a boss fight.
+   * After defeating the boss, talk to them and choose the second option to tell him you're ready. After a long scene, you will be transported to the final dungeon.
+   * Go to the front of the ship for an event. 
+* Treasure (Fortress): Vitality Vial, Healing Nut, Holy Water, Holy Mace, Crushing Fist, Master Shield, Holy Bracelet, Aura Bandanna, Aura Robe
+* Treasure (Tower): Life Jewel, Passion Fruit, Silver Light, Angel's Tear, Spirit Talisman, Goddess Crest, Star Light, Tri-Ring
+Zophar's Keep
+* Objective
+   * The final dungeon is fairly long, but it doesn't feature the best loot. Most of the items you'll find are Silver Lights and Life Jewels. There are force fields in the dungeon that can be removed by finding a switch.
+   * There is a powerful accessory you can find called the Fiend Ring. This ring raises your defense like crazy however, you will start the fight at 1 HP. This can be dangerous for normal encounters, but can be extremely useful in boss fights if you protect yourself within the first turn and heal the person wearing the ring. 
+   * The final boss has four forms. Some general notes:.
+      * During the final battle, you'll need to exploit the White Dragon Protect ability from the crest to survive. This ability requires a lot of MP, so make sure you have Star/Silver Lights ready. It's also recommended that you have Jean equip the White Dragon Crest, as she is the fastest and will ensure that everyone gets protected in time. It's highly recommended that you're over level 50 to unlock Hiro's final ability, which will make the fight easier.
+      * The first form of the boss is pretty straightforward and isn't anything you haven't seen before. Using White Dragon Protect on the second turn can give you an upper hand. The boss can cause mute. Otherwise, use your favorite boss strategies.
+      * The second form of the boss is primarily for story -- you just need to survive 5 turns. Use White Dragon Protect and heal as needed. Also use the turns to Defend and spread your party out to set up before the third phase. 
+      * The party will be healed prior to the third phase. The third phase of the final boss is extremely tough. It's not a bad idea to have White Dragon Protect cast every turn for as long as possible. There's no reason not to just focus on damaging the head.
+      * The final phase of the fight is mostly for story. Cast Triple Strike.
+   * When you regain control, talk to Nall. 
+   * Then talk to Lucia on the balcony.
+   * Return and talk to Ruby.
+   * Head to the top of the Blue Spire to watch the ending.
+* Treasure: Silver Light x4, Fiend Ring, Life Jewel x3
+About the Epilogue
+When you save your file during the ending, you can now access the Epilogue from the main menu, which acts as a post-game story that eventually leads to the true ending. This section allows you to freely explore the world in any order you choose. There are several optional dungeons that reward you with the strongest equipment in the game, along with a chance to collect many of the remaining bromides during this segment.
+Note: You now have access to Lucia's Pendant. This item functions similarly to the White Dragon Wings in Silver Star Story, allowing you to teleport to any town or location you've previously visited. However, it does have limitations—it cannot be used inside buildings, so you'll need to step outside before activating it. Also, you'll need to revisit places in the epilogue before they show up in the pendant list. Also note, you can drive the Destiny through the Nota bridge.
+Finding Your Friends
+* Ronfar
+   * Recruitment: Find Ronfar in Raculi. He's in the house in the upper right. 
+   * Bromide (8/22): Mauri's Bromide 2 - Open the treasure behind Ronfar's house. 
+   * Bromide (9/22): Mauri's Bromide 1 - Talk to Mauri after Ronfar joins you.
+* Lemina
+   * Recruitment: Talk to Lemina in the Vane Magic Guild.
+   * Bromide (10/22): Luna's Bromide  - Head to the house on the left near the entrance. Then talk to the woman there. 
+   * Bromide (11/22): Borgan's Bromide - Talk to Borgan in the Magic Guild.
+   * PSX version Only Bromide: Borgan's Bromide X - Examine the Tapestry behind Borgan. 
+* Jean
+   * Recruitment: Talk to Jean in Madoria Carnival.
+   * Bromide (12/22): Jean's Bromide 3 - On the second map of the Carnival, purchase for 3000 Silver by talking to the guy in front. 
+   * Bromide (13/22): Jean's Bromide 4 - Treasure chest in the second map by the upper right corner.
+* Leo
+   * Recruitment: Talk to Leo at the top of Mystic Ruins.
+      * You'll basically need to go through the dungeon in the reverse direction of what you did in the story. Be sure to pick up the two bromides on the way.
+   * Bromide (14/22): Lucia's Bromide 3 - Talk to the fairy by the upper right corner in the fairy garden.
+   * Bromide (15/22): Ghaleon's Bromide - There is a chest in the room where Ghaleon first appears. 
+Side Quest
+Advertisement. Keep scrolling for more
+* Nota
+   * Rememberizer: This is a side quest that rewards you with the Rememberizer, an item that allows you to view all the anime cutscenes in the game. To begin the quest, head to Nota and go to the bridge, then enter the building to the east and speak with Julia, the woman with brown hair and a white dress. Choose the second dialogue option when prompted. Afterward, make your way to the pub on the west side of Nota and find Kyle sitting in the far left corner. Talk to him, select the second option again, and continue the conversation until he leaves. Once that's done, return to the bridge for an event.
+   * Note (About the Rememberizer): Unlike Silver Star Story, in Eternal Blue, the Rememberizer doesn't automatically unlock cutscenes as you view them throughout the game. Instead, to make the anime cutscenes playable through the Rememberizer, you’ll need to revisit the locations where the events originally triggered. When you find the right spot, a dialogue box will pop up, confirming that a scene has been unlocked.
+* Taben's Peak
+   * Bromide (16/22): Lucia's Bromide 4 - Check one of the cell rooms—inside, you'll find a chest containing the bromide.
+   * Bromide (17/22): Lucia's Bromide 2 - Talk to the baby on the balcony.
+   * Bromide (18/22): Nall's Bromide - In the room before the balcony, talk to the girl in the left room with the playground equipment. You may need to speak with her more than once.
+   * Althena's Sword: Talk to Nall.
+* Meribia
+   * Bromide (19/22): Lemina's Bromide 4 - There is a chest found on the very left side of the sewers. 
+* Horam
+   * Bromide (20/22): Jean's Bromide 1 - Head to the house just to the left of the center yin-yang symbol. Make sure Jean is in your party, then speak to the old man inside. 
+* Takkar
+   * Bromide (21/22): Mystere's Bromide - Talk to the old guy guarding the northern gate. 
+Optional Dungeons
+* Brave Labyrinth
+   * Location: This is found by going to the cave north of Horam.
+   * Description: A dungeon full of dangerous enemies and no treasure chests. There is a boss at the end, and defeating it will let you obtain the Hero's Talisman. 
+      * In the first room of the dungeon, you need to lure enemy icons to touch each of the four sword panels on the floor.
+      * In the second room, touch the statues in this order: left, right, far left, far right, right.
+      * The third room simply has some spikes that deal some damage.
+      * The boss will appear before the final chest.
+   * Main Reward: Hero's Talisman
+      * The Hero's Talisman is an accessory that gives its wearer the 'Burning Rage' ability, which raises the attack of the entire party. It's a good accessory for Lemina or Ronfar.
+* Dragon’s Nest
+   * Location: This is found by going to where Zophar's Keep was previously located. This is to the west of Azado. 
+   * Description: A dangerous dungeon spanning 9 floors, each containing a treasure. While there are no bosses to worry about in this dungeon, the regular enemy encounters can still be tough.
+   * Treasure: Goddess Hairpin, Goddess Bracelet, Nameless Sword, Dragon Shield, Sage Staff, Life Jewel, Silver Light, Chaos Armor, Gale Crest
+* Lionhead
+   * ​​​​​​Location: This is found just southeast of Neo-Vane. 
+   * Description: A lengthy dungeon is riddled with traps. For the first several floors, there’s nothing to collect. As you climb higher, you'll finally start finding treasures, culminating in a boss fight at the end. Just before the last room, you'll find the final bromide in a chest on the balcony, and if you've collected all of them up to this point, you'll unlock the Bromide Trophy.
+      * The boss is most vulnerable to Lemina's ice attacks.
+   * Treasure: Fantasy Ribbon, Miracle Bandanna, Lunn's Armlet, Holy Shield, Hiro's Bromide, Silver Light, Healing Ring, Fierce Fist
+   * Bromide (22/22): Hiro's Bromide - Found in the treasure chest on the roof before the boss room.
+* Lost Labyrinth
+   * ​​​​​​Location: This hidden dungeon is accessed by making your way through the Illusion Woods.
+   * Once you return to the area where the bathing springs are located. A new entrance here will lead to a secret dungeon that wasn't accessible earlier in the game.
+   * NOTE: Enter the room to the left of the dungeon entrance to unlock a Rememberizer scene for later.
+  
+
+   * Description: A confusing dungeon where you will be looping around until you hit the correct warp to go further up. There are no treasures in the dungeon. You want to look for the 'open' star to progress through the dungeon. The 'closed' star goes back to the previous floor. There is a boss at the end.
+      * For the boss, target the bottom boss first, as it is a healer. Then take out the rear floating enemy with physical attacks. Then take out the front knight enemy with magic attacks.
+   * Main Reward: Alex's Ocarina
+      * Alex's Ocarina plays music from the game
+Echoes of the Past
+As mentioned earlier, the Rememberizer allows you to view all previously seen anime cutscenes. However, unlike the previous game, in Lunar: Eternal Blue, you must revisit the original locations where each cutscene occurred to permanently unlock them in the Rememberizer. Some scenes may already be registered if you triggered them during the epilogue.
+To earn the Echoes of the Past trophy/achievement, you must unlock every anime cutscene except the ending. This guide will sort the scenes by location, not by event name, to avoid story spoilers and make it easier to track based on where you've been:
+Note: You can click on the names highlighted in blue for a picture of the exact location. 
+1. Automatically in the Destiny. 
+2. In the Blue Spire, head to where the Althena Statue is placed. 
+3. Top of the Blue Spire. Before the room with the rotating crystal.
+4. Go inside the bar in Larpa, where you first met Ronfar.
+5. In Larpa, check the southern part where the end of the dock is located.
+6. Found at the north end of Illusion Woods. The location where you first met Jean. (South of Takkar)
+7. Found in the bathing springs in the Illusion Woods. (Likely already unlocked if you went to the Lost Labyrinth, you just need to visit the hot spring to the left of the dungeon's entrance.) 
+8. Head to the end of the Ghost Manor (on Takkar Mountain, exit east from Takkar) where the boss was located. 
+9. In the Carnival, on the second screen. (Even though you were already here, you didn't have the Rememberizer yet when you picked up Jean.)
+10. In the Mystic Ruins, head to the room where the recorder plays. (Even though you were already here, you didn't have the Rememberizer yet when you picked up Leo.)
+11. In Taben Peaks, go through the front entrance way until the event triggers. (Should have gotten this when you picked up the bromide there)
+12. Go to the dojo on the top of Horam. Head to the backroom until the event triggers.
+13. Head to the Vane Magic Guild Rooftop.
+14. On the world map, found on the path to Zaback Mines, just of Neo-Vane, where the Destiny was temporarily sealed. Drive the Destiny there to unlock it.
+15. On the world map, head to where Pentagulia was located. (Already unlocked if you went to Dragonest.)
+16. Triggers on your way to the Dragon Ruins. It's the explorable area just south of the Dragon Ruins, called the East Desert Pass. On the cliff where you saw Leo for the first time. (Required to go to the Dragon Ruins in the next part of the guide, so be sure to pick this up.)
+17. Reach the very top of the Dragon Ruins. (The Dragon Ruins are where you started the game, but it is also one of the post-game dungeons. Required to go here in the next part of the guide.)
+18. Sluice Forest, where the springs are located. (Required to go here in the next part of the guide.)
+Advertisement. Keep scrolling for more
+Dragon Ruins
+* Objective
+   * To gain access to the final dungeon in the epilogue, you’ll need to obtain two key items: the Dragon Eyes.
+   * One of the Dragon Eyes can be obtained from the Dragon Statue seen in the introduction scene with Hiro and Ruby. To get there, head back to the area just west of Gwyn's House.
+   * Head to the top of the ruins, and there will be a boss guarding at the end.
+   * Examine the dragon statue to obtain the Right Opal Jewel.
+* Treasure: Justice Rod, Dragon Armor, Scarlet Wrap, Lion Helm, Archer Crest, Goddess Gauntlet, Silver Light
+Water Ruins
+* Objective
+   * The other dragon eye is located in the Water Ruins. You can get there by going to Sluice Forest. This is northwest of Azado. 
+   * As you arrive at the location where the springs were originally found, you’ll notice that the water has now completely drained. This change reveals a previously inaccessible path leading into the Water Ruins.
+   * Navigate through the Water Ruins, make your way until you reach the final chamber.
+      * In this dungeon, you can hit switches on the wall to lower the water level.
+   * At the end of the dungeon, you’ll face off against a Guardian. Once you’ve defeated the Guardian, proceed to the last room where you’ll find the Left Sapphire Jewel.
+* Treasure: Saint Clothes, Goddess Armor, Sage Robe, Dragon Helm, Berserker Claw, Life Jewel, Silver Light
+Star Dragon Tower
+* Objective
+   * With both Dragon Eyes in your possession, you can now unlock the entrance to the final dungeon in the epilogue.
+   * Star Dragon Tower is located at the end of Starlight Forest (East of Dalton). Once you make your way through the forest, you'll come across a dragon statue. Insert the Left Sapphire Jewel and the Right Opal Jewel into the statue to go in.
+   * There aren't any treasure chests in the final dungeon, but the dungeon is very lengthy. When you reach the top, you will fight the last boss of the epilogue.
+   * Boss is a solo boss with Hiro, so if you only have enough MP/Items to top him off before the fight that will be enough.
+   * This boss is much more straightforward compared to the main story's final boss and should be far less of a struggle. Equip a Healing Ring.
+   * After the battle, go near the green crystal to see the True Ending.
