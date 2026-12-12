@@ -1,0 +1,1379 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+		 IMPORTANT
+		The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+
+
+
+		 MAKE A COPY 
+
+
+
+
+
+		GUIDE BY	VERSION	LAST UPDATE
+		xenodusk	1.00	August 13, 2024
+
+		If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Reports
+	Game Records		Dream Eaters
+	Treasures (Sora)		Treasures (Riku)
+	Trophy Shelf
+	Collection
+	Commands		Dream Pieces
+	Spirit Recipes		Abilities
+	Battle
+	Portals (Sora)		Portals (Riku)
+	Flick Rush
+	Other
+	More Tips		Moogle Shops
+	Keyblades
+
+=== Achievements ===
+	ACHIEVEMENTS			0/55 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	Dream Drop Distance Master	Obtain all trophies. (PS4 only)
+FALSE		Gold	Record Keeper	Achieve 100% completion in Combat, Story, Items, and Game Records.
+FALSE		Silver	Star Combatant	Achieve 100% completion in Combat.
+FALSE		Silver	Storyteller	Achieve 100% completion in Story.
+FALSE		Silver	Item Collector	Achieve 100% completion in Items.
+FALSE		Silver	Level Masters	Achieve a cumulative level of 100.
+FALSE		Bronze	Droplet Magnet	Rack up 300 or more Drop Points in a single turn.
+FALSE		Bronze	Dream Dropper	Drop 100 or more times.
+FALSE		Bronze	Deft Diver	Complete a dive without taking damage
+FALSE		Bronze	Ace Diver	Perform an A-Rank dive.
+FALSE		Bronze	Loyal Customer	Make a purchase at every Moogle Shop.
+FALSE		Bronze	Command Collector	Obtain all commands.
+FALSE		Bronze	Recipe Collector	Obtain all recipes.
+FALSE		Bronze	Dream Piece Collector	Obtain all Dream Pieces.
+FALSE		Bronze	Mark of Mastery	Defeat the phantom Ursula and begin the Mark of Mastery exam.
+FALSE		Bronze	A Divided World	Complete Traverse Town as both Sora and Riku.
+FALSE		Bronze	Dark Intervention	Complete La Cité des Cloches as both Sora and Riku.
+FALSE		Bronze	Memory and Heart	Complete The Grid as both Sora and Riku.
+FALSE		Bronze	Inhabitants of the Sleeping Worlds	Complete Prankster's Paradise as both Sora and Riku.
+FALSE		Bronze	Distinct Worlds	Revisit and complete Traverse Town as both Sora and Riku.
+FALSE		Bronze	All for One, and One for All	Complete Country of the Musketeers as both Sora and Riku.
+FALSE		Bronze	A Sound Idea	Complete Symphony of Sorcery as both Sora and Riku.
+FALSE		Bronze	The Depths of Darkness	Complete The World That Never Was as both Sora and Riku.
+FALSE		Bronze	Nostalgic	View all flashbacks.
+FALSE		Silver	Flick Rush Fever	Achieve a Rush Level of 20.
+FALSE		Bronze	Medal Master	Obtain 3,000 or more medals in Flick Rush.
+FALSE		Bronze	Lucky Seven	Win a Flick Rush duel by lining up three 7s.
+FALSE		Bronze	Super Cyclist	Earn a score of 1,000 or higher on the Light Cycle.
+FALSE		Bronze	Balloon Master	Earn a score of 200 or higher in the Balloon mini-game.
+FALSE		Bronze	Water Barrel Master	Earn a score of 400 or higher in the Water Barrel mini-game.
+FALSE		Bronze	Candy Goggles Master	Earn a score of 800 or higher in the Candy Goggles mini-game.
+FALSE		Bronze	Easy as 1-2-3	Create a party with 3 Spirits.
+FALSE		Bronze	True Trainer	Use every Training Toy.
+FALSE		Bronze	Happy Campers	Create a party with 3 Spirits and make them all very happy.
+FALSE		Bronze	Kindred Spirits	Max out a Spirit's Affinity Level.
+FALSE		Bronze	Golden Egg	Breed a ★ Rank Spirit.
+FALSE		Bronze	Strongest Link	Unlock all nodes on any Spirit's Ability Link board.
+FALSE		Bronze	Lifesaver	Rescue Spirits 3 times in battle.
+FALSE		Bronze	Ability Ace	Max out and install all Support and Spirits abilities.
+FALSE		Bronze	Bull's-Eye	Defeat 5 or more enemies with a single hit in Slingshot.
+FALSE		Bronze	Sliding By	Connect 6 or more points with a single Faithline.
+FALSE		Bronze	Super Hacker	Activate all Code Break commands.
+FALSE		Bronze	Bubble Burster	Trap 6 or more enemies in Bubble Burst.
+FALSE		Bronze	Comic King	Activate all of Wonder Comic's effects at least once.
+FALSE		Bronze	Maestro	Defeat 4 or more enemies in one turn of Melody Catcher.
+FALSE		Bronze	Chain Reaction	Sever all chains with a single slash 3 times in a row using Nightmare's End or Mirage Split.
+FALSE		Bronze	Champions of All Districts	Complete all Special Portals in Traverse Town as both Sora and Riku.
+FALSE		Bronze	Champions of the Cathedral	Complete all Special Portals in La Cité des Cloches as both Sora and Riku.
+FALSE		Bronze	Champions of the Digital World	Complete all Special Portals in The Grid as both Sora and Riku.
+FALSE		Bronze	Champions of the Endless Ocean	Complete all Special Portals in Prankster's Paradise as both Sora and Riku.
+FALSE		Bronze	Champions of the Opéra House	Complete all Special Portals in Country of the Musketeers as both Sora and Riku.
+FALSE		Bronze	Champions of the Harmonic Score	Complete all Special Portals in Symphony of Sorcery as both Sora and Riku.
+FALSE		Bronze	Champions of the Dark City	Complete all Special Portals in The World That Never Was as both Sora and Riku.
+FALSE		Bronze	Brave Challengers	Complete all 7 Link Portal bonus objectives.
+FALSE		Gold	Seekers of Secrets	Complete all Secret Portals as both Sora and Riku.
+
+=== Game Records ===
+	Game Records	0/164 obtained  
+
+✓	Entry	How or where to get it
+	Link Attacks: Sora
+FALSE	Meow Wounce	Perform a Single Link Attack with one of these Spirits: Meow Wow, Flowbermeow, Meowjesty, Catanuki
+FALSE	Roll Call	Perform a Single Link Attack with one of these Spirits: Cera Terror, Drill Sye, Escarglow, Tama Sheep
+FALSE	Whirling Bronco	Perform a Single Link Attack with one of these Spirits: Cyber Yog, Yoggy Ram
+FALSE	Fly-By Knight	Perform a Single Link Attack with one of these Spirits: Eaglider, Halbird, Komory Bat, Peepsta Hoo
+FALSE	Hammer Throw	Perform a Single Link Attack with Pricklemane
+FALSE	Flame Thrower	Perform a Single Link Attack with one of these Spirits: Hebby Repp, Sudo Neku
+FALSE	Decussation	Perform a Single Link Attack with one of these Spirits: Chef Kyroo, Lord Kyroo, Ryu Dragon, Sir Kyroo
+FALSE	Poison Dash	Perform a Single Link Attack with Toximander
+FALSE	Water Blaster	Perform a Single Link Attack with one of these Spirits: Fin Fatale, Fishboné
+FALSE	Bubble Blaster	Perform a Single Link Attack with Tatsu Steed
+FALSE	Paw Groove	Perform a Single Link Attack with one of these Spirits: Necho Cat, Frootz Cat
+FALSE	Equestrian Raid	Perform a Single Link Attack with one of these Spirits: Electricorn, Pegaslick, Thunderaffe
+FALSE	Swing Fling	Perform a Single Link Attack with one of these Spirits: Kooma Panda, Majik Lapin, Me Me Bunny, Ursa Circus
+FALSE	Belly Raid	Perform a Single Link Attack with Iceguin Ace
+FALSE	Target Shot	Perform a Single Link Attack with one of these Spirits: Kab Kannon, KO Kabuto
+FALSE	Trap Shot	Perform a Single Link Attack with Staggerceps
+FALSE	Cure Sun	Perform a Single Link Attack with Wheeflower
+FALSE	Vacuum Ghost	Perform a Single Link Attack with one of these Spirits: Ghostabocky, Jestabocky
+FALSE	Berserker Bronco	Perform a Single Link Attack with one of these Spirits: Zolephant, Beatalike
+FALSE	Lucky Dice	Perform a Single Link Attack with one of these Spirits: Juggle Pup, R&R Seal
+FALSE	Fire Blaster	Perform a Single Link Attack with Tatsu Blaze
+FALSE	Poison Rain	Perform a Single Link Attack with Woeflower
+FALSE	Flame Raid	Perform a Single Link Attack with Tyranto Rex
+FALSE	Ice Raid	Perform a Single Link Attack with Skelterwild
+FALSE	Tail Groove	Perform a Single Link Attack with one of these Spirits: Drak Quack, Ducky Goose
+FALSE	Aura Raid	Perform a Single Link Attack with one of these Spirits: Aura Lion, Keeba Tiger
+FALSE	Unwind	Perform a Single Link Attack with Tubguin Ace
+FALSE	Whomperstomp	Perform a Dual Link Attack with one of the Meow Wow variants and any other Spirit
+(e.g. Meow Wow + Komory Bat)
+FALSE	Comet	Perform a Dual Link Attack with the following combinations of Spirits: Physical + Fire, Physical + Dark,
+Fire + Fire, Fire + Water, Fire + Dark (e.g. Hebby Repp + Komory Bat)
+FALSE	Unison Rush	Perform a Dual Link Attack with the following combinations of Spirits: Physical + Physical,
+Physical + Thunder, Physical + Light, Physical + Blizzard (e.g. Kooma Panda + Cyber Yog)
+FALSE	Chaos Snake	Perform a Dual Link Attack with the following combinations of Spirits: Physical + Water, Fire + Thunder, Water + Water, Dark + Dark, Dark + Blizzard (e.g. Kooma Panda + Wheeflower)
+FALSE	Prism Light	Perform a Dual Link Attack with the following combinations of Spirits: Fire + Blizzard, Water + Blizzard, Thunder + Blizzard, Light + Blizzard, Blizzard + Blizzard (e.g. Hebby Repp + Iceguin Ace)
+FALSE	Trinity Limit	Perform a Dual Link Attack with the following combinations of Spirits: Fire + Light, Water + Thunder,
+Water + Light, Light + Light, Light + Dark (e.g. Pegaslick + Komory Bat)
+FALSE	Ragnarok	Perform a Dual Link Attack with the following combinations of Spirits: Water + Dark, Thunder + Thunder, Thunder + Light, Thunder + Dark (e.g. Cyber Yog + Komory Bat)
+	Link Styles: Riku
+FALSE	Shining Hammer	Activate a Single Link Style with a Physical or Light Spirit (e.g. Meow Wow or Pegaslick)
+FALSE	Fire Raid	Activate a Single Link Style with a Fire Spirit (e.g. Hebby Repp)
+FALSE	Wavesurfer	Activate a Single Link Style with a Water or Blizzard Spirit (e.g. Wheeflower or Iceguin Ace)
+FALSE	Thunderstorm	Activate a Single Link Style with a Thunder Spirit (e.g. Cyber Yog)
+FALSE	Darkest Fears	Activate a Single Link Style with a Dark Spirit (e.g. Komory Bat)
+FALSE	Rising Wing	Activate a Dual Link Style with these combinations of Spirits: Lord Kyroo + anything, Physical/Light + Physical/Light, Physical/Light + Fire, Physical/Light + Dark, Fire + Fire, Fire + Lightning, Water + Lightning
+FALSE	Bladecharge	Activate a Dual Link Style with these combinations of Spirits: certain flying Spirits (like Komory Bat) + anything, Physical/Light + Water, Fire + Water, Water + Water, Water + Dark 
+FALSE	Ghost Drive	Activate a Dual Link Style with these combinations of Spirits: Ghostabocky + anything, Physical/Light + Lightning, Fire + Dark, Lightning + Lightning, Lightning + Dark, Dark + Dark 
+	Reality Shifts
+FALSE	Slingshot	Traverse Town
+FALSE	Faithline	La Cité des Cloches
+FALSE	Bubble Burst	Prankster's Paradise
+FALSE	Code Break	The Grid
+FALSE	Wonder Comic	Country of the Musketeers
+FALSE	Melody Catcher	Symphony of Sorcery
+FALSE	Nightmare's End	The World That Never Was (Sora)
+FALSE	Mirage Split	The World That Never Was (Riku)
+	Flowmotion
+FALSE	Kick Dive	Press the attack button after a wall kick to perform a spinning attack
+FALSE	Shock Dive	Press the attack button after a jump to generate a shockwave with a diving attack
+FALSE	Sliding Dive	Press the attack button while sliding through a rail to perform a teleport attack
+FALSE	Buzz Saw	Press the attack button while spinning on a vertical pole to perform a spin attack
+FALSE	Blow-Off	Press the attack button while spinning on a large foe to throw it against other enemies
+FALSE	Wheel Rush	Press the attack button while spinning on an horizontal pole to throw yourself towards the enemy
+	Dive Mode: Sora
+FALSE	Traverse Town	Rank A requirement: 750,000 points or higher
+FALSE	La Cité des Cloches	Rank A requirement: 1,200,000 points or higher
+FALSE	Prankster's Paradise	Rank A requirement: 30,000 points or higher
+FALSE	The Grid	Rank A requirement: 100,000 points or higher
+FALSE	Country of the Musketeers	Rank A requirement: 650,000 points or higher
+FALSE	Symphony of Sorcery	Rank A requirement: 1,000,000 points or higher
+FALSE	The World That Never Was	Rank A requirement: 140,000 points or higher
+FALSE	Ending	-
+	Dive Mode: Riku
+FALSE	Traverse Town	Rank A requirement: 420,000 points or higher
+FALSE	La Cité des Cloches	Rank A requirement: 140,000 points or higher
+FALSE	Prankster's Paradise	Rank A requirement: 400,000 points or higher
+FALSE	The Grid	Rank A requirement: 30,000 points or higher
+FALSE	Country of the Musketeers	Rank A requirement: 100,000 points or higher
+FALSE	Symphony of Sorcery	Rank A requirement: 800,000 points or higher
+FALSE	The World That Never Was	Rank A requirement: 1,000,000 points or higher
+	Mini-games
+FALSE	Light Cycle	The Grid (Riku) - Target score: 1,000 points or higher
+FALSE	Balloon	See Treasures - Target score: 200 points or higher
+FALSE	Water Barrel	See Treasures - Target score: 400 points or higher
+FALSE	Candy Goggles	See Treasures - Target score: 800 points or higher
+	Link Portals: Traverse Town (Sora)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: Traverse Town (Riku)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: La Cité des Cloches (Sora)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: La Cité des Cloches (Riku)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: Prankster's Paradise (Sora)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: Prankster's Paradise (Riku)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: The Grid (Sora)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: The Grid (Riku)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: Country of the Musketeers (Sora)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: Country of the Musketeers (Riku)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: Symphony of Sorcery (Sora)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+FALSE	Secret Portal	See Portals (Sora) and Portals (Riku)
+	Link Portals: Symphony of Sorcery (Riku)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 4	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 5	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 6	See Portals (Sora) and Portals (Riku)
+	Link Portals: The World That Never Was (Sora)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+	Link Portals: The World That Never Was (Riku)
+FALSE	Special Portal 1	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 2	See Portals (Sora) and Portals (Riku)
+FALSE	Special Portal 3	See Portals (Sora) and Portals (Riku)
+
+=== Dream Eaters ===
+	Dream Eaters				0/128 completed  
+
+To learn how to get all Spirits, please check their respective Recipes.
+✓	Dream Eater	Spirit	Nightmare	Rare	Location
+FALSE	Meow Wow	FALSE	FALSE	FALSE	Nightmare: Traverse Town, La Cité des Cloches
+Rare N.: Special Portals in Traverse Town, The Grid
+FALSE	Tama Sheep	FALSE	FALSE	FALSE	Nightmare: Traverse Town, La Cité des Cloches
+Rare Nightmare: Special Portal in Traverse Town
+FALSE	Yoggy Ram	FALSE	FALSE	FALSE	Nightmare: Traverse Town, La Cité des Cloches
+Rare Nightmare: Special Portal in The Grid
+FALSE	Komory Bat	FALSE	FALSE	-	Nightmare: Traverse Town, La Cité des Cloches
+FALSE	Pricklemane	FALSE	FALSE	-	Nightmare: Traverse Town, La Cité des Cloches
+FALSE	Hebby Repp	FALSE	FALSE	-	Nightmare: Traverse Town, La Cité des Cloches
+FALSE	Sir Kyroo	FALSE	FALSE	-	Nightmare: Prankster's Paradise, Country of the Musketeers
+FALSE	Toximander	FALSE	FALSE	-	Nightmare: La Cité des Cloches, Country of the Musketeers
+FALSE	Fin Fatale	FALSE	FALSE	-	Nightmare: Prankster's Paradise, Symphony of Sorcery
+FALSE	Tatsu Steed	FALSE	FALSE	-	Nightmare: Prankster's Paradise, Symphony of Sorcery
+FALSE	Necho Cat	FALSE	FALSE	FALSE	Nightmare: Traverse Town, La Cité des Cloches
+Rare Nightmare: Special Portal in La Cité des Cloches
+FALSE	Thunderaffe	FALSE	FALSE	FALSE	Nightmare: Symphony of Sorcery, The World That Never Was
+Rare Nightmare: Special Portal in The World That Never Was
+FALSE	Kooma Panda	FALSE	FALSE	FALSE	Nightmare: Traverse Town, La Cité des Cloches
+Rare N.: Special Portals in Traverse Town, Prankster's Paradise
+FALSE	Pegaslick	FALSE	FALSE	FALSE	Nightmare: Symphony of Sorcery, The World That Never Was
+Rare Nightmare: Special Portal in Symphony of Sorcery
+FALSE	Iceguin Ace	FALSE	FALSE	FALSE	Nightmare: Prankster's Paradise, Country of the Musketeers
+Rare Nightmare: Special Portal in Prankster's Paradise
+FALSE	Peepsta Hoo	FALSE	FALSE	-	Nightmare: The Grid, Country of the Musketeers
+FALSE	Escarglow	FALSE	FALSE	-	Nightmare: The Grid, Symphony of Sorcery
+FALSE	KO Kabuto	FALSE	FALSE	FALSE	Nightmare: The Grid, Country of the Musketeers
+Rare Nightmare: Special Portal in The Grid
+FALSE	Wheeflower	FALSE	FALSE	-	Nightmare: La Cité des Cloches
+FALSE	Ghostabocky	FALSE	FALSE	FALSE	Nightmare: Symphony of Sorcery, The World That Never Was
+Rare Nightmare: Special Portal in Symphony of Sorcery
+FALSE	Zolephant	FALSE	FALSE	FALSE	Nightmare: La Cité des Cloches, Country of the Musketeers
+Rare Nightmare: Special Portal in La Cité des Cloches
+FALSE	Juggle Pup	FALSE	FALSE	FALSE	Nightmare: Prankster's Paradise, Symphony of Sorcery
+Rare Nightmare: Special Portal in Prankster's Paradise
+FALSE	Halbird	FALSE	FALSE	FALSE	Nightmare: The Grid, Country of the Musketeers
+Rare Nightmare: Special Portal in Country of the Musketeers
+FALSE	Staggerceps	FALSE	FALSE	-	Nightmare: Country of the Musketeers, Symphony of Sorcery
+FALSE	Fishboné	FALSE	FALSE	-	Nightmare: Country of the Musketeers, Symphony of Sorcery
+FALSE	Flowbermeow	FALSE	FALSE	-	Nightmare: Special Portals in Traverse Town, Prankster's Paradise
+FALSE	Cyber Yog	FALSE	FALSE	-	Nightmare: The Grid
+FALSE	Chef Kyroo	FALSE	FALSE	-	Nightmare: Country of the Musketeers, Symphony of Sorcery
+FALSE	Lord Kyroo	FALSE	FALSE	-	Nightmare: Special Portal in Prankster's Paradise
+FALSE	Tatsu Blaze	FALSE	FALSE	-	Nightmare: Traverse Town, Country of the Musketeers
+FALSE	Electricorn	FALSE	FALSE	-	Nightmare: Symphony of Sorcery, The World That Never Was
+FALSE	Woeflower	FALSE	FALSE	-	Nightmare: La Cité des Cloches, Symphony of Sorcery
+FALSE	Jestabocky	FALSE	FALSE	-	Nightmare: Prankster's Paradise, Country of the Musketeers
+FALSE	Eaglider	FALSE	FALSE	-	Nightmare: The Grid, The World That Never Was
+FALSE	Me Me Bunny	FALSE	FALSE	FALSE	Nightmare: Country of the Musketeers
+Rare Nightmare: Special Portal in Country of the Musketeers
+FALSE	Drill Sye	FALSE	FALSE	FALSE	Nightmare: La Cité des Cloches, Traverse Town (2nd visit)
+Rare Nightmare: Special Portal in La Cité des Cloches
+FALSE	Tyranto Rex	FALSE	FALSE	FALSE	Nightmare: Country of the Musketeers
+Rare Nightmare: Special Portal in Country of the Musketeers
+FALSE	Majik Lapin	FALSE	FALSE	-	Nightmare: The World That Never Was
+FALSE	Cera Terror	FALSE	FALSE	-	Nightmare: Traverse Town (2nd visit), The World That Never Was
+FALSE	Skelterwild	FALSE	FALSE	-	Nightmare: The World That Never Was
+FALSE	Ducky Goose	FALSE	FALSE	FALSE	Nightmare: Country of the Musketeers
+Rare Nightmare: Special Portal in Country of the Musketeers
+FALSE	Aura Lion	FALSE	FALSE	FALSE	Nightmare: Country of the Musketeers
+Rare Nightmare: Special Portal in Country of the Musketeers
+FALSE	Ryu Dragon	FALSE	FALSE	FALSE	Nightmare: Symphony of Sorcery, The World That Never Was
+Rare Nightmare: Special Portal in Symphony of Sorcery
+FALSE	Drak Quack	FALSE	FALSE	-	Nightmare: The World That Never Was
+FALSE	Keeba Tiger	FALSE	FALSE	-	Nightmare: The World That Never Was
+FALSE	Meowjesty	FALSE	-	-	-
+FALSE	Sudo Neku	FALSE	-	-	-
+FALSE	Frootz Cat	FALSE	-	-	-
+FALSE	Ursa Circus	FALSE	-	-	-
+FALSE	Kab Kannon	FALSE	-	-	-
+FALSE	R & R Seal	FALSE	-	-	-
+FALSE	Catanuki	FALSE	-	-	-
+FALSE	Beatalike	FALSE	-	-	-
+FALSE	Tubguin Ace	FALSE	-	-	-
+FALSE	Spellican	-	FALSE	-	Story boss
+FALSE	Commantis	-	FALSE	-	Story boss
+FALSE	Char Clawbster	-	FALSE	-	Story boss
+FALSE	Chill Clawbster	-	FALSE	-	Story boss
+FALSE	Hockomonkey	-	FALSE	-	Story boss
+FALSE	Holey Moley	-	FALSE	-	Story boss
+FALSE	Wargoyle	-	FALSE	-	Story boss
+FALSE	Brawlamari	-	FALSE	-	Dive boss
+FALSE	Queen Buzzerfly	-	FALSE	-	Dive boss
+FALSE	Anti Black Coat	-	FALSE	-	Story boss
+
+=== Recipes ===
+	Recipe Collector			0/54 obtained  
+
+To see how to get each ingredient, please check the Dream Pieces section.
+✓	Spirit	Ingredient 1	Ingredient 2	How to get it
+FALSE	Meow Wow	Rampant Figment x3	Vibrant Figment x2	Story progression (Traverse Town, Sora)
+FALSE	Tama Sheep	Vibrant Figment x3	Troubling Figment x2	Special Portal 3 in Traverse Town (Riku)
+ Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Yoggy Ram	Dulcet Figment x2	Grim Figment x3	Treasure Chest in Traverse Town (Riku)
+FALSE	Komory Bat	Rampant Figment x2	Troubling Figment x3	Story progression (Traverse Town, Riku)
+FALSE	Pricklemane	Rampant Figment x2	Intrepid Figment x2	 Purchase from the Moogle Shop
+FALSE	Hebby Repp	Intrepid Figment x3	Noble Figment x2	Purchase from the Moogle Shop
+FALSE	Sir Kyroo	Noble Fancy x3	Grim Figment x4	Treasure Chest in Prankster's Paradise (Riku)
+FALSE	Toximander	Vibrant Figment x6	Troubling Figment x5	Treasure Chest in La Cité des Cloches (Sora)
+FALSE	Fin Fatale	Rampant Fancy x3	Noble Figment x3	 Purchase from the Moogle Shop after reaching Shop Lv. 2
+FALSE	Tatsu Steed	Lofty Figment x3	Wondrous Figment x3	Treasure Chest in Prankster's Paradise (Sora)
+FALSE	Necho Cat	Rampant Figment x6	Dulcet Fancy x3	Special Portal 3 in La Cité des Cloches (Riku)
+ Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Thunderaffe	Fleeting Fancy x5	Noble Fancy x7	Special Portal 4 in Traverse Town (Sora)
+ Purchase from the Medal Shop after reaching Shop Lv. 4
+FALSE	Kooma Panda	Intrepid Figment x5	Vibrant Fancy x3	Special Portal 1 in Traverse Town (Sora)
+ Purchase from the Medal Shop
+FALSE	Pegaslick	Lofty Fancy x3	Dulcet Fancy x4	Special Portal 1 in Symphony of Sorcery (Sora)
+ Purchase from the Medal Shop after reaching Shop Lv. 5
+FALSE	Iceguin Ace	Lofty Fancy x4	Rampant Fantasy x2	Special Portal 1 in Prankster's Paradise (Sora)
+ Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Peepsta Hoo	Dulcet Figment x3	Wondrous Figment x3	Treasure Chest in The Grid (Riku)
+FALSE	Escarglow	Fleeting Figment x3	Grim Figment x4	 Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	KO Kabuto	Rampant Figment x6	Noble Fancy x3	 Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Wheeflower	Lofty Figment x3	Rampant Figment x4	Treasure Chest in La Cité des Cloches (Sora)
+FALSE	Ghostabocky	Dulcet Figment x5	Wondrous Fantasy x3	Special Portal 2 in Symphony of Sorcery (Riku)
+FALSE	Zolephant	Dulcet Fancy x4	Malleable Fantasy x1	Story progression (La Cité des Cloches, Sora)
+FALSE	Juggle Pup	Vibrant Fantasy x2	Wondrous Fancy x4	Special Portal 3 in Prankster's Paradise (Riku)
+ Purchase from the Medal Shop after reaching Shop Lv. 2
+FALSE	Halbird	Lofty Fancy x4	Epic Fantasy x1	Special Portal 2 in Country of the Musketeers (Sora)
+ Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Staggerceps	Fleeting Figment x4	Grim Fancy x3	Treasure Chest in Country of the Musketeers (Riku)
+FALSE	Fishboné	Rampant Figment x6	Wondrous Fancy x3	 Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Flowbermeow	Fleeting Fantasy x2	Malleable Fantasy x3	Special Portal 2 in Traverse Town (Riku)
+FALSE	Cyber Yog	Noble Fancy x3	Grim Figment x4	Treasure Chest in The Grid (Sora)
+FALSE	Chef Kyroo	Noble Fancy x3	Wondrous Fancy x3	Treasure Chest in Country of the Musketeers (Sora)
+FALSE	Lord Kyroo	Brilliant Fantasy x2	Noble Fancy x5	Defeat the Rare Lord Kyroo
+FALSE	Tatsu Blaze	Rampant Fancy x3	Grim Fancy x3	 Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Electricorn	Fleeting Fantasy x2	Lofty Fancy x4	Treasure Chest in Symphony of Sorcery (Sora)
+FALSE	Woeflower	Lofty Fancy x3	Troubling Fancy x3	 Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Jestabocky	Rampant Figment x4	Vibrant Fancy x3	Story progression (Prankster's Paradise, Sora)
+FALSE	Eaglider	Prickly Fantasy x1	Grim Fancy x3	Treasure Chest in The Grid (Sora)
+FALSE	Me Me Bunny	Rampant Figment x6	Intrepid Fancy x3	 Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Drill Sye	Intrepid Fancy x5	Noble Fantasy x2	Special Portal 2 in La Cité des Cloches (Sora)
+ Purchase from the Medal Shop
+FALSE	Tyranto Rex	Epic Fantasy x1	Intrepid Fantasy x3	Story progression (Country of the Musketeers, Sora)
+FALSE	Majik Lapin	Dulcet Fantasy x2	Troubling Figment x8	Purchase from the Medal Shop after reaching Shop Lv. 6
+FALSE	Cera Terror	Intrepid Figment x8	Grim Fantasy x4	Story progression (Traverse Town 2nd visit, Riku)
+FALSE	Skelterwild	Wild Fantasy x2	Brilliant Fantasy x1	Treasure Chest in The World That Never Was (Riku)
+FALSE	Ducky Goose	Dulcet Fancy x3	Vibrant Fancy x3	Treasure Chest in Country of the Musketeers (Riku)
+FALSE	Aura Lion	Intrepid Fantasy x3	Noble Fantasy x3	Special Portal 1 in Country of the Musketeers (Riku)
+ Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Ryu Dragon	Lofty Fancy x3	Brilliant Fantasy x2	Treasure Chest in Symphony of Sorcery (Riku)
+FALSE	Drak Quack	Vibrant Fancy x4	Wondrous Fantasy x3	Treasure Chest in The World That Never Was (Sora)
+FALSE	Keeba Tiger	Prickly Fantasy x1	Savage Fantasy x2	Treasure Chest in The World That Never Was (Riku)
+FALSE	Meowjesty	Rampant Fantasy x2	Malleable Fantasy x1	Purchase from the Medal Shop for 2000 medals after reaching Rank 20 in Flick Rush
+FALSE	Sudo Neku	Wild Fantasy x1	Noble Fantasy x2	Purchase from the Medal Shop for 2000 medals after reaching Rank 20 in Flick Rush
+FALSE	Frootz Cat	Wondrous Fancy x4	Grim Fantasy x5	Purchase from the Moogle Shop
+FALSE	Ursa Circus	Epic Fantasy x1	Intrepid Fantasy x3	Purchase from the Medal Shop for 2000 medals after reaching Rank 20 in Flick Rush
+FALSE	Kab Kannon	Grim Figment x4	Noble Fantasy x3	 Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	R & R Seal	Wondrous Figment x6	Vibrant Fantasy x2	 Purchase from the Moogle Shop after reaching Shop Lv. 2
+FALSE	Catanuki	Rampant Fancy x4	Vibrant Fantasy x4	Treasure Chest in La Cité des Cloches (Sora)
+FALSE	Beatalike	Intrepid Fantasy x3	Noble Figment x6	 Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Tubguin Ace	Lofty Fancy x3	Vibrant Fancy x3	 Purchase from the Moogle Shop after reaching Shop Lv. 2
+
+=== Dream Pieces ===
+	Dream Pieces	0/37 obtained  
+
+✓	Ingredient	How to get it
+FALSE	Brilliant Fantasy	Special Portals 1-3 in The World That Never Was  (Riku)
+FALSE	Charming Fantasy	Special Portals 4-6 in Traverse Town, La Cité des Cloches and The Grid (Riku)
+FALSE	Dulcet Figment	Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Dulcet Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Dulcet Fantasy	Special Portals 1-3 in La Cité des Cloches and The Grid (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 8 (Bargain Day)
+FALSE	Epic Fantasy	Special Portals 4-6 in Prankster's Paradise and Country of the Musketeers (Riku)
+FALSE	Fleeting Figment	Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Fleeting Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Fleeting Fantasy	Special Portals 1-3 in Symphony of Sorcery and Country of the Musketeers (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 7 (Bargain Day)
+FALSE	Grim Figment	Purchase from the Moogle Shop after reaching Shop Lv. 2
+FALSE	Grim Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Grim Fantasy	Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Intrepid Figment	Purchase from the Moogle Shop after reaching Shop Lv. 2
+FALSE	Intrepid Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Intrepid Fantasy	Special Portals 1-3 in Symphony of Sorcery (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 8 (Bargain Day)
+FALSE	Lofty Figment	Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Lofty Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Lofty Fantasy	Special Portals 1-3 in La Cité des Cloches and The Grid (Sora)
+FALSE	Malleable Fantasy	Special Portals 4-6 in Traverse Town, La Cité des Cloches and The Grid (Sora)
+FALSE	Noble Figment	Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Noble Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Noble Fantasy	Special Portals 1-3 in La Cité des Cloches and The Grid (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 5 (Bargain Day)
+FALSE	Prickly Fantasy	Special Portals 4-6 in Prankster's Paradise and Country of the Musketeers (Sora)
+FALSE	Rampant Figment	Purchase from the Moogle Shop
+FALSE	Rampant Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Rampant Fantasy	Special Portals 1-3 in Traverse Town (Sora)
+Purchase from the Moogle Shop (Bargain Day)
+FALSE	Savage Fantasy	Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Troubling Figment	Purchase from the Moogle Shop
+FALSE	Troubling Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Troubling Fantasy	Special Portals 1-3 in Traverse Town (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 2 (Bargain Day)
+FALSE	Vibrant Figment	Purchase from the Moogle Shop
+FALSE	Vibrant Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Vibrant Fantasy	Special Portals 1-3 in Traverse Town (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 2 (Bargain Day)
+FALSE	Wild Fantasy	Special Portals 1-3 in The World That Never Was  (Sora)
+FALSE	Wondrous Figment	Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Wondrous Fancy	Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Wondrous Fantasy	Purchase from the Moogle Shop after reaching Shop Lv. 8
+
+=== Abilities ===
+	Abilities		0/15 obtained  
+
+✓	Ability	Max Amount	Link Board availability
+	Stats
+FALSE	HP Boost	5	R & R Seal, Zolephant, Cera Terror, Keeba Tiger, Skelterwild, Tama Sheep, Wheeflower, Yoggy Ram, and more
+FALSE	Fire Boost	3	Hebby Repp, Tyranto Rex, Chef Kyroo, Peepsta Hoo, Ryu Dragon, Tatsu Blaze, Sudo Neku, Yoggy Ram, and more
+FALSE	Blizzard Boost	3	Iceguin Ace, Skelterwild, Peepsta Hoo, Tatsu Steed, Juggle Pup, Sudo Neku
+FALSE	Thunder Boost	3	Cyber Yog, Necho Cat, Thunderaffe, Lord Kyroo, Peepsta Hoo, Sudo Neku, Electricorn, Frootz Cat
+FALSE	Water Boost	3	Fin Fatale, Fishboné, Sir Kyroo, Zolephant
+FALSE	Cure Boost	3	Sir Kyroo, Lord Kyroo, Wheeflower, Aura Lion, Electricorn, Iceguin Ace, Zolephant
+FALSE	Item Boost	3	Chef Kyroo, Drak Quack, Ducky Goose, Escarglow, Juggle Pup, Kooma Panda, Ursa Circus, Drill Sye, Meow Wow, Pricklemane
+FALSE	Attack Haste	5	Frootz Cat, Thunderaffe, Ursa Circus, Eaglider, Electricorn, Flowbermeow, Halbird, Keeba Tiger, Meow Wow, Sir Kyroo, Toximander, and more
+FALSE	Magic Haste	5	Frootz Cat, Majik Lapin, Flowbermeow, Halbird, Necho Cat, Pegaslick, Sudo Neku, Meow Wow, Toximander, and more
+FALSE	Attack Boost	3	Keeba Tiger, Tyranto Rex, Ursa Circus, Sir Kyroo, Staggerceps, Tatsu Blaze, Toximander, and more
+FALSE	Magic Boost	3	Majik Lapin, Sudo Neku, Peepsta Hoo, R & R Seal, Sir Kyroo, Tama Sheep, Woeflower, and more
+FALSE	Defense Boost	3	Kab Kannon, KO Kabuto, Skelterwild, Pricklemane, R & R Seal, Staggerceps, Tama Sheep, and more
+FALSE	Fire Screen	5	Yoggy Ram, Hebby Repp, Chef Kyroo, Eaglider, Escarglow, Kab Kannon, KO Kabuto, Tatsu Blaze, Tyranto Rex, Pricklemane
+FALSE	Blizzard Screen	5	Juggle Pup, KO Kabuto, Tatsu Steed, Escarglow, Iceguin Ace, Kab Kannon, Majik Lapin, Ducky Goose
+FALSE	Thunder Screen	5	Jestabocky, KO Kabuto, Cyber Yog, Kab Kannon, Thunderaffe, Escarglow
+FALSE	Water Screen	5	Sir Kyroo, Wheeflower, Zolephant, Escarglow, Kab Kannon, Tama Sheep, Fin Fatale
+FALSE	Dark Screen	5	Ghostabocky, Staggerceps, Fishboné, Komory Bat, Toximander, Woeflower, Escarglow, Majik Lapin, Me Me Bunny, Meowjesty
+FALSE	Light Screen	5	Pegaslick, Aura Lion, Flowbermeow, Staggerceps, Escarglow, Me Me Bunny, Meow Wow, Meowjesty
+FALSE	Mini Block	1	Cera Terror, Drill Sye, Kooma Panda, R & R Seal, Toximander
+FALSE	Blindness Block	1	Ghostabocky, Iceguin Ace, Jestabocky, Kooma Panda, Peepsta Hoo, Toximander, Ursa Circus, Woeflower
+FALSE	Confusion Block	1	Cyber Yog, Electricorn, Komory Bat, Kooma Panda, Meow Wow, Necho Cat, Peepsta Hoo, R & R Seal, Tatsu Steed, Toximander
+FALSE	Bind Block	1	 	Eaglider, Kooma Panda, Meowjesty, Peepsta Hoo, R & R Seal, Tatsu Blaze, Tatsu Steed, Toximander, Wheeflower, Yoggy Ram
+FALSE	Poison Block	1	Drill Sye, Fishboné, Meow Wow, Peepsta Hoo, Pricklemane, R & R Seal, Skelterwild, Toximander
+FALSE	Slow Block	1	Drill Sye, Eaglider, Fin Fatale, Ghostabocky, Hebby Repp, Me Me Bunny, R & R Seal, Sudo Neku, Tama Sheep, Thunderaffe
+FALSE	Sleep Block	1	Cera Terror, Fin Fatale, Keeba Tiger, Necho Cat, Pricklemane, Tama Sheep, Ursa Circus, Wheeflower
+FALSE	Stop Block	1	Drill Sye, Halbird, Iceguin Ace, Majik Lapin, Pricklemane, Sir Kyroo, Tama Sheep
+FALSE	Reload Boost	1	Drak Quack, Flowbermeow, Frootz Cat, Kab Kannon, KO Kabuto, Ryu Dragon, Skelterwild, Sudo Neku
+FALSE	Defender	1	Cera Terror, Drak Quack, Escarglow, Kab Kannon, Lord Kyroo, Me Me Bunny, Staggerceps, Ursa Circus
+	Support
+FALSE	Combo Plus	3	Kooma Panda, Lord Kyroo, Me Me Bunny, Pricklemane, Ryu Dragon, Staggerceps, Sir Kyroo
+FALSE	Air Combo Plus	3	Halbird, Chef Kyroo, Eaglider, Pegaslick
+FALSE	Combo Master	1	Lord Kyroo, Ryu Dragon
+FALSE	EXP Boost	1	Cera Terror, Drill Sye, Keeba Tiger
+FALSE	EXP Walker	1	         Skelterwild
+FALSE	EXP Zero	1	Received by default (Proud and Critical mode only)
+FALSE	Damage Syphon	1	Ducky Goose, Thunderaffe, Ursa Circus
+FALSE	Second Chance	1	 	Aura Lion, Escarglow, Meowjesty, R & R Seal, Zolephant
+FALSE	Once More	1	Drak Quack, Flowbermeow, Tyranto Rex
+FALSE	Scan	1	Received by default
+FALSE	Leaf Bracer	1	Aura Lion, Electricorn, Fishboné, Juggle Pup, Meow Wow
+FALSE	Treasure Magnet	5	Cyber Yog, Drak Quack, Ducky Goose, Ghostabocky, Jestabocky, Toximander, Woeflower, Yoggy Ram
+	Spirit
+FALSE	Link Critical	1	Meow Wow
+FALSE	Support Boost	3	Ducky Goose, Electricorn, Fin Fatale, Frootz Cat, Necho Cat, Peepsta Hoo, Tama Sheep, Tatsu Blaze
+FALSE	Waking Dream	1	Komory Bat
+
+=== Commands ===
+	Commands		0/124 obtained  
+
+This is not a complete list with all options. If you want to know other ways to obtain these commands, I recommend checking the KHWiki.
+✓	Reward	Character	How to get it
+	Attack
+FALSE	Quick Blitz	Sora & Riku	Received by default
+Purchase from the Moogle Shop
+FALSE	Blizzard Edge	Sora & Riku	Treasure chest in Traverse Town (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Dark Break	Riku	Ability Link: Fishboné and Cera Terror
+Purchase as Drop Bonus after reaching Shop Lv. 5
+FALSE	Slot Edge	Sora	Ability Link: Sudo Neku and Juggle Pup
+Purchase from the Medal Shop
+FALSE	Blitz	Sora	Ability Link: Ursa Circus, Sir Kyroo and more
+Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Meteor Crash	Riku	Ability Link: Tatsu Blaze, Ryu Dragon and Tyranto Rex
+FALSE	Spark Dive	Sora & Riku	Dive A-Rank reward in Traverse Town (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Poison Dive	Sora & Riku	Ability Link: Fishboné, Toximander and Woeflower
+FALSE	Drain Dive	Sora & Riku	Ability Link: Komory Bat and Woeflower
+Purchase from the Medal Shop
+FALSE	Sliding Dash	Sora & Riku	Received by default
+Purchase from the Moogle Shop
+FALSE	Thunder Dash	Sora & Riku	Treasure chest in La Cité des Cloches (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Sonic Blade	Sora	Treasure chest in Country of the Musketeers (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Dark Aura	Riku	Ability Link: Ghostabocky and Keeba Tiger
+FALSE	Zantetsuken	Riku	Ability Link: Staggerceps, Cera Terror and more
+FALSE	Strike Raid	Sora & Riku	Treasure chest in Traverse Town (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Spark Raid	Sora & Riku	Treasure chest in The World That Never Was (Riku)
+FALSE	Circle Raid	Sora & Riku	Treasure chest in The Grid (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Aerial Slam	Sora & Riku	Treasure chest in Prankster's Paradise (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Ars Arcanum	Sora	Treasure chest in The World That Never Was (Sora)
+FALSE	Dark Splicer	Riku	Treasure chest in The World That Never Was (Riku)
+FALSE	Gravity Strike	Sora & Riku	Treasure chest in The Grid (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Confusing Strike	Sora & Riku	Ability Link: Komory Bat
+Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Tornado Strike	Sora & Riku	Treasure chest in Country of the Musketeers (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Prism Windmill	Sora & Riku	Treasure chest in Symphony of Sorcery (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Timestorm	Sora & Riku	Ability Link: Halbird
+Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Fire Windmill	Sora & Riku	Treasure chest in La Cité des Cloches (Sora)
+Purchase from the Medal Shop
+FALSE	Icebreaker	Sora & Riku	Ability Link: KO Kabuto
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Shadowbreaker	Sora & Riku	Treasure chest in Country of the Musketeers (Riku)
+FALSE	Magnet Spiral	Sora & Riku	Ability Link: Zolephant
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Salvation	Sora	Treasure chest in The World That Never Was (Sora)
+FALSE	Limit Storm	Riku	Ability Link: Skelterwild and Aura Lion
+Purchase from the Medal Shop after reaching Shop Lv. 5
+FALSE	Collision Magnet	Sora & Riku	Treasure chest in Prankster's Paradise (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Sacrifice	Riku	Ability Link: Keeba Tiger and Aura Lion
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Break Time	Sora	Ability Link: Halbird and Me Me Bunny
+	Magic
+FALSE	Fire	Sora & Riku	Received by default
+Purchase from the Moogle Shop
+FALSE	Fira	Sora & Riku	Treasure chest in La Cité des Cloches (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Firaga	Sora & Riku	Treasure chest in Country of the Musketeers (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Dark Firaga	Riku	Ability Link: Tubguin Ace and Kab Kannon
+Purchase as Drop Bonus after reaching Shop Lv. 7
+FALSE	Firaga Burst	Sora & Riku	Ability Link: Eaglider, Tyranto Rex and more
+Purchase from the Medal Shop after reaching Shop Lv. 8
+FALSE	Mega Flare	Sora & Riku	Ability Link: Ryu Dragon and Tyranto Rex
+FALSE	Blizzard	Sora & Riku	Received by default
+Purchase from the Moogle Shop
+FALSE	Blizzara	Sora & Riku	Treasure chest in Prankster's Paradise (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Blizzaga	Sora & Riku	Treasure chest in Country of the Musketeers (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Icicle Splitter	Sora & Riku	Ability Link: Iceguin Ace
+FALSE	Deep Freeze	Sora & Riku	Ability Link: Majik Lapin and Skelterwild
+Purchase from the Medal Shop after reaching Shop Lv. 5
+FALSE	Ice Barrage	Sora & Riku	Treasure chest in Symphony of Sorcery (Riku)
+FALSE	Thunder	Sora & Riku	Treasure chest in Traverse Town (Riku)
+Purchase from the Moogle Shop
+FALSE	Thundara	Sora & Riku	Treasure chest in The Grid (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Thundaga	Sora & Riku	Ability Link: Cyber Yog and Thunderaffe
+Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Triple Plasma	Sora & Riku	Treasure chest in Symphony of Sorcery (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Cure	Sora & Riku	Ability Link: Meow Wow
+Purchase from the Moogle Shop after reaching Shop Lv. 2
+FALSE	Cura	Sora & Riku	Ability Link: Chef Kyroo, Meow Wow and more
+Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Curaga	Sora & Riku	Treasure chest in The World That Never Was (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Esuna	Sora & Riku	Ability Link: Wheeflower and Yoggy Ram
+Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Zero Gravity	Sora & Riku	Ability Link: Komory Bat and Fin Fatale
+Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Zero Gravira	Sora & Riku	Treasure chest in Prankster's Paradise (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Zero Graviga	Sora & Riku	Dive A-Rank reward in Country of the Musketeers (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Zero Graviza	Sora & Riku	Treasure chest in Symphony of Sorcery (Riku)
+FALSE	Balloon	Sora & Riku	Treasure chest in Traverse Town (Sora)
+Purchase from the Moogle Shop
+FALSE	Balloonra	Sora & Riku	Treasure chest in The Grid (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Balloonga	Sora & Riku	Ability Link: Juggle Pup and R & R Seal
+Purchase from the Medal Shop after reaching Shop Lv. 5
+FALSE	Spark	Sora	Treasure chest in Traverse Town (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Sparkra	Sora	Treasure chest in La Cité des Cloches (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Sparkga	Sora	Treasure chest in Country of the Musketeers (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Faith	Sora	Ability Link: Aura Lion and Flowbermeow
+FALSE	Tornado	Sora	Treasure chest in Symphony of Sorcery (Sora)
+FALSE	Meteor	Riku	Dive A-Rank reward in The World That Never Was
+FALSE	Mini	Sora & Riku	Treasure chest in Prankster's Paradise (Riku)
+Purchase from the Medal Shop
+FALSE	Blackout	Sora & Riku	Ability Link: Peepsta Hoo
+FALSE	Time Bomb	Sora & Riku	Ability Link: Pricklemane and Necho Cat
+Purchase from the Medal Shop
+FALSE	Confuse	Sora & Riku	Ability Link: Komory Bat
+Purchase from the Moogle Shop after reaching Shop Lv. 2
+FALSE	Bind	Sora & Riku	Ability Link: Jestabocky, Kooma Panda and Tatsu Seed
+Purchase from the Moogle Shop after reaching Shop Lv. 4
+FALSE	Poison	Sora & Riku	Ability Link: Toximander and Woeflower
+Purchase from the Moogle Shop after reaching Shop Lv. 3
+FALSE	Slow	Sora & Riku	Ability Link: Meow Wow
+Purchase from the Moogle Shop after reaching Shop Lv. 2
+FALSE	Sleep	Sora & Riku	Ability Link: Tama Sheep
+Purchase from the Moogle Shop
+FALSE	Sleepra	Sora & Riku	Treasure chest in La Cité des Cloches (Sora)
+Purchase from the Moogle Shop after reaching Shop Lv. 5
+FALSE	Sleepga	Sora & Riku	Ability Link: Tama Sheep and Woeflower
+FALSE	Stop	Sora & Riku	Treasure chest in Country of the Musketeers (Riku)
+Purchase from the Medal Shop
+FALSE	Vanish	Sora & Riku	Ability Link: Ghostabocky
+	Item
+FALSE	Potion	Sora & Riku	Received by default
+FALSE	Hi-Potion	Sora & Riku	Multiple treasure chests
+FALSE	Mega-Potion	Sora & Riku	Multiple treasure chests
+FALSE	Drop-Me-Not	Sora & Riku	Multiple treasure chests
+FALSE	Drop-Me-Never	Sora & Riku	Ability Link: Ducky Goose
+FALSE	Panacea	Sora & Riku	Multiple treasure chests
+FALSE	Elixir	Sora & Riku	Multiple treasure chests
+FALSE	Megalixir	Sora & Riku	Ability Link: Drak Quack
+FALSE	Dream Candy	Sora & Riku	Multiple treasure chests
+	Movement
+FALSE	Jump	Sora & Riku	Received by default
+FALSE	High Jump	Sora & Riku	Story progression (Prankster's Paradise)
+FALSE	Dodge Roll	Sora & Riku	Received by default
+FALSE	Slide Roll	Sora	Story progression (Country of the Musketeers)
+FALSE	Dark Roll	Riku	Purchase from the Medal Shop after reaching Shop Lv. 8
+FALSE	Air Slide	Sora & Riku	Available from the start
+FALSE	Sonic Impact	Sora & Riku	Story progression (La Cité des Cloches)
+FALSE	Double Impact	Sora & Riku	Story progression (Symphony of Sorcery)
+FALSE	Glide	Sora	Treasure chest in Symphony of Sorcery (Sora)
+FALSE	Superglide	Sora	Ability Link: Ryu Dragon
+FALSE	Shadow Slide	Riku	Story progression (Country of the Musketeers)
+FALSE	Doubleflight	Riku	Treasure chest in The World That Never Was (Riku)
+	Defense
+FALSE	Block	Sora & Riku	Received by default
+FALSE	Wake-Up Block	Sora & Riku	Story progression (Country of the Musketeers)
+FALSE	Link Block	Sora	Ability Link: KO Kabuto and Staggerceps
+Purchase from the Moogle Shop after reaching Shop Lv. 8
+FALSE	Sliding Block	Sora & Riku	Purchase as Drop Bonus after reaching Shop Lv. 6
+FALSE	Dark Barrier	Riku	Ability Link: Halbird and Me Me Bunny and Majik Lapin
+Purchase from the Medal Shop after reaching Shop Lv. 8
+	Reprisal
+FALSE	Counter Rush	Sora	Story progression (The Grid)
+FALSE	Counter Aura	Riku	Treasure chest in The Grid (Riku)
+FALSE	Shadow Strike	Riku	Story progression (Country of the Musketeers)
+FALSE	Payback Raid	Sora	Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Payback Blast	Riku	Purchase from the Moogle Shop after reaching Shop Lv. 7
+FALSE	Aerial Recovery	Sora & Riku	Purchase from the Moogle Shop after reaching Shop Lv. 6
+FALSE	Steep Climb	Sora	Ability Link: Halbird and Cera Terror
+FALSE	Rapid Descent	Riku	Ability Link: Tyranto Rex and Electricorn
+FALSE	Sliding Sidewinder	Sora	Story progression (Traverse Town, 2nd visit)
+FALSE	Sliding Crescent	Riku	Treasure chest in La Cité des Cloches (Riku)
+Purchase from the Moogle Shop after reaching Shop Lv. 7
+	Flowmotion
+FALSE	Pole Spin	Sora & Riku	Received by default
+FALSE	Pole Swing	Sora & Riku	Received by default
+FALSE	Rail Slide	Sora & Riku	Received by default
+FALSE	Kick Dive	Sora & Riku	Received by default
+FALSE	Buzz Saw	Sora & Riku	Received by default
+FALSE	Blow-Off	Sora & Riku	Received by default
+FALSE	Wheel Rush	Sora & Riku	Received by default
+FALSE	Sliding Dive	Sora & Riku	Received by default
+FALSE	Shock Dive	Sora & Riku	Received by default
+
+=== Treasures (Sora) ===
+	Treasures (Sora)		0/225 obtained  
+
+This section is a work-in-progress. Treasure chests should be pretty easy to find if you explore using Flowmotion, but if you need help finding some chests, the IGN guide has maps with their location.
+✓	Reward	Area	Where to find it
+	Traverse Town
+FALSE	Ice Cream Cone	First District
+FALSE	Potion	First District
+FALSE	Confetti Candy	Second District
+FALSE	Balloon	Second District
+FALSE	Hi-Potion	Second District
+FALSE	Vibrant Fantasy	Third District
+FALSE	Block-It Chocolate	Third District
+FALSE	Shield Cookie	Fourth District
+FALSE	Water Barrel	Fourth District
+FALSE	Hi-Potion	Fourth District
+FALSE	Ice Dream Cone	Fourth District
+FALSE	Balloon	Fourth District
+FALSE	Potion	Fourth District
+FALSE	Block-It Chocolate	Fourth District
+FALSE	Potion	Fourth District
+FALSE	Shield Cookie	Fifth District
+FALSE	Potion	Fifth District
+FALSE	Block-It Chocolate	Fifth District
+FALSE	Royal Cake	Garden
+FALSE	Confetti Candy	Garden
+FALSE	Rampant Figment	Garden
+FALSE	Drop-Me-Not	Garden
+FALSE	Rampant Fantasy	Post Office
+FALSE	Vibrant Fantasy	Post Office
+FALSE	Troubling Fantasy	Post Office
+FALSE	Spark	Post Office
+FALSE	Paint Gun: Red	Post Office
+FALSE	Potion	Post Office
+FALSE	Ice Dream Cone	Post Office
+FALSE	Balloon	Fountain Plaza
+FALSE	Intrepid Figment	Fountain Plaza
+FALSE	Ice Dream Cone	Fountain Plaza
+FALSE	Rampant Fantasy	Fountain Plaza
+FALSE	Strike Raid	Fountain Plaza
+	La Cité des Cloches
+FALSE	Block-It Chocolate	Square
+FALSE	Balloon	Square
+FALSE	Ice Dream Cone	Square
+FALSE	Potion	Square
+FALSE	Water Barrel	Nave
+FALSE	Royal Cake	Nave
+FALSE	Block-It Chocolate	Nave
+FALSE	Drop-Me-Not	Nave
+FALSE	Potion	Nave
+FALSE	Drop-Me-Not	Nave
+FALSE	Dulcet Figment	Bell Tower
+FALSE	Drop-Me-Not	Bell Tower
+FALSE	Balloon	Bell Tower
+FALSE	Drop-Me-Not	Bell Tower
+FALSE	Sparkra	Town
+FALSE	Candy Goggles	Town
+FALSE	Lofty Figment	Town
+FALSE	Ice Dream Cone	Town
+FALSE	Wheeflower Recipe	Town
+FALSE	Confetti Candy	Town
+FALSE	Troubling Fancy	Town
+FALSE	Shield Cookie	Bridge
+FALSE	Paint Gun: Red	Bridge
+FALSE	Block-It Chocolate	Bridge
+FALSE	Potion	Bridge
+FALSE	Confetti Candy	Outskirts
+FALSE	Noble Figment	Outskirts
+FALSE	Balloon	Outskirts
+FALSE	Potion	Outskirts
+FALSE	Drop-Me-Not	Outskirts
+FALSE	Ice Dream Cone	Graveyard Gate
+FALSE	Drop-Me-Not	Graveyard Gate
+FALSE	Potion	Graveyard Gate
+FALSE	Sleepra	Tunnels
+FALSE	Drop-Me-Not	Tunnels
+FALSE	Catanuki Recipe	Tunnels
+FALSE	Paint Gun: Purple	Tunnels
+FALSE	Ice Dream Cone 2	Tunnels
+FALSE	Noble Fantasy	Tunnels
+FALSE	Drop-Me-Not	Old Graveyard
+FALSE	Water Barrel	Catacombs
+FALSE	Fire Windmill	Catacombs
+FALSE	Toximander Recipe	Catacombs
+FALSE	Royal Cake	Catacombs
+FALSE	Drop-Me-Not	Catacombs
+FALSE	Shield Cookie	Catacombs
+FALSE	Thunder Dash	Court of Miracles
+FALSE	Hi-Potion	Court of Miracles
+FALSE	Block-It Chocolate	Court of Miracles
+	Prankster's Paradise
+FALSE	Blizzara	Amusement Park
+FALSE	Drop-Me-Not	Amusement Park
+FALSE	Balloon	Amusement Park
+FALSE	Shield Cookie 2	Amusement Park
+FALSE	Malleable Fantasy	Amusement Park
+FALSE	Paint Gun: Yellow	Amusement Park
+FALSE	Ice Dream Cone 2	Amusement Park
+FALSE	Block-It Chocolate 2	Amusement Park
+FALSE	Hi-Potion	Amusement Park
+FALSE	Candy Goggles	Amusement Park
+FALSE	Hi-Potion	Promontory
+FALSE	Water Barrel	Promontory
+FALSE	Ice Dream Cone 2	Promontory
+FALSE	Block-It Chocolate 2	Windup Way
+FALSE	Drop-Me-Not	Windup Way
+FALSE	Aerial Slam	Windup Way
+FALSE	Royal Cake	Windup Way
+FALSE	Hi-Potion	Windup Way
+FALSE	Balloon	Circus
+FALSE	Drop-Me-Not	Circus
+FALSE	Confetti Candy 2	Circus
+FALSE	Rampant Fancy	Circus
+FALSE	Panacea	Ocean Floor
+FALSE	Lofty Fantasy	Ocean Floor
+FALSE	Paint Gun: Sky Blue	Ocean Floor
+FALSE	Zero Gravira	Ocean Floor
+FALSE	Rampant Fancy	Ocean Depths
+FALSE	Candy Goggles	Ocean Depths
+FALSE	Royal Cake	Ocean Depths
+FALSE	Tatsu Steed Recipe	Ocean Depths
+FALSE	Shield Cookie 2	Ocean Depths
+	The Grid
+FALSE	Drop-Me-Not	City
+FALSE	Troubling Fancy	City
+FALSE	Potion	City
+FALSE	Water Barrel	City
+FALSE	Block-It Chocolate 2	City
+FALSE	Eaglider Recipe	Docks
+FALSE	Candy Goggles	Docks
+FALSE	Paint Gun: Black	Docks
+FALSE	Panacea	Docks
+FALSE	Drop-Me-Not	Docks
+FALSE	Balloon	Docks
+FALSE	Fleeting Figment	Throughput
+FALSE	Circle Raid	Throughput
+FALSE	Dulcet Figment	Throughput
+FALSE	Royal Cake	Throughput
+FALSE	Confetti Candy	Throughput
+FALSE	Potion	Throughput
+FALSE	Block-It Chocolate	Bridge
+FALSE	Drop-Me-Not	Bridge
+FALSE	Confetti Candy 2	Solar Sailer
+FALSE	Wondrous Figment	Solar Sailer
+FALSE	Fleeting Figment	Solar Sailer
+FALSE	Balloon	Solar Sailer
+FALSE	Hi-Potion	Solar Sailer
+FALSE	Panacea	Solar Sailer
+FALSE	Candy Goggles	Solar Sailer
+FALSE	Balloonra	Solar Sailer
+FALSE	Water Barrel	Solar Sailer
+FALSE	Ice Dream Cone 2	Rectifier 1F
+FALSE	Drop-Me-Not	Rectifier 1F
+FALSE	Potion	Rectifier 1F
+FALSE	Panacea	Rectifier 1F
+FALSE	Shield Cookie	Rectifier 1F
+FALSE	Hi-Potion	Rectifier 1F
+FALSE	Lofty Fantasy	Rectifier 1F
+FALSE	Ice Dream Cone	Rectifier 1F
+FALSE	Cyber Yog Recipe	Rectifier 2F
+FALSE	Shield Cookie 2	Rectifier 2F
+FALSE	Ice Dream Cone	Rectifier 2F
+FALSE	Potion	Rectifier 2F
+FALSE	Drop-Me-Not	Rectifier 2F
+FALSE	Paint Gun: Green	Rectifier 2F
+	Country of the Musketeers
+FALSE	Mega-Potion	Grand Lobby
+FALSE	Confetti Candy 2	Grand Lobby
+FALSE	Ice Dream Cone 3	Grand Lobby
+FALSE	Hi-Potion	Grand Lobby
+FALSE	Block-It Chocolate 2	Grand Lobby
+FALSE	Drop-Me-Not	The Opéra
+FALSE	Hi-Potion	The Opéra
+FALSE	Block-It Chocolate 2	The Opéra
+FALSE	Mega-Potion	Training Yard
+FALSE	Ice Dream Cone 2	Training Yard
+FALSE	Paint Gun: Sky Blue	Training Yard
+FALSE	Firaga	Town Road
+FALSE	Dream Candy	Town Road
+FALSE	Shield Cookie 2	Town Road
+FALSE	Candy Goggles	Tower
+FALSE	Drop-Me-Not	Tower
+FALSE	Ice Dream Cone 2	Tower
+FALSE	Paint Gun: Blue	Shore
+FALSE	Dream Candy	Shore
+FALSE	Confetti Candy 3	Theatre
+FALSE	Dulcet Fancy	Theatre
+FALSE	Fleeting Fantasy	Mont Saint-Michel
+FALSE	Sparkga	Mont Saint-Michel
+FALSE	Hi-Potion	Mont Saint-Michel
+FALSE	Royal Cake	Mont Saint-Michel
+FALSE	Block-It Chocolate 3	Dungeon
+FALSE	Sonic Blade	Dungeon
+FALSE	Fleeting Fancy	Dungeon
+FALSE	Chef Kyroo Recipe	Dungeon
+FALSE	Water Barrel	Dungeon
+FALSE	Royal Cake	Dungeon
+FALSE	Tornado Strike	Cell
+	Symphony of Sorcery
+FALSE	Dream Candy	Tower Entrance
+FALSE	Block-It Chocolate 3	Tower
+FALSE	Elixir	Tower
+FALSE	Glide	Cloudwalk
+FALSE	Intrepid Fantasy	Cloudwalk
+FALSE	Ice Dream Cone 3	Cloudwalk
+FALSE	Mega-Potion	Cloudwalk
+FALSE	Prism Windmill	Cloudwalk
+FALSE	Paint Gun: White	Cloudwalk
+FALSE	Elixir	Cloudwalk
+FALSE	Candy Goggles	Cloudwalk
+FALSE	Tornado	Glen
+FALSE	Royal Cake	Glen
+FALSE	Intrepid Fantasy	Glen
+FALSE	Ice Dream Cone 3	Glen
+FALSE	Mega-Potion	Glen
+FALSE	Block-It Chocolate 3	Fields
+FALSE	Epic Fantasy	Fields
+FALSE	Electricorn Recipe	Fields
+FALSE	Triple Plasma	Fields
+FALSE	Panacea	Fields
+FALSE	Mega-Potion	Fields
+	The World That Never Was
+FALSE	Shield Cookie 3	Avenue to Dreams
+FALSE	Dulcet Fantasy	Avenue to Dreams
+FALSE	Savage Fantasy	Avenue to Dreams
+FALSE	Salvation	Avenue to Dreams
+FALSE	Elixir	Avenue to Dreams
+FALSE	Dream Candy	Avenue to Dreams
+FALSE	Water Barrel	Avenue to Dreams
+FALSE	Drak Quack Recipe	Avenue to Dreams
+FALSE	Elixir	Contorted City
+FALSE	Block-It Chocolate 3	Contorted City
+FALSE	Shield Cookie 3	Contorted City
+FALSE	Confetti Candy 3	Contorted City
+FALSE	Wondrous Fantasy	Contorted City
+FALSE	Ice Dream Cone 3	Contorted City
+FALSE	Ars Arcanum	Contorted City
+
+=== Treasures (Riku) ===
+	Treasures (Riku)		0/213 obtained  
+
+This section is a work-in-progress. Treasure chests should be pretty easy to find if you explore using Flowmotion, but if you need help finding some chests, the IGN guide has maps with their location.
+✓	Reward	Area	Where to find it
+	Traverse Town
+FALSE	Rampant Fantasy	First District
+FALSE	Potion	First District
+FALSE	Block-It Chocolate	Second District
+FALSE	Balloon	Second District
+FALSE	Yoggy Ram Recipe	Second District
+FALSE	Ice Dream Cone	Third District
+FALSE	Confetti Candy	Third District
+FALSE	Potion	Fourth District
+FALSE	Intrepid Figment	Fourth District
+FALSE	Balloon	Fourth District
+FALSE	Confetti Candy	Fourth District
+FALSE	Candy Goggles	Fourth District
+FALSE	Potion	Fourth District
+FALSE	Shield Cookie	Fourth District
+FALSE	Confetti Candy	Fourth District
+FALSE	Troubling Fantasy	Fifth District
+FALSE	Hi-Potion	Fifth District
+FALSE	Block-It Chocolate	Fifth District
+FALSE	Drop-Me-Not	Garden
+FALSE	Paint Gun: Green	Garden
+FALSE	Royal Cake	Garden
+FALSE	Hi-Potion	Garden
+FALSE	Troubling Fantasy	Back Streets
+FALSE	Thunder	Back Streets
+FALSE	Potion	Back Streets
+FALSE	Shield Cookie	Back Streets
+FALSE	Intrepid Fragment	Back Streets
+FALSE	Paint Gun: Sky Blue	Back Streets
+FALSE	Potion	Back Streets
+FALSE	Vibrant Fantasy	Fountain Plaza
+FALSE	Ice Dream Cone	Fountain Plaza
+FALSE	Blizzard Edge	Fountain Plaza
+	La Cité des Cloches
+FALSE	Balloon	Square
+FALSE	Shield Cookie	Square
+FALSE	Confetti Candy	Square
+FALSE	Potion	Square
+FALSE	Shield Cookie 2	Nave
+FALSE	Fira	Nave
+FALSE	Drop-Me-Not	Nave
+FALSE	Rampant Figment	Nave
+FALSE	Paint Gun: Yellow	Nave
+FALSE	Drop-Me-Not	Nave
+FALSE	Royal Cake	Bell Tower
+FALSE	Dulcet Figment	Bell Tower
+FALSE	Drop-Me-Not	Bell Tower
+FALSE	Drop-Me-Not	Bell Tower
+FALSE	Block-It Chocolate	Town
+FALSE	Candy Goggles	Town
+FALSE	Water Barrel	Town
+FALSE	Noble Fantasy	Town
+FALSE	Potion	Town
+FALSE	Ice Dream Cone	Town
+FALSE	Drop-Me-Not	Town
+FALSE	Balloon	Bridge
+FALSE	Confetti Candy 2	Bridge
+FALSE	Confetti Candy	Bridge
+FALSE	Potion	Bridge
+FALSE	Shield Cookie	Outskirts
+FALSE	Potion	Outskirts
+FALSE	Drop-Me-Not	Outskirts
+FALSE	Paint Gun: Purple	Outskirts
+FALSE	Confetti Candy	Outskirts
+FALSE	Block-It Chocolate	Windmill
+FALSE	Sliding Crescent	Windmill
+FALSE	Water Barrel	Windmill
+FALSE	Shield Cookie	Windmill
+	Prankster's Paradise
+FALSE	Ice Dream Cone 2	Monstro: Mouth
+FALSE	Paint Gun: Blue	Monstro: Mouth
+FALSE	Balloon	Monstro: Mouth
+FALSE	Panacea	Monstro: Mouth
+FALSE	Hi-Potion	Monstro: Mouth
+FALSE	Shield Cookie 2	Monstro: Gullet
+FALSE	Sir Kyroo Recipe	Monstro: Gullet
+FALSE	Charming Fantasy	Monstro: Gullet
+FALSE	Mini	Monstro: Gullet
+FALSE	Hi-Potion	Monstro: Gullet
+FALSE	Shield Cookie 2	Monstro: Gullet
+FALSE	Candy Goggles	Monstro: Gullet
+FALSE	Drop-Me-Not	Monstro: Belly
+FALSE	Confetti Candy 2	Monstro: Belly
+FALSE	Block-It Chocolate 2	Monstro: Belly
+FALSE	Hi-Potion	Monstro: Belly
+FALSE	Collision Magnet	Monstro: Belly
+FALSE	Confetti Candy 2	Monstro: Cavity
+FALSE	Royal Cake	Monstro: Cavity
+FALSE	Water Barrel	Monstro: Cavity
+FALSE	Drop-Me-Not	Monstro: Cavity
+FALSE	Panacea	Monstro: Cavity
+	The Grid
+FALSE	Confetti Candy	City
+FALSE	Thundara	City
+FALSE	Potion	City
+FALSE	Fleeting Figment	City
+FALSE	Drop-Me-Not	City
+FALSE	Confetti Candy 2	Docks
+FALSE	Counter Aura	Docks
+FALSE	Shield Cookie	Docks
+FALSE	Drop-Me-Not	Docks
+FALSE	Potion	Docks
+FALSE	Balloon	Docks
+FALSE	Royal Cake	Throughput
+FALSE	Wondrous Figment	Throughput
+FALSE	Noble Fantasy	Throughput
+FALSE	Ice Dream Cone 2	Throughput
+FALSE	Shield Cookie	Throughput
+FALSE	Potion	Throughput
+FALSE	Panacea	Bridge
+FALSE	Water Barrel	Bridge
+FALSE	Panacea	Solar Sailer
+FALSE	Troubling Fancy	Solar Sailer
+FALSE	Wondrous Figment	Solar Sailer
+FALSE	Paint Gun: White	Solar Sailer
+FALSE	Hi-Potion	Solar Sailer
+FALSE	Drop-Me-Not	Solar Sailer
+FALSE	Candy Goggles	Solar Sailer
+FALSE	Shield Cookie 2	Solar Sailer
+FALSE	Royal Cake	Solar Sailer
+FALSE	Balloon	Rectifier 1F
+FALSE	Hi-Potion	Rectifier 1F
+FALSE	Block-It Chocolate	Rectifier 1F
+FALSE	Shield Cookie 2	Rectifier 1F
+FALSE	Panacea	Rectifier 1F
+FALSE	Potion	Rectifier 1F
+FALSE	Fleeting Figment	Rectifier 1F
+FALSE	Peepsta Hoo Recipe	Rectifier 1F
+FALSE	Gravity Strike	Rectifier 2F
+FALSE	Block-It Chocolate 2	Rectifier 2F
+FALSE	Noble Figment	Rectifier 2F
+FALSE	Potion	Rectifier 2F
+FALSE	Confetti Candy 2	Rectifier 2F
+FALSE	Drop-Me-Not	Rectifier 2F
+FALSE	Paint Gun: Black	Portal Stairs
+FALSE	Drop-Me-Not	Portal Stairs
+FALSE	Hi-Potion	Portal Stairs
+	Country of the Musketeers
+FALSE	Water Barrel	Grand Lobby
+FALSE	Confetti Candy 2	Grand Lobby
+FALSE	Royal Cake	Grand Lobby
+FALSE	Shadowbreaker	Grand Lobby
+FALSE	Mega-Potion	Grand Lobby
+FALSE	Hi-Potion	The Opéra
+FALSE	Shield Cookie 2	The Opéra
+FALSE	Panacea	The Opéra
+FALSE	Dream Candy	The Opéra
+FALSE	Candy Goggles	Green Room
+FALSE	Prickly Fantasy	Green Room
+FALSE	Fleeting Fantasy	Green Room
+FALSE	Shield Cookie 3	Green Room
+FALSE	Hi-Potion	Green Room
+FALSE	Stop	Green Room
+FALSE	Drop-Me-Not	Green Room
+FALSE	Confetti Candy 3	Green Room
+FALSE	Blizzaga	Machine Room
+FALSE	Ducky Goose Recipe	Machine Room
+FALSE	Ice Dream Cone 2	Machine Room
+FALSE	Drop-Me-Not	Machine Room
+FALSE	Hi-Potion	Machine Room
+FALSE	Mega-Potion	Machine Room
+FALSE	Royal Cake	Backstage
+FALSE	Fleeting Fantasy	Backstage
+FALSE	Dream Candy	Backstage
+FALSE	Staggerceps Recipe	Backstage
+FALSE	Drop-Me-Not	Backstage
+FALSE	Mega-Potion	Backstage
+FALSE	Confetti Candy 2	Theatre
+FALSE	Balloon	Theatre
+	Symphony of Sorcery
+FALSE	Water Barrel	Tower Entrance
+FALSE	Royal Cake	Tower
+FALSE	Dream Candy	Tower
+FALSE	Zero Graviza	Moonlight Wood
+FALSE	Confetti Candy 3	Moonlight Wood
+FALSE	Shield Cookie 3	Moonlight Wood
+FALSE	Paint Gun: Green	Moonlight Wood
+FALSE	Mega-Potion	Moonlight Wood
+FALSE	Drop-Me-Not	Moonlight Wood
+FALSE	Intrepid Fancy	Moonlight Wood
+FALSE	Elixir	Golden Wood
+FALSE	Intrepid Fantasy	Golden Wood
+FALSE	Mega-Potion	Golden Wood
+FALSE	Paint Gun: Red	Golden Wood
+FALSE	Ryu Dragon Recipe	Golden Wood
+FALSE	Ice Barrage	Snowgleam Wood
+FALSE	Candy Goggles	Snowgleam Wood
+FALSE	Block-It Chocolate 3	Snowgleam Wood
+FALSE	Ice Dream Cone 3	Snowgleam Wood
+FALSE	Dulcet Fancy	Snowgleam Wood
+FALSE	Confetti Candy 3	Snowgleam Wood
+	The World That Never Was
+FALSE	Dream Candy	Delusive Beginning
+FALSE	Curaga	Delusive Beginning
+FALSE	Doubleflight	Delusive Beginning
+FALSE	Elixir	Delusive Beginning
+FALSE	Elixir	Delusive Beginning
+FALSE	Confetti Candy 3	Delusive Beginning
+FALSE	Dulcet Fantasy	Delusive Beginning
+FALSE	Dark Splicer	Delusive Beginning
+FALSE	Dream Candy	Delusive Beginning
+FALSE	Elixir	Delusive Beginning
+FALSE	Keeba Tiger Recipe	Delusive Beginning
+FALSE	Ice Dream Cone 3	Walk of Delusions
+FALSE	Drop-Me-Not	Walk of Delusions
+FALSE	Lofty Fantasy	Walk of Delusions
+FALSE	Spark Raid	Fact within Fiction
+FALSE	Intrepid Fancy	Fact within Fiction
+FALSE	Royal Cake	Fact within Fiction
+FALSE	Block-It Chocolate 3	Fact within Fiction
+FALSE	Mega-Potion	Fact within Fiction
+FALSE	Balloon	Fact within Fiction
+FALSE	Elixir	Fact within Fiction
+FALSE	Elixir	Verge of Chaos
+FALSE	Skelterwild Recipe	Verge of Chaos
+FALSE	Candy Goggles	Verge of Chaos
+FALSE	Wondrous Fantasy	Verge of Chaos
+FALSE	Paint Gun: Black	Verge of Chaos
+FALSE	Shield Cookie 3	Verge of Chaos
+FALSE	Elixir	Verge of Chaos
+
+=== Portals (Sora) ===
+	Portals (Sora)				0/45 obtained  
+
+✓	Portal	Area	Unlock condition	Rare Enemy / Boss	Reward
+	Traverse Town
+FALSE	Special Portal #1	Post Office	Unlocked by default	Kooma Panda	Kooma Panda Recipe, Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #2	Fourth District	Unlocked by default	Meow Wow, Flowbermeow	Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #3	Garden	Unlocked by default	Kooma Panda, Tama Sheep	Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #4	Second District	Unlocked during the 2nd visit	Thunderaffe	Thunderaffe Recipe
+Malleable Fantasy
+FALSE	Special Portal #5	Fifth District	Unlocked during the 2nd visit	Thunderaffe	Malleable Fantasy
+FALSE	Special Portal #6	Fountain Plaza	Complete Special Portals 1-5	Thunderaffe	Malleable Fantasy
+FALSE	Secret Portal	Fifth District	Beat the game	Hockomonkey	Maximum HP +10
+	La Cité des Cloches
+FALSE	Special Portal #1	Catacombs	Unlocked by default	Necho Cat	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #2	Town	Unlocked by default	Drill Sye		Drill Sye Recipe, Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #3	Town	Unlocked by default	Zolephant	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #4	Court of Miracles	Complete La Cité des Cloches	Zolephant	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #5	Nave	Complete La Cité des Cloches	Meow Wow	Malleable Fantasy
+FALSE	Special Portal #6	Square	Complete Special Portals 1-5	Necho Cat, Zolephant, Drill Sye        	Malleable Fantasy
+FALSE	Secret Portal	Square	Beat the game	Wargoyle	Maximum HP +10
+	Prankster's Paradise
+FALSE	Special Portal #1	Amusement Park	Unlocked by default	Iceguin Ace	Iceguin Ace Recipe, Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #2	Windup Way	Unlocked by default	Juggle Pup	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #3	Promontory	Unlocked by default	Flowbermeow	Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #4	Ocean Floor	Complete Prankster's Paradise	Juggle Pup	Prickly Fantasy
+FALSE	Special Portal #5	Ocean Depths	Complete Prankster's Paradise	Iceguin Ace	Prickly Fantasy
+FALSE	Special Portal #6	Circus	Complete Special Portals 1-5	Juggle Pup	Prickly Fantasy
+FALSE	Secret Portal	Promontory	Beat the game	Chill Clawbster	Maximum HP +10
+	The Grid
+FALSE	Special Portal #1	Rectifier 1F	Unlocked by default	KO Kabuto	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #2	City	Unlocked by default	Yoggy Ram	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #3	Bridge	Unlocked by default	KO Kabuto, Yoggy Ram	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #4	Rectifier 2F	Complete The Grid	KO Kabuto	Malleable Fantasy
+FALSE	Special Portal #5	Docks	Complete The Grid	KO Kabuto, Yoggy Ram	Malleable Fantasy
+FALSE	Special Portal #6	Throughput	Complete Special Portals 1-5	Meow Wow	Malleable Fantasy
+FALSE	Secret Portal	Throneship	Beat the game	Rinzler	Maximum HP +10
+	Country of the Musketeers
+FALSE	Special Portal #1	Mont Saint-Michel	Unlocked by default	Me Me Bunny	Fleeting Fantasy, Grim Fantasy
+FALSE	Special Portal #2	Shore	Unlocked by default	Halbird	Halbird Recipe
+Fleeting Fantasy, Grim Fantasy
+FALSE	Special Portal #3	Tower Road	Unlocked by default	Tyranto Rex		Fleeting Fantasy, Grim Fantasy
+FALSE	Special Portal #4	Dungeon	Complete Country of the Musketeers	Ducky Goose, Tyranto Rex	Prickly Fantasy
+FALSE	Special Portal #5	Training Yard	Complete Country of the Musketeers	Halbird	Prickly Fantasy
+FALSE	Special Portal #6	Theatre	Complete Special Portals 1-5	Aura Lion	Prickly Fantasy
+FALSE	Secret Portal	Theatre	Beat the game	Beagle Boys & Pete	Maximum HP +10
+	Symphony of Sorcery
+FALSE	Special Portal #1	Cloudwalk	Unlocked by default	Pegaslick	Pegaslick Recipe, Fleeting Fantasy, Grim Fantasy, Savage Fantasy
+FALSE	Special Portal #2	Mysterious Tower	Unlocked by default	Ryu Dragon	Intrepid Fantasy, Grim Fantasy, Savage Fantasy
+FALSE	Special Portal #3	Glen	Unlocked by default	Ghostabocky	Intrepid Fantasy, Fleeting Fantasy, Savage Fantasy
+FALSE	Special Portal #4	Precipice	Complete Symphony of Sorcery	Ryu Dragon	Prickly Fantasy, Savage Fantasy
+FALSE	Special Portal #5	Fields	Complete Symphony of Sorcery	Pegaslick	Prickly Fantasy, Savage Fantasy
+FALSE	Special Portal #6	Cloudwalk	Complete Special Portals 1-5	Pegaslick, Ryu Dragon	Wild Fantasy
+FALSE	Secret Portal	Precipice	Beat the game	Spellican	Maximum HP +10
+	The World That Never Was
+FALSE	Special Portal #1	Avenue to Dreams	Unlocked by default	Aura Lion	Intrepid Fantasy, Savage Fantasy, Wild Fantasy
+FALSE	Special Portal #2	Contorted City	Unlocked by default	Pegaslick, Halbird	Savage Fantasy, Wild Fantasy
+FALSE	Special Portal #3	Avenue to Dreams	Complete Special Portals 1-2	Tyranto Rex, Aura Lion, Ryu Dragon	Wild Fantasy
+
+=== Portals (Riku) ===
+	Portals (Riku)				0/44 obtained  
+
+✓	Portal	Area	Unlock condition	Rare Enemy / Boss	Reward
+	Traverse Town
+FALSE	Special Portal #1	Fountain Plaza	Unlocked by default	Meow Wow	Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #2	Second District	Unlocked by default	Flowbermeow, Kooma Panda	Flowbermeow Recipe, Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #3	Fourth District	Unlocked by default	Tama Sheep	Tama Sheep Recipe, Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #4	First District	Unlocked during the 2nd visit	Thunderaffe	Thunderaffe Recipe
+Charming Fantasy
+FALSE	Special Portal #5	Garden	Unlocked during the 2nd visit	Thunderaffe	Charming Fantasy
+FALSE	Special Portal #6	Back Streets	Complete Special Portals 1-5	Thunderaffe	Charming Fantasy
+FALSE	Secret Portal	Garden	Beat the game	Hockomonkey	Maximum HP +10
+	La Cité des Cloches
+FALSE	Special Portal #1	Windmill	Unlocked by default	Zolephant, Drill Sye        	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #2	Town	Unlocked by default	Necho Cat	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #3	Outskirts	Unlocked by default	Necho Cat	Necho Cat Recipe, Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #4	Square	Complete La Cité des Cloches	Meow Wow	Charming Fantasy
+FALSE	Special Portal #5	Outskirts	Complete La Cité des Cloches	Necho Cat	Charming Fantasy
+FALSE	Special Portal #6	Nave	Complete Special Portals 1-5	Meow Wow, Zolephant, Drill Sye        	Charming Fantasy
+FALSE	Secret Portal	Square	Beat the game	Wargoyle	Maximum HP +10
+	Prankster's Paradise
+FALSE	Special Portal #1	Monstro: Mouth	Unlocked by default	Juggle Pup	Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #2	Monstro: Gullet	Unlocked by default	Iceguin Ace	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #3	Monstro: Cavity (Converted)	Unlocked by default	Juggle Pup	Juggle Pup Recipe, Rampant Fantasy, Vibrant Fantasy, Troubling Fantasy
+FALSE	Special Portal #4	Monstro: Belly	Complete Prankster's Paradise	Juggle Pup, Iceguin Ace	Epic Fantasy
+FALSE	Special Portal #5	Monstro: Bowels	Complete Prankster's Paradise	Iceguin Ace	Epic Fantasy
+FALSE	Special Portal #6	Monstro: Cavity	Complete Special Portals 1-5	Iceguin Ace	Epic Fantasy
+FALSE	Secret Portal	Monstro: Bowels	Beat the game	Char Clawbster	Maximum HP +10
+	The Grid
+FALSE	Special Portal #1	Rectifier 1F	Unlocked by default	KO Kabuto	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #2	City	Unlocked by default	Yoggy Ram	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #3	Bridge	Unlocked by default	KO Kabuto, Yoggy Ram	Lofty Fantasy, Dulcet Fantasy, Noble Fantasy
+FALSE	Special Portal #4	Rectifier 2F	Complete The Grid	KO Kabuto	Charming Fantasy
+FALSE	Special Portal #5	Docks	Complete The Grid	KO Kabuto, Yoggy Ram	Charming Fantasy
+FALSE	Special Portal #6	Portal Stairs	Complete Special Portals 1-5	Meow Wow	Charming Fantasy
+FALSE	Secret Portal	Portal	Beat the game	Commantis	Maximum HP +10
+	Country of the Musketeers
+FALSE	Special Portal #1	Grand Lobby	Unlocked by default	Aura Lion	Aura Lion Recipe, Fleeting Fantasy, Grim Fantasy
+FALSE	Special Portal #2	The Opéra	Unlocked by default	Ducky Goose, Me Me Bunny	Fleeting Fantasy, Grim Fantasy
+FALSE	Special Portal #3	Machine Room	Unlocked by default	Me Me Bunny	Fleeting Fantasy, Grim Fantasy
+FALSE	Special Portal #4	Backstage	Complete Country of the Musketeers	Aura Lion	Epic Fantasy
+FALSE	Special Portal #5	Theatre	Complete Country of the Musketeers	Halbird	Epic Fantasy
+FALSE	Special Portal #6	Green Room	Complete Special Portals 1-5	Aura Lion, Me Me Bunny	Epic Fantasy
+FALSE	Secret Portal	Backstage	Beat the game	Beagle Boys & Pete	Maximum HP +10
+	Symphony of Sorcery
+FALSE	Special Portal #1	Mysterious Tower	Unlocked by default	Ryu Dragon	Fleeting Fantasy, Grim Fantasy, Intrepid Fantasy
+FALSE	Special Portal #2	Moonlight Wood	Unlocked by default	Ghostabocky	Ghostabocky Recipe, Fleeting Fantasy, Grim Fantasy, Intrepid Fantasy
+FALSE	Special Portal #3	Snowgleam Wood	Unlocked by default	Pegaslick	Fleeting Fantasy, Grim Fantasy, Intrepid Fantasy
+FALSE	Special Portal #4	Golden Wood	Complete Symphony of Sorcery	Ryu Dragon	Epic Fantasy, Savage Fantasy
+FALSE	Special Portal #5	Moonlight Wood	Complete Symphony of Sorcery	Pegaslick	Epic Fantasy, Savage Fantasy
+FALSE	Special Portal #6	Snowgleam Wood	Complete Special Portals 1-5	Pegaslick, Ryu Dragon	Brilliant Fantasy
+	The World That Never Was
+FALSE	Special Portal #1	Fact within Fiction	Unlocked by default	Aura Lion	Intrepid Fantasy, Savage Fantasy, Brilliant Fantasy
+FALSE	Special Portal #2	Verge of Chaos	Unlocked by default	Pegaslick, Thunderaffe, Halbird	Savage Fantasy, Brilliant Fantasy
+FALSE	Special Portal #3	Delusive Beginning	Complete Special Portals 1-2	Tyranto Rex, Aura Lion, Ryu Dragon	Brilliant Fantasy
+
+=== Flick Rush ===
+	Flick Rush	0/10 obtained  
+
+In order to reach Flick Rush Level 20, you need to complete each cup with a ★ Rank rating. Flick Rush rating is calculated considering the clear time, remaining HP, successful attacks and successful blocks. Check More Tips for popular strategies.
+✓	Tournament	Unlock Criteria
+FALSE	Training Cup	Available from the beginning
+FALSE	Beginner's Cup	Reach Flick Rush Level 2
+FALSE	Rainbow Cup	Complete Prankster's Paradise as either character
+FALSE	Digital Cup	Complete The Grid as either character
+FALSE	Tin Pin Cup	Complete the Rainbow Cup
+FALSE	Speed Cup	Complete the Rainbow Cup
+FALSE	Yummy Cup	Complete Traverse Town (2nd Visit) as either character
+FALSE	Final Cup	Complete Symphony of Sorcery as either character
+FALSE	Horror Cup	Reach Flick Rush Level 13
+FALSE	Secret Cup	Reach Flick Rush Level 16
+
+=== In-game Trophies ===
+	In-game Trophies		0/18 completed  
+
+✓	Icon	Trophy	Unlock condition
+FALSE		In the Clear	Proof you have finished the story.
+FALSE		Badge of Pride	Proof you have finished the story in Proud Mode.
+FALSE		Stop Drop Roller	Proof you have racked up 2,000 Drop Points.
+FALSE		King of Rush	Proof you have taken first place in every Flick Rush cup.
+FALSE		Keyslinger	Proof you have taken out 2,500 Dream Eaters.
+FALSE		In the Munny	Proof you have amassed 5,000 munny.
+FALSE		Dream Pleaser	Proof that you have maxed out every Spirit's Affinity Level.
+FALSE		Portal Champ	Proof you have completed every Special Portal and Secret Portal.
+FALSE		Daring Diver	Proof you have scored more than 7,500,000 points in Dive Mode.
+FALSE		Motion Slickness	Proof you have defeated 1,000 enemies while in Flowmotion.
+FALSE		Treasure Seeker	Proof you have found every last treasure.
+FALSE		Spirit Guide	Proof you have obtained at least one of every Spirit.
+FALSE		Critical Praise	Proof you have finished the story in Critical Mode.
+FALSE		Reality Shifter	Proof you have defeated 50 enemies using Reality Shift.
+FALSE		Pro Linker	Proof you have linked with your Spirits at least 50 times.
+FALSE		Stat Builder	Proof you have maxed out every stat-boosting ability.
+FALSE		Ribbit Reaper	Proof you have defeated Lord Kyroo.
+FALSE		Keyblade Conqueror	Proof you have obtained every Keyblade.
