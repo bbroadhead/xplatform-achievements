@@ -1,0 +1,943 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+		 IMPORTANT
+		The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+
+
+
+		 MAKE A COPY 
+
+
+
+
+
+		GUIDE BY	VERSION	LAST UPDATE
+		xenodusk	1.03	July 22, 2024
+
+		If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+Jiminy's Journal
+	Ansem's Report		Characters
+	101 Dalmatians		Trinity List
+	Mini Games
+Synthesis & Collection
+	Synthesis Recipes		Synthesis Materials
+	Treasures		Keyblades
+	Staves		Shields
+Gummi Ship
+	Gummi Missions		Gummi Ship Blueprints
+Others
+	Coliseum		More Tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/56 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	KINGDOM HEARTS Master	Obtain all trophies. (PS3/PS4 only)
+FALSE		Gold	Proud Player 1	Clear Final Mix on Proud.
+FALSE		Silver	Final Mix Master 1	Clear Final Mix.
+FALSE		Bronze	Novice Player 1	Clear Final Mix on Beginner.
+FALSE		Silver	Unchanging Armor	Clear the game without changing equipment.
+FALSE		Silver	Undefeated	Clear the game without using a continue.
+FALSE		Gold	Speedster	Defeat the World of Chaos in the End of the World within 15 hours.
+FALSE		Bronze	He Who Doesn't Exist	Defeat the Mysterious Man in Hollow Bastion.
+FALSE		Bronze	The Cloaked Shadow	Defeat the Phantom at the Clock Tower.
+FALSE		Bronze	The Sandy Blade	Defeat Kurt Zisa in Agrabah.
+FALSE		Bronze	Novice Hero	Win the Phil Cup.
+FALSE		Bronze	Artisan Hero	Win the Pegasus Cup.
+FALSE		Bronze	Hero of the Coliseum	Win the Hercules Cup.
+FALSE		Bronze	Coliseum Champion	Win the Hades Cup.
+FALSE		Bronze	The Frost Giant	Defeat the Ice Titan in the Gold Match at Olympus Coliseum.
+FALSE		Bronze	One-Winged-Angel	Defeat Sephiroth in the Platinum Match at Olympus Coliseum.
+FALSE		Bronze	Supreme Soloist	Complete any solo challenge.
+FALSE		Bronze	Time Attacker	Complete any time trial challenge.
+FALSE		Silver	Level Master	Get Sora to level 100.
+FALSE		Bronze	Treasure Hunter	Open 100 treasure chests.
+FALSE		Bronze	From Rags to Riches	Obtain over 10,000 Munny.
+FALSE		Bronze	Heartless Hunter	Defeat over 2,000 Heartless.
+FALSE		Bronze	Where the Bells Toll	Seal the keyhole in Traverse Town.
+FALSE		Bronze	The Rabbit Hole	Seal the keyhole in Wonderland.
+FALSE		Bronze	Junior Hero	Seal the keyhole in Olympus Coliseum.
+FALSE		Bronze	Member of the Tribe	Seal the keyhole in Deep Jungle.
+FALSE		Bronze	Magic Lamp	Seal the keyhole in Agrabah.
+FALSE		Bronze	Honest Soul	Escape from Monstro.
+FALSE		Bronze	Master of the Seas	Seal the keyhole in Atlantica.
+FALSE		Bronze	Pumpkin Prince	Seal the keyhole in Halloween Town.
+FALSE		Bronze	Pixie Dust	Seal the keyhole in Neverland.
+FALSE		Bronze	End of the World	Seal the keyhole in Hollow Bastion.
+FALSE		Bronze	Pooh's Friend	Seal the keyhole in 100 Acre Wood.
+FALSE		Bronze	Record Keeper	Collect all Jiminy's Journal entries.
+FALSE		Bronze	Storyteller	Collect all Story entries in Jiminy's Journal.
+FALSE		Bronze	Searcher	Collect all Ansem Reports in Jiminy's Journal.
+FALSE		Bronze	Professor	Collect all Character entries in Jiminy's Journal.
+FALSE		Bronze	Top Dog	Collect all 101 Dalmatian entries in Jiminy's Journal.
+FALSE		Bronze	Best Friend	Collect all Trinity List entries in Jiminy's Journal.
+FALSE		Bronze	Mini-Game Maniac	Collect all Mini-game entries in Jiminy's Journal.
+FALSE		Bronze	Synthesis Master	Synthesize all items.
+FALSE		Bronze	First Synthesis	Synthesize an item for the first time.
+FALSE		Bronze	Synthesis Novice	Synthesize 3 types of items.
+FALSE		Bronze	Synthesis Amateur	Synthesize 15 types of items.
+FALSE		Bronze	Synthesis Vet	Synthesize 30 types of items.
+FALSE		Bronze	Gummi Ship Collector	Obtain 30 or more gummi ship blueprints.
+FALSE		Bronze	Flying Ace	Shoot down over 2,500 enemies with your gummi ship.
+FALSE		Bronze	Customizer	Modify a gummi ship and update the data.
+FALSE		Bronze	Top Gun	Clear all gummi ship routes.
+FALSE		Bronze	Test Pilot	Clear gummi ship mission 1.
+FALSE		Bronze	Veteran Pilot	Clear gummi ship mission 2.
+FALSE		Bronze	Ace Pilot	Clear gummi ship mission 3.
+FALSE		Bronze	Oathkeeper	Obtain the Oathkeeper Keyblade.
+FALSE		Bronze	Blade Master	Obtain all Keyblades.
+FALSE		Bronze	Master Magician	Obtain all staves.
+FALSE		Bronze	Master Defender	Obtain all shields.
+
+=== Coliseum ===
+	Olympus Coliseum Tournaments		0/14 obtained  
+
+✓	Tournament	Unlock requirements	Reward
+FALSE	Phil Cup (Standard)	Seal the keyhole in Traverse Town	Gravity magic unlock (or upgrade)
+FALSE	Phil Cup (Solo)	Complete Phil Cup (Standard)	Combo Plus ability
+FALSE	Phil Cup (Time Trial)	Complete Phil Cup (Solo)	Tech Boost ability
+FALSE	Pegasus Cup (Standard)	Complete the story of Monstro	Strike Raid ability
+FALSE	Pegasus Cup (Solo)	Complete Pegasus Cup (Standard)	Orichalcum
+FALSE	Pegasus Cup (Time Trial)	Complete Pegasus Cup (Solo)	Dark Matter
+FALSE	Hercules Cup (Standard)	Complete the story of Neverland and Halloween Town	Herc's Shield
+Trinity Push (yellow trinity ability)
+FALSE	Hercules Cup (Solo)	Complete Hercules Cup (Standard)	Critical Plus ability
+FALSE	Hercules Cup (Time Trial)	Complete Hercules Cup (Solo)	Gravity Break ability
+FALSE	Hades Cup (Standard)	Seal the final keyhole in Hollow Bastion
+Complete all previous standard cups	Trinity Limit ability
+FALSE	Hades Cup (Solo)	Complete Hades Cup (Standard)	Save the Queen staff
+FALSE	Hades Cup (Time Trial)	Complete Hades Cup (Standard)	Save the King shield
+FALSE	Gold Match	Complete Hades Cup (Standard)	Diamond Dust keyblade
+FALSE	Platinum Match	Seal the final keyhole in Hollow Bastion	One-Winged Angel keyblade
+Ansem Report 12
+
+=== Ansem's Reports ===
+	Searcher	0/13 obtained  
+
+✓	Item	How to get it
+FALSE	Ansem Report 1	Obtained during the main story (in Agrabah).
+FALSE	Ansem Report 2	After sealing the keyhole in Hollow Bastion, return to the Library and talk to Aerith.
+FALSE	Ansem Report 3	Obtained during the main story (in Atlantica).
+FALSE	Ansem Report 4	After sealing the keyhole in Hollow Bastion, return to the Library and talk to Aerith.
+FALSE	Ansem Report 5	Obtained during the main story (in Hollow Bastion).
+FALSE	Ansem Report 6	After sealing the keyhole in Hollow Bastion, return to the Library and talk to Aerith.
+FALSE	Ansem Report 7	Obtained during the main story (in Halloween Town).
+FALSE	Ansem Report 8	Obtained after defeating Hades in the Hades Cup.
+FALSE	Ansem Report 9	Obtained during the main story (in Neverland).
+FALSE	Ansem Report 10	After sealing the keyhole in Hollow Bastion, return to the Library and talk to Aerith.
+FALSE	Ansem Report 11	Obtained by defeating Kurt Zisa in Agrabah. See More Tips.
+FALSE	Ansem Report 12	Obtained by defeating Sephiroth in the Platinum Match at Olympus Coliseum. See Coliseum.
+FALSE	Ansem Report 13	Obtained by defeating the Mysterious Man in Hollow Bastion. See More Tips.
+
+=== Characters ===
+	Professor	0/160 completed  
+
+✓	Journal Entry	How to obtain it
+	Characters 1
+FALSE	Sora	Obtained during the story.
+FALSE	Riku	Obtained during the story.
+FALSE	Kairi	Obtained during the story.
+FALSE	Mickey Mouse	Obtained during the story.
+FALSE	Donald Duck	Obtained during the story.
+FALSE	Goofy	Obtained during the story.
+FALSE	Minnie Mouse	Obtained during the story.
+FALSE	Daisy Duck	Obtained during the story.
+FALSE	Pluto	Obtained during the story.
+FALSE	Chip	Obtained during the story.
+FALSE	Dale	Obtained during the story.
+FALSE	Huey	Obtained during the story.
+FALSE	Dewey	Obtained during the story.
+FALSE	Louie	Obtained during the story.
+FALSE	Merlin	Obtained during the story.
+FALSE	Fairy Godmother	Obtained during the story.
+FALSE	Pongo	Return at least 12 puppies.
+FALSE	Perdita	Return at least 12 puppies.
+FALSE	99 Puppies	Return at least 12 puppies.
+FALSE	Brooms	Obtained during the story.
+FALSE	Leon	Obtained during the story.
+FALSE	Yuffie	Obtained during the story.
+FALSE	Aerith	Obtained during the story.
+FALSE	Cloud	Obtained during the story.
+FALSE	Sephiroth	Defeat Sephiroth in the Platinum Match at Olympus Coliseum. See More Tips.
+FALSE	Cid	Obtained during the story.
+FALSE	Tidus	Obtained during the story.
+FALSE	Selphie	Obtained during the story.
+FALSE	Wakka	Obtained during the story.
+FALSE	Moogles	Obtained during the story.
+FALSE	Snow White	Talk with her in the Castle Chapel after completing the story of Hollow Bastion.
+FALSE	Cinderella	Talk with her in the Castle Chapel after completing the story of Hollow Bastion.
+FALSE	Aurora	Talk with her in the Castle Chapel after completing the story of Hollow Bastion.
+FALSE	Belle	Talk with her in the Library after completing the story of Hollow Bastion.
+FALSE	Beast	Obtained during the story.
+FALSE	Maleficent	Obtained during the story.
+FALSE	Dragon	Obtained during the story.
+FALSE	Ansem	Obtained during the story.
+FALSE	?	Defeat the Mysterious Man in Hollow Bastion. See More Tips.
+	Characters 2
+FALSE	Dumbo	Get the Watergleam Summon Gem from Monstro's Mouth.
+FALSE	Bambi	Get the Naturespark Summon Gem from 100 Acre Wood.
+FALSE	Mushu	Get the Fireglow Summon Gem after defeating the Dragon in Hollow Bastion, 1st Visit.
+FALSE	Simba	Get the Earthshine Summon Gem from Leon during Traverse Town, 2nd Visit.
+FALSE	Alice	Obtained during the story.
+FALSE	Queen of Hearts	Obtained during the story.
+FALSE	Cards (Hearts)	Obtained during the story.
+FALSE	Cards (Spades)	Obtained during the story.
+FALSE	White Rabbit	Obtained during the story.
+FALSE	Cheshire Cat	Obtained during the story.
+FALSE	Doorknob	Obtained during the story.
+FALSE	Hercules	Obtained during the story.
+FALSE	Philoctetes	Obtained during the story.
+FALSE	Hades	Complete the Hades Cup.
+FALSE	Cerberus	Obtained during the story.
+FALSE	Rock Titan	Complete the Hades Cup.
+FALSE	Ice Titan	Complete the Gold Match.
+FALSE	Tarzan	Obtained during the story.
+FALSE	Jane Porter	Obtained during the story.
+FALSE	Clayton	Obtained during the story.
+FALSE	Terk	Obtained during the story.
+FALSE	Kerchak	Obtained during the story.
+FALSE	Kala	Obtained during the story.
+FALSE	Sabor	Obtained during the story.
+FALSE	Aladdin	Obtained during the story.
+FALSE	Genie	Obtained during the story.
+FALSE	Jasmine	Obtained during the story.
+FALSE	Jafar	Obtained during the story.
+FALSE	Jafar-Genie	Obtained during the story.
+FALSE	Abu	Obtained during the story.
+FALSE	Iago	Obtained during the story.
+FALSE	Carpet	Obtained during the story.
+FALSE	Pinocchio	Talk to him in Geppetto's House in Traverse Town after leaving Monstro.
+FALSE	Geppetto	Talk to him in Geppetto's House in Traverse Town after leaving Monstro.
+FALSE	Jiminy Cricket	Obtained during the story.
+FALSE	Ariel	Obtained during the story.
+FALSE	King Triton	Obtained during the story.
+FALSE	Ursula	Obtained during the story.
+FALSE	Sebastian	Obtained during the story.
+FALSE	Flounder	Obtained during the story.
+FALSE	Jetsam	Obtained during the story.
+FALSE	Flotsam	Obtained during the story.
+FALSE	Jack Skellington	Obtained during the story.
+FALSE	Sally	Obtained during the story.
+FALSE	Oogie Boogie	Obtained during the story.
+FALSE	Dr. Finkelstein	Obtained during the story.
+FALSE	Zero	Obtained during the story.
+FALSE	Lock	Obtained during the story.
+FALSE	Shock	Obtained during the story.
+FALSE	Barrel	Obtained during the story.
+FALSE	The Mayor	Obtained during the story.
+FALSE	Peter Pan	Obtained during the story.
+FALSE	Tinker Bell	Obtained during the story.
+FALSE	Wendy	Obtained during the story.
+FALSE	Captain Hook	Obtained during the story.
+FALSE	Mr. Smee	Obtained during the story.
+FALSE	The Crocodile	Obtained during the story.
+FALSE	Winnie the Pooh	Obtained during the story.
+FALSE	Piglet	Obtained during the story.
+FALSE	Tigger	Obtained during the story.
+FALSE	Owl	Obtained during the story.
+FALSE	Rabbit	Obtained during the story.
+FALSE	Eeyore	Obtained during the story.
+FALSE	Roo	Obtained during the story.
+	The Heartless
+FALSE	Shadow	Obtained during the story.
+FALSE	Gigas Shadow	Defeat at least one of this Heartess. Location: Wonderland.
+FALSE	Soldier	Defeat at least one of this Heartess. Location: Wonderland. Traverse Town, Wonderland, Agrabah and more.
+FALSE	Stealth Soldier	Defeat at least one of this Heartess. Location: Hollow Bastion.
+FALSE	Large Body	Defeat at least one of this Heartess. Location: Wonderland, Agrabah, Monstro and more.
+FALSE	Red Nocturne	Defeat at least one of this Heartess. Location: Wonderland, Traverse Town and more.
+FALSE	Blue Rhapsody	Defeat at least one of this Heartess. Location: Wonderland, Traverse Town and more.
+FALSE	Yellow Opera	Defeat at least one of this Heartess. Location: Agrabah, Traverse Town and more.
+FALSE	Green Requiem	Defeat at least one of this Heartess. Location: Agrabah, Traverse Town and more.
+FALSE	Black Ballade	Defeat at least one of this Heartess. Location: Deep Jungle.
+FALSE	Powerwild	Defeat at least one of this Heartess. Location: Deep Jungle.
+FALSE	Bouncywild	Defeat at least one of this Heartess. Location: Deep Jungle.
+FALSE	Sniperwild	Defeat at least one of this Heartess. Location: Traverse Town.
+FALSE	Air Soldier	Defeat at least one of this Heartess. Location: Traverse Town, Hollow Bastion and more.
+FALSE	Bandit	Defeat at least one of this Heartess. Location: Agrabah.
+FALSE	Fat Bandit	Defeat at least one of this Heartess. Location: Agrabah.
+FALSE	Pot Spider	Defeat at least one of this Heartess. Location: Agrabah.
+FALSE	Barrel Spider	Defeat at least one of this Heartess. Location: Monstro and Neverland.
+FALSE	Pot Scorpion	Defeat at least one of this Heartess. Location: Agrabah.
+FALSE	Search Ghost	Defeat at least one of this Heartess. Location: Monstro, Halloween Town and more.
+FALSE	Grand Ghost	Defeat at least one of this Heartess. Location: Monstro.
+FALSE	Sea Neon	Defeat at least one of this Heartess. Location: Atlantica.
+FALSE	Sheltering Zone	Defeat at least one of this Heartess. Location: Atlantica.
+FALSE	Screwdiver	Defeat at least one of this Heartess. Location: Atlantica.
+FALSE	Aquatank	Defeat at least one of this Heartess. Location: Atlantica.
+FALSE	Wight Knight	Defeat at least one of this Heartess. Location: Halloween Town.
+FALSE	Gargoyle	Defeat at least one of this Heartess. Location: Halloween Town.
+FALSE	Chimera	Defeat at least one of this Heartess. Location: Halloween Town.
+FALSE	Pirate	Defeat at least one of this Heartess. Location: Neverland.
+FALSE	Air Pirate	Defeat at least one of this Heartess. Location: Neverland.
+FALSE	Battleship	Defeat at least one of this Heartess. Location: Neverland.
+FALSE	Jet Balloon	Defeat at least one of this Heartess. Location: Neverland.
+FALSE	Darkball	Defeat at least one of this Heartess. Location: Hollow Bastion, End of the World and more.
+FALSE	Defender	Defeat at least one of this Heartess. Location: Hollow Bastion, Traverse Town and more.
+FALSE	Wyvern	Defeat at least one of this Heartess. Location: Hollow Bastion, Traverse Town and more.
+FALSE	Wizard	Defeat at least one of this Heartess. Location: Hollow Bastion, Traverse Town and more.
+FALSE	Behemoth	Defeat at least one of this Heartess. Location: Hollow Bastion.
+FALSE	Destroyed Behemoth	Defeat at least one of this Heartess. Location: Hades Cup.
+FALSE	Arch Behemoth	Defeat at least one of this Heartess. Location: End of the World.
+FALSE	Invisible	Defeat at least one of this Heartess. Location: End of the World.
+FALSE	Angel Star	Defeat at least one of this Heartess. Location: End of the World.
+FALSE	Neoshadow	Defeat at least one of this Heartess. Location: End of the World.
+FALSE	White Mushroom	Defeat at least one of this Heartess. Location: All worlds.
+FALSE	Black Fungus	Defeat at least one of this Heartess. Location: Halloween Town, Agrabah and more.
+FALSE	Rare Truffle	Defeat at least one of this Heartess. Location: Halloween Town, Monstro and more.
+FALSE	Pink Agaricus	Defeat at least one of this Heartess. Location: Deep Jungle and Atlantica.
+FALSE	Darkside	Defeat at least one of this Heartess. Location: Destiny Islands and End of the World.
+FALSE	Guard Armor	Obtained during the story.
+FALSE	Red Armor	Defeat at least one of this Heartess. Location: Phil Cup
+FALSE	Opposite Armor	Obtained during the story.
+FALSE	Trickmaster	Obtained during the story.
+FALSE	Stealth Sneak	Obtained during the story.
+FALSE	Sneak Army	Defeat at least one of this Heartess. Location: Hades Cup.
+FALSE	Pot Centipede	Obtained during the story.
+FALSE	Parasite Cage	Obtained during the story.
+FALSE	Kurt Zisa	Defeat Kurt Zisa in Agrabah. See More Tips.
+FALSE	Phantom	Defeat the Phantom in Neverland. See More Tips.
+
+=== Dalmatians ===
+	Top Dog			0/33 completed  
+
+For visual reference, I strongly recommend checking KHGuides.
+✓	No.	World	Area	Location
+FALSE	1 - 2 - 3	Traverse Town	Mystical House	On a stone across the lake outside Merlin's House. Requires Glide.
+FALSE	4 - 5 - 6	Traverse Town	Alleyway	Examine Red Trinity 1 in the First District to reach this chest.
+FALSE	7 - 8 - 9	Traverse Town	Item Workshop	On a table.
+FALSE	10 - 11 - 12	Traverse Town	Waterway	Right before taking the stairs to Merlin's Study.
+FALSE	13 - 14 - 15	Wonderland	Queen's Castle	On a ledge accessible from Lotus Forest.
+FALSE	16 - 17 - 18	Wonderland	Lotus Forest	On a lillypad near the center of the area.
+FALSE	19 - 20 - 21	Wonderland	Tea Party Garden	On a hedge. To get there, go through the passage that is high above in a corner of the Lotus Forest, only reachable with Glide.
+FALSE	22 - 23 - 24	Olympus Coliseum	Gates	Examine Blue Trinity 8 in front of the right gladiator statue.
+FALSE	25 - 26 - 27	Deep Jungle	Hippos' Lagoon	On the far wall of the area.
+FALSE	28 - 29 - 30	Deep Jungle	Vines 2	In the center of the area.
+FALSE	31 - 32 - 33	Deep Jungle	Waterfall Cavern	On a ledge below a wall covered in vines.
+FALSE	34 - 35 - 36	Deep Jungle	Camp	Examine Blue Trinity 9 near the lab table.
+FALSE	37 - 38 - 39	Agrabah	Cave of Wonders: Treasure Room	On a ledge near the passage to Bottomless Hall.
+FALSE	40 - 41 - 42	Halloween Town	Oogie's Manor	In an alcove near the top of the manor after activating the switch in the Evil Playroom first. After completing this world's story, it will appear in a hole in the center of Manor Ruins.
+FALSE	43 - 44 - 45	Neverland	Pirate Ship	Examine White Trinity 9 behind the ship's wheel.
+FALSE	46 - 47 - 48	Agrabah	Cave of Wonders:
+Hidden Room	Examine Yellow Trinity 3 and interact with the statue.
+FALSE	49 - 50 - 51	Agrabah	Cave of Wonders: Entrance	On top of a pillar near the passage to the Hall. Requires High Jump.
+FALSE	52 - 53 - 54	Agrabah	Palace Gates	On the highest ledge in the southwest corner. Requires High Jump.
+FALSE	55 - 56 - 57	Monstro	Chamber 3	On a platform above the passage to Chamber 2.
+FALSE	58 - 59 - 60	Wonderland	Lotus Forest	Cast Thunder on the pink flowers in the alcove accessible through the painting in Bizarre Room (Sideways).
+FALSE	61 - 62 - 63	Hollow Bastion	Grand Hall	On a ledge in the left side of the area.
+FALSE	64 - 65 - 66	Halloween Town	Cemetery	In the corner, in front of a tombstone.
+FALSE	67 - 68 - 69	Halloween Town	Moonlight Hill	Examine White Trinity 8 near the hill.
+FALSE	70 - 71 - 72	Halloween Town	Guillotine Square	Inside the mouth of a pumpkin-shaped decoration. Requires Glide.
+FALSE	73 - 74 - 75	Monstro	Mouth	On a high platform to the west. Requires High Jump.
+FALSE	76 - 77 - 78	Monstro	Chamber 6	At ground level, in front of the passage to Chamber 5.
+FALSE	79 - 80 - 81	Monstro	Chamber 5	On a ledge on top of a barrel.
+FALSE	82 - 83 - 84	Neverland	Hold	On the upper rafters to the east. Requires Glide.
+FALSE	85 - 86 - 87	Neverland	Hold	Green chest after examining Yellow Trinity 4 in the Hold.
+FALSE	88 - 89 - 90	Neverland	Captain's Cabin	Green chest next to the bed.
+FALSE	91 - 92 - 93	Hollow Bastion	Rising Falls	On a floating platform.
+FALSE	94 - 95 - 96	Hollow Bastion	Castle Gates	Cast Gravity on the floating chest in the far corner. Requires Glide.
+FALSE	97 - 98 - 99	Hollow Bastion	Lift Stop	Cast Gravity on the floating chest. You can get here from a passage in Library.
+Rewards for bringing the Dalmatians back to Traverse Town				12: Curaga-G
+21: Firaga-G
+30: Thundara-G
+42: Mythril Shard
+51: Torn Page, Mythril
+60: Megalixir
+72; Orichalcum
+81; Ultima-G
+90: Tech Boost
+99: Complete Gummi Set, Aero upgrade
+
+=== Mini Games ===
+	Mini-Game Maniac		0/18 completed  
+
+Minigames marked with an asterisk (*) are not required to obtain the trophy.
+Completing a minigame is not required; simply participating will log it into the Journal.
+✓	Minigame	Location	Reward
+FALSE	Jungle Slider - Green Serpent	Deep Jungle - Tunnel (jump into the tree trunk)	Elixir
+FALSE	Jungle Slider - Splash Tunnel*	Deep Jungle - Tunnel (jump into the tree trunk)	AP Up
+FALSE	Jungle Slider - Jade Spiral*	Deep Jungle - Tunnel (jump into the tree trunk)	Dark Matter
+FALSE	Jungle Slider - Panic Fall*	Deep Jungle - Tunnel (jump into the tree trunk)	Defense Up
+FALSE	Jungle Slider - Shadow Cavern*	Deep Jungle - Tunnel (jump into the tree trunk)	Power Up
+FALSE	Vine Jump - Jump Course	Deep Jungle - Vines	-
+FALSE	Vine Jump - Trap Course*	Deep Jungle - Vines	-
+FALSE	Vine Jump - Acrobatic Course*	Deep Jungle - Vines	-
+FALSE	Vine Jump - Expert Course*	Deep Jungle - Vines	-
+FALSE	Pooh's Hunny Hunt	Done during the 100 Acre Wood story.	Naturespark Summon Gem
+FALSE	Block Tigger	Done during the 100 Acre Wood story.	Mythril Shard
+FALSE	Pooh's Swing	Done during the 100 Acre Wood story.	Stop magic upgrade
+FALSE	Tigger's Giant Pot	Done during the 100 Acre Wood story.	Mythril
+FALSE	Pooh's Muddy Path	Done during the 100 Acre Wood story.	EXP Ring
+FALSE	Olympus Coliseum - Phil Cup	Olympus Coliseum	Tech Boost
+FALSE	Olympus Coliseum - Pegasus Cup*	Olympus Coliseum	Dark Matter
+FALSE	Olympus Coliseum - Hercules Cup*	Olympus Coliseum	Gravity Break
+FALSE	Olympus Coliseum - Hades Cup*	Olympus Coliseum	Save the King
+
+=== Trinity Marks ===
+	Best Friend				0/46 completed  
+
+For visual reference, I strongly recommend checking KHGuides.
+✓	No.	World	Area	Where to find it	Reward
+	Trinity Jump
+FALSE	1	Traverse Town	First District	Near the big door that takes you back to the World Map.	120 munny
+FALSE	2	Traverse Town	First District	Near the café and Huey, Dewey, and Louie's Item Shop.	Access to a chest with a Postcard
+FALSE	3	Traverse Town	Third District	In the hallway behind the Lady & the Tramp fountain, in the corner.	60 munny, Camping Set
+FALSE	4	Traverse Town	Magician's Study	Near the save point.	50 Munny, Mega-Ether
+FALSE	5	Wonderland	Lotus Forest	Near the yellow flowers. Use the lillypads to reach the hidden area.	MP orbs, Camping Set
+FALSE	6	Wonderland	Lotus Forest	Near the yellow flower and mushrooms on the east side of the map.	MP orbs, Ether, Potion, Tent
+FALSE	7	Olympus Coliseum	Gates	In front of the left gladiator statue.	Mythril Shard
+FALSE	8	Olympus Coliseum	Gates	In front of the right gladiator statue.	Dalmatians (22-24)
+FALSE	9	Deep Jungle	Camp	Near the lab table, close to the passage to Hippo Lagoon.	Dalmatians (34-36)
+FALSE	10	Deep Jungle	Climbing Trees	Next to the passage to Tree House.	Thundara-G
+FALSE	11	Agrabah	Bazaar	In the center of an area with many pots.	200 Munny, Mega-Ether
+FALSE	12	Agrabah	Cave of Wonders: Silent Chamber	In the center of the area, next to the passage to the Hall.	Thundara-G
+FALSE	13	Monstro	Mouth	On a wooden platform near the front of the mouth after completing the world story.	50 Munny, Potion x2, Cottage
+FALSE	14	Monstro	Chamber 5	Next to the passage to Chamber 6.	333 Munny, Cottage
+FALSE	15	Monstro	Throat	In the center of the lower area.	100 Munny, Mythril Shard
+FALSE	16	Hollow Bastion	Waterway, Dungeon	Near the center of the room.	Cottage, Mega-Potion, Mega-Ether, HP Orbs
+FALSE	17	Hollow Bastion	Great Crest	In the center of the outside area, after riding the lift to the other side.	Megalixir, Cottage x2, MP Orbs
+	Trinity Charge
+FALSE	1	Traverse Town	First District	On a wooden fence in the alleyway behind Huey, Dewey, and Louie's Item Shop.	Dalmatians (4-6)
+FALSE	2	Traverse Town	Alleyway	On the metal grate blocking the waterway.	Access to the Waterway
+FALSE	3	Traverse Town	Second District	On the wooden planks in front of the bell tower.	Access to the bell tower in the Second District
+FALSE	4	Agrabah	Treasure Room	In front of a statue, near the save point.	333 Munny, Mythril Shard
+FALSE	5	Halloween Town	Manor Ruins	On the stone arch on the ground (may not appear if there are certain enemies in the area).	Mythril Shard
+FALSE	6	Hollow Bastion	Entrance Hall	On the second floor balcony, in front of the tusked stone statue.	Emblem Piece
+	Trinity Ladder
+FALSE	1	Traverse Town	First District: Accessory Shop	In front of the table in the center of the shop.	Access to Item Workshop
+FALSE	2	Wonderland	Bizarre Room	At ground level inside the furnace.	Mythril Shard
+FALSE	3	Wonderland	Rabbit Hole	Along the wall, near the save station.	Elixir
+FALSE	4	Olympus Coliseum	Gates	Along the wall to the right of the passage to the world map; between two braziers.	Mythril
+FALSE	5	Deep Jungle	Treetops	In the center of the area.	Mythril Shard, HP orbs
+FALSE	6	Agrabah	Storage Room	Near the shelving, across from the save station.	AP Up
+FALSE	7	Monstro	Mouth	On the top of Geppetto's Ship.	Mythril Shard
+FALSE	8	Neverland	Cabin	In the center of the room.	Access to Captain's Cabin
+FALSE	9	Hollow Bastion	Library	On the second floor, in front of the bookcase near the table and balcony.	Azal Vol. 3
+	Trinity Push
+FALSE	1	Traverse Town	Mystical House	Near a stack of large crates, behind Merlin's house.	AP Up
+FALSE	2	Olympus Coliseum	Lobby	Next to a large pedestal.	Seal the Olympus Coliseum keyhole
+FALSE	3	Agrabah	Cave of Wonders: Hall	In front of a stone statue near the boulder path.	Access to a chamber with Thundara-G and Meteor-G
+FALSE	4	Neverland	Hold	In front of the locked door, immediately to your left after climbing the ladder.	Access to room with Orichalcum, Dark Matter, Dalmatians (85-87) and an Aero upgrade
+	Trinity Detect
+FALSE	1	Traverse Town	Waterway	On the stone floor, across from the mural.	Orichalcum
+FALSE	2	Wonderland	Lotus Forest	In the center of the alcove accessible through the painting in the sideways Bizarre Room.	Lady Luck
+FALSE	3	Olympus Coliseum	Gates	In the center of the area.	Violetta
+FALSE	4	Deep Jungle	Cavern of Hearts	In the center of the area.	Orichalcum
+FALSE	5	Agrabah	Cave of Wonders: Entrance	Just in front of the entrance on your left (when facing towards the Hall).	Ifrit Belt
+FALSE	6	Monstro	Chamber 6	At ground level, in the center of the area.	Dark Matter
+FALSE	7	Atlantica	Triton's Palace	Inside the large purple shell structure near the center of the area.	Orichalcum
+FALSE	8	Halloween Town	Moonlight Hill	In front of the hill, near the southern pumpkin patch.	Dalmatians (67-69)
+FALSE	9	Neverland	Ship	In front of the ship's wheel (above deck).	Dalmatians (43-45)
+FALSE	10	Hollow Bastion	Rising Falls	In the shallow pool about halfway up the falls.	Thundaga-G
+
+=== Treasures ===
+	Treasure Hunter		0/268 completed  
+
+For visual reference, I strongly recommend checking KHGuides.
+✓	Reward	Area	Where to find it
+	Destiny Islands
+FALSE	Protect Chain	Cove	Obtainable during the second day in a small cave near the zipline ladder. Use the nearby box to jump to reach the ledge of the cave.
+	Traverse Town
+FALSE	Defense Up	First District	On the counter of the café. Use Blizzard to put out the flame of the candles.
+FALSE	Postcard	First District	Interact with the Blue Trinity 2 near the café and Huey, Dewey, and Louie's Item Shop.
+FALSE	Postcard	First District	Open the safe near the doors leading to the Second District.
+FALSE	Postcard	First District	On the roof of the Accessory Shop.
+FALSE	Wishing Star	Gepetto's House	Green chest.
+FALSE	Postcard	Gepetto's House	Interact with the pot on the shelf.
+FALSE	Postcard	Huey, Dewey, and Louie's
+Item Shop.	Hit the fan by jumping and attacking from the stairs.
+FALSE	Mythril Shard	Accessory Shop	On a cabinet.
+FALSE	Postcard	Item Workshop	Interact with the flyer on the wall.
+FALSE	Dalmatians (7-9)	Item Workshop	On a table.
+FALSE	Mythril Shard	Item Workshop	On a table.
+FALSE	Postcard	Second District	On a store awning near the entrance to the district.
+FALSE	Mega-Potion	Second District	On a ledge in the façade of the Gizmo Shop.
+FALSE	Mythril Shard	Second District	On top of the roof of the building near the passage to the Third District.
+FALSE	Postcard x2	Gizmo Shop	Use Electro on the wire in the Third District, then step on the 3 switches inside Gizmo Shop, and, finally, turn on the clock.
+FALSE	Pretty Stone	Red Room	Red chest.
+FALSE	Elixir	Green Room	Blue chest.
+FALSE	Mythril	Green Room	Strike the clock above the door to the Red Room nine times and open the chest.
+FALSE	Potion	Alleyway	Behind wooden crates in the south corner.
+FALSE	Pretty Stone	Alleyway	On an awning at the edge of the hotel's balconies.
+FALSE	Potion	Alleyway	On the hotel balcony near the waterway.
+FALSE	Dalmatians (4-6)	Alleyway	Examine Red Trinity 1 in the First District to reach this chest.
+FALSE	Orichalcum	Secret Waterway	Examine White Trinity 1.
+FALSE	Dalmatians (10-12)	Secret Waterway	Right before taking the stairs to Merlin's Study.
+FALSE	Dalmatians (1-3)	Mystical House	On a stone across the lake outside Merlin's House. Requires Glide.
+FALSE	AP Up	Mystical House	Use Yellow Trinity 1 outside Merlin's House.
+FALSE	Postcard	Third District	In the balcony. You can get there via the rooftop of a building in the Second District.
+	Wonderland
+FALSE	Camping Set	Rabbit Hole	Defeat three waves of Heartless near the save point before the Wonderland trial.
+FALSE	Mega-Potion	Rabbit Hole	Defeat three waves of Heartless near the save point before rescuing Kairi in Hollow Bastion.
+FALSE	Megalixir	Rabbit Hole	Defeat three waves of Heartless near the save point after rescuing Kairi in Hollow Bastion.
+FALSE	Elixir	Rabbit Hole	Examine Green Trinity 3 in the center of the room.
+FALSE	Mythril Shard	Bizarre Room (Upright)	Examine Green Trinity 2 inside the furnace.
+FALSE	Defense Up	Bizarre Room (Sideways)	Light the lamp.
+FALSE	Dalmatians (13-15)	Queen's Castle	On a ledge accessible from Lotus Forest.
+FALSE	Thundara-G	Queen's Castle	On a ledge accessible from Bizarre Room (Upright).
+FALSE	Meteor-G	Queen's Castle	On a ledge accessible from Bizarre Room (Sideways).
+FALSE	Dalmatians (16-18)	Lotus Forest	On a lillypad near the center of the area.
+FALSE	Scan-G	Lotus Forest	On a lillypad in the northeast corner. Easier to get once High Jump is unlocked.
+FALSE	Thundara-G	Lotus Forest	Cast Thunder on the pink flowers in the west side.
+FALSE	Orichalcum	Lotus Forest	On a ledge in the southwest corner. Requires Glide.
+FALSE	Dalmatians (58-60)	Lotus Forest	Cast Thunder on the pink flowers in the alcove accessible through the painting in Bizarre Room (Sideways).
+FALSE	Lady Luck	Lotus Forest	Examine White Trinity 2 in the alcove accessible through the painting in Bizarre Room (Sideways).
+FALSE	Dark Matter	Tea Party Garden	On the cottage balcony. To get there, interact with the bear and the clock in Bizarre Room.
+FALSE	Flare-G	Tea Party Garden	On a hedge. To get there, go through the passage Requires High Jump.
+FALSE	Dalmatians (19-21)	Tea Party Garden	On a hedge. To get there, go through the passage Requires High Jump.
+FALSE	Mythril	Tea Party Garden	On a hedge. To get there, go through the passage Requires Glide.
+	Olympus Coliseum
+FALSE	Mythril Shard	Gates	Examine Blue Trinity 7 in front of the left gladiator statue,
+FALSE	Dalmatians (22-24)	Gates	Examine Blue Trinity 8 in front of the right gladiator statue.
+FALSE	Mega-Potion	Gates	Behind the pillars to the left of the Vestibule doors.
+FALSE	Orichalcum	Gates	Examine the purple vase behind the pillars to the right of the Vestibule doors; accessible after clearing the Hades Cup.
+FALSE	Violetta	Gates	Examine White Trinity 3 in the center of the area.
+FALSE	Holy-G	Gates	Cast Blizzara on all braziers; a chest will appear along the west wall.
+FALSE	Shiva Belt	Gates	Cast Blizzaga on all braziers; a chest will appear along the east wall.
+FALSE	Olympia	Vestibule	Complete the Phil Cup, Pegasus Cup, and Hercules Cup.
+	Deep Jungle
+FALSE	Protect Chain	Tree House	On the roof of the treehouse. You can get there by climbing the ladder on the east side.
+FALSE	Mega-Potion	Tree House	On a ledge made of netting, under the treehouse.
+FALSE	Mythril	Tree House	On the boat suspended in front of the tree house. Requires Glide or jumping and attacking.
+FALSE	Mega-Ether	Tunnel	On a ledge near the entrance to Treetops.
+FALSE	Dalmatians (34-36)	Camp	Examine Blue Trinity 9 near the lab table.
+FALSE	Mythril Shard	Tent	On the ground in front of the projector.
+FALSE	Thundara-G	Climbing Trees	Examine Blue Trinity 10 next to the passage to Tree House.
+FALSE	Mega-Potion	Hippo's Lagoon	On a ledge to the side of the lagoon.
+FALSE	Meteor-G	Hippo's Lagoon	On a ledge in the lagoon. Requires High Jump or jumping from the vine.
+FALSE	Dalmatians (25-27)	Hippo's Lagoon	On the far wall of the area.
+FALSE	Dalmatians (28-30)	Vines	In the center of the area.
+FALSE	Mythril	Vines 2	On a ledge in the center of the area.
+FALSE	Mega-Potion	Cliff	Left chest on a ledge in the northeast corner.
+FALSE	Mythril Shard	Cliff	Right chest on a ledge in the northeast corner.
+FALSE	Mythril Shard	Waterfall Cavern	On the lowest ledge on the far side of the area.
+FALSE	Dalmatians (31-33)	Waterfall Cavern	On a ledge below a wall covered in vines.
+FALSE	Mythril	Waterfall Cavern	On the highest ledge on the far side of the area.
+FALSE	Orichalcum	Waterfall Cavern	On a ledge near a climbable vine.
+FALSE	Orichalcum	Cavern of Hearts	Examine White Trinity 4 in the center of the area.
+	Agrabah
+FALSE	Mega-Potion	Plaza	At ground level in a corner.
+FALSE	Mega-Ether	Plaza	On a ledge along the eastern wall.
+FALSE	Cottage	Plaza	On a high ledge in the southwest corner. You can get there from Aladdin's House.
+FALSE	Mega-Potion	Storage Room	Behind a group of wooden crates.
+FALSE	AP Up	Storage Room	Examine Green Trinity 6 near the save point.
+FALSE	Mega-Ether	Main Street	On a ledge near the entrance to the Bazaar.
+FALSE	Dark Matter	Main Street	On a ledge in the northwest corner. You can get there from a passage in Plaza.
+FALSE	Mythril	Main Street	Blue chest on a ledge to the right of the entrance to Palace Gate. Requires High Jump.
+FALSE	Mega-Potion	Alley	On a ledge in the corner across from the entrance to the Plaza.
+FALSE	Megalixir	Aladdin's House	Near the save point.
+FALSE	Scissors-G ⯈	Aladdin's House	In the center of the room, on a step.
+FALSE	Thundara-G	Bazaar	On a ledge in the northeast, accessible by jumping across the awnings.
+FALSE	Fire Ring	Bazaar	On the highest ledge in the northwest corner, accessible by climbing onto the northern ledge.
+FALSE	Protera Chain	Palace Gates	On top of the storefront along the west wall, accessible from high entrance to Main Street.
+FALSE	Dalmatians (52-54)	Palace Gates	On the highest ledge in the southwest corner. Requires High Jump.
+FALSE	Osmose-G ⯈	Palace Gates	On the highest ledge in the northwest corner; requires shared ability Glide.
+FALSE	Mega-Ether	Cave of Wonders: Entrance	On top of a platform along the west wall, near the entrance to the Hall.
+FALSE	Dalmatians (49-51)	Cave of Wonders: Entrance	On top of a pillar near the passage to the Hall. Requires High Jump.
+FALSE	Ifrit Belt	Cave of Wonders: Entrance	Examine White Trinity 5 near the entrance.
+FALSE	Elixir	Cave of Wonders: Hall	On top of the platform with the water-spewing statues.
+FALSE	Mythril Shard	Cave of Wonders: Hall	In an alcove in the northwest corner.
+FALSE	Elixir	Cave of Wonders: Bottomless Hall	On a small platform near the entrance to the Hall, accessible with High Jump or a well-positioned jump while attacking.
+FALSE	Cottage	Cave of Wonders: Bottomless Hall	On top of the platform with the water-spewing statues, across from the passage to the Treasure Room.
+FALSE	Mega-Potion	Cave of Wonders: Bottomless Hall	On a far ledge across the chasm, accessible from alternate route in the Hall.
+FALSE	Thundara-G	Cave of Wonders: Silent Chamber	Examine Blue Trinity 12 in the center of the area.
+FALSE	Cottage	Cave of Wonders: Dark Chamber	On a small platform in the corner; jump from the save point to reach it.
+FALSE	Meteor-G	Cave of Wonders: Dark Chamber	On a small platform along the wall, accessible from Relic Chamber passage opened by Abu.
+FALSE	Protera Chain	Cave of Wonders: Dark Chamber	On a raised platform accessible from the Relic Chamber passage opened by Abu; climb the waterfall and use Abu to lower it.
+FALSE	Torn Page	Cave of Wonders: Dark Chamber	On a platform in the center of the area, accessible by swimming upstream from the Relic Chamber.
+FALSE	Mythril	Cave of Wonders: Relic Chamber	On a small platform in the corner; push the block in the Bottomless Hall to reach it.
+FALSE	Thunder Ring	Cave of Wonders: Relic Chamber	On a small platform in the corner, accessible by swimming and climbing the stairs.
+FALSE	Dalmatians (46-48)	Cave of Wonders: Hidden Room	Examine Yellow Trinity 3 and interact with the statue.
+FALSE	Haste2-G	Cave of Wonders: Hidden Room	Examine Yellow Trinity 3 and interact with the statue.
+FALSE	Defense Up	Cave of Wonders: Treasure Room	Above the fireplace along the eastern wall.
+FALSE	Mythril Shard	Cave of Wonders: Treasure Room	On top of a pile of treasure in the south.
+FALSE	Dalmatians (37-39)	Cave of Wonders: Treasure Room	On a ledge near the passage to Bottomless Hall.
+FALSE	Thundaga-G	Cave of Wonders: Treasure Room	On top of a pile of treasure along the west wall; use Abu to activate the gemstone.
+	Monstro
+FALSE	High Jump	Mouth	Near Gepetto on the ship, accessible after defeating Parasite Cage.
+FALSE	Scan-G	Mouth	On a wooden platform across from the ship, accessible with High Jump.
+FALSE	Mythril Shard	Mouth	Examine Green Trinity 7 on top of the ship.
+FALSE	Watergleam	Mouth	On the highest platform nearest Monstro's teeth, accessible with High Jump.
+FALSE	Cottage	Mouth	On the highest platform along the east wall, accessible with High Jump.
+FALSE	Dalmatians (73-75)	Mouth	On a high platform to the west. Requires High Jump.
+FALSE	Cottage	Chamber 2	At ground level, near the entrance to Chamber 3.
+FALSE	Megalixir	Chamber 2	On a small platform with barrels, accessible from the higher level of Chamber 3.
+FALSE	Mega-Ether	Chamber 3	At ground level, near a passage blocked by wooden planks.
+FALSE	Osmose-G ⯇	Chamber 3	On the upper level, under a green platform.
+FALSE	Flare-G	Chamber 3	On a bluish-green platform, just above the previous chest.
+FALSE	Dalmatians (55-57)	Chamber 3	On a platform above the passage to Chamber 2.
+FALSE	Thundaga-G	Chamber 5	At ground level, across from the entrance to Chamber 6.
+FALSE	Mega-Ether	Chamber 5	At ground level, across from the entrance to Chamber 6.
+FALSE	Mythril	Chamber 5	On a bluish-green platform, across from the entrance to Chamber 4.
+FALSE	Dalmatians (79-81)	Chamber 5	On a ledge on top of a barrel.
+FALSE	Dalmatians (76-78)	Chamber 6	At ground level, in front of the passage to Chamber 5.
+FALSE	Torn Page	Chamber 6	On a high platform, near the upper passage to Chamber 5. High Jump makes it easier to reach.
+FALSE	Megalixir	Chamber 6	On a high bluish-green platform, across from the previous chest.
+FALSE	Mythril	Chamber 6	On a high ledge, across from an alternate entrance to Chamber 1.
+FALSE	Dark Matter	Chamber 6	Examine White Trinity 6 across from the entrance to Chamber 3.
+	Atlantica
+FALSE	Mythril Shard	Undersea Valley	Cast Fire on the red clam on a platform near the eastern wall.
+FALSE	Mega-Ether	Undersea Valley	Strike the clam in the small cave along the eastern wall.
+FALSE	Mega-Potion	Undersea Valley	Strike the clam on the platform near the ocean floor, below the red clam.
+FALSE	Mythril	Undersea Valley	Strike the clam in the covered alcove along the east wall, near the previous clam.
+FALSE	Elixir	Undersea Valley	Strike the clam on the pillar near the west wall.
+FALSE	Cottage	Undersea Valley	Strike the clam on the platform along the west wall.
+FALSE	Cottage	Undersea Cave	Strike the clam in the small alcove in the wall, about halfway up.
+FALSE	Mythril Shard	Undersea Gorge	Cast Blizzard on the blue clam in the southwest corner, near the entrance to Undersea Cave.
+FALSE	Mega-Ether	Undersea Gorge	Strike the clam on a platform in the center of the area.
+FALSE	Orichalcum	Undersea Gorge	In a large wooden chest near Ariel's Grotto; accessible using a jetstream in the Sunken Ship.
+FALSE	Mega-Potion	Undersea Garden	Strike the clam along the far wall.
+FALSE	Mega-Potion	Ariel's Grotto	In a chest at the ground level, near the grandfather clock.
+FALSE	Cottage	Ariel's Grotto	In a chest on a shelf about halfway up, just under several volumes of books.
+FALSE	Torn Page	Ariel's Grotto	In a chest on the upper side of the area.
+FALSE	Mega-Ether	Triton's Palace	Strike the clam on the ocean floor in the corner, near three pillars.
+FALSE	Cottage	Triton's Palace	Strike the clam on the ocean floor, below the entrance to the Undersea Gorge.
+FALSE	Elixir	Triton's Palace	Strike the clam on the ocean floor, between the large shell structure and the entrance to the Throne Room.
+FALSE	Mythril Shard	Triton's Palace	Cast Thunder on the yellow clam on a pillar, near the entrance to the Throne Room.
+FALSE	Orichalcum	Triton's Palace	Examine White Trinity 7 in the center of the large shell structure.
+FALSE	Mythril Shard	Sunken Ship	In a chest on the ocean floor, behind the wreckage of a smaller ship.
+FALSE	Elixir	Sunken Ship	In a chest on the ocean floor, inside the wreckage of a turned over ship.
+FALSE	Crystal Trident	Sunken Ship: Below Deck	In a chest towards the back of the ship, near the broken window.
+FALSE	Mythril Shard	Sunken Ship: Below Deck	In a chest in the corner, across from the large broken window and near the stairs.
+FALSE	Mythril	Sunken Ship: Below Deck	Strike the clam on the ocean floor, in a hole below the stairs.
+FALSE	Mega-Ether	Cavern Nook	Strike the smaller clam on the left.
+FALSE	Mythril	Ursula's Lair	Case Fire twice on the purple urchin near the clam in the wall to reveal a chest.
+	Halloween Town
+FALSE	Power Up	Guillotine Square	On a ledge inside a pumpkin structure, accessible with High Jump.
+FALSE	Elixir	Guillotine Square	Ring the spider doorbell on the house three times.
+FALSE	Thundara-G	Guillotine Square	Under the stairs leading to the house.
+FALSE	Dalmatians (70-72)	Guillotine Square	Inside the mouth of a pumpkin-shaped decoration. Requires Glide.
+FALSE	Elixir	Guillotine Square	Inside the mouth of a pumpkin-shaped decoration. Requires Glide.
+FALSE	Torn Page	Research Lab	Examine the bookcase.
+FALSE	Jack-in-the-Box	Graveyard	Inside the exploded pumpkin, after clearing the Mayor's challenge.
+FALSE	Dalmatians (67-69)	Moonlight Hill	Examine White Trinity 8 near the hill.
+FALSE	Meteor-G	Bridge	On a small ledge above the sewer entrance to Guillotine Square.
+FALSE	Flare-G	Bridge	On a small platform under the bridge.
+FALSE	Defense Up	Bridge	On a small ledge in the far corner of the area.
+FALSE	Mythril Shard	Oogie's Manor	Examine Red Trinity 5 near the archway at ground level. After completing this world's story, it will appear in a hole in the center of Manor Ruins.
+FALSE	Ether	Oogie's Manor	Right outside the entrance to the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins.
+FALSE	Orichalcum	Oogie's Manor	In a cage near the entrance to the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins.
+FALSE	Ether	Oogie's Manor	Right after the crossing the entrance door to the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins.
+FALSE	Mega-Ether	Oogie's Manor	In a high cage near the top of the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins.
+FALSE	Dalmatians (40-42)	Oogie's Manor	In an alcove near the top of the manor after activating the switch in the Evil Playroom first. After completing this world's story, it will appear in a hole in the center of Manor Ruins.
+FALSE	Scissors-G ⯇	Cemetery	To the right of a mausoleum with stairs and a + on the front.
+FALSE	Holy-G	Cemetery	To the left of a spider-like tombstone.
+FALSE	Dalmatians (64-66)	Cemetery	In the corner, in front of a tombstone.
+FALSE	Dark Matter	Cemetery	In the far corner, behind a tree with a hanging skeleton.
+	Neverland
+FALSE	Paper-G ⯈	Ship: Hold	On the upper rafters to the west. Requires Glide.
+FALSE	Dalmatians (82-84)	Ship: Hold	On the upper rafters to the east. Requires Glide.
+FALSE	Dark Matter	Ship: Hold	Left blue chest after examining Yellow Trinity 4 in the Hold.
+FALSE	Orichalcum	Ship: Hold	Right blue chest after examining Yellow Trinity 4 in the Hold.
+FALSE	Dalmatians (85-87)	Ship: Hold	Green chest after examining Yellow Trinity 4 in the Hold.
+FALSE	Aero upgrade	Ship: Hold	Red chest after examining Yellow Trinity 4 in the Hold.
+FALSE	Meteor-G	Ship: Galley	In the corner near the stove.
+FALSE	Protera Chain	Ship: Cabin	Near the save point.
+FALSE	Dalmatians (88-90)	Captain's Cabin	Green chest next to the bed.
+FALSE	Orichalcum	Pirate Ship	Close to the front of the ship, in the crow's nest.
+FALSE	Dalmatians (43-45)	Pirate Ship	Examine White Trinity 9 behind the ship's wheel.
+FALSE	Flare-G	Clock Tower	In the corner of the tower balcony.
+	Hollow Bastion
+FALSE	Life-G	Rising Falls	At the lowest level, behind a set of stalagmites.
+FALSE	Dalmatians (91-93)	Rising Falls	On a floating platform.
+FALSE	Blizzara Ring	Rising Falls	On a floating platform about halfway up the falls.
+FALSE	Meteor-G	Rising Falls	Enter the third-highest bubble to reach the chest under the ice.
+FALSE	Megalixir	Rising Falls	On a floating platform about three quarters of the way up the falls.
+FALSE	Thundaga-G	Rising Falls	Examine White Trinity 10 near the archway about halfway up the falls.
+FALSE	Defense Up	Rising Falls	Enter the fourth bubble about halfway up the falls; accessible after completing first story episode.
+FALSE	Mythril	Base Level	On a small platform behind the movable block, accessible through the higher bubble.
+FALSE	Thundara-G	Base Level	On a platform near a blue crystal, accessible using the movable block.
+FALSE	Paper-G ⯇	Base Level	On a platform near the node leading to Castle Gates, accessible using Glide.
+FALSE	Thundaga-G	Waterway	Accessible via unsealed passage at Base Level, use Beast's Call command.
+FALSE	Fira Ring	Waterway	Just behind the save point.
+FALSE	Dark Matter	Waterway	Cast Blizzard on the bubble in the hallway, then use it to jump to the high ledge.
+FALSE	Thundaga-G	Dungeon	In the back-right corner.
+FALSE	Ultima-G	Dungeon	In the back-right corner.
+FALSE	AP Up	Entrance Hall	Climb the pillar to the right of the Heartless sigil door, then jump onto the left pillar.
+FALSE	Mega-Potion	Library	Rotate the pillar on the second floor.
+FALSE	AP Up	Library	Rotate the upper part of the pillar from above the bookcase along the west wall.
+FALSE	Elixir	Library	Rotate the lower part of the pillar near the bookcase along the west wall.
+FALSE	Mythril	Library	Rotate the pillar between two bookcases on the second floor.
+FALSE	Ultima-G	Library	On top of the bookcase along the south wall, nearest the ground floor passage to the Entrance Hall.
+FALSE	Dalmatians (97-99)	Lift Stop	Cast Gravity on the floating chest. You can get here from a passage in Library.
+FALSE	Osmose-G ⯈	Lift Stop	Cast Gravity on the floating chest. You can get here by using the Lift Stop in Library.
+FALSE	Mythril	Lift Stop	Examine the node in the corner; this area accessible from passage through the Waterway.
+FALSE	Orichalcum	Lift Stop	Cast Gravity on the small floating platform above; area accessible using node in Lift Stop after Heartless sigil door.
+FALSE	Royal Crown	Lift Stop	Cast Gravity on the small floating platform above; accessible from the passage behind the blocks with the Heartless sigil at High Tower.
+FALSE	Ramuh Belt	Lift Stop	Cast Gravity on the small floating platform above; area accessible by activating the switching node at High Tower, then activating the node at the Lift Stop passage from the Library.
+FALSE	Puppies (94-96)	Castle Gates	Cast Gravity on the floating chest in the far corner. Requires Glide.
+FALSE	Orichalcum	Castle Gates	On a lone pillar in front of the castle; accessible by activating the moving platforms and using Glide.
+FALSE	Haste2-G	Castle Gates	On a high ledge near the metal gates; accessible by activating the moving platforms and using Glide.
+FALSE	Thundaga-G	Great Crest	Along the castle's wall, accessible after riding the large circular platform across the front of the castle.
+FALSE	Orichalcum	Great Crest	In a corner near some rubble, on your immediate left after passing through the Lift Stop.
+FALSE	Thundara Ring	High Tower	Cast Gravity on the small floating platform above, on the right side of the area near the entrance to the Lift Stop.
+FALSE	Osmose-G ⯇	High Tower	Cast Gravity on the small floating platform above, on the left side of the area accessible through the Lift Stop.
+FALSE	Megalixir	High Tower	On a high ledge, accessible by activating the nodes that move the blocks with the Heartless sigil.
+FALSE	Oblivion	Grand Hall	On a high ledge, across from the portal to the Dark Depths; accessible during second story episode.
+FALSE	Puppies (61-63)	Grand Hall	On a ledge in the left side of the area.
+FALSE	Dark Matter	Grand Hall	Along the right wall, near the stairs.
+	End of the World
+FALSE	Mythril Shard	Rising Falls	The first green chest along the invisible path.
+FALSE	Pretty Stone	Rising Falls	The second green chest along the invisible path; chest will spawn Heartless.
+FALSE	Mega-Potion	Rising Falls	The third green chest along the invisible path.
+FALSE	Mythril	Rising Falls	The red chest near the midpoint of the invisible path; chest will spawn Destroyed Behemoth.
+FALSE	Elixir	Rising Falls	The fourth green chest, just past the midpoint of the invisible path.
+FALSE	Mythril Shard	Rising Falls	The fifth green chest, past the midpoint of the invisible path.
+FALSE	Pretty Stone	Rising Falls	The sixth green chest, past the midpoint of the invisible path; chest will spawn Heartless.
+FALSE	Cottage	Rising Falls	The second red chest, near the end of the invisible path.
+FALSE	AP Up	Rising Falls	The seventh green chest, near the end of the invisible path on the far left.
+FALSE	Gale	Rising Falls	The eighth and final green chest, at the end of the invisible path; chest will spawn Heartless.
+FALSE	Dark Matter	Giant Crevasse	Near the top of the area with some stalagmites.
+FALSE	Meteor Strike	Giant Crevasse	On a high small ledge under a room covered in purple webbing; Heartless will spawn in here.
+FALSE	Drill-G	Giant Crevasse	On a ledge near the middle of the area.
+FALSE	Ultima-G	Giant Crevasse	On a ledge near the middle of the area, connected by two narrow ledges.
+FALSE	Full-Life-G	Giant Crevasse	On a small ledge under a room covered in purple webbing; Heartless will spawn in here.
+FALSE	Spirit Gem	World Terminus: Traverse Town	In the corner to the right of the fountain.
+FALSE	Thunder Gem	World Terminus: Wonderland	Along the wall under some hanging pictures.
+FALSE	Frost Gem	World Terminus: Olympus Coliseum	In the northeast corner, behind the foot of the statue.
+FALSE	Bright Gem	World Terminus: Deep Jungle	On the mossy rock near the center of the area.
+FALSE	Blaze Gem	World Terminus: Agrabah	On the highest platform in the southwest corner of the Palace Gates.
+FALSE	AP Up	World Terminus: Atlantica	On the ocean floor, near the caved in passage on the far wall.
+FALSE	Lucid Gem	World Terminus: Halloween Town	On the highest platform with the orange-colored button.
+FALSE	Mighty Shield	World Terminus: Neverland	In the corner of the Galley, near the stove.
+FALSE	Megalixir	World Terminus: Hundred Acre Wood	Near the save point.
+FALSE	Elixir	World Terminus: Hollow Bastion	Inside the inner room, along the southwest wall.
+FALSE	Megalixir	Final Rest	Near the save point.
+	Hundred Acre Wood
+FALSE	Mythril Shard	Meadow	In the end of the hollowed out log in the center of the area.
+FALSE	Mega-Ether	Pooh's House	Strike the chimney on the roof; the item will fall onto the floor inside.
+FALSE	Elixir	Pooh's House	Open the cabinet in the corner.
+FALSE	AP Up	Bouncing Spot	Inside the stump in the center of the area.
+FALSE	Mythril	Bouncing Spot	Strike the darkened part of the log near the back of the area.
+FALSE	Dark Matter	Bouncing Spot	In a small alcove behind Tigger & Roo's see-saw. You can use the see-saw with Roo, drop down and Glide inside the alcove.
+FALSE	Mythril Shard	Bouncing Spot	On a high ledge in the northwest; use the see-saw with Tigger.
+FALSE	Shield2-G	Bouncing Spot	Jump into the hole in the top of the tree nearest Pooh; use the see-saw with Tigger.
+FALSE	Rare Fruit	Bouncing Spot	Use the see-saw with Roo.
+*Rare fruits can be exchanged with Owl for the following prizes: Power Up, Defense Up, Mythril Shard, AP Up, Orichalcum.
+FALSE	Rare Fruit	Bouncing Spot	Use the see-saw with Roo.
+FALSE	Rare Fruit	Bouncing Spot	Step on a tree stump in the corner to activate a geyser. Jump on the floating tree stump.
+FALSE	Rare Fruit	Bouncing Spot	Step on a tree stump in the corner to activate a geyser. Jump on the floating platform, and from there, jump onto some tree leaves.
+FALSE	Rare Fruit	Bouncing Spot	        Use the see-saw with Tigger, then jump or Glide through the branches and tree leaves.
+
+=== Synthesis Recipes ===
+	Synthesis Master					0/33 completed  
+
+See Synthesis Materials for information on where to get them.
+✓	Recipe	Material 1	Material 2	Material 3	Material 4	Material 5
+	Synthesis Set I (unlocked by default)
+FALSE	Mega-Potion	Spirit Shard x1	Power Shard x1	Mythril Shard x4	-	-
+FALSE	Cottage	Lucid Shard x1	Bright Shard x1	-	-	-
+FALSE	Energy Bangle	Spirit Shard x2	Bright Shard x1	-	-	-
+FALSE	Power Chain	Power Shard x2	Lucid Shard x1	-	-	-
+FALSE	Magic Armlet	Blaze Shard x3	Frost Shard x3	Thunder Shard x3	-	-
+FALSE	EXP Earring	Fury Stone x1	Power Stone x1	Mythril Stone x1	Serenity Power x1	Dark Matter x3
+	Synthesis Set II (unlocked after synthesizing 3 items)
+FALSE	Mega-Ether	Blaze Shard x1	Frost Shard x1	Thunder Shard x1	Mythril x2	-
+FALSE	Guard Earring	Bright Shard x3	Frost Shard x1	Mythril Shard x3	-	-
+FALSE	Angel Bangle	Thunder Shard x3	Bright Gem x1	-	-	-
+FALSE	Golem Chain	Blaze Shard x3	Spirit Gem x1	-	-	-
+FALSE	Rune Armlet	Blaze Gem x3	Frost Gem x3	Thunder Gem x3	-	-
+FALSE	Moogle Badge	Blazing Stone x1	Frost Stone x1	Lightning Stone x1	Mythril x5	Orichalcum x3
+	Synthesis Set III (unlocked after synthesizing 9 items)
+FALSE	AP Up	Blaze Gem x2	Frost Gem x2	Thunder Gem x2	Mythril x4	-
+FALSE	Dark Ring	Lucid Gem x2	Bright Gem x2	-	-	-
+FALSE	Master Earring	Spirit Shard x5	Spirit Gem x3	Fury Stone x1	-	-
+FALSE	Gaia Bangle	Lucid Shard x5	Lucid Gem x3	Lightning Stone x1	-	-
+FALSE	Titan Chain	Power Shard x5	Power Gem x3	Power Stone x1	-	-
+FALSE	Mythril	Mythril Shard x5	Mythril Stone x1	Mystery Goo x1	-	-
+	Synthesis Set IV (unlocked after synthesizing 15 items)
+FALSE	Elixir	Power Crystal x1	Shiny Crystal x1	Bright Crystal x2	Orichalcum x3	-
+FALSE	Defense Up	Lucid Shard x3	Bright Shard x3	Bright Gem x2	Orichalcum x5	-
+FALSE	Heartguard	Lucid Gem x3	Lucid Crystal x1	Bright Crystal x1	-	-
+FALSE	Three Stars	Power Gem x5	Mystery Goo x3	Shiny Crystal x1	-	-
+FALSE	Atlas Armlet	Blaze Shard x5	Frost Shard x5	Thunder Shard x5	Mystery Goo x1	Dark Matter x3
+FALSE	Crystal Crown	Lucid Crystal x5	Power Crystal x1	Shiny Crystal x1	Blazing Stone x3	Frost Stone x3
+	Synthesis Set V (unlocked after synthesizing 21 items)
+FALSE	Dark Matter	Lucid Shard x9	Gale x1	Mythril x2	-	-
+FALSE	Megalixir	Lucid Gem x5	Lucid Crystal x3	Gale x2	Dark Matter x1	-
+FALSE	Power Up	Spirit Shard x5	Spirit Gem x3	Power Shard x5	Power Gem x3	Dark Matter x1
+FALSE	Cosmic Arts	Bright Shard x5	Bright Gem x3	Bright Crystal x1	Mythril Stone x3	-
+FALSE	EXP Bracelet	Energy Stone x1	Dazzling Stone x1	Stormy Stone x1	Orichalcum x8	Dark Matter x3
+FALSE	Ribbon	Blaze Gem x5	Frost Gem x5	Thunder Gem x5	Gale x1	Serenity Power x3
+	Synthesis Set VI (unlocked after synthesizing 30 items)
+FALSE	Fantasista	Fury Stone x3	Power Stone x3	Mythril Stone x3	Energy Stone x5	-
+FALSE	Seven Elements	Blazing Stone x3	Frost Stone x3	Lightning Stone x3	Dazzling Stone x5	-
+FALSE	Ultima Weapon	Thunder Gem x5	Mystery Goo x5	Serenity Power x3	Stormy Stone x3	Dark Matter x3
+
+=== Synthesis Materials ===
+	Synthesis Materials
+No.	Material	Source	Location
+	Lucid Shard	Shadow	All worlds
+	Lucid Gem	Gargoyle, Wight Knight	Halloween Town
+	Lucid Crystal	Darkball	All worlds (after completing Hollow Bastion)
+	Spirit Shard	Soldier, Large Body	Wonderland, Agrabah, Monstro, Hollow Bastion
+	Spirit Gem	Air Soldier	Traverse Town, Agrabah, Monstro, Wonderland, Hollow Bastion
+	Fury Stone	Gigas Shadow	Wonderland
+	Power Shard	Powerwild, Bouncywild	Deep Jungle
+	Power Gem	Pirate, Air Pirate, Battleship	Neverland
+	Power Stone	Sniperwild	Traverse Town
+	Power Crystal	Wyvern	Traverse Townm, Deep Jungle, Agrabah, Hollow Bastion
+	Energy Stone	Stealth Soldier	Hollow Bastion
+	Bright Shard	Green Requiem	Traverse Town, Deep Jungle, Agrabah, Monstro, Hollow Bastion
+	Bright Gem	Search Ghost	Traverse Town, Monstro, Atlantica, Halloween Town
+	Bright Crystal	Defender	Traverse Town, Wonderland, Deep Jungle, Agrabah, Halloween Town, Hollow Bastion
+	Blaze Shard	Red Nocturne	Traverse Town, Wonderland, Agrabah, Hollow Bastion
+	Blaze Gem	Bandit, Fat Bandit	Agrabah, Monstro
+	Blazing Stone	Chimera	Halloween Town
+	Frost Shard	Blue Rhapsody	Traverse Town, Wonderland, Monstro, Hollow Bastion
+	Frost Gem	Sea Neon, Sheltering Zone	Atlantica
+	Frost Stone	Grand Ghost	Monstro
+	Thunder Shard	Yellow Opera	Traverse Town, Wonderland, Monstro, Neverland, Hollow Bastion
+	Thunder Gem	Screwdiver, Aquatank	Atlantica
+	Lightning Stone	Black Ballade	Deep Jungle
+	Shiny Crystal	Wizard	Traverse Town, Wonderland, Deep Jungle, Agrabah, Halloween Town, Hollow Bastion
+	Dazzling Stone	Jet Balloon	Neverland
+	Mythril Shard	Pot Spider	Agrabah
+	Mythril	Item Synthesis, Treasure Chests	-
+	Mythril Stone	Pot Scorpion	Agrabah
+	Mystery Goo	Rare Truffle, White Mushroom, Black Fungus	Every world
+	Serenity Power	Pink Agaricus	Deep Jungle and Atlantica
+	Gale	Angel Star, Invisible	End of the World
+	Stormy Stone	Neoshadow	End of the World
+	Orichalcum	Item Shop	-
+	Dark Matter	Item Synthesis, Treasure Chests	-
+
+=== Gummi Ship Blueprints ===
+	Gummi Ship Collector	0/48 completed  
+
+✓	Blueprint	How to get it
+FALSE	Kingdom	Received by default.
+FALSE	Geppetto	Speak with Geppetto once.
+FALSE	Cid	Speak with Geppetto after defeating 500 Heartless.
+FALSE	Yuffie	Speak with Geppetto after defeating 1500 Heartless.
+FALSE	Cactuar	Speak with Geppetto after defeating 1000 Heartless.
+FALSE	Aerith	Speak with Geppetto after defeating 3000 Heartless.
+FALSE	Leon	Speak with Geppetto after defeating 4000 Heartless.
+FALSE	Hyperion	Speak with Geppetto after defeating 5000 Heartless and obtaining all six summons.
+FALSE	Chocobo	Speak with Pinocchio after entering Geppetto's House 30 times.
+FALSE	Ahriman	Defeat Ahriman enemy ships (for instance, in Traverse Town ↔ Wonderland).
+FALSE	Alexander	Defeat Alexander enemy ships (for instance, in Traverse Town ↔ Wonderland).
+FALSE	Sylph	Defeat Sylph enemy ships (for instance, in Traverse Town ↔ Wonderland).
+FALSE	Goblin	Defeat Goblin enemy ships (for instance, in Traverse Town ↔ Wonderland).
+FALSE	Shiva	Defeat Shiva enemy ships (for instance, in Traverse Town ↔ Olympus Colseum).
+FALSE	Ramuh	Defeat Ramuh enemy ships (for instance, in Traverse Town ↔ Olympus Colseum).
+FALSE	Odin	Defeat Odin enemy ships (for instance, in Wonderland ↔ Deep Jungle).
+FALSE	Golem	Defeat Golem enemy ships (for instance, in Wonderland ↔ Deep Jungle).
+FALSE	Cindy	Defeat Cindy enemy ships (for instance, in Wonderland ↔ Deep Jungle).
+FALSE	Sandy	Defeat Sandy enemy ships (for instance, in Agrabah ↔ Halloween Town).
+FALSE	Carbuncle	Defeat Carbuncle enemy ships (for instance, in Agrabah ↔ Halloween Town).
+FALSE	Atomos	Defeat Atomos enemy ships (for instance, in Agrabah ↔ Halloween Town).
+FALSE	Typhoon	Defeat Typhoon enemy ships (for instance, in Agrabah ↔ Halloween Town).
+FALSE	Diablos	Defeat Diablos enemy ships (for instance, in Atlantica ↔ Neverland).
+FALSE	Catoblepas	Defeat Catoblepas enemy ships (for instance, in Atlantica ↔ Neverland).
+FALSE	Mindy	Defeat Mindy enemy ships (for instance, in Atlantica ↔ Neverland).
+FALSE	Bomb	Defeat Bomb enemy ships (for instance, in Atlantica ↔ Neverland).
+FALSE	Leviathan	Defeat Leviathan enemy ships (for instance, Neverland ↔ Hollow Bastion).
+FALSE	Deathguise	Defeat Deathguise enemy ships (for instance, Neverland ↔ Hollow Bastion).
+FALSE	Serpent	Defeat Serpent enemy ships (for instance, Neverland ↔ Hollow Bastion).
+FALSE	Adamant	Defeat Adamant enemy ships (for instance, Neverland ↔ Hollow Bastion).
+FALSE	Stingray	Defeat Stingray enemy ships (for instance, Neverland ↔ Hollow Bastion).
+FALSE	Lamia	Defeat Lamia enemy ships (for instance, Neverland ↔ Hollow Bastion).
+FALSE	Omega	Defeat Omega enemy ships in Hollow Bastion ↔ End of the World.
+FALSE	Remora	Defeat Remora enemy ships in the orange warp.
+FALSE	Imp	Defeat Imp enemy ships in the orange warp.
+FALSE	Ifrit	Defeat Ifrit enemy ships in the purple warp.
+FALSE	Siren	Defeat Siren enemy ships in the orange or purple warps.
+FALSE	Moogles	Complete Gummi Mission: Traverse Town Level 3.
+FALSE	Valefor	Complete Gummi Mission: Wonderland Level 3.
+FALSE	PuPu	Complete Gummi Mission: Olympus Coliseum Level 3.
+FALSE	Cerberus	Complete Gummi Mission: Deep Jungle Level 3.
+FALSE	Tonberry	Complete Gummi Mission: Agrabah Level 3.
+FALSE	Pandaemonium	Complete Gummi Mission: Atlantica Level 3.
+FALSE	Ixion	Complete Gummi Mission: Halloween Town Level 3.
+FALSE	Gilgamesh	Complete Gummi Mission: Neverland Level 3.
+FALSE	Phoenix	Complete Gummi Mission: Hollow Bastion Level 3.
+FALSE	Eden	Complete Gummi Mission: End of the World Level 3.
+FALSE	Bahamut	Complete all Gummi Missions.
+
+=== Gummi Missions ===
+	Gummi Ship Missions		0/30 completed  
+
+For tips on how to beat them, I strongly recommend this YouTube video or KHGuides.
+✓	Mission #	Description	Reward
+	Traverse Town
+FALSE	1	Obtain a score of 80 or higher.	Wheel-G
+FALSE	2	Set off from Olympus Coliseum, and collect 30 or more shield blocks.	Fang-G
+FALSE	3	Set off from Hollow Bastion, and get a 0 score while taking no damage. Use of Shield-G and Shield2-G is prohibited.	Moogles
+	Wonderland
+FALSE	1	Obtain a score of 120 or higher.	Wheel-G
+FALSE	2	Set off for Wonderland while using a Haste-G or Haste2-G block, use Accelerate 5 or more times while taking no damage.	Fang-G
+FALSE	3	Set off from Traverse Town, and collect 40 or more gummi blocks.	Valefor
+	Olympus Coliseum
+FALSE	1	Obtain a score of 180 or higher.	Fang-G
+FALSE	2	Set off from Deep Jungle with only Thundara-G as a weapon. Destroy 70 or more enemy ships.	Horn-G
+FALSE	3	Set off from Traverse Town, and destroy all 140 obstacles.	PuPu
+	Deep Jungle
+FALSE	1	Obtain a score of 200 or higher.	Wheel-G
+FALSE	2	Set off from Agrabah, and collect 10 or more special blocks.	Fang-G
+FALSE	3	Set off from Wonderland with only Thundaga-G as a weapon. Destroy 55 or more enemy ships.	Cerberus
+	Agrabah
+FALSE	1	Obtain a score of 330 or higher.	Wheel-G
+FALSE	2	Set off from Wonderland with only Comet-G as a weapon. Destroy 130 or more enemy ships.	Horn-G
+FALSE	3	Collect 130 or more gummi blocks. Use of Drain-G and Osmose-G is prohibited.	Tonberry
+	Atlantica
+FALSE	1	Collect 10 or more armor blocks!	Wheel-G
+FALSE	2	Keep all obstacles intact, and obtain a score of 240 or higher.	Caterpillar-G
+FALSE	3	Avoid all items, and obtain a score of 260 or higher	Pandaemonium
+	Halloween Town
+FALSE	1	Collect 20 or more power blocks!	Wheel-G
+FALSE	2	Destroy 220 or more enemy ships without using the brakes.	Caterpillar-G
+FALSE	3	Set off from Neverland with only Meteor-G as a weapon. Obtain a score of 550 or higher.	Ixion
+	Neverland
+FALSE	1	Set off from Atlantica with only Thunder-G as a weapon. Destroy 150 or more enemy ships.	Rock-G
+FALSE	2	Use 100 or more gummi blocks, and set off from Olympus Coliseum. Arrive in Neverland without taking any damage.	Drill-G
+FALSE	3	Use 10 or fewer gummi blocks, and set off from Olympus Coliseum. Destroy 777 or more obstacles.	Gilgamesh
+	Hollow Bastion
+FALSE	1	Set off from Neverland with only Ultima-G as a weapon Destroy 130 or more enemy ships.	Rock-G
+FALSE	2	Obtain a score of 1,600 or higher.	Angel-G
+FALSE	3	Use Haste2-G 10 or more times without taking damage. Use of Shield-G and Shield2-G is prohibited.	Phoenix
+	End of the World
+FALSE	1	Use 2 or fewer gummi blocks, and arrive without taking any damage or using the brakes.	Shoes-G
+FALSE	2	Use 5 or fewer gummi blocks, and obtain a score of 350 or higher.	Dark-G
+FALSE	3	Obtain a score of 600 or higher.	Eden
+
+=== Keyblades ===
+	
+BLADE MASTER					0/18 obtained  
+
+✓	Item	STR	MP	Crit %	Crit STR	How to get it
+FALSE	Kingdom Key	3	-	20	-	Default weapon.
+FALSE	Jungle King	5	-	10	-	Seal the Keyhole in Deep Jungle.
+FALSE	Three Wishes	6	-	20	-	Seal the Keyhole in Agrabah.
+FALSE	Crabclaw	6	1	20	-	Seal the Keyhole in Atlantica.
+FALSE	Pumpkinhead	7	-	40	-	Seal the Keyhole in Halloween Town.
+FALSE	Fairy Harp	8	1	10	2	Seal the Keyhole in Neverland.
+FALSE	Wishing Star	5	-	100	2	Found in a chest at Geppetto's House in Traverse Town.
+FALSE	Spellbinder	4	2	20	-	Speak to Merlin in Traverse Town after getting all first-level magic spells.
+FALSE	Metal Chocobo	9	-1	2	-	Defeat Cloud in the Hercules Cup.
+FALSE	Olympia	10	-	20	2	Complete the Phil Cup, Pegasus Cup, and Hercules Cup (default mode).
+FALSE	Lionheart	10	1	20	-	Defeat Leon & Cloud in the Hades Cup.
+FALSE	Lady Luck	7	2	20	-	Unseal the White Trinity in Wonderland.
+FALSE	Divine Rose	13	-	40	-	Speak to Belle in the Library of Hollow Bastion (2nd visit).
+FALSE	Oathkeeper	9	1	40	-	Speak to Kairi in the Waterway of Traverse Town (4th visit).
+FALSE	Oblivion	11	-1	20	2	Obtained from a chest in the Grand Hall of Hollow Bastion (2nd visit).
+FALSE	Diamond Dust	3	3	20	-	Defeat the Ice Titan in the Gold Match at Olympus Coliseum.
+FALSE	One-Winged Angel	8	-2	10	16	Defeat Sephiroth in the Platinum Match at Olympus Coliseum.
+FALSE	Ultima Weapon	14	2	40	2	Crafted through item synthesis. See More Tips.
