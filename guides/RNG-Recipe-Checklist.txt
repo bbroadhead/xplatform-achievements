@@ -1,0 +1,368 @@
+=== IMPORTANT NOTE ===
+YOU CAN MAKE A COPY OF THIS SPREADSHEET BY CLICKING ON FILE, AND GOING TO THE "MAKE A COPY" OPTION
+
+=== Tracker ===
+Source	Owned	Total	Completion
+Total	0	309	0.%
+Slate Recipes	0	107	0.%
+Marco's Lootboxes	0	11	0.%
+Don's Stock	0	60	0.%
+Treasure Grove	0	5	0.%
+Legendary Events	0	5	0.%
+Gifts from Requests	0	20	0.%
+Recipe Gift Cook	0	27	0.%
+Recipe Gift Blacksmith	0	6	0.%
+Recipe Gift Carpentry	0	18	0.%
+Recipe Gift Tailor	0	27	0.%
+Recipe Gift Alchemist	0	16	0.%
+Recipe Gift Artist	0	7	0.%
+
+=== Slate Recipes ===
+	Recipe Name
+FALSE	Arcanite Sword Lv 1
+FALSE	Arcanite Sword Lv 2
+FALSE	Arcanite Sword Lv 3
+FALSE	Apocalypse Sword Lv 1
+FALSE	Apocalypse Sword Lv 2
+FALSE	Apocalypse Sword Lv 3
+FALSE	Arcanite Shield Lv 1
+FALSE	Arcanite Shield Lv 2
+FALSE	Arcanite Shield Lv 3
+FALSE	Apocalypse Shield Lv 1
+FALSE	Apocalypse Shield Lv 2
+FALSE	Apocalypse Shield Lv 3
+FALSE	Black Dragon Sword Lv 1
+FALSE	Black Dragon Sword Lv 2
+FALSE	Black Dragon Sword Lv 3
+FALSE	Dragon's Despair Lv 1
+FALSE	Dragon's Despair Lv 2
+FALSE	Dragon's Despair Lv 3
+FALSE	Dragonbreaker Lv 1
+FALSE	Dragonbreaker Lv 2
+FALSE	Dragonbreaker Lv 3
+FALSE	Divine Hoe Lv 1
+FALSE	Divine Hoe Lv 2
+FALSE	Divine Hoe Lv 3
+FALSE	Venus Frying Pan Lv 1
+FALSE	Venus Frying Pan Lv 2
+FALSE	Venus Frying Pan Lv 3
+FALSE	Great Hammer Lv 1
+FALSE	Great Hammer Lv 2
+FALSE	Great Hammer Lv 3
+FALSE	Shahrazad Needle Lv 1
+FALSE	Shahrazad Needle Lv 2
+FALSE	Shahrazad Needle Lv 3
+FALSE	Tenebrion Lv 1
+FALSE	Tenebrion Lv 2
+FALSE	Tenebrion Lv 3
+FALSE	Chaos Scepter Lv 1
+FALSE	Chaos Scepter Lv 2
+FALSE	Chaos Scepter Lv 3
+FALSE	Avalanche Axe Lv 1
+FALSE	Avalanche Axe Lv 2
+FALSE	Avalanche Axe Lv 3
+FALSE	Violet Rod Lv 1
+FALSE	Violet Rod Lv 2
+FALSE	Violet Rod Lv 3
+FALSE	Ali-Baba Saw Lv 1
+FALSE	Ali-Baba Saw Lv 2
+FALSE	Ali-Baba Saw Lv 3
+FALSE	Dragonbone Brush Lv 1
+FALSE	Dragonbone Brush Lv 2
+FALSE	Dragonbone Brush Lv 3
+FALSE	Summer Flask Lv 1
+FALSE	Summer Flask Lv 2
+FALSE	Summer Flask Lv 3
+FALSE	Apocalypse Helm
+FALSE	Apocalypse Armor
+FALSE	Apocalypse Gauntlets
+FALSE	Apocalypse Boots
+FALSE	Apocalypse Wings
+FALSE	Divine Helm
+FALSE	Divine Plate Armor
+FALSE	Divine Gauntlets
+FALSE	Divine Boots
+FALSE	Divine Wings
+FALSE	Dark Beast's Hat
+FALSE	Dark Beast's Clothes
+FALSE	Dark Beast's Gloves
+FALSE	Dark Beast's Shoes
+FALSE	Dark Beast's Scarf
+FALSE	Steel Beast's Helm
+FALSE	Steel Beast's Outfit
+FALSE	Steel Beast's Gloves
+FALSE	Steel Beast's Boots
+FALSE	Steel Beast's Wings
+FALSE	Black Magic Hat
+FALSE	Black Magic Dress
+FALSE	Black Magic Boots
+FALSE	Demon Wings
+FALSE	Dark Giant Stew
+FALSE	Sinister Seafood Bowl
+FALSE	Nightmare Bed
+FALSE	Treacherous Sofa
+FALSE	Bloodthirsty Table
+FALSE	Occult Low Table
+FALSE	Chair of Atonement
+FALSE	Otherworldly Wardrobe
+FALSE	Darkness-Eating Chest
+FALSE	Ominous Cabinet
+FALSE	Cursed Fence
+FALSE	Bench of the Chosen
+FALSE	Underworld Rug
+FALSE	Mat of Darkness
+FALSE	Enchanted Wall
+FALSE	Unsettling Stone Floor
+FALSE	Beckoning Streetlamp
+FALSE	Big Cactus
+FALSE	Sultan's Toilet
+FALSE	Stranger's Grave
+FALSE	Stranger's Coffin
+FALSE	Bed of Terror
+FALSE	Black Dragon Painting
+FALSE	Glorious Shrub
+FALSE	Napdragon Cruiser BLK
+FALSE	Devilish House
+FALSE	Devilish House A
+FALSE	Devilish House B
+FALSE	Devilish Square
+
+=== Marco's Lootboxes ===
+	Surprise Box Recipes		Happy Box Recipes		Dreamy Box Recipes
+FALSE	Pen and Ruler	FALSE	Chic Sailor's Hat	FALSE	Flying Ship
+FALSE	Fleur-de-Lis Mat	FALSE	Chic Sailor's Top	FALSE	Blue Spooky Lamp
+FALSE	Drafting Table	FALSE	Chic Sailor's Pants
+FALSE	Hourglass	FALSE	Chic Sailor's Boots
+FALSE	Pot of Water
+
+=== Don's Stock ===
+	Recipe Name	Min Rank
+FALSE	Dragon Curry	7
+FALSE	Halloween Gratin	7
+FALSE	High Flying Ramen	7
+FALSE	Holy Helm	6
+FALSE	Holy Cuirass	6
+FALSE	Holy Leggings	6
+FALSE	Holy Gauntlets	6
+FALSE	Holy Boots	6
+FALSE	Adorable Eyepatch	6
+FALSE	Diamond Ring	6
+FALSE	Spraylixir	6
+FALSE	Greatsword of Yore	5
+FALSE	Dragon Whelp Head	5
+FALSE	Dragon Soul	5
+FALSE	Dragon Scratchers	5
+FALSE	Dragon Stompers	5
+FALSE	Angelic Wings	5
+FALSE	Pink Magic Hat	5
+FALSE	Pink Magic Dress	5
+FALSE	Pink Magic Boots	5
+FALSE	Trophy	5
+FALSE	Pirate Bench	1
+FALSE	Pirate Chair	1
+FALSE	Pirate Dining Table	1
+FALSE	Pirate Low Table	1
+FALSE	Pirate Berth	1
+FALSE	Pirate Wardrobe	1
+FALSE	Pirate Chest	1
+FALSE	Pirate Cabinet	1
+FALSE	Desert Headwear	1
+FALSE	Desert Brigandine	1
+FALSE	Desert Bottoms	1
+FALSE	Desert Gloves	1
+FALSE	Desert Boots	1
+FALSE	Red Pirate Bandana	1
+FALSE	Blue Pirate Bandana	1
+FALSE	Black Cat Ears	1
+FALSE	Sweet Hairband	1
+FALSE	Sweet Ribbon Dress	1
+FALSE	Sweet Shoes	1
+FALSE	Ship Deck Rug	1
+FALSE	Pirate Mat	1
+FALSE	Pirate Ship Wall	1
+FALSE	Pirate Ship Floor	1
+FALSE	Plate of Homemade Cake	1
+FALSE	Sweet Wall	1
+FALSE	Hunter's Gear	1
+FALSE	Spirit Clock	1
+FALSE	Red Leafe Lantern	1
+FALSE	Yellow Leafe Lantern	1
+FALSE	Blue Leafe Lantern	1
+FALSE	Honewort Chair	1
+FALSE	Ginkgo Chair	1
+FALSE	Dicot Chair	1
+FALSE	Chilly Table	1
+FALSE	Gingko Topiary Flower Pot	1
+FALSE	Dicot Topiary Flower Pot	1
+FALSE	Napdragon Cruiser RED	1
+FALSE	Black Horse Saddle	1
+FALSE	White Horse Saddle	1
+
+=== Treasure Grove ===
+	Recipe Name
+FALSE	Cozy Headwear
+FALSE	Cozy Brigandine
+FALSE	Cozy Bottoms
+FALSE	Cozy Gloves
+FALSE	Cozy Boots
+
+=== Legendary Events ===
+	Recipe Name
+FALSE	Princess Hair Ornament
+FALSE	Princess Top
+FALSE	Princess Skirt
+FALSE	Princess Bangles
+FALSE	Princess Sandals
+
+=== Gifts from Requests ===
+	Recipe Name
+FALSE	Campfire Roast
+FALSE	Great Prairie Stew
+FALSE	Ghastly Stew
+FALSE	Giant Fried Egg
+FALSE	Corn on the Cob
+FALSE	Apple Juice
+FALSE	Baked Potato
+FALSE	Fondue Surprise
+FALSE	Acqua Pazza
+FALSE	Fruit Punch
+FALSE	Hanging Dried Fish
+FALSE	Plate of Apples
+FALSE	Fish Drying Rack
+FALSE	Hearth With Fish
+FALSE	Fish Roasting Campfire
+FALSE	Meat Roasting Campfire
+FALSE	Dried Fish Reserve
+FALSE	Breakfast Set
+FALSE	Plate of Roasted Bird
+FALSE	Seafood Banquet
+
+=== Recipe Gift Cook ===
+	Recipe Name
+FALSE	Bandit Steak
+FALSE	Sardine Pâté
+FALSE	Swordfish Head
+FALSE	Golden Fish Head
+FALSE	Rainbow Trout Meunière
+FALSE	Swordfish Meunière
+FALSE	Mountaineer's Stew
+FALSE	Sashimi Set
+FALSE	Flying Sashimi Set
+FALSE	Fancy Sashimi Set
+FALSE	Ancient Sashimi Set
+FALSE	Rainbow Paella
+FALSE	Queen's Omelet
+FALSE	Forest Quiche
+FALSE	Royal Flan
+FALSE	Boiled Veggies
+FALSE	Pumpkin Pie
+FALSE	Cabbage Rolls
+FALSE	Vegetable Stew
+FALSE	Wheat Juice
+FALSE	Golden Apple Pie
+FALSE	Creamy Curry
+FALSE	Pumpkin Flan
+FALSE	Onion Soup
+FALSE	Lively Oden Stew
+FALSE	Bagna Càuda
+FALSE	Deep-Fried Fish
+
+=== Recipe Gift Blacksmith ===
+	Recipe Name
+FALSE	Dragonslayer's Armor
+FALSE	Dragonslayer's Gauntlets
+FALSE	Dragonslayer's Boots
+FALSE	Carpenter's Tools
+FALSE	Swordfighter's Barrel
+FALSE	Lancer's Barrel
+
+=== Recipe Gift Carpentry ===
+	Recipe Name
+FALSE	Long Stone Countertop
+FALSE	Fishing Rod Rack
+FALSE	Wooden Watering Can
+FALSE	Wooden Bucket
+FALSE	Log Flower Box
+FALSE	Knife and Cutting Board
+FALSE	Round Wooden Chair
+FALSE	Wooden Side Table
+FALSE	Tea Table
+FALSE	Sawing Table
+FALSE	Hat Hook
+FALSE	Tool Hook
+FALSE	Big Fishing Hook
+FALSE	Fishing Net
+FALSE	Stacked Crates
+FALSE	Woodcutter's Stump
+FALSE	Guitar
+FALSE	Fish Trap
+
+=== Recipe Gift Tailor ===
+	Recipe Name
+FALSE	Corsage
+FALSE	Dragonslayer's Cape
+FALSE	Royal Pomme Barrette
+FALSE	Royal Pomme Clothes
+FALSE	Royal Pomme Gloves
+FALSE	Royal Pomme Boots
+FALSE	Dark Sultan's Outfit
+FALSE	Dark Sultan's Bangles
+FALSE	Dark Sultan's Boots
+FALSE	Sealing Robe
+FALSE	Sealing Boots
+FALSE	Merc Idol's Beret
+FALSE	Merc Idol's Dress
+FALSE	Merc Idol's Gloves
+FALSE	Merc Idol's Boots
+FALSE	Light Blue Tapestry
+FALSE	Cute Rug
+FALSE	Spiral Mat
+FALSE	Straw Rug
+FALSE	Flowery Rug
+FALSE	Soft Rush Rug
+FALSE	Fish-for-Life Flag
+FALSE	Swordfish Tapestry
+FALSE	Pirate Princess Hat
+FALSE	Pirate Princess Dress
+FALSE	Pirate Princess Gloves
+FALSE	Pirate Princess Boots
+
+=== Recipe Gift Alchemist ===
+	Recipe Name
+FALSE	Sealing Spray
+FALSE	Daredevil Aid
+FALSE	Charge Up Aid
+FALSE	Crit Aid
+FALSE	Detoxifier
+FALSE	De-Paralyzer
+FALSE	Anti-Freeze
+FALSE	Burn-Be-Gone
+FALSE	Poison Bomb
+FALSE	Paralyzing Bomb
+FALSE	Love Bomb
+FALSE	Fireworks
+FALSE	Plum Blossom Fireworks
+FALSE	Courtship Fireworks
+FALSE	Angler's Goggles
+FALSE	Sansevieria Plant
+
+=== Recipe Gift Artist ===
+	Recipe Name
+FALSE	Potted Coconut
+FALSE	Swordfish Skeleton
+FALSE	Pink Flower Vase
+FALSE	Freshly Picked Wreath
+FALSE	Ikebana
+FALSE	Green Spooky Lamp
+FALSE	Royal Family Portrait
+
+=== Credits ===
+Credits
+@froyo (froyoyogurtstein) on the Fantasy Life Discord
+Recipe Gift Masterlist
+@KingOf7s (kingof7s) on the Fantasy Life Discord
+The Don Stock
+DoubleUTEEitch on a Reddit Post below
+Guide on Mysterious Slate
+@Jaco (jacocal) on the Fantasy Life Discord
+for the recipe total tracking
