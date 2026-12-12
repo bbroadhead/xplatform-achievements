@@ -335,3 +335,349 @@ Buried Treasure - Title Update
 10	Beholder of Buried Treasures	You completed all Buried Treasures Commendations.	-		
 
 	0	Out Of	10
+
+=== ShoresOfGold ===
+Tall Tales - Shores of Gold
+#	Name	Description	Help Link	x
+1	Unto the Horizon	Complete the Maiden Voyage	https://rarethief.com/sea-of-thieves-maiden-voyage-guide/		
+
+2	The Shroudbreaker	A sunken ship and ancient key will set you on a great journey!	-		
+
+3	A Sunken Legacy	Receive all Commendations for 'The Shroudbreaker' Tall Tale.	https://rarethief.com/sea-of-thieves-the-shroudbreaker-tall-tale-guide/		
+
+4	The Cursed Rogue	A Cursed Rogue searching, never sleeping. What great secrets is she keeping?	-		
+
+5	Fateful Memories	Receive all Commendations for 'The Cursed Rogue' Tall Tale.	https://seaofthieves.wiki.gg/wiki/The_Cursed_Rogue_Walkthrough		
+
+6	The Legendary Storyteller	Adventures told with a fearless grin. Perhaps some truths might lie within?	-		
+
+7	Sea of Dreams	Receive all Commendations for 'The Legendary Storyteller Tall Tale.	https://rarethief.com/sea-of-thieves-the-legendary-storyteller-tall-tale-guide/		
+
+8	Stars of a Thief	The heavens' secrets, now concealed through ancient fable are revealed!	-		
+
+9	The Stolen Sky	Receive all Commendations for 'Stars of a Thief Tall Tale.	https://rarethief.com/sea-of-thieves-the-stars-of-a-thief-tall-tale-guide/		
+
+10	Wild Rose	Jealous wrongs must be set right so two young lovers can unite!	-		
+
+11	Always Yours	Receive all Commendations for 'Wild Rose' Tall Tale.	https://rarethief.com/sea-of-thieves-the-wild-rose-tall-tale-guide/		
+
+12	The Art of the Trickster	A shining treasure you must claim, the prize within a deadly game!	-		
+
+13	The Tricksters Folly	Receive all Commendations for 'The Art of the Trickster' Tall Tale.	https://rarethief.com/sea-of-thieves-the-art-of-the-trickster-tall-tale-guide/		
+
+14	The Fate of the Morningstar	Guide three wayward souls to rest, the next step on your golden quest!	-		
+
+15	The Unbroken Bond	Receive all Commendations for 'The Fate of the Morningstar' Tall Tale.	https://rarethief.com/sea-of-thieves-the-fate-of-the-morningstar-tall-tale-guide/		
+
+16	Revenge of the Morningstar	Great evil sleeps below the sands, revenge at last within your hands!	-		
+
+17	The Morningstar Rises	Receive all Commendations for 'Revenge of the Morningstar' Tall Tale.	https://rarethief.com/sea-of-thieves-the-revenge-of-the-morningstar-tall-tale-guide/		
+
+18	The Shores of Gold	Forbidden secrets must be told. What lies beneath the Shores of Gold?	-		
+
+19	Seeker of Grand Adventure	Receive all Commendations for 'The Shores of Gold' Tall Tale.	https://rarethief.com/sea-of-thieves-the-shores-of-gold-tall-tale-guide/		
+
+	0	Out Of	19
+
+=== Ashen ===
+Tall Tales - Ashen
+#	Name	Description	Help Link	x
+1	The Seabound Soul	Complete The Seabound Soul	-		
+
+2	Fire and Ash	Receive all Commendations for 'The Seabound Soul' Tall Tale.	https://www.youtube.com/watch?v=P8XgZ7Tzh7A		
+
+3	Heart of Fire	Complete Heart of Fire	-		
+
+4	The Blackwyche Reborn	Receive all Commendations for 'Heart of Fire' Tall Tale.	https://www.youtube.com/watch?v=WTc-AZcgpzY		
+
+	0	Out Of	4
+
+=== APiratesLife ===
+Tall Tales - A Pirate's Life
+#	Name	Description	Help Link	x
+1	A Pirate's Life	Complete 'A Pirate's Life'.	-		
+
+2	Mist and Memory	Complete all Commendations for 'A Pirate's Life'.	https://www.kevduit.com/a-pirates-life-secrets-commendations/		
+
+3	The Sunken Pearl	Complete 'The Sunken Pearl'.	-		
+
+4	Pearl in the Dark	Complete all Commendations for 'The Sunken Pearl'.	https://www.kevduit.com/the-sunken-pearl-tall-tale-guide-sea-of-thieves/		
+
+5	Captains of the Damned	Complete 'Captains of the Damned'.	-		
+
+6	Captain of Haunted Waters	Complete all Commendations for 'Captains of the Damned'.	https://www.kevduit.com/captains-of-the-damned-tall-tale-guide-sea-of-thieves/		
+
+7	Dark Brethren	Complete 'Dark Brethren'.	-		
+
+8	Fortress of Sorrow	Complete all Commendations for 'Dark Brethren'.	https://www.kevduit.com/dark-brethren-tall-tale-guide-sea-of-thieves/		
+
+9	Lords of the Sea	Complete 'Lords of the Sea'.	-		
+
+10	An Eternal Pirate Life	Complete all Commendations for 'Lords of the Sea'.	https://www.kevduit.com/lords-of-the-sea-tall-tale-guide-sea-of-thieves/		
+
+11	A Pirate's Life for Me	Complete all Commendations for the 'Sea of Thieves: A Pirate's Life' Tall Tales.	-		
+
+	0	Out Of	11
+
+=== JourneyToMeleeIsland ===
+Tall Tales - The Journey to Mêlée Island
+#	Name	Description	Help Link	x
+1	The Journey to Mêlée Island	Complete 'The Journey to Mêlée Island' Commendation.	-		
+
+2	Mêlée Island Investigator	Complete all Commendations for 'The Journey to Mêlée Island'.	https://rarethief.com/sea-of-thieves-the-journey-to-melee-island-tall-tale-guide/		
+
+3	The Quest for Guybrush	Complete 'The Quest for Guybrush' Commendation.	-		
+
+4	Legendary Trial Master	Complete all Commendations for 'The Quest for Guybrush'.	https://rarethief.com/sea-of-thieves-the-quest-for-guybrush-tall-tale-guide/		
+
+5	The Lair of LeChuck	You completed The Lair of LeChuck.	-		
+
+6	Do the Monkey!	You completed all Commendations for 'The Lair of LeChuck'.	https://rarethief.com/sea-of-thieves-the-lair-of-lechuck-tall-tale-guide/		
+
+7	Legend of Monkey Island	You completed all Commendations for 'The Legend of Monkey Island' Tall Tales	-		
+
+	0	Out Of	7		
+
+
+=== FortOfTheDamned ===
+Fort of the Damned
+#	Name	Description	Help Link	x
+1	Summoning the Damned	Activate the Fort of the Damned by lighting all six Flames of Fate and sacrificing a Ritual Skull.	https://seaofthieves.wiki.gg/wiki/Fort_of_the_Damned_(raid)#How_to_Activate		
+
+2	A Spectrum of Shadows	Defeat each colour of Shadow of Fate.	https://seaofthieves.wiki.gg/wiki/Shadows_of_Fate		
+
+3	Defeating the Damned	Clear the Fort of the Damned of all enemies.	https://seaofthieves.wiki.gg/wiki/Fort_of_the_Damned_(raid)#Completion		
+
+4	Banishing the Damned	Clear the Fort of the Damned of all enemies, 10 times.	-		
+
+5	Hot-Headed	Use a Skull of Destiny to begin 3 Fort of the Damned events.	https://rarethief.com/sea-of-thieves-a-legendary-search-for-the-skull-of-destiny-voyage-guide/		
+
+	0	Out Of	5
+
+=== SeaFort ===
+Sea Fort
+#	Name	Description	Help Link	x
+1	What's Yours Is Mine	Open a Sea Fort Treasury.	https://seaofthieves.wiki.gg/wiki/Sea_Forts		
+
+2	Master Burglar	Discover 100 secret stashed treasures on a Sea Fort.	https://seaofthieves.wiki.gg/wiki/Sea_Forts#Rewards		
+
+3	From Whence They Came	Defeat 250 Sea Fort Phantoms.	https://seaofthieves.wiki.gg/wiki/Sea_Forts#The_Raid		
+
+	0	Out Of	3
+
+=== Tomes ===
+Tomes
+#	Name	Description	Help Link	x
+1	Tome of Curses Collector	Sell all 5 Tomes of Curses.	https://seaofthieves.wiki.gg/wiki/Ashen_Tomes		
+
+2	Tome of Curses I	Sell the Tome of Curses I.	-		
+
+3	Tome of Curses II	Sell the Tome of Curses II.	-		
+
+4	Tome of Curses III	Sell the Tome of Curses III.	-		
+
+5	Tome of Curses IV	Sell the Tome of Curses IV.	-		
+
+6	Tome of Curses V	Sell the Tome of Curses V.	-		
+
+7	Tome of Power Collector	Sell all 5 Tomes of Power.	https://seaofthieves.wiki.gg/wiki/Ashen_Tomes		
+
+8	Tome of Power I	Sell the Tome of Power I.	-		
+
+9	Tome of Power II	Sell the Tome of Power II.	-		
+
+10	Tome of Power III	Sell the Tome of Power III.	-		
+
+11	Tome of Power IV	Sell the Tome of Power IV.	-		
+
+12	Tome of Power V	Sell the Tome of Power V.	-		
+
+13	Tome of Fire Collector	Sell all 5 Tomes of Fire.	https://seaofthieves.wiki.gg/wiki/Ashen_Tomes		
+
+14	Tome of Fire I	Sell the Tome of Fire I.	-		
+
+15	Tome of Fire II	Sell the Tome of Fire II.	-		
+
+16	Tome of Fire III	Sell the Tome of Fire III.	-		
+
+17	Tome of Fire IV	Sell the Tome of Fire IV.	-		
+
+18	Tome of Fire V	Sell the Tome of Fire V.	-		
+
+19	Tome of Resurrection Collector	Sell all 5 Tomes of Resurrection.	https://seaofthieves.wiki.gg/wiki/Ashen_Tomes		
+
+20	Tome Resurrection I	Sell the Tome of Resurrection I.	-		
+
+21	Tome Resurrection II	Sell the Tome of Resurrection II.	-		
+
+22	Tome Resurrection III	Sell the Tome of Resurrection III.	-		
+
+23	Tome Resurrection IV	Sell the Tome of Resurrection IV.	-		
+
+24	Tome Resurrection V	Sell the Tome of Resurrection V.	-		
+
+	0	Out Of	24
+
+=== EmissaryLedger ===
+Emissary Ledger
+#	Name	Description	Help Link	x
+1	Gold Hoarder Incarnate	Represent the Gold Hoarders in the Captain Tier at the closure of an Emissary Ledger, 5 times.	https://seaofthieves.wiki.gg/wiki/Emissary_Ledger#Gaining_Emissary_Value		
+
+2	The Order's Finest	Represent the Order of Souls in the Grandee Tier at the closure of an Emissary Ledger, 5 times.	https://seaofthieves.wiki.gg/wiki/Emissary_Ledger#Gaining_Emissary_Value		
+
+3	Employee of the Month	Represent the Merchant Alliance in the Admiral Tier at the closure of an Emissary Ledger, 5 times.	https://seaofthieves.wiki.gg/wiki/Emissary_Ledger#Gaining_Emissary_Value		
+
+4	Athena's Greatest	Represent Athena's Fortune in the Legend Tier at the closure of an Emissary Ledger, 5 times.	https://seaofthieves.wiki.gg/wiki/Emissary_Ledger#Gaining_Emissary_Value		
+
+5	Feeding the Flame	Represent the Reaper's Bones in the Master Tier at the closure of an Emissary Ledger, 5 times.	https://seaofthieves.wiki.gg/wiki/Emissary_Ledger#Gaining_Emissary_Value		
+
+	0	Out Of	5
+
+=== Combat ===
+Combat
+#	Name	Description	Help Link	x
+1	You Fight Like A Merchant	Dexterous swordplay can keep you alive. Block an attack and then strike within five!	https://www.xboxachievements.com/game/sea-of-thieves/achievement/148358-You-Fight-Like-A-Merchant.html		
+
+2	How Appropriate! You Fight Like A Chicken	Your trusty blade was just too slow. Now it's your turn to feel their blow!	https://www.xboxachievements.com/game/sea-of-thieves/achievement/148359-how-appropriate-you-fight-like-a-chicken.html		
+
+3	Did Everyone See That?	A heavy attack while you've boarded their ship may send your foe over the side for a dip!	https://www.xboxachievements.com/game/sea-of-thieves/achievement/148363-did-everyone-see-that-.html		
+
+4	Ignoring The Rules Of Engagement	To strike from behind is a sneaky attack that leads to a blunderbuss shot in the back!	https://www.gamepur.com/guides/how-to-get-the-ignoring-the-rules-of-engagement-achievement-in-sea-of-thieves		
+
+	0	Out Of	4
+
+=== Purchases ===
+Purchases
+#	Name	Description	Help Link	x
+1	#BeMorePirate	A peg-leg, an eyepatch, a hat and a hook, all purchased to pull off the true pirate look!	https://seaofthieves.wiki.gg/wiki/Shops#General_Clothing_Shop		
+
+2	Aye of Reach	Visit the Weaponsmith, you'll find they teach the value of buying a new Eye of Reach!	https://seaofthieves.wiki.gg/wiki/Shops#Weaponsmith's_Shop		
+
+3	Blundarrrrbuss	The Weaponsmith's open, you'll see it's no fuss to purchase a glorious new blunderbuss!	https://seaofthieves.wiki.gg/wiki/Shops#Weaponsmith's_Shop		
+
+4	Colourful Sails	Make your first buy from the Shipwright, who deals in figureheads, cannons, new sails and wheels!	https://seaofthieves.wiki.gg/wiki/Shops#Shipwright_Shop		
+
+	0	Out Of	4
+
+=== Glitterbeard ===
+The Legend of Glitterbeard
+#	Name	Description	Help Link	x
+1	The Legend of Glitterbeard	Discover the final message left behind by Glitterbeard.	https://gamerant.com/sea-thieves-get-glitterbeard-commendation/		
+
+	0	Out Of	1
+
+=== Misc ===
+Miscellaneous
+#	Name	Description	Help Link	x
+1	A Titanic Ensemble	A pirate may choose to go down with their ship. A musical send-off concludes their sad trip!	https://www.youtube.com/watch?v=oOftQMVCsjg		
+
+2	Hold My Grog!	Launched from your vessel, this cannon-fired trip must see you land safe on the deck of a ship!	https://www.youtube.com/watch?v=g5DRI68K8aI		
+
+3	Laden With Treasure	You've overcome a score of tests and now you're hoarding twenty chests!	https://www.youtube.com/watch?v=_4-01n4EEUo		
+
+4	Tactical Chunder	When threatened at sword point, remember this trick: blind your poor foe with a bucket of sick!	https://www.youtube.com/watch?v=hSNEygc7cm8		
+
+5	I'll Drink To That	Two different crews, their tankards held high, will meet at a tavern and drain them all dry!	https://www.youtube.com/watch?v=wA2bwsTvq-I		
+
+6	In Good Company	A Company's items are sold to the loyal, five upgrades rewards you with their finest spoil!	https://www.youtube.com/watch?v=luXQ9K54QVM		
+
+7	Kraken Good Job	From under the waves a great creature arrived but you drove it away. Better still, you survived!	https://www.youtube.com/watch?v=lclQNHRmv6c		
+
+8	Perfect Dark	Through stormy seas in silent flight, no lanterns lit to pierce the night.	https://www.youtube.com/watch?v=rFNP5wa35Zs		
+
+9	Friends Not Foe	A greeting, when given with Pirate Salute, can make a new friend - or perhaps a recruit!	https://www.youtube.com/watch?v=I4pCqk90DBA		
+
+10	Legends - "The Greatest Race of All Time!"	Side by side, two ships must race with weapons silenced for first place!	https://www.youtube.com/watch?v=6gYfqkmiZU8		
+
+11	Legends - "The Skullduggers"	Five legends from across the sea playing instruments in harmony!	https://www.youtube.com/watch?v=pbRF-vnAJdk		
+
+12	Dining With the Stars	A midnight snack, if you desire, cooked to perfection on a fire!	https://www.youtube.com/watch?v=tkmNSR7Q1Bs		
+
+13	Smile, you son of a…	That shark bit off more than it could chew, when it chose to mess with you.	https://www.youtube.com/watch?v=oUygxie8PpE		
+
+14	Bone-Cronch	A skeleton cronches through thick yellow peel. Attack it and kill it before it can heal!	https://www.youtube.com/watch?v=dMHxwp5L8M8		
+
+15	I Don’t See Your Ship	You fought a crew, stood strong and brave and sent their ship to a watery grave!	https://www.youtube.com/watch?v=10xRieEBgQo		
+
+16	Dead Pirates DO Tell Tales	All on the Ferry are sister and brother. Send forth a message to someone or other!	https://www.youtube.com/watch?v=JUkbao2s55A		
+
+17	I'm On A Whole New Adventure	So many voyages, but which one to do? Stow yours and vote for one placed by your crew.	https://www.youtube.com/watch?v=u8cVARNQdso		
+
+18	You Can Always Trust The Untrustworthy	Plundered from an unwary crew, their Captain's Chest cashed in - by you!	https://www.youtube.com/watch?v=ZXkScjhMFho		
+
+19	When You're A Professional Pirate	Commendations are given by Companies when you've reached certain targets. Try to earn ten!	https://seaofthieves.wiki.gg/wiki/Commendations		
+
+20	Handbrake Turn	To swiftly avoid a great danger you're dreading, steer hard and drop anchor to alter your heading!	https://www.youtube.com/watch?v=RdduY81swEM		
+
+21	Full Billow	All sails with the wind, what time it saves when speeding across the ocean's waves!	https://www.youtube.com/watch?v=RdduY81swEM		
+
+22	Shopping for a Promotion	Your Voyages have earned you enough recognition so buy a Promotion and prove your position!	https://seaofthieves.wiki.gg/wiki/Promotions		
+
+23	What Shall We Do with a Drunken Sailor?	Too many tankards of sweet, golden grog will first make you queasy, then sick as a dog…	https://www.youtube.com/watch?v=id7DDRDKULU		
+
+24	Now Bring Me That Horizon	Each new pirate greets the world with anchor raised and sails unfurled!	Just play the game...		
+
+25	I Wanna Be A Pirate!	A Company's pleased and you've reason to revel if your Reputation increased by one level!	https://seaofthieves.wiki.gg/wiki/Reputation		
+
+26	But You Have Heard Of Me?	Your reputation is starting to thrive. Grab your Promotion, you've reached twenty-five!	https://seaofthieves.wiki.gg/wiki/Promotions		
+
+27	Self Entitled	Titles are gathered from deeds near and far. Earn ten to show what type of pirate you are!	https://seaofthieves.wiki.gg/wiki/Titles		
+
+28	Legends - "Cronch"	Just like Griffin, your pirate kin, 'cronch' a banana and eat its skin!	https://www.youtube.com/watch?v=TwL-O_TIxIw		
+
+29	Legends - "This is Unacceptable!"	A chest of yours has gone astray and been cashed in as some thief's pay!	https://www.youtube.com/watch?v=S47TiDthCIo		
+
+30	Well Done!	Your hearty meal's turned out wrong. You left it on the stove too long!	https://www.youtube.com/watch?v=tkmNSR7Q1Bs		
+
+31	Not So Well Done	Well-cooked meals are never easy, dine too soon and you'll get queasy!	https://www.youtube.com/watch?v=tkmNSR7Q1Bs		
+
+32	Five a Day	Sampling every type of fruit will keep you fit to fight and loot!	https://www.youtube.com/watch?v=tkmNSR7Q1Bs		
+
+33	Pirate of Distinction	You earned a Distinction for a Trading Company.	Reach level 100 with any company (excluding Hunter's Call)		
+
+34	Just Getting Started	You completed the Tutorial Voyage for the Gold Hoarders, Merchant Alliance and Order of Souls.	https://seaofthieves.wiki.gg/wiki/Tutorial#Tutorial_Voyages		
+
+35	Seeking Sanctuary	Pay a visit to the beautiful Sanctuary Outpost.	https://maps.seaofthieves.rarethief.com/		
+
+36	Port of Call	Pay a visit to the sprawling Port Merrick.	https://maps.seaofthieves.rarethief.com/		
+
+37	The Wonder of Plunder	Pay a visit to the towering Plunder Outpost.	https://maps.seaofthieves.rarethief.com/		
+
+38	Be In-Spired	Pay a visit to the unforgettable Ancient Spire Outpost.	https://maps.seaofthieves.rarethief.com/		
+
+39	A Wild Excursion	Pay a visit to the imposing Dagger Tooth Outpost.	https://maps.seaofthieves.rarethief.com/		
+
+40	Pay Your Respects	Pay a visit to the mysterious Galleon’s Grave Outpost.	https://maps.seaofthieves.rarethief.com/		
+
+	0	Out Of	40
+
+=== Template ===
+???
+#	Name	Description	Help Link	x
+1					
+
+2					
+
+3					
+
+4					
+
+5					
+
+6					
+
+7					
+
+8					
+
+9					
+
+10					
+
+11					
+
+12					
+
+13					
+
+	0	Out Of	13
