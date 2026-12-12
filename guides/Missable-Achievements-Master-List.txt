@@ -1,0 +1,316 @@
+=== FF7 ===
+Done	Achievement	What You Must Obtain	Location	How to Get It	Missable Condition	Notes
+	Get Yuffie on your team	Recruit Yuffie	Any forest after Mythril Mines	Trigger battle → choose dialogue: Not interested → Petrified → Wait a second! → That’s right → Let’s hurry on	No	Recommended early so you don’t forget
+	Ifrit Summon	Ifrit materia	Cargo Boat (after Jenova fight)	Pick up materia on the ground after boss	Yes — leaving area	Materia appears automatically after fight
+	Ramuh Summon	Ramuh materia	Gold Saucer jockey room	Search stall in waiting room	Yes — easy to overlook	Hidden pickup
+	Added Effect Materia	Added Effect materia	Cave of the Gi	Southwest passage from second room	Yes — dungeon progression	Boss can be insta-killed with an elixir
+	Unlock Vincent	Recruit Vincent Valentine	Shinra Mansion basement	Solve safe → defeat Lost Number → open coffin → exhaust dialogue	No (but timing matters)	Safe combo: Right 36 → Left 10 → Right 59 → Right 97
+	Cosmo Memory	Red XIII final limit item	Shinra Mansion safe	Reward for defeating Lost Number	Yes — tied to Vincent sequence	Required for Red XIII final limit
+	Trine Enemy Skill	Learn Trine	Mt. Nibel boss (Materia Keeper)	Equip Enemy Skill → survive Trine cast	Yes — boss only	Must intentionally wait for cast
+	Huge Materia #1	Ultima materia + Huge Materia	Mt. Corel train sequence	Stop the train successfully	Yes — failing loses materia permanently	Required for full completion
+	Huge Materia #2	Huge Materia	Fort Condor	Battle defense — do not lose	Yes — loss forfeits materia	Phoenix summon appears later
+	Phoenix Summon	Phoenix materia	Fort Condor (egg hatch)	Pick up materia after egg hatches	Yes — area becomes inaccessible	Must grab immediately
+	Huge Materia #3	Huge Materia	Underwater Reactor submarine game	Win submarine minigame	Yes — losing locks you out permanently	Red submarine is consolation only
+	Leviathan Scales	Key item	Underwater Reactor chest	Open chest left of submarine	Yes — area is one-time access	Needed for Wutai cave materia
+	Huge Materia #4	Huge Materia	Rocket Town rocket sequence	Input code: OK → Switch → Cancel → Cancel	Yes — incorrect entry forfeits materia	Timed input
+	MP Absorb Materia	MP Absorb	Wutai sidequest (north house)	Progress sidequest story	Yes — Wutai locks later	Required step during quest
+	Steal As Well Materia	Steal As Well	Wutai Da-chao statue cave	Use Leviathan Scales → access cave	Yes — sidequest window closes	Late access impossible
+	Vincent Final Limit Setup	Chaos unlock trigger	Waterfall cave (submarine required)	Visit cave with Vincent → return Disc 3	Yes — must trigger event first	Unlocks Chaos + ultimate weapon
+	W-Item Materia	W-Item	Midgar train tunnels	Run backward to dead end	Yes — area becomes inaccessible	Enables item duplication trick
+	Missing Score (Barret weapon)	Barret ultimate weapon	Midgar return sequence	Search Shinra building during raid	Yes — area closes after story	Optional but easy to miss
+	Achievement	What You Must Obtain	Location	How to Get It	Missable Condition	Notes
+	Pandora’s Box Enemy Skill	Learn Pandora’s Box	Northern Crater (Dragon Zombie enemy)	Equip Enemy Skill → defeat Dragon Zombie → survive cast	Yes — enemy casts only once ever	Must capture first encounter
+	Ancient Forest Access	Unlock Ancient Forest	Ultimate Weapon hunt	Defeat Ultimate Weapon world boss	Yes — skipping delays access	Grants triple-growth weapon area
+	Slash-All Materia	Slash-All materia	Ancient Forest	Puzzle navigation → pick up materia	Yes — area progression missable	Strong grind tool
+	Typhoon Summon	Typhoon materia	Ancient Forest	Puzzle navigation → collect summon	Yes — area progression missable	Hidden in forest puzzles
+	Apocalypse Weapon	Cloud triple-growth weapon	Ancient Forest	Reach weapon platform during puzzle	Yes — easy to overlook	Best weapon for materia leveling
+	Magic Pot Grind Setup	Efficient AP farming	Northern Crater swamp	Give Elixir to Magic Pot enemy	No — repeatable grind	Primary mastery grind location
+	W-Item Duplication Trick	Item duplication exploit	Any battle	Use W-Item → cancel loop to duplicate Elixirs	No	Optional but speeds grind massively
+	Save Point Placement	Strategic save location	Northern Crater swamp	Place save orb near grind area	No	QoL optimization for grinding
+	Cloud Final Limit	Omnislash	Battle Square (Gold Saucer)	Earn 32,000 BP → purchase Omnislash	No	Requires strong setup
+	Barret Final Limit	Catastrophe	North Corel	Visit house after Cloud returns	No	Story-dependent timing
+	Tifa Final Limit	Final Heaven	Nibelheim piano	Play sequence: Cancel → Switch → Menu → PgUp+Menu → PgUp+Switch → Cancel → Switch → Menu → PgUp+Cancel → OK → Cancel → Switch → Cancel	No	Input-sensitive
+	Aeris Final Limit	Great Gospel	Weaponsmith Mythril trade + limit progression	Obtain item → unlock all limits → use item	Yes — Disc 1 only	Must complete before story cutoff
+	Red XIII Final Limit	Cosmo Memory	Shinra Mansion safe	Defeat Lost Number	Yes — tied to Vincent sequence	Already covered earlier
+	Cid Final Limit	Highwind	Sunken Gelnika hangar	Explore sunken plane	No	Submarine required
+	Yuffie Final Limit	All Creation	Wutai Pagoda	Defeat Godo	No	Optional sidequest
+	Vincent Final Limit	Chaos	Waterfall cave revisit (Disc 3)	Trigger Disc 2 event → return later	Yes — must set up event earlier	Also unlocks ultimate weapon
+	Master of Gil	99,999,999 Gil	Global	Either W-Item Sylkis duplication or master 72 All materia	No	Grind achievement
+	Master Magic Materia	Master Magic materia	Kalm traveler exchange	Trade Earth Harp from Emerald Weapon	No	Endgame reward
+	Master Command Materia	Master Command materia	Kalm traveler exchange	Trade Earth Harp from Emerald Weapon	No	Endgame reward
+	Master Summon Materia	Master Summon materia	Kalm traveler exchange	Trade Earth Harp from Emerald Weapon	No	Endgame reward
+	Bahamut ZERO Summon	Bahamut ZERO materia	Cosmo Canyon	Hold Bahamut + Neo Bahamut + all Huge Materia	Yes — Huge Materia dependent	Requires full Huge Materia success
+	Knights of the Round	Knights of the Round summon	NE uncharted island	Breed Gold Chocobo → reach island	No	Strongest summon
+	Mime Materia	Mime materia	Cave south of Wutai	Green or Gold Chocobo access	No	Optional but powerful
+	Quadra Magic Materia	Quadra Magic materia	Cave south of Wutai	Green or Gold Chocobo access	No	Endgame combo materia
+	HP ↔ MP Materia	HP/MP swap materia	Cave north of Corel	Black or Gold Chocobo access	No	Niche utility
+	Underwater Materia	Underwater materia	Kalm traveler exchange	Morph Ghost Ship → trade Guide Book	No	Removes Emerald Weapon timer
+	Full Cure Materia	Full Cure materia	Cosmo Canyon item shop	Obtain from back room	No	High-tier healing
+	Mega-All Materia	Mega-All materia	Northern Crater cliff path	Take left path during descent	Yes — path choice missable	Powerful support materia
+	W-Magic Materia	W-Magic materia	Northern Crater swamp area	Explore final section	Yes — crater progression	Late-game utility
+	Counter Materia	Counter materia	Northern Crater green pit	Search glowing area	Yes — crater progression	Combat enhancer
+	Shield Materia	Shield materia	Northern Crater swamp	Pick up during descent	Yes — crater progression	Defensive option
+	Magic Counter Materia	Magic Counter materia	Northern Crater left path	Search cliff route	Yes — crater progression	Rare reaction materia
+	HP Absorb Materia	HP Absorb materia	Northern Crater split path	Pick up before party split	Yes — crater progression	Sustain materia
+
+=== FF7 Remake ===
+
+
+=== FF7 Rebirth ===
+
+
+=== FF Type-0 ===
+Done	Achievement	Missable?	How to Unlock
+	The Ark of Agito	YES	Chapter 7 ONLY window: After first mission of Chapter 7, complete Expert Trial “Operation Homecoming,” travel to Cetme → liberate Bazz → accept task → enter Silent Key → defeat Iron Giants → activate airship Setzer before Chapter 7 mission cutoff.
+	Master Marksman	YES	Requires Setzer airship from Ark of Agito. While still in Chapter 7 overworld window, shoot down 50 enemies using the airship before the point of no return.
+	The Great Liberator	YES	Liberate AND visit all required towns before Chapter 7 cutoff. Complete Expert Trials up to Chapter 5 as needed to free optional towns, then physically enter each city after liberation.
+	Teacher’s Pet	YES	Attend Moglin lectures during breaks. Must be completed before finishing the second mission of Chapter 7.
+	Moogle Mingler	YES	Talk to all 13 class moogles in Akademeia. Must be done before finishing the second mission of Chapter 7.
+	Hard Work’s Reward	YES	Complete a secret arena training session. Arena access ends after the second Chapter 7 mission.
+	Total Domination	YES	Win a 5-battle overworld chain encounter before Chapter 7 cutoff.
+	The Hunted Becomes the Hunter	YES	Win 50 overworld encounters before Chapter 7 cutoff.
+	Rookie Wrangler	YES	Capture a chocobo in the overworld before Chapter 7 cutoff.
+	The Chocobo Whisperer	YES	Capture 30 chocobos in overworld before Chapter 7 cutoff.
+	Eggs-citing Development	YES	Hatch 5 chocobos via ranch breeding before Chapter 7 cutoff.
+	One Big Happy Flock	YES	Hatch 100 chocobos via ranch breeding before Chapter 7 cutoff.
+	Enter Class Zero	NO	Complete Chapter 1.
+	Shots Fired	NO	Complete Chapter 2.
+	Expanding the Theater	NO	Complete Chapter 3.
+	A Frantic Flight	NO	Complete Chapter 4.
+	War of the Wyverns	NO	Complete Chapter 5.
+	The Forbidden Savior	NO	Complete Chapter 6.
+	Conclusion to Combat	NO	Complete Chapter 7.
+	What Lies Beyond	NO	Complete Chapter 8.
+	Miraculous Mission	NO	Finish a mission without casualties (can replay missions except Chapter 1).
+	Perfect Marks	NO	Earn S-rank on a mission (Operation Reconquista recommended).
+	Make Mother Proud	NO	Complete any Special Order.
+	Above the Law	NO	Dodge the kill circles after failing an SO.
+	New Recruit	NO	Clear 3 missions.
+	Mission Master	NO	Clear 15 missions (replay allowed).
+	Practice Makes Perfect	NO	Defeat 20 enemies in arena simulation.
+	Practice Pays Off	NO	Defeat 100 enemies in arena simulation.
+	A Simple Skirmish	NO	Defeat 100 enemies total.
+	A Full-Scale War	NO	Defeat 300 enemies total.
+	The White Tiger Roars	NO	Defeat 20 imperial soldiers.
+	Taming the White Tiger	NO	Defeat 100 imperial soldiers.
+	Skilled Slayer	NO	Land 20 killsight attacks.
+	The Executioner	NO	Land 100 killsight attacks.
+	Collateral Damage	NO	Kill an enemy using a fuel tank explosion.
+	Roaming Terror	NO	Win an overworld encounter.
+	Mystery of Magic	NO	Harvest 100 phantoma.
+	Secret of Souls	NO	Harvest 500 phantoma.
+	Forced Charity	NO	Search 3 surrendered soldiers.
+	Imperial Investigation	NO	Search 15 surrendered soldiers.
+	Communing with the Gods	NO	Obtain an Eidolon.
+	The Beastmaster	NO	Obtain 6 Eidolons (missions and SO replays allowed).
+	Collector of Memories	NO	Collect 5 Knowing Tags.
+	Mortal Validation	NO	Collect 25 Knowing Tags.
+	Top Form in the Field	NO	Complete a mission using only Primed cadets.
+	A Select Few	NO	Earn the 3-cadet bonus mission reward.
+	A Lonely Battle	NO	Earn the 2-cadet bonus mission reward.
+	An Army of One	NO	Earn the solo cadet bonus mission reward.
+	Emergency Evasion	NO	Dodge 500 times.
+
+=== FF8 ===
+Done	Disc	Area	Item / Achievement	Action / Notes
+	Disc 1-1	Balamb Garden	Quezacotl GF + Shiva GF	Desk → Tutorials → turn on power and obtain both GFs
+		Balamb Garden	7 Starter Cards	Talk to bridge NPC after class
+		Balamb Garden	Occult Fan I	Examine library bookshelf
+		Fire Cavern	Ifrit GF + Ifrit Card	Defeat Ifrit boss
+		Balamb	Quistis Card	Win from cafeteria NPC
+		Balamb	MiniMog Card	Win from running child NPC
+		Dollet Mission	Siren GF	Draw from Elvoret boss immediately
+		Balamb Return	Timber Maniacs Magazine	Hotel/train room pickup
+		Balamb	Zell Card	Win at Zell’s house
+		Balamb Garden	Weapons Mon Apr	Found in Squall’s room
+		Balamb Garden	Magical Lamp	Talk to Cid to receive Diabolos item
+		Balamb Garden	Seifer Card	Win card game vs Cid
+		Queen of Cards	Kiros Card Setup	Lose MiniMog to Queen to trigger creation
+		Timber	Pet Pals Vol.1	Train cabin pickup
+		Timber	Pet Pals Vol.2	Rinoa room couch
+		Timber	Pet Pals Vol.3–4	Buy from pet shop
+		Timber	Timber Maniacs (x3)	Lobby, newsroom, hotel pickups
+		Timber	Girl Next Door Magazine	Required later for Shiva card
+		Timber	Angelo Card	Win from Watts
+		Beach	White Wind Item	Mug/drop from Adamantoise
+	Disc 1-2	Dollet	Timber Maniacs (x2)	Inn + pub
+		Dollet	Siren Card	Pub secret room card win
+		Dollet	Occult Fan II	Pub secret room shelf
+		Centra Excavation	Old Key	Collect during exploration
+		Centra Excavation	Hatch Trap Setup	Required later for Combat King 005
+		Tomb of the Unknown King	Brothers GF + Sacred/Minotaur Cards	Complete dungeon puzzle
+		Queen of Cards	Irvine Card Setup	Lose Sacred card to Queen
+		Deling City	Kiros Card	Win from man in black
+		Deling City	Weapons Mon May	Sewer area pickup
+		Deling City	Carbuncle GF	Draw from Iguion boss
+		Galbadia Prison	Combat King 001	Cell pickup (Level 1)
+		Caraway Mansion	Rinoa Card	Lose Ifrit → win from Caraway
+		Missile Base	Weapons Mon Jun	BGH251F2 boss reward
+		Balamb Garden	CC Group Cards	Win 15 games → defeat Jack, Joker, Club, Diamond
+		NORG Boss	Leviathan GF	Draw from NORG body
+		Fisherman’s Horizon	Occult Fan III	Get immediately on arrival
+		Fisherman’s Horizon	Timber Maniacs	Master Fisherman quest reward
+		Fisherman’s Horizon	Quetzalcoatl Card	Win from Mayor Dobe
+		Fisherman’s Horizon	Irvine Card	Win from Flo
+		Fisherman’s Horizon	Ifrit Card Recovery	Win from Martine if lost
+	Disc 2-2	Balamb Garden	Queen of Hearts + Carbuncle Card	Win vs Xu on bridge
+		Balamb Garden	Gilgamesh Card	Rest event → defeat Quistis
+		Shumi Village	Timber Maniacs	House magazine pickup
+		Centra Ruins	Odin Card	Complete timed dungeon
+		Centra Ruins	Tonberry GF	Defeat Tonberry King after 20 battles
+		Balamb	Combat King 002	Hotel ramp pickup
+		Chocobo Forest	Fat/Chicobo/Chubby Cards	Complete forest whistle puzzles
+		Trabia Garden	Weapons Mon Aug	Near entrance fountain
+		Trabia Garden	Timber Maniacs	Graveyard pickup
+		Trabia Garden	Selphie Card	Win from NPC after cutscene
+		Galbadia Garden	Cerberus GF + Card	Defeat Cerberus
+		Galbadia Garden	Alexander GF	Draw from Edea boss
+	Disc 3-1	Balamb Garden	Weapons Mon Jul	Training center pickup
+		Edea’s House	Timber Maniacs	Near doorway pickup
+		Edea’s House	Edea Card	Win card game
+		White SeeD Ship	Timber Maniacs	Magazine pickup
+		White SeeD Ship	Shiva Card	Give Girl Next Door magazine
+		Esthar	Weapons Mon 1st	Return to Odine room
+		Esthar	Ward Card	Win vs Dr. Odine
+		Esthar	Occult Fan IV	City NPC interaction
+		Esthar Shops	Pet Pals Vol.5–6	Buy from pet shop
+		Esthar Shops	Combat King 004–005	Purchase if missed
+		Lunatic Pandora	Power Generator	Item pickup
+		Lunatic Pandora	Combat King 005	Hatch unlock requirement
+		Centra Island	Cactuar GF	Defeat Jumbo Cactuar
+		Tears’ Point	Doomtrain GF	Use Solomon Ring + materials
+		Deep Sea Research	Bahamut GF + Card	Defeat Bahamut
+		Deep Sea Research	Eden GF	Draw from Ultima Weapon
+	Disc 3-2	Queen of Cards Finale	Doomtrain Card	Lose Alexander card chain
+		Queen of Cards Finale	Phoenix Card	Lose Doomtrain card chain
+		Obel Lake Quest	Luck-J Reward	Complete shadow puzzle chain (Disc 3 only)
+		PuPu UFO Quest	Squall Card	Complete UFO encounters + give 5 Elixirs
+		Lunatic Pandora	Homing Laser	Mug/drop Elastoid or boss
+	Disc 4	Cleanup	CC Group Ragnarok Access	All rare cards available onboard
+	Disc 4	Cleanup	Magazine/GF/Card Completion	Verify all collections before ending
+	Disc 4	Optional	Omega Weapon	Optional superboss challenge
+
+=== FF9 ===
+Done	Area / Disc	Achievement	Requirements / Notes
+☐	Alexandria (Disc 1)	Skip to My Lou / Hail to the King	Jump rope minigame with girls in square. Reach 100 jumps (Skip to My Lou) and 1000 jumps (Hail to the King). Rhythm changes as you progress.
+☐	Alexandria (Disc 1)	A Round of Applause	During fake duel with Blank, get 100/100 nobles by hitting button prompts correctly.
+☐	Alexandria (Disc 1)	Over the Moon 1/4	After perfect duel, talk to Queen Brahne immediately when controlling Steiner to receive moonstone.
+☐	Evil Forest (Disc 1)	Movie Critic ATEs	Watch all listed ATEs; note “My Little Baby” requires seeing “Time to Escape”.
+☐	Ice Cave (Disc 1)	Movie Critic ATE	Lesson 2 optional Mogster ATE.
+☐	Open World (Disc 1)	One Nag Too Many	Call moogle 15 times consecutively; cancel each time.
+☐	Open World (Disc 1)	Beating the Ragtime Blues (partial)	Answer Ragtime Mouse quiz correctly whenever encountered in forests.
+☐	Open World (Disc 1)	Mister Nice Guy 1/9	Throw Ore x1 to Mu enemy.
+☐	Dali (Disc 1)	Your Lucky Day	Buy fortunes at inn until you receive “very good fortune”.
+☐	Dali (Disc 1)	Movie Critic ATEs	View all listed Dali ATEs in order.
+☐	Dali (Disc 1)	Queen’s Favor – Aries	Check windmill crank location.
+☐	Lindblum (Disc 1)	Movie Critic ATEs	View all listed Lindblum ATEs.
+☐	Lindblum (Disc 1)	A-Hunting We Will Go	During festival, allow Vivi to win by suiciding Zidane/Freya vs Zaghnol.
+☐	South Gate	My Little Airship 1/3	Find Moccha Coffee on vine path.
+☐	Qu’s Marsh	Movie Critic / Quina Requirement	Recruit Quina before Burmecia for ATE access.
+☐	Qu’s Marsh	Going for the Gold	Catch golden frog in frog minigame.
+☐	Burmecia (Disc 1)	Queen’s Favor – Cancer	Hidden sign behind tipped cart.
+☐	Burmecia (Disc 1)	Movie Critic Family Rescue	Enter front door to rescue family; unlock later ATE.
+☐	Burmecia (Disc 1)	Driving the Hard Bargain 1/8	Buy Stiltzkin item bundle.
+☐	Open World (Disc 2)	Mister Nice Guy 2/9	Throw Ore x1 to Ghost.
+☐	Quan’s Dwelling	Queen’s Favor – Scorpio	Hidden sign near spring after rope slide.
+☐	Treno (Disc 2)	Movie Critic ATE chain	View full Treno ATE sequence without breaking order.
+☐	Treno (Disc 2)	Auctioneer	Win 10 auction items.
+☐	Treno (Disc 2)	Sword of Kings 3/5	Buy/sell Une’s Mirror, Griffin’s Heart, Doga’s Artifact to specific NPCs.
+☐	Treno (Disc 2)	Queen’s Favor – Gemini / Taurus	Fountain gil throw + hidden item shop sign.
+☐	Cleyra	Movie Critic ATEs	View required Quina ATEs.
+☐	Cleyra	Driving the Hard Bargain 2/8	Buy Stiltzkin bundle.
+☐	Cleyra	Out of Harm’s Way	Select correct evacuation dialogue sequence.
+☐	Fossil Roo	Driving the Hard Bargain 3/8	Buy Stiltzkin bundle.
+☐	Fossil Roo	The One Ring	Excavate Madain Ring via potion digging.
+☐	Fossil Roo	Peek-A-Boo	Excavate wall repeatedly to release moogle.
+☐	Open World (Disc 2)	Mister Nice Guy 3/9	Throw Ore x2 to Ladybug.
+☐	Conde Petie	Movie Critic ATE chain	View full ATE sequence in order.
+☐	Black Mage Village	Movie Critic ATE chain	View full ATE chain including cemetery visit.
+☐	Black Mage Village	Queen’s Favor – Virgo	Hidden inn ladder sign.
+☐	Mountain Path	Over the Moon 2/4	Place 4 colored stones in statue.
+☐	Mountain Path	Driving the Hard Bargain 4/8	Buy Stiltzkin bundle.
+☐	Open World (Disc 2)	Mister Nice Guy 4/9	Throw Ore x2 to Yeti.
+☐	Madain Sari	Movie Critic ATE chain	View emotional ATE sequence.
+☐	Madain Sari	Queen’s Favor – Libra	Hidden fountain sign.
+☐	Madain Sari	My Little Airship 2/3	Find Kirman Coffee in kitchen.
+☐	Open World (Disc 2)	Mister Nice Guy 5/9	Throw Ore x3 to Nymph.
+☐	Alexandria (Disc 3)	Movie Critic ATEs	View listed ATEs after reunion.
+☐	Alexandria (Disc 3)	Track Star	Win Hippaul race to level 80.
+☐	Alexandria (Disc 3)	Found in the Shuffle	Win Nero shuffle 9 times consecutively.
+☐	Alexandria (Disc 3)	Queen’s Favor – Leo	Hidden dock statue sign.
+☐	Alexandria (Disc 3)	Driving the Hard Bargain 5/8	Buy Stiltzkin bundle.
+☐	Treno (Disc 3)	Movie Critic Tournament ATE chain	Follow card tournament ATE rules carefully.
+☐	Treno (Disc 3)	Sword of Kings 4/5	Sell Rat Tail to Adventurer.
+☐	Treno/Dali	My Little Airship 3/3	Missable: retrieve Mayor’s Key → windmill chest → lighthouse delivery.
+☐	Lindblum (Disc 3)	Movie Critic ATE chain	Gil conditions required for specific ATE triggers.
+☐	Lindblum (Disc 3)	Queen’s Favor – Sagittarius	Hidden business district sign.
+☐	Open World (Disc 3)	Mister Nice Guy 6/9	Emerald to Jabberwock.
+☐	Open World (Disc 3)	Over the Moon 3/4	Obtained from Jabberwock trade.
+☐	Oeilvert	Driving the Hard Bargain 6/8	Buy Stiltzkin bundle.
+☐	Open World (Disc 3)	Mister Nice Guy 7/9	Moonstone to Feather Circle.
+☐	Ipsen’s Castle	Queen’s Favor – Aquarius	Hidden chest sign.
+☐	Treno	Queen’s Favor Turn-In	Deliver 10 signs to Queen Stella.
+☐	Bran Bal	Movie Critic ATE chain	View full sequence in order.
+☐	Bran Bal	Driving the Hard Bargain 7/8	Free moogle → reenter → buy Stiltzkin bundle.
+☐	Pandemonium	Movie Critic Final ATE	Trigger elevator ATE.
+☐	Invincible	Queen’s Favor – Pisces	Hidden control room sign.
+☐	Open World (Disc 4)	Mister Nice Guy 8/9	Lapis Lazuli to Garuda.
+☐	Open World (Disc 4)	Mister Nice Guy 9/9	Diamond to Yan.
+☐	Open World (Disc 4)	Ultimate Weapon Trophies	Frog 99 fight, chocographs, Dead Pepper balcony, Shimmering Island bubble.
+☐	Open World (Disc 4)	Beating the Ragtime Blues (complete)	Finish quiz chain correctly.
+☐	Madain Sari (Disc 4)	Cracking the Code	Complex Eidolon Wall loop + script reading sequence.
+☐	Alexandria (Disc 4)	Driving the Hard Bargain 8/8	Buy final Stiltzkin bundle.
+☐	Mognet Chain	Back Online 1-7	Deliver all Mognet letters in correct sequence.
+☐	Alexandria (Disc 4)	Well Lubricated	Obtain Superslick from Ruby.
+☐	Daguerreo	Queen’s Favor – Capricorn	Hidden sign + Sword of Kings final trade.
+☐	Treno (Disc 4)	Queen’s Favor Final Turn-In	Deliver final signs to Queen Stella.
+☐	Treno (Disc 4)	Dragon Lady	Defeat Behemoth using Dagger.
+☐	Memoria	Ultimate Weapon + Hidden Trophy Chain	Locate hidden “!” spots after bosses; includes under-12-hour sword requirement.
+
+=== Sega Genesis Collection ===
+Type	Game	Name	How to Unlock
+Achievement	Alex Kidd	One in Three	Win 50 games of Rock, Paper, Scissors. Use rewind/reload to quickly accumulate wins.
+Achievement	Alien Soldier	Multitool	Use 4 different weapon modes in one session. Select four different weapons and fire each once.
+Achievement	Columns	High Five	Gain a score of 5000 on Easy. Play Arcade → Easy and build combos without panicking when speed increases.
+Achievement	Dynamite Headdy	Dance the Robo	Defeat the Robo Collector in the first level by repeatedly attacking before it escapes.
+Achievement	Golden Axe (series)	All the Magics	Collect 200 magic total across Golden Axe games. Pick up magic bottles/books; rewind/reload can accelerate farming.
+Achievement	Golden Axe	What are the Buttons?	Use magic when no enemies are present. Simply start a game and press the magic button.
+Achievement	Golden Axe 2	Fly you Fools!	Knock 25 enemies off the environment in one playthrough. Rewind tricks or stage farming help.
+Achievement	Golden Axe 3	To the Brim	Max out your magic meter. Collect enough magic bottles to fully fill the bar.
+Achievement	Meta	Collection — Experiencing History	Play 20 different games. Loading/exiting games counts toward total.
+Achievement	Meta	Collection — It’s a Lovely Day Outside	Play 50 different games. Loading/exiting games counts toward total.
+Achievement	Meta	Collection — Challenge Accepted	Complete 1 challenge from the Extras menu.
+Achievement	Meta	Collection — Challenge X	Complete 10 challenges from the Extras menu.
+Achievement	Meta	Collection — Clean Sweep	Complete all challenges available in the collection.
+Achievement	Shadow Dancer	Demonstrate Restraint	Complete the first two stages without using magic.
+Achievement	Shining Force	The Eagle Has Landed	Reach Alterone. Can be done normally or via retreat shortcut to reach the world map quickly.
+Achievement	Shinobi 3	Keep Your Powder Dry	Complete a level without throwing a shuriken. Set shurikens to 00 in options.
+Achievement	Sonic the Hedgehog	Commitment	Collect all 6 Chaos Emeralds via Giant Rings. Rewind helps recover mistakes.
+Achievement	Sonic 2	Extra Hedgehogs	Finish Emerald Hill with 5 lives. Collect rings/life boxes and avoid special stage ring loss.
+Achievement	Sonic (series)	500 Rings to Rule Them All	Collect 500 rings total across Sonic 1–3.
+Achievement	Sonic Spinball	Spin for the Win	Collect all 3 Chaos Emeralds by draining toxic pools and navigating flipper routes.
+Achievement	Space Harrier 2	Power Through	Reach 5,000,000 points. Survive stages; rewind helps avoid deaths.
+Achievement	Streets of Rage	Sore Knuckles	Reach the final boss without using a continue. Easy mode allowed.
+Achievement	Streets of Rage 3	Good Job	Finish the game on Normal or Hard difficulty. If Normal fails, complete Hard.
+Achievement	Toejam & Earl	Chillin’ Out Maxin’	Dance with a hula girl found during normal gameplay.
+Achievement	Toejam & Earl	Relaxin’ All Cool	Find the Secret Island using Inner Tube, Rocket Skates, or Icarus Wings.
+Challenge	Beyond Oasis	Giant Enemy Crab	Defeat the Crab Nabber using only a dagger. Attack back after jumps and heal via menu if needed.
+Challenge	Columns	Take It From Here	Start mid-game save and reach 5000 points. Focus on combos and controlled placements.
+Challenge	Comix Zone	Epic Comeback	Win the Kung Fung tournament with low health. Aggressive combo attacks work best.
+Challenge	Crackdown	Get Your Skates On	Finish Stage 1 Act 3 with ≥1:50 remaining. Place mines quickly and sprint to exit.
+Challenge	Dr. Robotnik’s Mean Bean Machine	Tough Nut	Start mid-game and reach 4000 points. Avoid winning too fast before scoring.
+Challenge	Flicky	Tricky Flicky	Complete Round 10 under 2 minutes. Follow safe route and keep moving right.
+Challenge	Golden Axe	Duel Purpose	Defeat duel skeletons with low health. Maintain attack rhythm to control spacing.
+Challenge	Golden Axe II	What Is Best?	Defeat the boss as Ax Battler without magic or continues. Jump attacks and positioning are key.
+Challenge	Golden Axe III	Bullheaded	Beat both minotaurs without continuing. Use spacing and magic strategically.
+Challenge	Ristar	Rising Above	Complete Planet Flora 1 without taking damage. Watch bushes and use safe routes.
+Challenge	Shadow Dancer	A Dog Is for Life	Finish Stage 1-2 while dog remains a puppy. Let shield enemy damage the dog.
+Challenge	Shining Force	Stay With Me!	Reach Alterone with ≤1 ally death. Draw enemies carefully and heal frequently.
+Challenge	Sonic the Hedgehog	Faster!	Complete Green Hill Act 2 mirror mode under 1 minute. Memorize mirrored layout.
+Challenge	Space Harrier II	Dodge This	Clear Stage 1 without losing a life. Dodge projectiles and terrain carefully.
+Challenge	Streets of Rage	Eating Turkey	Finish Stage 1 with full health. Save turkey until boss defeat moment.
+Challenge	Streets of Rage II	Unlearn Everything	Complete Stage 2 without picking up items. Watch positioning near objects.
+Challenge	Streets of Rage 3	Why Won’t They Just Stand Still?	Defeat twins with ≤10% health. Control damage and finish precisely.
+Challenge	The Revenge of Shinobi	Cutting It Fine	Finish Stage 1 with one health bar remaining. Let final enemy reduce health safely.
+Challenge	Vectorman 2	All of Them?	Collect all 123 photons in Level 2. Follow optimal collection route.
+Challenge	Virtua Fighter 2	Concentrate	Win as Kage-Maru with comeback tactics. Spam punches with defensive timing.
