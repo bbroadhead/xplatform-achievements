@@ -1,0 +1,2067 @@
+=== Front ===
+To use this sheet, make a local copy for yourself. Requests to edit this sheet will be ignored.
+
+Color coding:	Green is for calculated values that you should look at.
+	Blue is for things you should edit.
+	Yellow is for game data that you should only edit if you find a mistake.
+	Red is for calculated intermediate values that you should probably ignore.
+
+Using this tool:	The only thing you need to edit to use this tool is the set of blue checkboxes on the Checklist sheet. Other edits will trigger a warning to prevent mistakes.
+	Check the boxes that correspond to what you've obtained and upgraded. Do not uncheck boxes when you get the next upgrade level: If you have three of four upgrades, then you should have Owned, ⋆, ⋆⋆, and ⋆⋆⋆ all checked.
+	Unchecking the Want box will ignore that item for all calculations.
+	The Checklist Sheet will show the cost for the next upgrade of each item.
+	The Materials Sheet will show the total materials required to buy all remaining pieces and upgrades.
+
+Other notes:	I initially tried to set sorting categories for the materials that matched the game's "type" sort, but the game's sorting is stranger than it first appeared. I may improve this later, but I'm not sure that would be very useful.
+	There are several hidden columns. If you need to add rows to any of the sheets, make sure you unhide the columns and populate them.
+
+Changes
+5/27/2023	Fixed Tunic of Memories data
+	Added "Needed for" column in the Materials list.
+
+=== Armor Materials ===
+Type	Subtype	Item	Total Needed	Total Needed (Labor)	Needed for
+-		Poe	1700		Dark Hood, Dark Trousers, Dark Tunic, Gaiters of the Depths, Hood of the Depths, Tunic of the Depths, Tunic of Memories
+-		Rupee	9920	78270	Hylian Trousers, Diamond Circlet, Opal Earrings, Topaz Earrings, Radiant Mask, Radiant Shirt, Radiant Tights, Stealth Chest Guard, Stealth Mask, Stealth Tights, Sand Boots
+Critter	Butterfly	Smotherwing Butterfly	24		Flamebreaker Armor, Flamebreaker Boots, Flamebreaker Helm
+Critter	Butterfly	Summerwing Butterfly	15		Ember Headdress, Ember Shirt, Ember Trousers
+Critter	Butterfly	Thunderwing Butterfly	9		Charged Headdress, Charged Shirt, Charged Trousers
+Critter	Butterfly	Winterwing Butterfly	15		Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Critter	Dragonfly	Cold Darner	15		Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Critter	Dragonfly	Electric Darner	15		Charged Headdress, Charged Shirt, Charged Trousers
+Critter	Dragonfly	Warm Darner	15		Ember Headdress, Ember Shirt, Ember Trousers
+Critter	Frog	Hot-Footed Frog	30		Climber's Bandana, Climbing Boots, Climbing Gear
+Critter	Frog	Sticky Frog	30		Froggy Hood, Froggy Leggings, Froggy Sleeve, Stealth Chest Guard, Stealth Mask, Stealth Tights
+Critter	Insect	Bladed Rhino Beetle	9		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Critter	Insect	Deep Firefly	39		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths, Miner's Mask, Miner's Top, Miner's Trousers
+Critter	Insect	Energetic Rhino Beetle	9		Cap of the Wild, Trousers of the Wild, Tunic of the Wild
+Critter	Insect	Sunset Firefly	15		Stealth Chest Guard, Stealth Mask, Stealth Tights
+Critter	Lizard	Fireproof Lizard	10		Flamebreaker Boots, Flamebreaker Helm
+Critter	Lizard	Hearty Lizard	5		Sand Boots
+Critter	Lizard	Hightail Lizard	21		Climber's Bandana, Climbing Boots, Climbing Gear, Sand Boots, Snow Boots
+Critter	Lizard	Sticky Lizard	21		Froggy Hood, Froggy Leggings, Froggy Sleeve
+Food	Combat	Puffshroom	9		Yiga Armor, Yiga Mask, Yiga Tights
+Food	Crab	Razorclaw Crab	9		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Food	Crab	Sneaky River Snail	15		Stealth Chest Guard, Stealth Mask, Stealth Tights
+Food	Fish	Chillfin Trout	30		Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Food	Fish	Glowing Cave Fish	15		Miner's Mask, Miner's Top, Miner's Trousers
+Food	Fish	Hearty Bass	9		Zora Armor, Zora Greaves, Zora Helm
+Food	Fish	Hyrule Bass	15		Zora Armor, Zora Greaves, Zora Helm
+Food	Fish	Sizzlefin Trout	30		Ember Headdress, Ember Shirt, Ember Trousers
+Food	Fish	Stealthfin Trout	30		Stealth Chest Guard, Stealth Mask, Stealth Tights
+Food	Fish	Voltfin Trout	30		Charged Headdress, Charged Shirt, Charged Trousers
+Food	Fruit	Dazzlefruit	60		Vah Medoh Divine Helm, Vah Naboris Divine Helm, Vah Rudania Divine Helm, Vah Ruta Divine Helm
+Food	Fruit	Fire Fruit	3		Ember Headdress
+Food	Fruit	Ice Fruit	9		Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Food	Fruit	Mighty Banana	30		Yiga Armor, Yiga Mask, Yiga Tights
+Food	Fruit	Shock Fruit	9		Charged Headdress, Charged Shirt, Charged Trousers
+Food	Fruit	Voltfruit	15		Rubber Armor, Rubber Helm, Rubber Tights
+Food	Misc	Courser Bee Honey	15		Cap of the Wild, Trousers of the Wild, Tunic of the Wild
+Food	Misc	Dark Clump	15		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths
+Food	Mushroom	Brightcap	10		Miner's Mask, Miner's Trousers
+Food	Mushroom	Chillshroom	15		Desert Voe Headband, Desert Voe Spaulder, Desert Voe Trousers
+Food	Mushroom	Rushroom	39		Climber's Bandana, Climbing Boots, Climbing Gear, Sand Boots, Snow Boots
+Food	Mushroom	Silent Shroom	24		Stealth Chest Guard, Stealth Mask, Stealth Tights
+Food	Mushroom	Sunshroom	15		Snowquill Headdress, Snowquill Trousers, Snowquill Tunic
+Food	Mushroom	Zapshroom	15		Rubber Armor, Rubber Helm, Rubber Tights
+Food	Mushroom 	Razorshroom	15		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Food	Plant	Acorn	30		Cap of the Wild, Trousers of the Wild, Tunic of the Wild
+Food	Plant	Blue Nightshade	24		Stealth Chest Guard, Stealth Mask, Stealth Tights
+Food	Plant	Cool Safflina	6		Desert Voe Headband, Desert Voe Trousers
+Food	Plant	Electric Safflina	24		Rubber Armor, Rubber Helm, Rubber Tights
+Food	Plant	Mighty Thistle	9		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Food	Plant	Silent Princess	72		Stealth Chest Guard, Stealth Mask, Stealth Tights, Champion's Leathers, Tunic of Memories, Shiek's Mask
+Food	Plant	Sundelion	75		Stealth Chest Guard, Stealth Mask, Stealth Tights, Champion's Leathers
+Food	Plant	Swift Carrot	10		Sand Boots, Snow Boots
+Food	Plant	Swift Violet	90		Climber's Bandana, Climbing Boots, Climbing Gear, Sand Boots, Snow Boots
+Food	Plant	Warm Safflina	9		Snowquill Headdress, Snowquill Trousers, Snowquill Tunic
+Mineral	Gem	Amber	635		Hylian Hood, Hylian Trousers, Hylian Tunic, Amber Earrings, Soldier's Armor, Soldier's Greaves, Soldier's Helm, Cap of Time, Trousers of Time, Tunic of Time
+Mineral	Gem	Diamond	27		Diamond Circlet, Miner's Mask, Miner's Top, Miner's Trousers
+Mineral	Gem	Opal	376		Vah Ruta Divine Helm, Froggy Hood, Froggy Leggings, Froggy Sleeve, Opal Earrings, Cap of the Wind, Trousers of the Wind, Tunic of the Wind, Zora Armor, Zora Greaves, Zora Helm
+Mineral	Gem	Ruby	115		Vah Rudania Divine Helm, Cap of the Hero, Trousers of the Hero, Tunic of the Hero, Ruby Circlet, Snowquill Headdress, Snowquill Trousers, Snowquill Tunic
+Mineral	Gem	Sapphire	119		Desert Voe Headband, Desert Voe Spaulder, Desert Voe Trousers, Vah Medoh Divine Helm, Sapphire Circlet, Cap of the Sky, Trousers of the Sky, Tunic of the Sky
+Mineral	Gem	Topaz	121		Vah Naboris Divine Helm, Topaz Earrings, Rubber Armor, Rubber Helm, Rubber Tights, Cap of Twilight, Trousers of Twilight, Tunic of Twilight
+Mineral	Misc	Flint	351		Flamebreaker Armor, Flamebreaker Boots, Flamebreaker Helm, Amber Earrings, Diamond Circlet, Opal Earrings, Sapphire Circlet, Topaz Earrings, Soldier's Armor, Soldier's Greaves, Soldier's Helm
+Mineral	Misc	Luminous Stone	440		Mask of Awakening, Trousers of Awakening, Tunic of Awakening, Radiant Mask, Radiant Shirt, Radiant Tights
+Misc		Brightbloom Seed	60		Miner's Mask, Miner's Trousers
+Misc		Giant Brightbloom Seed	105		Miner's Mask, Miner's Top, Miner's Trousers
+Misc		Large Zonai Charge	129		Charged Headdress, Charged Shirt, Charged Trousers, Ember Headdress, Ember Shirt, Ember Trousers, Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Misc		Large Zonaite	190		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths, Vah Medoh Divine Helm, Vah Naboris Divine Helm, Vah Rudania Divine Helm, Vah Ruta Divine Helm, Miner's Mask, Miner's Top, Miner's Trousers, Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard, Ancient Hero's Aspect
+Misc		Star Fragment	102		Mask of Awakening, Trousers of Awakening, Tunic of Awakening, Cap of the Hero, Trousers of the Hero, Tunic of the Hero, Diamond Circlet, Ruby Circlet, Sapphire Circlet, Topaz Earrings, Cap of the Sky, Trousers of the Sky, Tunic of the Sky, Cap of Time, Trousers of Time, Tunic of Time, Cap of Twilight, Trousers of Twilight, Tunic of Twilight, Cap of the Wild, Trousers of the Wild, Tunic of the Wild, Cap of the Wind, Trousers of the Wind, Tunic of the Wind, Shiek's Mask
+Misc		Zonaite	150		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths, Vah Medoh Divine Helm, Vah Naboris Divine Helm, Vah Rudania Divine Helm, Vah Ruta Divine Helm, Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard, Ancient Hero's Aspect
+Monster	Dragon	Dinraal's Claw	3		Fierce Deity Mask, Trousers of the Wild
+Monster	Dragon	Dinraal's Horn	7		Fierce Deity Mask, Trousers of the Wild, Tunic of the Wild, Tunic of Memories
+Monster	Dragon	Dinraal's Scale	3		Fierce Deity Mask, Trousers of the Wild
+Monster	Dragon	Farosh's Claw	3		Fierce Deity Boots, Cap of the Wild
+Monster	Dragon	Farosh's Horn	5		Fierce Deity Boots, Cap of the Wild, Tunic of Memories
+Monster	Dragon	Farosh's Scale	3		Fierce Deity Boots, Cap of the Wild
+Monster	Dragon	Light Dragon's Fang	3		Champion's Leathers, Tunic of Memories
+Monster	Dragon	Light Dragon's Horn	3		Champion's Leathers, Tunic of Memories
+Monster	Dragon	Light Dragon's Scale	3		Champion's Leathers, Tunic of Memories
+Monster	Dragon	Light Dragon's Talon	3		Champion's Leathers, Tunic of Memories
+Monster	Dragon	Naydra's Claw	3		Fierce Deity Armor, Tunic of the Wild
+Monster	Dragon	Naydra's Horn	3		Fierce Deity Armor, Tunic of Memories
+Monster	Dragon	Naydra's Scale	5		Fierce Deity Armor, Tunic of the Wild, Snow Boots
+Monster	Dragon	Shard of Dinraal's Fang	3		Fierce Deity Mask, Trousers of the Wild
+Monster	Dragon	Shard of Dinraal's Spike	15		Trousers of the Wild
+Monster	Dragon	Shard of Farosh's Fang	3		Fierce Deity Boots, Cap of the Wild
+Monster	Dragon	Shard of Farosh's Spike	15		Cap of the Wild
+Monster	Dragon	Shard of Naydra's Fang	3		Fierce Deity Armor, Tunic of the Wild
+Monster	Dragon	Shard of Naydra's Spike	15		Tunic of the Wild
+Monster	Eye	Aerocuda Eyeball	36		Glide Mask, Glide Shirt, Glide Tights
+Monster	Eye	Keese Eyeball	30		Soldier's Armor, Soldier's Greaves, Soldier's Helm, Yiga Armor, Yiga Mask, Yiga Tights
+Monster	Eye	Octorok Eyeball	4		Yiga Mask, Yiga Tights
+Monster	Fang	Blue-White Frox Fang	15		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths
+Monster	Fang	Bokoblin Fang	0
+Monster	Fang	Frox Fang	9		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths
+Monster	Fang	Moblin Fang	10		Flamebreaker Boots, Flamebreaker Helm
+Monster	Fang	Molduga Jaw	9		Radiant Mask, Radiant Shirt, Radiant Tights
+Monster	Fang	Obsidian Frox Fang	9		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths
+Monster	Guts	Bokoblin Guts	33		Hylian Hood, Hylian Trousers, Hylian Tunic, Radiant Mask, Radiant Shirt, Radiant Tights, Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform
+Monster	Guts	Boss Bokoblin Guts	9		Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform
+Monster	Guts	Frox Guts	18		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths, Ancient Hero's Aspect
+Monster	Guts	Gibdo Guts	5		Sand Boots
+Monster	Guts	Gleeok Guts	18		Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform, Ancient Hero's Aspect
+Monster	Guts	Hinox Guts	33		Fierce Deity Armor, Fierce Deity Boots, Fierce Deity Mask, Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform, Soldier's Armor, Soldier's Greaves, Soldier's Helm, Ancient Hero's Aspect
+Monster	Guts	Horriblin Guts	39		Froggy Hood, Froggy Leggings, Froggy Sleeve, Radiant Mask, Radiant Shirt, Radiant Tights
+Monster	Guts	Lynel Guts	30		Fierce Deity Armor, Fierce Deity Boots, Fierce Deity Mask, Radiant Mask, Radiant Shirt, Radiant Tights, Soldier's Armor, Soldier's Greaves, Soldier's Helm
+Monster	Guts	Moblin Guts	15		Radiant Mask, Radiant Shirt, Radiant Tights, Soldier's Armor, Soldier's Greaves, Soldier's Helm
+Monster	Guts	Molduga Guts	23		Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform, Ancient Hero's Aspect, Sand Boots
+Monster	Horn	Black Bokoblin Horn	5		Hylian Tunic
+Monster	Horn	Black Boss Bokoblin Horn	9		Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform
+Monster	Horn	Black Hinox Horn	9		Yiga Armor, Yiga Mask, Yiga Tights
+Monster	Horn	Black Horriblin Horn	15		Froggy Hood, Froggy Leggings, Froggy Sleeve
+Monster	Horn	Black Lizalfos Horn	15		Zora Armor, Zora Greaves, Zora Helm
+Monster	Horn	Black Modlin Horn	15		Flamebreaker Armor, Flamebreaker Boots, Flamebreaker Helm
+Monster	Horn	Blue Bokoblin Horn	0
+Monster	Horn	Blue Boss Bokoblin Horn	9		Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform
+Monster	Horn	Blue Horriblin Horn	15		Froggy Hood, Froggy Leggings, Froggy Sleeve
+Monster	Horn	Blue Lizalfos Horn	15		Zora Armor, Zora Greaves, Zora Helm
+Monster	Horn	Blue Moblin Horn	15		Flamebreaker Armor, Flamebreaker Boots, Flamebreaker Helm
+Monster	Horn	Blue-Maned Lynel Mace Horn	9		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Monster	Horn	Blue-Maned Lynel Saber Horn	9		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Monster	Horn	Bokoblin Horn	5		Hylian Trousers
+Monster	Horn	Boss Bokoblin Horn	9		Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform
+Monster	Horn	Captain Construct I Horn	15		Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard
+Monster	Horn	Captain Construct II Horn	15		Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard
+Monster	Horn	Captain Construct III Horn	15		Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard
+Monster	Horn	Electric Lizalfos Horn	33		Charged Headdress, Charged Shirt, Charged Trousers, Rubber Armor, Rubber Helm, Rubber Tights
+Monster	Horn	Fire-Breath Lizalfos Horn	30		Ember Headdress, Ember Shirt, Ember Trousers, Snowquill Headdress, Snowquill Trousers, Snowquill Tunic
+Monster	Horn	Gleeok Flame Horn	15		Ember Headdress, Ember Shirt, Ember Trousers
+Monster	Horn	Gleeok Frost Horn	15		Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Monster	Horn	Gleeok Thunder Horn	15		Charged Headdress, Charged Shirt, Charged Trousers
+Monster	Horn	Horriblin Horn	15		Froggy Hood, Froggy Leggings, Froggy Sleeve
+Monster	Horn	Ice-Breath Lizalfos Horn	30		Desert Voe Headband, Desert Voe Spaulder, Desert Voe Trousers, Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Monster	Horn	Lizalfos Horn	6		Zora Greaves, Zora Helm
+Monster	Horn	Lynel Mace Horn	6		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Monster	Horn	Lynel Saber Horn	6		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Monster	Horn	Moblin Horn	6		Flamebreaker Boots, Flamebreaker Helm
+Monster	Horn	Silver Bokoblin Horn	24		Hylian Hood, Hylian Trousers, Hylian Tunic, Ancient Hero's Aspect
+Monster	Horn	Silver Boss Bokoblin Horn	9		Royal Guard Boots, Royal Guard Cap, Royal Guard Uniform
+Monster	Horn	Silver Lizalfos Horn	9		Ancient Hero's Aspect
+Monster	Horn	Silver Lynel Mace Horn	9		Ancient Hero's Aspect
+Monster	Horn	Silver Moblin Horn	9		Ancient Hero's Aspect
+Monster	Horn	Silver Lynel Saber Horn	9		Ancient Hero's Aspect
+Monster	Horn	Soldier Construct Horn	15		Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard
+Monster	Horn	Soldier Construct II Horn	15		Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard
+Monster	Horn	Soldier Construct III Horn	15		Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard
+Monster	Horn	Soldier Construct IV Horn	15		Zonaite Helm, Zonaite Shin Guards, Zonaite Waistguard
+Monster	Horn	White-Maned Lynel Mace Horn	9		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Monster	Horn	White-Maned Lynel Saber Horn	9		Barbarian Armor, Barbarian Helm, Barbarian Leg Wraps
+Monster	Jelly	Chuchu Jelly	0
+Monster	Jelly	Red Chuchu Jelly	15		Snowquill Headdress, Snowquill Trousers, Snowquill Tunic
+Monster	Jelly	White Chuchu Jelly	13		Desert Voe Headband, Desert Voe Trousers
+Monster	Jelly	Yelllow Chuchu Jelly	33		Rubber Armor, Rubber Helm, Rubber Tights
+Monster	Misc	Frox Fingernail	9		Gaiters of the Depths, Hood of the Depths, Tunic of the Depths
+Monster	Misc	Gibdo Bone	50		Radiant Mask, Radiant Shirt, Radiant Tights, Sand Boots
+Monster	Misc	Hinox Toenail	15		Fierce Deity Armor, Fierce Deity Boots, Fierce Deity Mask
+Monster	Misc	Hinox Tooth	15		Fierce Deity Armor, Fierce Deity Boots, Fierce Deity Mask
+Monster	Misc	Lizalfos Talon	15		Zora Armor, Zora Greaves, Zora Helm
+Monster	Misc	Lynel Hoof	15		Soldier's Armor, Soldier's Greaves, Soldier's Helm
+Monster	Misc	Octo Balloon	5		Snow Boots
+Monster	Misc	Octorok Tentacle	5		Snow Boots
+Monster	Stone	Fire Like Stone	15		Ember Headdress, Ember Shirt, Ember Trousers
+Monster	Stone	Ice Like Stone	15		Frostbite Headdress, Frostbite Shirt, Frostbite Trousers
+Monster	Stone	Shock Like Stone	15		Charged Headdress, Charged Shirt, Charged Trousers
+Monster	Tail	Blue Lizalfos Tail	15		Zora Armor, Zora Greaves, Zora Helm
+Monster	Tail	Electric Lizalfos Tail	54		Rubber Armor, Rubber Helm, Rubber Tights, Yiga Armor, Yiga Mask, Yiga Tights
+Monster	Tail	Fire-Breath Lizalfos Tail	48		Snowquill Headdress, Snowquill Trousers, Snowquill Tunic, Yiga Armor, Yiga Mask, Yiga Tights
+Monster	Tail	Ice-Breath Lizalfos Tail	54		Desert Voe Headband, Desert Voe Spaulder, Desert Voe Trousers, Yiga Armor, Yiga Mask, Yiga Tights
+Monster	Tail	Lizalfos Tail	18		Soldier's Armor, Soldier's Greaves, Soldier's Helm, Zora Armor, Zora Greaves, Zora Helm
+Monster	Wing	Aerocuda Wing	58		Glide Mask, Glide Shirt, Glide Tights
+Monster	Wing	Electric Keese Wing	15		Climber's Bandana, Climbing Boots, Climbing Gear
+Monster	Wing	Fire Keese Wing	45		Climber's Bandana, Climbing Boots, Climbing Gear, Snowquill Headdress, Snowquill Trousers, Snowquill Tunic
+Monster	Wing	Gibdo Wing	24		Glide Mask, Glide Shirt, Glide Tights
+Monster	Wing	Gleeok Wing	36		Glide Mask, Glide Shirt, Glide Tights
+Monster	Wing	Ice Keese Wing	39		Climber's Bandana, Climbing Boots, Climbing Gear, Desert Voe Headband, Desert Voe Spaulder, Desert Voe Trousers
+Monster	Wing	Keese Wing	25		Climber's Bandana, Climbing Boots, Climbing Gear, Glide Mask, Glide Tights
+Monster	Wing	Molduga Fin	5		Sand Boots
+
+=== Armor Checklist ===
+Set	Item	P	L	U	Want?	Owned	⋆	⋆⋆	⋆⋆⋆	⋆⋆⋆⋆	Next Lvl	Next Cost	Next Cost (Labor)	Remaining Labor
+Awakening	Mask of Awakening	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Awakening	Trousers of Awakening	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Awakening	Tunic of Awakening	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	15 Luminous Stone, 1 Star Fragment	50	750
+Barbarian	Barbarian Armor	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Mighty Thistle	10	760
+Barbarian	Barbarian Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Barbarian	Barbarian Leg Wraps	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Charged	Charged Headdress	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Charged	Charged Shirt	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Charged	Charged Trousers	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Climbing	Climber's Bandana	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Climbing	Climbing Boots	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Climbing	Climbing Gear	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Dark	Dark Hood	TRUE		FALSE	TRUE	FALSE					0	300 Poe	0	0
+Dark	Dark Trousers	TRUE		FALSE	TRUE	FALSE					0	200 Poe	0	0
+Dark	Dark Tunic	TRUE		FALSE	TRUE	FALSE					0	150 Poe	0	0
+Depths	Gaiters of the Depths	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	200 Poe	0	760
+Depths	Hood of the Depths	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	300 Poe	0	760
+Depths	Tunic of the Depths	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	150 Poe	0	760
+Desert Voe	Desert Voe Headband	TRUE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 White Chuchu Jelly	10	760
+Desert Voe	Desert Voe Spaulder	TRUE	1	TRUE	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	3	5 Ice Keese Wing, 3 Ice-Breath Lizalfos Tail, 5 Chillshroom	200	700
+Desert Voe	Desert Voe Trousers	TRUE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 White Chuchu Jelly, 3 Cool Safflina	50	750
+Divine	Vah Medoh Divine Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Divine	Vah Naboris Divine Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Divine	Vah Rudania Divine Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Divine	Vah Ruta Divine Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Ember	Ember Headdress	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Ember	Ember Shirt	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Fire-Breath Lizalfos Horn, 5 Summerwing Butterfly	50	750
+Ember	Ember Trousers	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Fire-Breath Lizalfos Horn, 5 Summerwing Butterfly	50	750
+Evil Spirit	Evil Spirit Armor	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Evil Spirit	Evil Spirit Greaves	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Evil Spirit	Evil Spirit Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Fierce Deity	Fierce Deity Armor	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	5 Hinox Toenail, 1 Naydra's Scale	10	760
+Fierce Deity	Fierce Deity Boots	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	5 Hinox Toenail, 1 Farosh's Scale	10	760
+Fierce Deity	Fierce Deity Mask	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	5 Hinox Toenail, 1 Dinraal's Scale	10	760
+Flamebreaker	Flamebreaker Armor	TRUE	1	TRUE	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	3	5 Blue Moblin Horn, 3 Smotherwing Butterfly, 15 Flint	200	700
+Flamebreaker	Flamebreaker Boots	TRUE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Moblin Horn	10	760
+Flamebreaker	Flamebreaker Helm	TRUE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Moblin Horn	10	760
+Froggy	Froggy Hood	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Sticky Lizard	10	760
+Froggy	Froggy Leggings	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Sticky Lizard	10	760
+Froggy	Froggy Sleeve	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Horriblin Horn, 5 Sticky Lizard	50	750
+Frostbite	Frostbite Headdress	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Frostbite	Frostbite Shirt	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Frostbite	Frostbite Trousers	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Glide	Glide Mask	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Glide	Glide Shirt	FALSE	1	TRUE	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	3	6 Aerocuda Wing, 8 Aerocuda Eyeball	200	700
+Glide	Glide Tights	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Hero	Cap of the Hero	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Hero	Trousers of the Hero	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Hero	Tunic of the Hero	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Hylian	Hylian Hood	TRUE	1	TRUE	TRUE	TRUE	TRUE	TRUE	TRUE	FALSE	4	5 Silver Bokoblin Horn, 5 Bokoblin Guts, 30 Amber	500	500
+Hylian	Hylian Trousers	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	120 Rupee	0	760
+Hylian	Hylian Tunic	TRUE	1	TRUE	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	3	5 Black Bokoblin Horn, 3 Bokoblin Guts, 20 Amber	200	700
+Jewelry	Amber Earrings	TRUE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	20 Amber, 10 Flint	50	750
+Jewelry	Diamond Circlet	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	2400 Rupee	0	760
+Jewelry	Opal Earrings	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	700 Rupee	0	760
+Jewelry	Ruby Circlet	TRUE	1	TRUE	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	3	6 Ruby, 1 Star Fragment	200	700
+Jewelry	Sapphire Circlet	TRUE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	4 Sapphire, 5 Flint	50	750
+Jewelry	Topaz Earrings	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	1300 Rupee	0	760
+Miner	Miner's Mask	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Miner	Miner's Top	FALSE	1	TRUE	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	3	15 Giant Brightbloom Seed, 5 Glowing Cave Fish, 10 Deep Firefly	200	700
+Miner	Miner's Trousers	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Monster Mask	Bokoblin Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Monster Mask	Horriblin Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Monster Mask	Lizalfos Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Monster Mask	Lynel Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Monster Mask	Moblin Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Mystic	Mystic Headpiece	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Mystic	Mystic Robe	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Mystic	Mystic Trousers	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Phantom	Phantom Armor	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Phantom	Phantom Greaves	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Phantom	Phantom Helm	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Radiant	Radiant Mask	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	800 Rupee	0	760
+Radiant	Radiant Shirt	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	800 Rupee	0	760
+Radiant	Radiant Tights	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	800 Rupee	0	760
+Royal Guard	Royal Guard Boots	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Boss Bokoblin Horn, 3 Bokoblin Guts	10	760
+Royal Guard	Royal Guard Cap	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Boss Bokoblin Horn, 3 Bokoblin Guts	10	760
+Royal Guard	Royal Guard Uniform	FALSE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Boss Bokoblin Horn, 3 Bokoblin Guts	10	760
+Rubber	Rubber Armor	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Rubber	Rubber Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Rubber	Rubber Tights	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Sky	Cap of the Sky	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Sky	Trousers of the Sky	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Sky	Tunic of the Sky	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Snowquill	Snowquill Headdress	TRUE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Red Chuchu Jelly, 3 Warm Safflina	50	750
+Snowquill	Snowquill Trousers	TRUE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Red Chuchu Jelly, 3 Warm Safflina	50	750
+Snowquill	Snowquill Tunic	TRUE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Red Chuchu Jelly, 3 Warm Safflina	50	750
+Soldier	Soldier's Armor	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Keese Eyeball, 3 Moblin Guts	50	750
+Soldier	Soldier's Greaves	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Keese Eyeball, 3 Moblin Guts	50	750
+Soldier	Soldier's Helm	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Keese Eyeball, 3 Moblin Guts	50	750
+Stealth	Stealth Chest Guard	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	700 Rupee	0	760
+Stealth	Stealth Mask	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	500 Rupee	0	760
+Stealth	Stealth Tights	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	600 Rupee	0	760
+Time	Cap of Time	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Time	Trousers of Time	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Time	Tunic of Time	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Tingle	Tingle's Hood	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+Tingle	Tingle's Shirt	FALSE		FALSE	TRUE	TRUE						Complete!	0	0
+Tingle	Tingle's Tights	FALSE		FALSE	TRUE	TRUE						Complete!	0	0
+Twilight	Cap of Twilight	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Twilight	Trousers of Twilight	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Twilight	Tunic of Twilight	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Wild	Cap of the Wild	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Wild	Trousers of the Wild	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Wild	Tunic of the Wild	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Wind	Cap of the Wind	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Wind	Trousers of the Wind	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Wind	Tunic of the Wind	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Yiga	Yiga Armor	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	3 Fire-Breath Lizalfos Tail, 3 Puffshroom	50	750
+Yiga	Yiga Mask	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Yiga	Yiga Tights	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Zonaite	Zonaite Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Zonaite	Zonaite Shin Guards	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Zonaite	Zonaite Waistguard	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Zora	Zora Armor	FALSE	1	TRUE	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	2	5 Lizalfos Talon, 5 Hyrule Bass	50	750
+Zora	Zora Greaves	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+Zora	Zora Helm	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+	Ancient Hero's Aspect	FALSE	3	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	2280
+	Archaic Legwear	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Archaic Tunic	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Archaic Warm Greaves	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Cece Hat	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Champion's Leathers	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+	Island Lobster Shirt	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Korok Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Lightning Helm	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Majora's Mask	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Midna's Helmet	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Ravio's Hood	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Sand Boots	TRUE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	1200 Rupee	0	760
+	Shiek's Mask	FALSE	1	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	Locate!	0	760
+	Snow Boots	TRUE	1	TRUE	TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	1	3 Hightail Lizard	10	760
+	Tunic of Memories	TRUE		TRUE	TRUE	FALSE	FALSE	FALSE	FALSE	FALSE	0	400 Poe	0	0
+	Well-Worn Hair Band	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+	Zant's Helmet	FALSE		FALSE	TRUE	FALSE					0	Locate!	0	0
+
+=== Armor Costs ===
+Set	Piece	Level	Item	Quantity	String	Needed Level	Needed?
+Awakening	Mask of Awakening	1	Luminous Stone	10	10 Luminous Stone	0	TRUE
+Awakening	Mask of Awakening	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Mask of Awakening	2	Luminous Stone	15	15 Luminous Stone	0	TRUE
+Awakening	Mask of Awakening	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Mask of Awakening	3	Luminous Stone	20	20 Luminous Stone	0	TRUE
+Awakening	Mask of Awakening	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Mask of Awakening	4	Luminous Stone	30	30 Luminous Stone	0	TRUE
+Awakening	Mask of Awakening	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Trousers of Awakening	1	Luminous Stone	10	10 Luminous Stone	0	TRUE
+Awakening	Trousers of Awakening	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Trousers of Awakening	2	Luminous Stone	15	15 Luminous Stone	0	TRUE
+Awakening	Trousers of Awakening	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Trousers of Awakening	3	Luminous Stone	20	20 Luminous Stone	0	TRUE
+Awakening	Trousers of Awakening	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Trousers of Awakening	4	Luminous Stone	30	30 Luminous Stone	0	TRUE
+Awakening	Trousers of Awakening	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Awakening	Tunic of Awakening	1	Luminous Stone	10	10 Luminous Stone	2	FALSE
+Awakening	Tunic of Awakening	1	Star Fragment	1	1 Star Fragment	2	FALSE
+Awakening	Tunic of Awakening	2	Luminous Stone	15	15 Luminous Stone	2	TRUE
+Awakening	Tunic of Awakening	2	Star Fragment	1	1 Star Fragment	2	TRUE
+Awakening	Tunic of Awakening	3	Luminous Stone	20	20 Luminous Stone	2	TRUE
+Awakening	Tunic of Awakening	3	Star Fragment	1	1 Star Fragment	2	TRUE
+Awakening	Tunic of Awakening	4	Luminous Stone	30	30 Luminous Stone	2	TRUE
+Awakening	Tunic of Awakening	4	Star Fragment	1	1 Star Fragment	2	TRUE
+Barbarian	Barbarian Armor	1	Mighty Thistle	3	3 Mighty Thistle	1	TRUE
+Barbarian	Barbarian Armor	2	Lynel Saber Horn	2	2 Lynel Saber Horn	1	TRUE
+Barbarian	Barbarian Armor	2	Lynel Mace Horn	2	2 Lynel Mace Horn	1	TRUE
+Barbarian	Barbarian Armor	2	Razorshroom	5	5 Razorshroom	1	TRUE
+Barbarian	Barbarian Armor	3	Blue-Maned Lynel Saber Horn	3	3 Blue-Maned Lynel Saber Horn	1	TRUE
+Barbarian	Barbarian Armor	3	Blue-Maned Lynel Mace Horn	3	3 Blue-Maned Lynel Mace Horn	1	TRUE
+Barbarian	Barbarian Armor	3	Razorclaw Crab	3	3 Razorclaw Crab	1	TRUE
+Barbarian	Barbarian Armor	4	White-Maned Lynel Saber Horn	3	3 White-Maned Lynel Saber Horn	1	TRUE
+Barbarian	Barbarian Armor	4	White-Maned Lynel Mace Horn	3	3 White-Maned Lynel Mace Horn	1	TRUE
+Barbarian	Barbarian Armor	4	Bladed Rhino Beetle	3	3 Bladed Rhino Beetle	1	TRUE
+Barbarian	Barbarian Helm	1	Mighty Thistle	3	3 Mighty Thistle	0	TRUE
+Barbarian	Barbarian Helm	2	Lynel Saber Horn	2	2 Lynel Saber Horn	0	TRUE
+Barbarian	Barbarian Helm	2	Lynel Mace Horn	2	2 Lynel Mace Horn	0	TRUE
+Barbarian	Barbarian Helm	2	Razorshroom	5	5 Razorshroom	0	TRUE
+Barbarian	Barbarian Helm	3	Blue-Maned Lynel Saber Horn	3	3 Blue-Maned Lynel Saber Horn	0	TRUE
+Barbarian	Barbarian Helm	3	Blue-Maned Lynel Mace Horn	3	3 Blue-Maned Lynel Mace Horn	0	TRUE
+Barbarian	Barbarian Helm	3	Razorclaw Crab	3	3 Razorclaw Crab	0	TRUE
+Barbarian	Barbarian Helm	4	White-Maned Lynel Saber Horn	3	3 White-Maned Lynel Saber Horn	0	TRUE
+Barbarian	Barbarian Helm	4	White-Maned Lynel Mace Horn	3	3 White-Maned Lynel Mace Horn	0	TRUE
+Barbarian	Barbarian Helm	4	Bladed Rhino Beetle	3	3 Bladed Rhino Beetle	0	TRUE
+Barbarian	Barbarian Leg Wraps	1	Mighty Thistle	3	3 Mighty Thistle	0	TRUE
+Barbarian	Barbarian Leg Wraps	2	Lynel Saber Horn	2	2 Lynel Saber Horn	0	TRUE
+Barbarian	Barbarian Leg Wraps	2	Lynel Mace Horn	2	2 Lynel Mace Horn	0	TRUE
+Barbarian	Barbarian Leg Wraps	2	Razorshroom	5	5 Razorshroom	0	TRUE
+Barbarian	Barbarian Leg Wraps	3	Blue-Maned Lynel Saber Horn	3	3 Blue-Maned Lynel Saber Horn	0	TRUE
+Barbarian	Barbarian Leg Wraps	3	Blue-Maned Lynel Mace Horn	3	3 Blue-Maned Lynel Mace Horn	0	TRUE
+Barbarian	Barbarian Leg Wraps	3	Razorclaw Crab	3	3 Razorclaw Crab	0	TRUE
+Barbarian	Barbarian Leg Wraps	4	White-Maned Lynel Saber Horn	3	3 White-Maned Lynel Saber Horn	0	TRUE
+Barbarian	Barbarian Leg Wraps	4	White-Maned Lynel Mace Horn	3	3 White-Maned Lynel Mace Horn	0	TRUE
+Barbarian	Barbarian Leg Wraps	4	Bladed Rhino Beetle	3	3 Bladed Rhino Beetle	0	TRUE
+Charged	Charged Headdress	1	Shock Fruit	3	3 Shock Fruit	0	TRUE
+Charged	Charged Headdress	2	Electric Lizalfos Horn	5	5 Electric Lizalfos Horn	0	TRUE
+Charged	Charged Headdress	2	Thunderwing Butterfly	3	3 Thunderwing Butterfly	0	TRUE
+Charged	Charged Headdress	3	Large Zonai Charge	3	3 Large Zonai Charge	0	TRUE
+Charged	Charged Headdress	3	Shock Like Stone	5	5 Shock Like Stone	0	TRUE
+Charged	Charged Headdress	3	Electric Darner	5	5 Electric Darner	0	TRUE
+Charged	Charged Headdress	4	Large Zonai Charge	10	10 Large Zonai Charge	0	TRUE
+Charged	Charged Headdress	4	Voltfin Trout	10	10 Voltfin Trout	0	TRUE
+Charged	Charged Headdress	4	Gleeok Thunder Horn	5	5 Gleeok Thunder Horn	0	TRUE
+Charged	Charged Shirt	1	Shock Fruit	3	3 Shock Fruit	0	TRUE
+Charged	Charged Shirt	2	Electric Lizalfos Horn	5	5 Electric Lizalfos Horn	0	TRUE
+Charged	Charged Shirt	2	Thunderwing Butterfly	3	3 Thunderwing Butterfly	0	TRUE
+Charged	Charged Shirt	3	Large Zonai Charge	3	3 Large Zonai Charge	0	TRUE
+Charged	Charged Shirt	3	Shock Like Stone	5	5 Shock Like Stone	0	TRUE
+Charged	Charged Shirt	3	Electric Darner	5	5 Electric Darner	0	TRUE
+Charged	Charged Shirt	4	Large Zonai Charge	10	10 Large Zonai Charge	0	TRUE
+Charged	Charged Shirt	4	Voltfin Trout	10	10 Voltfin Trout	0	TRUE
+Charged	Charged Shirt	4	Gleeok Thunder Horn	5	5 Gleeok Thunder Horn	0	TRUE
+Charged	Charged Trousers	1	Shock Fruit	3	3 Shock Fruit	0	TRUE
+Charged	Charged Trousers	2	Electric Lizalfos Horn	5	5 Electric Lizalfos Horn	0	TRUE
+Charged	Charged Trousers	2	Thunderwing Butterfly	3	3 Thunderwing Butterfly	0	TRUE
+Charged	Charged Trousers	3	Large Zonai Charge	3	3 Large Zonai Charge	0	TRUE
+Charged	Charged Trousers	3	Shock Like Stone	5	5 Shock Like Stone	0	TRUE
+Charged	Charged Trousers	3	Electric Darner	5	5 Electric Darner	0	TRUE
+Charged	Charged Trousers	4	Large Zonai Charge	10	10 Large Zonai Charge	0	TRUE
+Charged	Charged Trousers	4	Voltfin Trout	10	10 Voltfin Trout	0	TRUE
+Charged	Charged Trousers	4	Gleeok Thunder Horn	5	5 Gleeok Thunder Horn	0	TRUE
+Climbing	Climber's Bandana	1	Keese Wing	3	3 Keese Wing	0	TRUE
+Climbing	Climber's Bandana	1	Rushroom	3	3 Rushroom	0	TRUE
+Climbing	Climber's Bandana	2	Electric Keese Wing	5	5 Electric Keese Wing	0	TRUE
+Climbing	Climber's Bandana	2	Hightail Lizard	5	5 Hightail Lizard	0	TRUE
+Climbing	Climber's Bandana	3	Ice Keese Wing	8	8 Ice Keese Wing	0	TRUE
+Climbing	Climber's Bandana	3	Hot-Footed Frog	10	10 Hot-Footed Frog	0	TRUE
+Climbing	Climber's Bandana	4	Fire Keese Wing	10	10 Fire Keese Wing	0	TRUE
+Climbing	Climber's Bandana	4	Swift Violet	20	20 Swift Violet	0	TRUE
+Climbing	Climbing Boots	1	Keese Wing	3	3 Keese Wing	0	TRUE
+Climbing	Climbing Boots	1	Rushroom	3	3 Rushroom	0	TRUE
+Climbing	Climbing Boots	2	Electric Keese Wing	5	5 Electric Keese Wing	0	TRUE
+Climbing	Climbing Boots	2	Hightail Lizard	5	5 Hightail Lizard	0	TRUE
+Climbing	Climbing Boots	3	Ice Keese Wing	8	8 Ice Keese Wing	0	TRUE
+Climbing	Climbing Boots	3	Hot-Footed Frog	10	10 Hot-Footed Frog	0	TRUE
+Climbing	Climbing Boots	4	Fire Keese Wing	10	10 Fire Keese Wing	0	TRUE
+Climbing	Climbing Boots	4	Swift Violet	20	20 Swift Violet	0	TRUE
+Climbing	Climbing Gear	1	Keese Wing	3	3 Keese Wing	0	TRUE
+Climbing	Climbing Gear	1	Rushroom	3	3 Rushroom	0	TRUE
+Climbing	Climbing Gear	2	Electric Keese Wing	5	5 Electric Keese Wing	0	TRUE
+Climbing	Climbing Gear	2	Hightail Lizard	5	5 Hightail Lizard	0	TRUE
+Climbing	Climbing Gear	3	Ice Keese Wing	8	8 Ice Keese Wing	0	TRUE
+Climbing	Climbing Gear	3	Hot-Footed Frog	10	10 Hot-Footed Frog	0	TRUE
+Climbing	Climbing Gear	4	Fire Keese Wing	10	10 Fire Keese Wing	0	TRUE
+Climbing	Climbing Gear	4	Swift Violet	20	20 Swift Violet	0	TRUE
+Dark	Dark Hood	0	Poe	300	300 Poe	0	TRUE
+Dark	Dark Trousers	0	Poe	200	200 Poe	0	TRUE
+Dark	Dark Tunic	0	Poe	150	150 Poe	0	TRUE
+Depths	Gaiters of the Depths	0	Poe	200	200 Poe	0	TRUE
+Depths	Gaiters of the Depths	1	Deep Firefly	3	3 Deep Firefly	0	TRUE
+Depths	Gaiters of the Depths	2	Frox Fang	3	3 Frox Fang	0	TRUE
+Depths	Gaiters of the Depths	2	Dark Clump	5	5 Dark Clump	0	TRUE
+Depths	Gaiters of the Depths	3	Obsidian Frox Fang	3	3 Obsidian Frox Fang	0	TRUE
+Depths	Gaiters of the Depths	3	Zonaite	20	20 Zonaite	0	TRUE
+Depths	Gaiters of the Depths	3	Frox Fingernail	3	3 Frox Fingernail	0	TRUE
+Depths	Gaiters of the Depths	4	Blue-White Frox Fang	5	5 Blue-White Frox Fang	0	TRUE
+Depths	Gaiters of the Depths	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Depths	Gaiters of the Depths	4	Frox Guts	3	3 Frox Guts	0	TRUE
+Depths	Hood of the Depths	0	Poe	300	300 Poe	0	TRUE
+Depths	Hood of the Depths	1	Deep Firefly	3	3 Deep Firefly	0	TRUE
+Depths	Hood of the Depths	2	Frox Fang	3	3 Frox Fang	0	TRUE
+Depths	Hood of the Depths	2	Dark Clump	5	5 Dark Clump	0	TRUE
+Depths	Hood of the Depths	3	Obsidian Frox Fang	3	3 Obsidian Frox Fang	0	TRUE
+Depths	Hood of the Depths	3	Zonaite	20	20 Zonaite	0	TRUE
+Depths	Hood of the Depths	3	Frox Fingernail	3	3 Frox Fingernail	0	TRUE
+Depths	Hood of the Depths	4	Blue-White Frox Fang	5	5 Blue-White Frox Fang	0	TRUE
+Depths	Hood of the Depths	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Depths	Hood of the Depths	4	Frox Guts	3	3 Frox Guts	0	TRUE
+Depths	Tunic of the Depths	0	Poe	150	150 Poe	0	TRUE
+Depths	Tunic of the Depths	1	Deep Firefly	3	3 Deep Firefly	0	TRUE
+Depths	Tunic of the Depths	2	Frox Fang	3	3 Frox Fang	0	TRUE
+Depths	Tunic of the Depths	2	Dark Clump	5	5 Dark Clump	0	TRUE
+Depths	Tunic of the Depths	3	Obsidian Frox Fang	3	3 Obsidian Frox Fang	0	TRUE
+Depths	Tunic of the Depths	3	Zonaite	20	20 Zonaite	0	TRUE
+Depths	Tunic of the Depths	3	Frox Fingernail	3	3 Frox Fingernail	0	TRUE
+Depths	Tunic of the Depths	4	Blue-White Frox Fang	5	5 Blue-White Frox Fang	0	TRUE
+Depths	Tunic of the Depths	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Depths	Tunic of the Depths	4	Frox Guts	3	3 Frox Guts	0	TRUE
+Desert Voe	Desert Voe Headband	0	Rupee	450	450 Rupee	1	FALSE
+Desert Voe	Desert Voe Headband	1	White Chuchu Jelly	3	3 White Chuchu Jelly	1	TRUE
+Desert Voe	Desert Voe Headband	2	White Chuchu Jelly	5	5 White Chuchu Jelly	1	TRUE
+Desert Voe	Desert Voe Headband	2	Cool Safflina	3	3 Cool Safflina	1	TRUE
+Desert Voe	Desert Voe Headband	3	Ice Keese Wing	5	5 Ice Keese Wing	1	TRUE
+Desert Voe	Desert Voe Headband	3	Ice-Breath Lizalfos Tail	3	3 Ice-Breath Lizalfos Tail	1	TRUE
+Desert Voe	Desert Voe Headband	3	Chillshroom	5	5 Chillshroom	1	TRUE
+Desert Voe	Desert Voe Headband	4	Ice-Breath Lizalfos Horn	5	5 Ice-Breath Lizalfos Horn	1	TRUE
+Desert Voe	Desert Voe Headband	4	Ice-Breath Lizalfos Tail	10	10 Ice-Breath Lizalfos Tail	1	TRUE
+Desert Voe	Desert Voe Headband	4	Sapphire	5	5 Sapphire	1	TRUE
+Desert Voe	Desert Voe Spaulder	0	Rupee	1300	1300 Rupee	3	FALSE
+Desert Voe	Desert Voe Spaulder	1	White Chuchu Jelly	3	3 White Chuchu Jelly	3	FALSE
+Desert Voe	Desert Voe Spaulder	2	White Chuchu Jelly	5	5 White Chuchu Jelly	3	FALSE
+Desert Voe	Desert Voe Spaulder	2	Cool Safflina	3	3 Cool Safflina	3	FALSE
+Desert Voe	Desert Voe Spaulder	3	Ice Keese Wing	5	5 Ice Keese Wing	3	TRUE
+Desert Voe	Desert Voe Spaulder	3	Ice-Breath Lizalfos Tail	3	3 Ice-Breath Lizalfos Tail	3	TRUE
+Desert Voe	Desert Voe Spaulder	3	Chillshroom	5	5 Chillshroom	3	TRUE
+Desert Voe	Desert Voe Spaulder	4	Ice-Breath Lizalfos Horn	5	5 Ice-Breath Lizalfos Horn	3	TRUE
+Desert Voe	Desert Voe Spaulder	4	Ice-Breath Lizalfos Tail	10	10 Ice-Breath Lizalfos Tail	3	TRUE
+Desert Voe	Desert Voe Spaulder	4	Sapphire	5	5 Sapphire	3	TRUE
+Desert Voe	Desert Voe Trousers	0	Rupee	650	650 Rupee	2	FALSE
+Desert Voe	Desert Voe Trousers	1	White Chuchu Jelly	3	3 White Chuchu Jelly	2	FALSE
+Desert Voe	Desert Voe Trousers	2	White Chuchu Jelly	5	5 White Chuchu Jelly	2	TRUE
+Desert Voe	Desert Voe Trousers	2	Cool Safflina	3	3 Cool Safflina	2	TRUE
+Desert Voe	Desert Voe Trousers	3	Ice Keese Wing	5	5 Ice Keese Wing	2	TRUE
+Desert Voe	Desert Voe Trousers	3	Ice-Breath Lizalfos Tail	3	3 Ice-Breath Lizalfos Tail	2	TRUE
+Desert Voe	Desert Voe Trousers	3	Chillshroom	5	5 Chillshroom	2	TRUE
+Desert Voe	Desert Voe Trousers	4	Ice-Breath Lizalfos Horn	5	5 Ice-Breath Lizalfos Horn	2	TRUE
+Desert Voe	Desert Voe Trousers	4	Ice-Breath Lizalfos Tail	10	10 Ice-Breath Lizalfos Tail	2	TRUE
+Desert Voe	Desert Voe Trousers	4	Sapphire	5	5 Sapphire	2	TRUE
+Divine	Vah Medoh Divine Helm	1	Sapphire	1	1 Sapphire	0	TRUE
+Divine	Vah Medoh Divine Helm	1	Zonaite	5	5 Zonaite	0	TRUE
+Divine	Vah Medoh Divine Helm	2	Sapphire	4	4 Sapphire	0	TRUE
+Divine	Vah Medoh Divine Helm	2	Zonaite	10	10 Zonaite	0	TRUE
+Divine	Vah Medoh Divine Helm	3	Sapphire	6	6 Sapphire	0	TRUE
+Divine	Vah Medoh Divine Helm	3	Large Zonaite	5	5 Large Zonaite	0	TRUE
+Divine	Vah Medoh Divine Helm	3	Dazzlefruit	5	5 Dazzlefruit	0	TRUE
+Divine	Vah Medoh Divine Helm	4	Sapphire	10	10 Sapphire	0	TRUE
+Divine	Vah Medoh Divine Helm	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Divine	Vah Medoh Divine Helm	4	Dazzlefruit	10	10 Dazzlefruit	0	TRUE
+Divine	Vah Naboris Divine Helm	1	Topaz	1	1 Topaz	0	TRUE
+Divine	Vah Naboris Divine Helm	1	Zonaite	5	5 Zonaite	0	TRUE
+Divine	Vah Naboris Divine Helm	2	Topaz	4	4 Topaz	0	TRUE
+Divine	Vah Naboris Divine Helm	2	Zonaite	10	10 Zonaite	0	TRUE
+Divine	Vah Naboris Divine Helm	3	Topaz	6	6 Topaz	0	TRUE
+Divine	Vah Naboris Divine Helm	3	Large Zonaite	5	5 Large Zonaite	0	TRUE
+Divine	Vah Naboris Divine Helm	3	Dazzlefruit	5	5 Dazzlefruit	0	TRUE
+Divine	Vah Naboris Divine Helm	4	Topaz	10	10 Topaz	0	TRUE
+Divine	Vah Naboris Divine Helm	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Divine	Vah Naboris Divine Helm	4	Dazzlefruit	10	10 Dazzlefruit	0	TRUE
+Divine	Vah Rudania Divine Helm	1	Ruby	1	1 Ruby	0	TRUE
+Divine	Vah Rudania Divine Helm	1	Zonaite	5	5 Zonaite	0	TRUE
+Divine	Vah Rudania Divine Helm	2	Ruby	4	4 Ruby	0	TRUE
+Divine	Vah Rudania Divine Helm	2	Zonaite	10	10 Zonaite	0	TRUE
+Divine	Vah Rudania Divine Helm	3	Ruby	6	6 Ruby	0	TRUE
+Divine	Vah Rudania Divine Helm	3	Large Zonaite	5	5 Large Zonaite	0	TRUE
+Divine	Vah Rudania Divine Helm	3	Dazzlefruit	5	5 Dazzlefruit	0	TRUE
+Divine	Vah Rudania Divine Helm	4	Ruby	10	10 Ruby	0	TRUE
+Divine	Vah Rudania Divine Helm	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Divine	Vah Rudania Divine Helm	4	Dazzlefruit	10	10 Dazzlefruit	0	TRUE
+Divine	Vah Ruta Divine Helm	1	Opal	5	5 Opal	0	TRUE
+Divine	Vah Ruta Divine Helm	1	Zonaite	5	5 Zonaite	0	TRUE
+Divine	Vah Ruta Divine Helm	2	Opal	10	10 Opal	0	TRUE
+Divine	Vah Ruta Divine Helm	2	Zonaite	10	10 Zonaite	0	TRUE
+Divine	Vah Ruta Divine Helm	3	Opal	15	15 Opal	0	TRUE
+Divine	Vah Ruta Divine Helm	3	Large Zonaite	5	5 Large Zonaite	0	TRUE
+Divine	Vah Ruta Divine Helm	3	Dazzlefruit	5	5 Dazzlefruit	0	TRUE
+Divine	Vah Ruta Divine Helm	4	Opal	25	25 Opal	0	TRUE
+Divine	Vah Ruta Divine Helm	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Divine	Vah Ruta Divine Helm	4	Dazzlefruit	10	10 Dazzlefruit	0	TRUE
+Ember	Ember Headdress	1	Fire Fruit	3	3 Fire Fruit	0	TRUE
+Ember	Ember Headdress	2	Fire-Breath Lizalfos Horn	5	5 Fire-Breath Lizalfos Horn	0	TRUE
+Ember	Ember Headdress	2	Summerwing Butterfly	5	5 Summerwing Butterfly	0	TRUE
+Ember	Ember Headdress	3	Fire Like Stone	5	5 Fire Like Stone	0	TRUE
+Ember	Ember Headdress	3	Warm Darner	5	5 Warm Darner	0	TRUE
+Ember	Ember Headdress	3	Large Zonai Charge	5	5 Large Zonai Charge	0	TRUE
+Ember	Ember Headdress	4	Gleeok Flame Horn	5	5 Gleeok Flame Horn	0	TRUE
+Ember	Ember Headdress	4	Sizzlefin Trout	10	10 Sizzlefin Trout	0	TRUE
+Ember	Ember Headdress	4	Large Zonai Charge	10	10 Large Zonai Charge	0	TRUE
+Ember	Ember Shirt	1	Fire Fruit	3	3 Fire Fruit	2	FALSE
+Ember	Ember Shirt	2	Fire-Breath Lizalfos Horn	5	5 Fire-Breath Lizalfos Horn	2	TRUE
+Ember	Ember Shirt	2	Summerwing Butterfly	5	5 Summerwing Butterfly	2	TRUE
+Ember	Ember Shirt	3	Fire Like Stone	5	5 Fire Like Stone	2	TRUE
+Ember	Ember Shirt	3	Warm Darner	5	5 Warm Darner	2	TRUE
+Ember	Ember Shirt	3	Large Zonai Charge	5	5 Large Zonai Charge	2	TRUE
+Ember	Ember Shirt	4	Gleeok Flame Horn	5	5 Gleeok Flame Horn	2	TRUE
+Ember	Ember Shirt	4	Sizzlefin Trout	10	10 Sizzlefin Trout	2	TRUE
+Ember	Ember Shirt	4	Large Zonai Charge	10	10 Large Zonai Charge	2	TRUE
+Ember	Ember Trousers	1	Fire Fruit	3	3 Fire Fruit	2	FALSE
+Ember	Ember Trousers	2	Fire-Breath Lizalfos Horn	5	5 Fire-Breath Lizalfos Horn	2	TRUE
+Ember	Ember Trousers	2	Summerwing Butterfly	5	5 Summerwing Butterfly	2	TRUE
+Ember	Ember Trousers	3	Fire Like Stone	5	5 Fire Like Stone	2	TRUE
+Ember	Ember Trousers	3	Warm Darner	5	5 Warm Darner	2	TRUE
+Ember	Ember Trousers	3	Large Zonai Charge	5	5 Large Zonai Charge	2	TRUE
+Ember	Ember Trousers	4	Gleeok Flame Horn	5	5 Gleeok Flame Horn	2	TRUE
+Ember	Ember Trousers	4	Sizzlefin Trout	10	10 Sizzlefin Trout	2	TRUE
+Ember	Ember Trousers	4	Large Zonai Charge	10	10 Large Zonai Charge	2	TRUE
+Fierce Deity	Fierce Deity Armor	1	Hinox Toenail	5	5 Hinox Toenail	1	TRUE
+Fierce Deity	Fierce Deity Armor	1	Naydra's Scale	1	1 Naydra's Scale	1	TRUE
+Fierce Deity	Fierce Deity Armor	2	Hinox Tooth	5	5 Hinox Tooth	1	TRUE
+Fierce Deity	Fierce Deity Armor	2	Naydra's Claw	1	1 Naydra's Claw	1	TRUE
+Fierce Deity	Fierce Deity Armor	3	Hinox Guts	2	2 Hinox Guts	1	TRUE
+Fierce Deity	Fierce Deity Armor	3	Shard of Naydra's Fang	1	1 Shard of Naydra's Fang	1	TRUE
+Fierce Deity	Fierce Deity Armor	4	Lynel Guts	2	2 Lynel Guts	1	TRUE
+Fierce Deity	Fierce Deity Armor	4	Naydra's Horn	1	1 Naydra's Horn	1	TRUE
+Fierce Deity	Fierce Deity Boots	1	Hinox Toenail	5	5 Hinox Toenail	1	TRUE
+Fierce Deity	Fierce Deity Boots	1	Farosh's Scale	1	1 Farosh's Scale	1	TRUE
+Fierce Deity	Fierce Deity Boots	2	Hinox Tooth	5	5 Hinox Tooth	1	TRUE
+Fierce Deity	Fierce Deity Boots	2	Farosh's Claw	1	1 Farosh's Claw	1	TRUE
+Fierce Deity	Fierce Deity Boots	3	Hinox Guts	2	2 Hinox Guts	1	TRUE
+Fierce Deity	Fierce Deity Boots	3	Shard of Farosh's Fang	1	1 Shard of Farosh's Fang	1	TRUE
+Fierce Deity	Fierce Deity Boots	4	Lynel Guts	2	2 Lynel Guts	1	TRUE
+Fierce Deity	Fierce Deity Boots	4	Farosh's Horn	1	1 Farosh's Horn	1	TRUE
+Fierce Deity	Fierce Deity Mask	1	Hinox Toenail	5	5 Hinox Toenail	1	TRUE
+Fierce Deity	Fierce Deity Mask	1	Dinraal's Scale	1	1 Dinraal's Scale	1	TRUE
+Fierce Deity	Fierce Deity Mask	2	Hinox Tooth	5	5 Hinox Tooth	1	TRUE
+Fierce Deity	Fierce Deity Mask	2	Dinraal's Claw	1	1 Dinraal's Claw	1	TRUE
+Fierce Deity	Fierce Deity Mask	3	Hinox Guts	2	2 Hinox Guts	1	TRUE
+Fierce Deity	Fierce Deity Mask	3	Shard of Dinraal's Fang	1	1 Shard of Dinraal's Fang	1	TRUE
+Fierce Deity	Fierce Deity Mask	4	Lynel Guts	2	2 Lynel Guts	1	TRUE
+Fierce Deity	Fierce Deity Mask	4	Dinraal's Horn	1	1 Dinraal's Horn	1	TRUE
+Flamebreaker	Flamebreaker Armor	0	Rupee	700	700 Rupee	3	FALSE
+Flamebreaker	Flamebreaker Armor	1	Moblin Horn	3	3 Moblin Horn	3	FALSE
+Flamebreaker	Flamebreaker Armor	2	Moblin Fang	5	5 Moblin Fang	3	FALSE
+Flamebreaker	Flamebreaker Armor	2	Fireproof Lizard	5	5 Fireproof Lizard	3	FALSE
+Flamebreaker	Flamebreaker Armor	3	Blue Moblin Horn	5	5 Blue Moblin Horn	3	TRUE
+Flamebreaker	Flamebreaker Armor	3	Smotherwing Butterfly	3	3 Smotherwing Butterfly	3	TRUE
+Flamebreaker	Flamebreaker Armor	3	Flint	15	15 Flint	3	TRUE
+Flamebreaker	Flamebreaker Armor	4	Black Modlin Horn	5	5 Black Modlin Horn	3	TRUE
+Flamebreaker	Flamebreaker Armor	4	Smotherwing Butterfly	5	5 Smotherwing Butterfly	3	TRUE
+Flamebreaker	Flamebreaker Armor	4	Flint	30	30 Flint	3	TRUE
+Flamebreaker	Flamebreaker Boots	0	Rupee	1200	1200 Rupee	1	FALSE
+Flamebreaker	Flamebreaker Boots	1	Moblin Horn	3	3 Moblin Horn	1	TRUE
+Flamebreaker	Flamebreaker Boots	2	Moblin Fang	5	5 Moblin Fang	1	TRUE
+Flamebreaker	Flamebreaker Boots	2	Fireproof Lizard	5	5 Fireproof Lizard	1	TRUE
+Flamebreaker	Flamebreaker Boots	3	Blue Moblin Horn	5	5 Blue Moblin Horn	1	TRUE
+Flamebreaker	Flamebreaker Boots	3	Smotherwing Butterfly	3	3 Smotherwing Butterfly	1	TRUE
+Flamebreaker	Flamebreaker Boots	3	Flint	15	15 Flint	1	TRUE
+Flamebreaker	Flamebreaker Boots	4	Black Modlin Horn	5	5 Black Modlin Horn	1	TRUE
+Flamebreaker	Flamebreaker Boots	4	Smotherwing Butterfly	5	5 Smotherwing Butterfly	1	TRUE
+Flamebreaker	Flamebreaker Boots	4	Flint	30	30 Flint	1	TRUE
+Flamebreaker	Flamebreaker Helm	0	Rupee	1400	1400 Rupee	1	FALSE
+Flamebreaker	Flamebreaker Helm	1	Moblin Horn	3	3 Moblin Horn	1	TRUE
+Flamebreaker	Flamebreaker Helm	2	Moblin Fang	5	5 Moblin Fang	1	TRUE
+Flamebreaker	Flamebreaker Helm	2	Fireproof Lizard	5	5 Fireproof Lizard	1	TRUE
+Flamebreaker	Flamebreaker Helm	3	Blue Moblin Horn	5	5 Blue Moblin Horn	1	TRUE
+Flamebreaker	Flamebreaker Helm	3	Smotherwing Butterfly	3	3 Smotherwing Butterfly	1	TRUE
+Flamebreaker	Flamebreaker Helm	3	Flint	15	15 Flint	1	TRUE
+Flamebreaker	Flamebreaker Helm	4	Black Modlin Horn	5	5 Black Modlin Horn	1	TRUE
+Flamebreaker	Flamebreaker Helm	4	Smotherwing Butterfly	5	5 Smotherwing Butterfly	1	TRUE
+Flamebreaker	Flamebreaker Helm	4	Flint	30	30 Flint	1	TRUE
+Froggy	Froggy Hood	1	Sticky Lizard	3	3 Sticky Lizard	1	TRUE
+Froggy	Froggy Hood	2	Horriblin Horn	5	5 Horriblin Horn	1	TRUE
+Froggy	Froggy Hood	2	Sticky Lizard	5	5 Sticky Lizard	1	TRUE
+Froggy	Froggy Hood	3	Blue Horriblin Horn	5	5 Blue Horriblin Horn	1	TRUE
+Froggy	Froggy Hood	3	Sticky Frog	5	5 Sticky Frog	1	TRUE
+Froggy	Froggy Hood	4	Black Horriblin Horn	5	5 Black Horriblin Horn	1	TRUE
+Froggy	Froggy Hood	4	Horriblin Guts	10	10 Horriblin Guts	1	TRUE
+Froggy	Froggy Hood	4	Opal	10	10 Opal	1	TRUE
+Froggy	Froggy Leggings	1	Sticky Lizard	3	3 Sticky Lizard	1	TRUE
+Froggy	Froggy Leggings	2	Horriblin Horn	5	5 Horriblin Horn	1	TRUE
+Froggy	Froggy Leggings	2	Sticky Lizard	5	5 Sticky Lizard	1	TRUE
+Froggy	Froggy Leggings	3	Blue Horriblin Horn	5	5 Blue Horriblin Horn	1	TRUE
+Froggy	Froggy Leggings	3	Sticky Frog	5	5 Sticky Frog	1	TRUE
+Froggy	Froggy Leggings	4	Black Horriblin Horn	5	5 Black Horriblin Horn	1	TRUE
+Froggy	Froggy Leggings	4	Horriblin Guts	10	10 Horriblin Guts	1	TRUE
+Froggy	Froggy Leggings	4	Opal	10	10 Opal	1	TRUE
+Froggy	Froggy Sleeve	1	Sticky Lizard	3	3 Sticky Lizard	2	FALSE
+Froggy	Froggy Sleeve	2	Horriblin Horn	5	5 Horriblin Horn	2	TRUE
+Froggy	Froggy Sleeve	2	Sticky Lizard	5	5 Sticky Lizard	2	TRUE
+Froggy	Froggy Sleeve	3	Blue Horriblin Horn	5	5 Blue Horriblin Horn	2	TRUE
+Froggy	Froggy Sleeve	3	Sticky Frog	5	5 Sticky Frog	2	TRUE
+Froggy	Froggy Sleeve	4	Black Horriblin Horn	5	5 Black Horriblin Horn	2	TRUE
+Froggy	Froggy Sleeve	4	Horriblin Guts	10	10 Horriblin Guts	2	TRUE
+Froggy	Froggy Sleeve	4	Opal	10	10 Opal	2	TRUE
+Frostbite	Frostbite Headdress	1	Ice Fruit	3	3 Ice Fruit	0	TRUE
+Frostbite	Frostbite Headdress	2	Ice-Breath Lizalfos Horn	5	5 Ice-Breath Lizalfos Horn	0	TRUE
+Frostbite	Frostbite Headdress	2	Winterwing Butterfly	5	5 Winterwing Butterfly	0	TRUE
+Frostbite	Frostbite Headdress	3	Ice Like Stone	5	5 Ice Like Stone	0	TRUE
+Frostbite	Frostbite Headdress	3	Cold Darner	5	5 Cold Darner	0	TRUE
+Frostbite	Frostbite Headdress	3	Large Zonai Charge	5	5 Large Zonai Charge	0	TRUE
+Frostbite	Frostbite Headdress	4	Gleeok Frost Horn	5	5 Gleeok Frost Horn	0	TRUE
+Frostbite	Frostbite Headdress	4	Chillfin Trout	10	10 Chillfin Trout	0	TRUE
+Frostbite	Frostbite Headdress	4	Large Zonai Charge	10	10 Large Zonai Charge	0	TRUE
+Frostbite	Frostbite Shirt	1	Ice Fruit	3	3 Ice Fruit	0	TRUE
+Frostbite	Frostbite Shirt	2	Ice-Breath Lizalfos Horn	5	5 Ice-Breath Lizalfos Horn	0	TRUE
+Frostbite	Frostbite Shirt	2	Winterwing Butterfly	5	5 Winterwing Butterfly	0	TRUE
+Frostbite	Frostbite Shirt	3	Ice Like Stone	5	5 Ice Like Stone	0	TRUE
+Frostbite	Frostbite Shirt	3	Cold Darner	5	5 Cold Darner	0	TRUE
+Frostbite	Frostbite Shirt	3	Large Zonai Charge	5	5 Large Zonai Charge	0	TRUE
+Frostbite	Frostbite Shirt	4	Gleeok Frost Horn	5	5 Gleeok Frost Horn	0	TRUE
+Frostbite	Frostbite Shirt	4	Chillfin Trout	10	10 Chillfin Trout	0	TRUE
+Frostbite	Frostbite Shirt	4	Large Zonai Charge	10	10 Large Zonai Charge	0	TRUE
+Frostbite	Frostbite Trousers	1	Ice Fruit	3	3 Ice Fruit	0	TRUE
+Frostbite	Frostbite Trousers	2	Ice-Breath Lizalfos Horn	5	5 Ice-Breath Lizalfos Horn	0	TRUE
+Frostbite	Frostbite Trousers	2	Winterwing Butterfly	5	5 Winterwing Butterfly	0	TRUE
+Frostbite	Frostbite Trousers	3	Ice Like Stone	5	5 Ice Like Stone	0	TRUE
+Frostbite	Frostbite Trousers	3	Cold Darner	5	5 Cold Darner	0	TRUE
+Frostbite	Frostbite Trousers	3	Large Zonai Charge	5	5 Large Zonai Charge	0	TRUE
+Frostbite	Frostbite Trousers	4	Gleeok Frost Horn	5	5 Gleeok Frost Horn	0	TRUE
+Frostbite	Frostbite Trousers	4	Chillfin Trout	10	10 Chillfin Trout	0	TRUE
+Frostbite	Frostbite Trousers	4	Large Zonai Charge	10	10 Large Zonai Charge	0	TRUE
+Glide	Glide Mask	1	Keese Wing	3	3 Keese Wing	0	TRUE
+Glide	Glide Mask	2	Aerocuda Wing	5	5 Aerocuda Wing	0	TRUE
+Glide	Glide Mask	2	Aerocuda Eyeball	6	6 Aerocuda Eyeball	0	TRUE
+Glide	Glide Mask	2	Keese Wing	5	5 Keese Wing	0	TRUE
+Glide	Glide Mask	3	Aerocuda Wing	6	6 Aerocuda Wing	0	TRUE
+Glide	Glide Mask	3	Aerocuda Eyeball	8	8 Aerocuda Eyeball	0	TRUE
+Glide	Glide Mask	4	Gleeok Wing	12	12 Gleeok Wing	0	TRUE
+Glide	Glide Mask	4	Aerocuda Wing	10	10 Aerocuda Wing	0	TRUE
+Glide	Glide Mask	4	Gibdo Wing	8	8 Gibdo Wing	0	TRUE
+Glide	Glide Shirt	1	Keese Wing	3	3 Keese Wing	3	FALSE
+Glide	Glide Shirt	2	Aerocuda Wing	5	5 Aerocuda Wing	3	FALSE
+Glide	Glide Shirt	2	Aerocuda Eyeball	6	6 Aerocuda Eyeball	3	FALSE
+Glide	Glide Shirt	2	Keese Wing	5	5 Keese Wing	3	FALSE
+Glide	Glide Shirt	3	Aerocuda Wing	6	6 Aerocuda Wing	3	TRUE
+Glide	Glide Shirt	3	Aerocuda Eyeball	8	8 Aerocuda Eyeball	3	TRUE
+Glide	Glide Shirt	4	Gleeok Wing	12	12 Gleeok Wing	3	TRUE
+Glide	Glide Shirt	4	Aerocuda Wing	10	10 Aerocuda Wing	3	TRUE
+Glide	Glide Shirt	4	Gibdo Wing	8	8 Gibdo Wing	3	TRUE
+Glide	Glide Tights	1	Keese Wing	3	3 Keese Wing	0	TRUE
+Glide	Glide Tights	2	Aerocuda Wing	5	5 Aerocuda Wing	0	TRUE
+Glide	Glide Tights	2	Aerocuda Eyeball	6	6 Aerocuda Eyeball	0	TRUE
+Glide	Glide Tights	2	Keese Wing	5	5 Keese Wing	0	TRUE
+Glide	Glide Tights	3	Aerocuda Wing	6	6 Aerocuda Wing	0	TRUE
+Glide	Glide Tights	3	Aerocuda Eyeball	8	8 Aerocuda Eyeball	0	TRUE
+Glide	Glide Tights	4	Gleeok Wing	12	12 Gleeok Wing	0	TRUE
+Glide	Glide Tights	4	Aerocuda Wing	10	10 Aerocuda Wing	0	TRUE
+Glide	Glide Tights	4	Gibdo Wing	8	8 Gibdo Wing	0	TRUE
+Hero	Cap of the Hero	1	Ruby	1	1 Ruby	0	TRUE
+Hero	Cap of the Hero	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Cap of the Hero	2	Ruby	4	4 Ruby	0	TRUE
+Hero	Cap of the Hero	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Cap of the Hero	3	Ruby	6	6 Ruby	0	TRUE
+Hero	Cap of the Hero	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Cap of the Hero	4	Ruby	10	10 Ruby	0	TRUE
+Hero	Cap of the Hero	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Trousers of the Hero	1	Ruby	1	1 Ruby	0	TRUE
+Hero	Trousers of the Hero	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Trousers of the Hero	2	Ruby	4	4 Ruby	0	TRUE
+Hero	Trousers of the Hero	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Trousers of the Hero	3	Ruby	6	6 Ruby	0	TRUE
+Hero	Trousers of the Hero	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Trousers of the Hero	4	Ruby	10	10 Ruby	0	TRUE
+Hero	Trousers of the Hero	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Tunic of the Hero	1	Ruby	1	1 Ruby	0	TRUE
+Hero	Tunic of the Hero	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Tunic of the Hero	2	Ruby	4	4 Ruby	0	TRUE
+Hero	Tunic of the Hero	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Tunic of the Hero	3	Ruby	6	6 Ruby	0	TRUE
+Hero	Tunic of the Hero	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Hero	Tunic of the Hero	4	Ruby	10	10 Ruby	0	TRUE
+Hero	Tunic of the Hero	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Hylian	Hylian Hood	0	Rupee	70	70 Rupee	4	FALSE
+Hylian	Hylian Hood	1	Bokoblin Horn	5	5 Bokoblin Horn	4	FALSE
+Hylian	Hylian Hood	2	Blue Bokoblin Horn	5	5 Blue Bokoblin Horn	4	FALSE
+Hylian	Hylian Hood	2	Bokoblin Fang	3	3 Bokoblin Fang	4	FALSE
+Hylian	Hylian Hood	3	Black Bokoblin Horn	5	5 Black Bokoblin Horn	4	FALSE
+Hylian	Hylian Hood	3	Bokoblin Guts	3	3 Bokoblin Guts	4	FALSE
+Hylian	Hylian Hood	3	Amber	20	20 Amber	4	FALSE
+Hylian	Hylian Hood	4	Silver Bokoblin Horn	5	5 Silver Bokoblin Horn	4	TRUE
+Hylian	Hylian Hood	4	Bokoblin Guts	5	5 Bokoblin Guts	4	TRUE
+Hylian	Hylian Hood	4	Amber	30	30 Amber	4	TRUE
+Hylian	Hylian Trousers	0	Rupee	120	120 Rupee	0	TRUE
+Hylian	Hylian Trousers	1	Bokoblin Horn	5	5 Bokoblin Horn	0	TRUE
+Hylian	Hylian Trousers	2	Blue Bokoblin Horn	5			FALSE
+Hylian	Hylian Trousers	2	Bokoblin Fang	3			FALSE
+Hylian	Hylian Trousers	3	Black Bokoblin Horn	5			FALSE
+Hylian	Hylian Trousers	3	Bokoblin Guts	3	3 Bokoblin Guts	0	TRUE
+Hylian	Hylian Trousers	3	Amber	20	20 Amber	0	TRUE
+Hylian	Hylian Trousers	4	Silver Bokoblin Horn	5	5 Silver Bokoblin Horn	0	TRUE
+Hylian	Hylian Trousers	4	Bokoblin Guts	5	5 Bokoblin Guts	0	TRUE
+Hylian	Hylian Trousers	4	Amber	30	30 Amber	0	TRUE
+Hylian	Hylian Tunic	0	Rupee	130	130 Rupee	3	FALSE
+Hylian	Hylian Tunic	1	Bokoblin Horn	5	5 Bokoblin Horn	3	FALSE
+Hylian	Hylian Tunic	2	Blue Bokoblin Horn	5	5 Blue Bokoblin Horn	3	FALSE
+Hylian	Hylian Tunic	2	Bokoblin Fang	3	3 Bokoblin Fang	3	FALSE
+Hylian	Hylian Tunic	3	Black Bokoblin Horn	5	5 Black Bokoblin Horn	3	TRUE
+Hylian	Hylian Tunic	3	Bokoblin Guts	3	3 Bokoblin Guts	3	TRUE
+Hylian	Hylian Tunic	3	Amber	20	20 Amber	3	TRUE
+Hylian	Hylian Tunic	4	Silver Bokoblin Horn	5	5 Silver Bokoblin Horn	3	TRUE
+Hylian	Hylian Tunic	4	Bokoblin Guts	5	5 Bokoblin Guts	3	TRUE
+Hylian	Hylian Tunic	4	Amber	30	30 Amber	3	TRUE
+Jewelry	Amber Earrings	0	Rupee	400	400 Rupee	2	FALSE
+Jewelry	Amber Earrings	1	Amber	10	10 Amber	2	FALSE
+Jewelry	Amber Earrings	1	Flint	5	5 Flint	2	FALSE
+Jewelry	Amber Earrings	2	Amber	20	20 Amber	2	TRUE
+Jewelry	Amber Earrings	2	Flint	10	10 Flint	2	TRUE
+Jewelry	Amber Earrings	3	Amber	35	35 Amber	2	TRUE
+Jewelry	Amber Earrings	3	Flint	15	15 Flint	2	TRUE
+Jewelry	Amber Earrings	4	Amber	60	60 Amber	2	TRUE
+Jewelry	Amber Earrings	4	Flint	25	25 Flint	2	TRUE
+Jewelry	Diamond Circlet	0	Rupee	2400	2400 Rupee	0	TRUE
+Jewelry	Diamond Circlet	1	Diamond	2	2 Diamond	0	TRUE
+Jewelry	Diamond Circlet	1	Flint	3	3 Flint	0	TRUE
+Jewelry	Diamond Circlet	2	Diamond	3	3 Diamond	0	TRUE
+Jewelry	Diamond Circlet	2	Flint	5	5 Flint	0	TRUE
+Jewelry	Diamond Circlet	3	Diamond	5	5 Diamond	0	TRUE
+Jewelry	Diamond Circlet	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Jewelry	Diamond Circlet	4	Diamond	8	8 Diamond	0	TRUE
+Jewelry	Diamond Circlet	4	Star Fragment	2	2 Star Fragment	0	TRUE
+Jewelry	Opal Earrings	0	Rupee	700	700 Rupee	0	TRUE
+Jewelry	Opal Earrings	1	Opal	6	6 Opal	0	TRUE
+Jewelry	Opal Earrings	1	Flint	5	5 Flint	0	TRUE
+Jewelry	Opal Earrings	2	Opal	12	12 Opal	0	TRUE
+Jewelry	Opal Earrings	2	Flint	10	10 Flint	0	TRUE
+Jewelry	Opal Earrings	3	Opal	18	18 Opal	0	TRUE
+Jewelry	Opal Earrings	3	Flint	15	15 Flint	0	TRUE
+Jewelry	Opal Earrings	4	Opal	30	30 Opal	0	TRUE
+Jewelry	Opal Earrings	4	Flint	25	25 Flint	0	TRUE
+Jewelry	Ruby Circlet	0	Rupee	1300	1300 Rupee	3	FALSE
+Jewelry	Ruby Circlet	1	Ruby	2	2 Ruby	3	FALSE
+Jewelry	Ruby Circlet	1	Flint	3	3 Flint	3	FALSE
+Jewelry	Ruby Circlet	2	Ruby	4	4 Ruby	3	FALSE
+Jewelry	Ruby Circlet	2	Flint	5	5 Flint	3	FALSE
+Jewelry	Ruby Circlet	3	Ruby	6	6 Ruby	3	TRUE
+Jewelry	Ruby Circlet	3	Star Fragment	1	1 Star Fragment	3	TRUE
+Jewelry	Ruby Circlet	4	Ruby	10	10 Ruby	3	TRUE
+Jewelry	Ruby Circlet	4	Star Fragment	2	2 Star Fragment	3	TRUE
+Jewelry	Sapphire Circlet	0	Rupee	1300	1300 Rupee	2	FALSE
+Jewelry	Sapphire Circlet	1	Sapphire	2	2 Sapphire	2	FALSE
+Jewelry	Sapphire Circlet	1	Flint	3	3 Flint	2	FALSE
+Jewelry	Sapphire Circlet	2	Sapphire	4	4 Sapphire	2	TRUE
+Jewelry	Sapphire Circlet	2	Flint	5	5 Flint	2	TRUE
+Jewelry	Sapphire Circlet	3	Sapphire	6	6 Sapphire	2	TRUE
+Jewelry	Sapphire Circlet	3	Star Fragment	1	1 Star Fragment	2	TRUE
+Jewelry	Sapphire Circlet	4	Sapphire	10	10 Sapphire	2	TRUE
+Jewelry	Sapphire Circlet	4	Star Fragment	2	2 Star Fragment	2	TRUE
+Jewelry	Topaz Earrings	0	Rupee	1300	1300 Rupee	0	TRUE
+Jewelry	Topaz Earrings	1	Topaz	2	2 Topaz	0	TRUE
+Jewelry	Topaz Earrings	1	Flint	3	3 Flint	0	TRUE
+Jewelry	Topaz Earrings	2	Topaz	4	4 Topaz	0	TRUE
+Jewelry	Topaz Earrings	2	Flint	5	5 Flint	0	TRUE
+Jewelry	Topaz Earrings	3	Topaz	6	6 Topaz	0	TRUE
+Jewelry	Topaz Earrings	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Jewelry	Topaz Earrings	4	Topaz	10	10 Topaz	0	TRUE
+Jewelry	Topaz Earrings	4	Star Fragment	2	2 Star Fragment	0	TRUE
+Miner	Miner's Mask	1	Brightbloom Seed	10	10 Brightbloom Seed	0	TRUE
+Miner	Miner's Mask	2	Brightbloom Seed	20	20 Brightbloom Seed	0	TRUE
+Miner	Miner's Mask	2	Brightcap	5	5 Brightcap	0	TRUE
+Miner	Miner's Mask	3	Giant Brightbloom Seed	15	15 Giant Brightbloom Seed	0	TRUE
+Miner	Miner's Mask	3	Glowing Cave Fish	5	5 Glowing Cave Fish	0	TRUE
+Miner	Miner's Mask	3	Deep Firefly	10	10 Deep Firefly	0	TRUE
+Miner	Miner's Mask	4	Giant Brightbloom Seed	20	20 Giant Brightbloom Seed	0	TRUE
+Miner	Miner's Mask	4	Diamond	3	3 Diamond	0	TRUE
+Miner	Miner's Mask	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Miner	Miner's Top	1	Brightbloom Seed	10	10 Brightbloom Seed	3	FALSE
+Miner	Miner's Top	2	Brightbloom Seed	20	20 Brightbloom Seed	3	FALSE
+Miner	Miner's Top	2	Brightcap	5	5 Brightcap	3	FALSE
+Miner	Miner's Top	3	Giant Brightbloom Seed	15	15 Giant Brightbloom Seed	3	TRUE
+Miner	Miner's Top	3	Glowing Cave Fish	5	5 Glowing Cave Fish	3	TRUE
+Miner	Miner's Top	3	Deep Firefly	10	10 Deep Firefly	3	TRUE
+Miner	Miner's Top	4	Giant Brightbloom Seed	20	20 Giant Brightbloom Seed	3	TRUE
+Miner	Miner's Top	4	Diamond	3	3 Diamond	3	TRUE
+Miner	Miner's Top	4	Large Zonaite	10	10 Large Zonaite	3	TRUE
+Miner	Miner's Trousers	1	Brightbloom Seed	10	10 Brightbloom Seed	0	TRUE
+Miner	Miner's Trousers	2	Brightbloom Seed	20	20 Brightbloom Seed	0	TRUE
+Miner	Miner's Trousers	2	Brightcap	5	5 Brightcap	0	TRUE
+Miner	Miner's Trousers	3	Giant Brightbloom Seed	15	15 Giant Brightbloom Seed	0	TRUE
+Miner	Miner's Trousers	3	Glowing Cave Fish	5	5 Glowing Cave Fish	0	TRUE
+Miner	Miner's Trousers	3	Deep Firefly	10	10 Deep Firefly	0	TRUE
+Miner	Miner's Trousers	4	Giant Brightbloom Seed	20	20 Giant Brightbloom Seed	0	TRUE
+Miner	Miner's Trousers	4	Diamond	3	3 Diamond	0	TRUE
+Miner	Miner's Trousers	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Radiant	Radiant Mask	0	Rupee	800	800 Rupee	0	TRUE
+Radiant	Radiant Mask	1	Luminous Stone	10	10 Luminous Stone	0	TRUE
+Radiant	Radiant Mask	1	Bokoblin Guts	1	1 Bokoblin Guts	0	TRUE
+Radiant	Radiant Mask	2	Luminous Stone	15	15 Luminous Stone	0	TRUE
+Radiant	Radiant Mask	2	Moblin Guts	2	2 Moblin Guts	0	TRUE
+Radiant	Radiant Mask	3	Luminous Stone	20	20 Luminous Stone	0	TRUE
+Radiant	Radiant Mask	3	Horriblin Guts	3	3 Horriblin Guts	0	TRUE
+Radiant	Radiant Mask	3	Gibdo Bone	10	10 Gibdo Bone	0	TRUE
+Radiant	Radiant Mask	4	Luminous Stone	30	30 Luminous Stone	0	TRUE
+Radiant	Radiant Mask	4	Lynel Guts	3	3 Lynel Guts	0	TRUE
+Radiant	Radiant Mask	4	Molduga Jaw	3	3 Molduga Jaw	0	TRUE
+Radiant	Radiant Shirt	0	Rupee	800	800 Rupee	0	TRUE
+Radiant	Radiant Shirt	1	Luminous Stone	10	10 Luminous Stone	0	TRUE
+Radiant	Radiant Shirt	1	Bokoblin Guts	1	1 Bokoblin Guts	0	TRUE
+Radiant	Radiant Shirt	2	Luminous Stone	15	15 Luminous Stone	0	TRUE
+Radiant	Radiant Shirt	2	Moblin Guts	2	2 Moblin Guts	0	TRUE
+Radiant	Radiant Shirt	3	Luminous Stone	20	20 Luminous Stone	0	TRUE
+Radiant	Radiant Shirt	3	Horriblin Guts	3	3 Horriblin Guts	0	TRUE
+Radiant	Radiant Shirt	3	Gibdo Bone	10	10 Gibdo Bone	0	TRUE
+Radiant	Radiant Shirt	4	Luminous Stone	30	30 Luminous Stone	0	TRUE
+Radiant	Radiant Shirt	4	Lynel Guts	3	3 Lynel Guts	0	TRUE
+Radiant	Radiant Shirt	4	Molduga Jaw	3	3 Molduga Jaw	0	TRUE
+Radiant	Radiant Tights	0	Rupee	800	800 Rupee	0	TRUE
+Radiant	Radiant Tights	1	Luminous Stone	10	10 Luminous Stone	0	TRUE
+Radiant	Radiant Tights	1	Bokoblin Guts	1	1 Bokoblin Guts	0	TRUE
+Radiant	Radiant Tights	2	Luminous Stone	15	15 Luminous Stone	0	TRUE
+Radiant	Radiant Tights	2	Moblin Guts	2	2 Moblin Guts	0	TRUE
+Radiant	Radiant Tights	3	Luminous Stone	20	20 Luminous Stone	0	TRUE
+Radiant	Radiant Tights	3	Horriblin Guts	3	3 Horriblin Guts	0	TRUE
+Radiant	Radiant Tights	3	Gibdo Bone	10	10 Gibdo Bone	0	TRUE
+Radiant	Radiant Tights	4	Luminous Stone	30	30 Luminous Stone	0	TRUE
+Radiant	Radiant Tights	4	Lynel Guts	3	3 Lynel Guts	0	TRUE
+Radiant	Radiant Tights	4	Molduga Jaw	3	3 Molduga Jaw	0	TRUE
+Royal Guard	Royal Guard Boots	1	Boss Bokoblin Horn	3	3 Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Boots	1	Bokoblin Guts	3	3 Bokoblin Guts	1	TRUE
+Royal Guard	Royal Guard Boots	2	Blue Boss Bokoblin Horn	3	3 Blue Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Boots	2	Boss Bokoblin Guts	3	3 Boss Bokoblin Guts	1	TRUE
+Royal Guard	Royal Guard Boots	3	Black Boss Bokoblin Horn	3	3 Black Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Boots	3	Hinox Guts	3	3 Hinox Guts	1	TRUE
+Royal Guard	Royal Guard Boots	4	Silver Boss Bokoblin Horn	3	3 Silver Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Boots	4	Molduga Guts	3	3 Molduga Guts	1	TRUE
+Royal Guard	Royal Guard Boots	4	Gleeok Guts	3	3 Gleeok Guts	1	TRUE
+Royal Guard	Royal Guard Cap	1	Boss Bokoblin Horn	3	3 Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Cap	1	Bokoblin Guts	3	3 Bokoblin Guts	1	TRUE
+Royal Guard	Royal Guard Cap	2	Blue Boss Bokoblin Horn	3	3 Blue Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Cap	2	Boss Bokoblin Guts	3	3 Boss Bokoblin Guts	1	TRUE
+Royal Guard	Royal Guard Cap	3	Black Boss Bokoblin Horn	3	3 Black Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Cap	3	Hinox Guts	3	3 Hinox Guts	1	TRUE
+Royal Guard	Royal Guard Cap	4	Silver Boss Bokoblin Horn	3	3 Silver Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Cap	4	Molduga Guts	3	3 Molduga Guts	1	TRUE
+Royal Guard	Royal Guard Cap	4	Gleeok Guts	3	3 Gleeok Guts	1	TRUE
+Royal Guard	Royal Guard Uniform	1	Boss Bokoblin Horn	3	3 Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Uniform	1	Bokoblin Guts	3	3 Bokoblin Guts	1	TRUE
+Royal Guard	Royal Guard Uniform	2	Blue Boss Bokoblin Horn	3	3 Blue Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Uniform	2	Boss Bokoblin Guts	3	3 Boss Bokoblin Guts	1	TRUE
+Royal Guard	Royal Guard Uniform	3	Black Boss Bokoblin Horn	3	3 Black Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Uniform	3	Hinox Guts	3	3 Hinox Guts	1	TRUE
+Royal Guard	Royal Guard Uniform	4	Silver Boss Bokoblin Horn	3	3 Silver Boss Bokoblin Horn	1	TRUE
+Royal Guard	Royal Guard Uniform	4	Molduga Guts	3	3 Molduga Guts	1	TRUE
+Royal Guard	Royal Guard Uniform	4	Gleeok Guts	3	3 Gleeok Guts	1	TRUE
+Rubber	Rubber Armor	1	Electric Lizalfos Horn	1	1 Electric Lizalfos Horn	0	TRUE
+Rubber	Rubber Armor	1	Yelllow Chuchu Jelly	3	3 Yelllow Chuchu Jelly	0	TRUE
+Rubber	Rubber Armor	2	Yelllow Chuchu Jelly	8	8 Yelllow Chuchu Jelly	0	TRUE
+Rubber	Rubber Armor	2	Voltfruit	5	5 Voltfruit	0	TRUE
+Rubber	Rubber Armor	3	Zapshroom	5	5 Zapshroom	0	TRUE
+Rubber	Rubber Armor	3	Electric Lizalfos Tail	5	5 Electric Lizalfos Tail	0	TRUE
+Rubber	Rubber Armor	3	Electric Safflina	8	8 Electric Safflina	0	TRUE
+Rubber	Rubber Armor	4	Electric Lizalfos Horn	5	5 Electric Lizalfos Horn	0	TRUE
+Rubber	Rubber Armor	4	Topaz	5	5 Topaz	0	TRUE
+Rubber	Rubber Armor	4	Electric Lizalfos Tail	8	8 Electric Lizalfos Tail	0	TRUE
+Rubber	Rubber Helm	1	Electric Lizalfos Horn	1	1 Electric Lizalfos Horn	0	TRUE
+Rubber	Rubber Helm	1	Yelllow Chuchu Jelly	3	3 Yelllow Chuchu Jelly	0	TRUE
+Rubber	Rubber Helm	2	Yelllow Chuchu Jelly	8	8 Yelllow Chuchu Jelly	0	TRUE
+Rubber	Rubber Helm	2	Voltfruit	5	5 Voltfruit	0	TRUE
+Rubber	Rubber Helm	3	Zapshroom	5	5 Zapshroom	0	TRUE
+Rubber	Rubber Helm	3	Electric Lizalfos Tail	5	5 Electric Lizalfos Tail	0	TRUE
+Rubber	Rubber Helm	3	Electric Safflina	8	8 Electric Safflina	0	TRUE
+Rubber	Rubber Helm	4	Electric Lizalfos Horn	5	5 Electric Lizalfos Horn	0	TRUE
+Rubber	Rubber Helm	4	Topaz	5	5 Topaz	0	TRUE
+Rubber	Rubber Helm	4	Electric Lizalfos Tail	8	8 Electric Lizalfos Tail	0	TRUE
+Rubber	Rubber Tights	1	Electric Lizalfos Horn	1	1 Electric Lizalfos Horn	0	TRUE
+Rubber	Rubber Tights	1	Yelllow Chuchu Jelly	3	3 Yelllow Chuchu Jelly	0	TRUE
+Rubber	Rubber Tights	2	Yelllow Chuchu Jelly	8	8 Yelllow Chuchu Jelly	0	TRUE
+Rubber	Rubber Tights	2	Voltfruit	5	5 Voltfruit	0	TRUE
+Rubber	Rubber Tights	3	Zapshroom	5	5 Zapshroom	0	TRUE
+Rubber	Rubber Tights	3	Electric Lizalfos Tail	5	5 Electric Lizalfos Tail	0	TRUE
+Rubber	Rubber Tights	3	Electric Safflina	8	8 Electric Safflina	0	TRUE
+Rubber	Rubber Tights	4	Electric Lizalfos Horn	5	5 Electric Lizalfos Horn	0	TRUE
+Rubber	Rubber Tights	4	Topaz	5	5 Topaz	0	TRUE
+Rubber	Rubber Tights	4	Electric Lizalfos Tail	8	8 Electric Lizalfos Tail	0	TRUE
+Sky	Cap of the Sky	1	Sapphire	1	1 Sapphire	0	TRUE
+Sky	Cap of the Sky	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Cap of the Sky	2	Sapphire	4	4 Sapphire	0	TRUE
+Sky	Cap of the Sky	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Cap of the Sky	3	Sapphire	6	6 Sapphire	0	TRUE
+Sky	Cap of the Sky	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Cap of the Sky	4	Sapphire	10	10 Sapphire	0	TRUE
+Sky	Cap of the Sky	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Trousers of the Sky	1	Sapphire	1	1 Sapphire	0	TRUE
+Sky	Trousers of the Sky	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Trousers of the Sky	2	Sapphire	4	4 Sapphire	0	TRUE
+Sky	Trousers of the Sky	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Trousers of the Sky	3	Sapphire	6	6 Sapphire	0	TRUE
+Sky	Trousers of the Sky	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Trousers of the Sky	4	Sapphire	10	10 Sapphire	0	TRUE
+Sky	Trousers of the Sky	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Tunic of the Sky	1	Sapphire	1	1 Sapphire	0	TRUE
+Sky	Tunic of the Sky	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Tunic of the Sky	2	Sapphire	4	4 Sapphire	0	TRUE
+Sky	Tunic of the Sky	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Tunic of the Sky	3	Sapphire	6	6 Sapphire	0	TRUE
+Sky	Tunic of the Sky	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Sky	Tunic of the Sky	4	Sapphire	10	10 Sapphire	0	TRUE
+Sky	Tunic of the Sky	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Snowquill	Snowquill Headdress	0	Rupee	650	650 Rupee	2	FALSE
+Snowquill	Snowquill Headdress	1	Red Chuchu Jelly	3	3 Red Chuchu Jelly	2	FALSE
+Snowquill	Snowquill Headdress	2	Red Chuchu Jelly	5	5 Red Chuchu Jelly	2	TRUE
+Snowquill	Snowquill Headdress	2	Warm Safflina	3	3 Warm Safflina	2	TRUE
+Snowquill	Snowquill Headdress	3	Fire Keese Wing	5	5 Fire Keese Wing	2	TRUE
+Snowquill	Snowquill Headdress	3	Fire-Breath Lizalfos Tail	3	3 Fire-Breath Lizalfos Tail	2	TRUE
+Snowquill	Snowquill Headdress	3	Sunshroom	5	5 Sunshroom	2	TRUE
+Snowquill	Snowquill Headdress	4	Fire-Breath Lizalfos Horn	5	5 Fire-Breath Lizalfos Horn	2	TRUE
+Snowquill	Snowquill Headdress	4	Fire-Breath Lizalfos Tail	10	10 Fire-Breath Lizalfos Tail	2	TRUE
+Snowquill	Snowquill Headdress	4	Ruby	5	5 Ruby	2	TRUE
+Snowquill	Snowquill Trousers	0	Rupee	1000	1000 Rupee	2	FALSE
+Snowquill	Snowquill Trousers	1	Red Chuchu Jelly	3	3 Red Chuchu Jelly	2	FALSE
+Snowquill	Snowquill Trousers	2	Red Chuchu Jelly	5	5 Red Chuchu Jelly	2	TRUE
+Snowquill	Snowquill Trousers	2	Warm Safflina	3	3 Warm Safflina	2	TRUE
+Snowquill	Snowquill Trousers	3	Fire Keese Wing	5	5 Fire Keese Wing	2	TRUE
+Snowquill	Snowquill Trousers	3	Fire-Breath Lizalfos Tail	3	3 Fire-Breath Lizalfos Tail	2	TRUE
+Snowquill	Snowquill Trousers	3	Sunshroom	5	5 Sunshroom	2	TRUE
+Snowquill	Snowquill Trousers	4	Fire-Breath Lizalfos Horn	5	5 Fire-Breath Lizalfos Horn	2	TRUE
+Snowquill	Snowquill Trousers	4	Fire-Breath Lizalfos Tail	10	10 Fire-Breath Lizalfos Tail	2	TRUE
+Snowquill	Snowquill Trousers	4	Ruby	5	5 Ruby	2	TRUE
+Snowquill	Snowquill Tunic	0	Rupee	500	500 Rupee	2	FALSE
+Snowquill	Snowquill Tunic	1	Red Chuchu Jelly	3	3 Red Chuchu Jelly	2	FALSE
+Snowquill	Snowquill Tunic	2	Red Chuchu Jelly	5	5 Red Chuchu Jelly	2	TRUE
+Snowquill	Snowquill Tunic	2	Warm Safflina	3	3 Warm Safflina	2	TRUE
+Snowquill	Snowquill Tunic	3	Fire Keese Wing	5	5 Fire Keese Wing	2	TRUE
+Snowquill	Snowquill Tunic	3	Fire-Breath Lizalfos Tail	3	3 Fire-Breath Lizalfos Tail	2	TRUE
+Snowquill	Snowquill Tunic	3	Sunshroom	5	5 Sunshroom	2	TRUE
+Snowquill	Snowquill Tunic	4	Fire-Breath Lizalfos Horn	5	5 Fire-Breath Lizalfos Horn	2	TRUE
+Snowquill	Snowquill Tunic	4	Fire-Breath Lizalfos Tail	10	10 Fire-Breath Lizalfos Tail	2	TRUE
+Snowquill	Snowquill Tunic	4	Ruby	5	5 Ruby	2	TRUE
+Soldier	Soldier's Armor	1	Chuchu Jelly	5	5 Chuchu Jelly	2	FALSE
+Soldier	Soldier's Armor	1	Bokoblin Guts	3	3 Bokoblin Guts	2	FALSE
+Soldier	Soldier's Armor	2	Keese Eyeball	5	5 Keese Eyeball	2	TRUE
+Soldier	Soldier's Armor	2	Moblin Guts	3	3 Moblin Guts	2	TRUE
+Soldier	Soldier's Armor	3	Lizalfos Tail	3	3 Lizalfos Tail	2	TRUE
+Soldier	Soldier's Armor	3	Hinox Guts	3	3 Hinox Guts	2	TRUE
+Soldier	Soldier's Armor	3	Flint	30	30 Flint	2	TRUE
+Soldier	Soldier's Armor	4	Amber	30	30 Amber	2	TRUE
+Soldier	Soldier's Armor	4	Lynel Hoof	5	5 Lynel Hoof	2	TRUE
+Soldier	Soldier's Armor	4	Lynel Guts	5	5 Lynel Guts	2	TRUE
+Soldier	Soldier's Greaves	1	Chuchu Jelly	5	5 Chuchu Jelly	2	FALSE
+Soldier	Soldier's Greaves	1	Bokoblin Guts	3	3 Bokoblin Guts	2	FALSE
+Soldier	Soldier's Greaves	2	Keese Eyeball	5	5 Keese Eyeball	2	TRUE
+Soldier	Soldier's Greaves	2	Moblin Guts	3	3 Moblin Guts	2	TRUE
+Soldier	Soldier's Greaves	3	Lizalfos Tail	3	3 Lizalfos Tail	2	TRUE
+Soldier	Soldier's Greaves	3	Hinox Guts	3	3 Hinox Guts	2	TRUE
+Soldier	Soldier's Greaves	3	Flint	30	30 Flint	2	TRUE
+Soldier	Soldier's Greaves	4	Amber	30	30 Amber	2	TRUE
+Soldier	Soldier's Greaves	4	Lynel Hoof	5	5 Lynel Hoof	2	TRUE
+Soldier	Soldier's Greaves	4	Lynel Guts	5	5 Lynel Guts	2	TRUE
+Soldier	Soldier's Helm	1	Chuchu Jelly	5	5 Chuchu Jelly	2	FALSE
+Soldier	Soldier's Helm	1	Bokoblin Guts	3	3 Bokoblin Guts	2	FALSE
+Soldier	Soldier's Helm	2	Keese Eyeball	5	5 Keese Eyeball	2	TRUE
+Soldier	Soldier's Helm	2	Moblin Guts	3	3 Moblin Guts	2	TRUE
+Soldier	Soldier's Helm	3	Lizalfos Tail	3	3 Lizalfos Tail	2	TRUE
+Soldier	Soldier's Helm	3	Hinox Guts	3	3 Hinox Guts	2	TRUE
+Soldier	Soldier's Helm	3	Flint	30	30 Flint	2	TRUE
+Soldier	Soldier's Helm	4	Amber	30	30 Amber	2	TRUE
+Soldier	Soldier's Helm	4	Lynel Hoof	5	5 Lynel Hoof	2	TRUE
+Soldier	Soldier's Helm	4	Lynel Guts	5	5 Lynel Guts	2	TRUE
+Stealth	Stealth Chest Guard	0	Rupee	700	700 Rupee	0	TRUE
+Stealth	Stealth Chest Guard	1	Blue Nightshade	3	3 Blue Nightshade	0	TRUE
+Stealth	Stealth Chest Guard	2	Blue Nightshade	5	5 Blue Nightshade	0	TRUE
+Stealth	Stealth Chest Guard	2	Sunset Firefly	5	5 Sunset Firefly	0	TRUE
+Stealth	Stealth Chest Guard	3	Silent Shroom	8	8 Silent Shroom	0	TRUE
+Stealth	Stealth Chest Guard	3	Sneaky River Snail	5	5 Sneaky River Snail	0	TRUE
+Stealth	Stealth Chest Guard	3	Sticky Frog	5	5 Sticky Frog	0	TRUE
+Stealth	Stealth Chest Guard	4	Stealthfin Trout	10	10 Stealthfin Trout	0	TRUE
+Stealth	Stealth Chest Guard	4	Silent Princess	5	5 Silent Princess	0	TRUE
+Stealth	Stealth Chest Guard	4	Sundelion	10	10 Sundelion	0	TRUE
+Stealth	Stealth Mask	0	Rupee	500	500 Rupee	0	TRUE
+Stealth	Stealth Mask	1	Blue Nightshade	3	3 Blue Nightshade	0	TRUE
+Stealth	Stealth Mask	2	Blue Nightshade	5	5 Blue Nightshade	0	TRUE
+Stealth	Stealth Mask	2	Sunset Firefly	5	5 Sunset Firefly	0	TRUE
+Stealth	Stealth Mask	3	Silent Shroom	8	8 Silent Shroom	0	TRUE
+Stealth	Stealth Mask	3	Sneaky River Snail	5	5 Sneaky River Snail	0	TRUE
+Stealth	Stealth Mask	3	Sticky Frog	5	5 Sticky Frog	0	TRUE
+Stealth	Stealth Mask	4	Stealthfin Trout	10	10 Stealthfin Trout	0	TRUE
+Stealth	Stealth Mask	4	Silent Princess	5	5 Silent Princess	0	TRUE
+Stealth	Stealth Mask	4	Sundelion	10	10 Sundelion	0	TRUE
+Stealth	Stealth Tights	0	Rupee	600	600 Rupee	0	TRUE
+Stealth	Stealth Tights	1	Blue Nightshade	3	3 Blue Nightshade	0	TRUE
+Stealth	Stealth Tights	2	Blue Nightshade	5	5 Blue Nightshade	0	TRUE
+Stealth	Stealth Tights	2	Sunset Firefly	5	5 Sunset Firefly	0	TRUE
+Stealth	Stealth Tights	3	Silent Shroom	8	8 Silent Shroom	0	TRUE
+Stealth	Stealth Tights	3	Sneaky River Snail	5	5 Sneaky River Snail	0	TRUE
+Stealth	Stealth Tights	3	Sticky Frog	5	5 Sticky Frog	0	TRUE
+Stealth	Stealth Tights	4	Stealthfin Trout	10	10 Stealthfin Trout	0	TRUE
+Stealth	Stealth Tights	4	Silent Princess	5	5 Silent Princess	0	TRUE
+Stealth	Stealth Tights	4	Sundelion	10	10 Sundelion	0	TRUE
+Time	Cap of Time	1	Amber	10	10 Amber	0	TRUE
+Time	Cap of Time	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Cap of Time	2	Amber	20	20 Amber	0	TRUE
+Time	Cap of Time	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Cap of Time	3	Amber	30	30 Amber	0	TRUE
+Time	Cap of Time	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Cap of Time	4	Amber	40	40 Amber	0	TRUE
+Time	Cap of Time	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Trousers of Time	1	Amber	10	10 Amber	0	TRUE
+Time	Trousers of Time	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Trousers of Time	2	Amber	20	20 Amber	0	TRUE
+Time	Trousers of Time	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Trousers of Time	3	Amber	30	30 Amber	0	TRUE
+Time	Trousers of Time	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Trousers of Time	4	Amber	40	40 Amber	0	TRUE
+Time	Trousers of Time	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Tunic of Time	1	Amber	10	10 Amber	0	TRUE
+Time	Tunic of Time	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Tunic of Time	2	Amber	20	20 Amber	0	TRUE
+Time	Tunic of Time	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Tunic of Time	3	Amber	30	30 Amber	0	TRUE
+Time	Tunic of Time	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Time	Tunic of Time	4	Amber	40	40 Amber	0	TRUE
+Time	Tunic of Time	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Cap of Twilight	1	Topaz	1	1 Topaz	0	TRUE
+Twilight	Cap of Twilight	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Cap of Twilight	2	Topaz	4	4 Topaz	0	TRUE
+Twilight	Cap of Twilight	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Cap of Twilight	3	Topaz	6	6 Topaz	0	TRUE
+Twilight	Cap of Twilight	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Cap of Twilight	4	Topaz	10	10 Topaz	0	TRUE
+Twilight	Cap of Twilight	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Trousers of Twilight	1	Topaz	1	1 Topaz	0	TRUE
+Twilight	Trousers of Twilight	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Trousers of Twilight	2	Topaz	4	4 Topaz	0	TRUE
+Twilight	Trousers of Twilight	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Trousers of Twilight	3	Topaz	6	6 Topaz	0	TRUE
+Twilight	Trousers of Twilight	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Trousers of Twilight	4	Topaz	10	10 Topaz	0	TRUE
+Twilight	Trousers of Twilight	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Tunic of Twilight	1	Topaz	1	1 Topaz	0	TRUE
+Twilight	Tunic of Twilight	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Tunic of Twilight	2	Topaz	4	4 Topaz	0	TRUE
+Twilight	Tunic of Twilight	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Tunic of Twilight	3	Topaz	6	6 Topaz	0	TRUE
+Twilight	Tunic of Twilight	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Twilight	Tunic of Twilight	4	Topaz	10	10 Topaz	0	TRUE
+Twilight	Tunic of Twilight	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Wild	Cap of the Wild	1	Acorn	10	10 Acorn	0	TRUE
+Wild	Cap of the Wild	1	Farosh's Scale	2	2 Farosh's Scale	0	TRUE
+Wild	Cap of the Wild	2	Courser Bee Honey	5	5 Courser Bee Honey	0	TRUE
+Wild	Cap of the Wild	2	Farosh's Claw	2	2 Farosh's Claw	0	TRUE
+Wild	Cap of the Wild	3	Energetic Rhino Beetle	3	3 Energetic Rhino Beetle	0	TRUE
+Wild	Cap of the Wild	3	Shard of Farosh's Fang	2	2 Shard of Farosh's Fang	0	TRUE
+Wild	Cap of the Wild	3	Shard of Farosh's Spike	5	5 Shard of Farosh's Spike	0	TRUE
+Wild	Cap of the Wild	4	Farosh's Horn	2	2 Farosh's Horn	0	TRUE
+Wild	Cap of the Wild	4	Star Fragment	3	3 Star Fragment	0	TRUE
+Wild	Cap of the Wild	4	Shard of Farosh's Spike	10	10 Shard of Farosh's Spike	0	TRUE
+Wild	Trousers of the Wild	1	Acorn	10	10 Acorn	0	TRUE
+Wild	Trousers of the Wild	1	Dinraal's Scale	2	2 Dinraal's Scale	0	TRUE
+Wild	Trousers of the Wild	2	Courser Bee Honey	5	5 Courser Bee Honey	0	TRUE
+Wild	Trousers of the Wild	2	Dinraal's Claw	2	2 Dinraal's Claw	0	TRUE
+Wild	Trousers of the Wild	3	Energetic Rhino Beetle	3	3 Energetic Rhino Beetle	0	TRUE
+Wild	Trousers of the Wild	3	Shard of Dinraal's Fang	2	2 Shard of Dinraal's Fang	0	TRUE
+Wild	Trousers of the Wild	3	Shard of Dinraal's Spike	5	5 Shard of Dinraal's Spike	0	TRUE
+Wild	Trousers of the Wild	4	Dinraal's Horn	2	2 Dinraal's Horn	0	TRUE
+Wild	Trousers of the Wild	4	Star Fragment	3	3 Star Fragment	0	TRUE
+Wild	Trousers of the Wild	4	Shard of Dinraal's Spike	10	10 Shard of Dinraal's Spike	0	TRUE
+Wild	Tunic of the Wild	1	Acorn	10	10 Acorn	0	TRUE
+Wild	Tunic of the Wild	1	Naydra's Scale	2	2 Naydra's Scale	0	TRUE
+Wild	Tunic of the Wild	2	Courser Bee Honey	5	5 Courser Bee Honey	0	TRUE
+Wild	Tunic of the Wild	2	Naydra's Claw	2	2 Naydra's Claw	0	TRUE
+Wild	Tunic of the Wild	3	Energetic Rhino Beetle	3	3 Energetic Rhino Beetle	0	TRUE
+Wild	Tunic of the Wild	3	Shard of Naydra's Fang	2	2 Shard of Naydra's Fang	0	TRUE
+Wild	Tunic of the Wild	3	Shard of Naydra's Spike	5	5 Shard of Naydra's Spike	0	TRUE
+Wild	Tunic of the Wild	4	Dinraal's Horn	2	2 Dinraal's Horn	0	TRUE
+Wild	Tunic of the Wild	4	Star Fragment	3	3 Star Fragment	0	TRUE
+Wild	Tunic of the Wild	4	Shard of Naydra's Spike	10	10 Shard of Naydra's Spike	0	TRUE
+Wind	Cap of the Wind	1	Opal	5	5 Opal	0	TRUE
+Wind	Cap of the Wind	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Cap of the Wind	2	Opal	10	10 Opal	0	TRUE
+Wind	Cap of the Wind	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Cap of the Wind	3	Opal	15	15 Opal	0	TRUE
+Wind	Cap of the Wind	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Cap of the Wind	4	Opal	25	25 Opal	0	TRUE
+Wind	Cap of the Wind	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Trousers of the Wind	1	Opal	5	5 Opal	0	TRUE
+Wind	Trousers of the Wind	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Trousers of the Wind	2	Opal	10	10 Opal	0	TRUE
+Wind	Trousers of the Wind	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Trousers of the Wind	3	Opal	15	15 Opal	0	TRUE
+Wind	Trousers of the Wind	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Trousers of the Wind	4	Opal	25	25 Opal	0	TRUE
+Wind	Trousers of the Wind	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Tunic of the Wind	1	Opal	5	5 Opal	0	TRUE
+Wind	Tunic of the Wind	1	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Tunic of the Wind	2	Opal	10	10 Opal	0	TRUE
+Wind	Tunic of the Wind	2	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Tunic of the Wind	3	Opal	15	15 Opal	0	TRUE
+Wind	Tunic of the Wind	3	Star Fragment	1	1 Star Fragment	0	TRUE
+Wind	Tunic of the Wind	4	Opal	25	25 Opal	0	TRUE
+Wind	Tunic of the Wind	4	Star Fragment	1	1 Star Fragment	0	TRUE
+Yiga	Yiga Armor	1	Octorok Eyeball	2	2 Octorok Eyeball	2	FALSE
+Yiga	Yiga Armor	2	Fire-Breath Lizalfos Tail	3	3 Fire-Breath Lizalfos Tail	2	TRUE
+Yiga	Yiga Armor	2	Puffshroom	3	3 Puffshroom	2	TRUE
+Yiga	Yiga Armor	3	Keese Eyeball	5	5 Keese Eyeball	2	TRUE
+Yiga	Yiga Armor	3	Ice-Breath Lizalfos Tail	5	5 Ice-Breath Lizalfos Tail	2	TRUE
+Yiga	Yiga Armor	4	Electric Lizalfos Tail	5	5 Electric Lizalfos Tail	2	TRUE
+Yiga	Yiga Armor	4	Black Hinox Horn	3	3 Black Hinox Horn	2	TRUE
+Yiga	Yiga Armor	4	Mighty Banana	10	10 Mighty Banana	2	TRUE
+Yiga	Yiga Mask	1	Octorok Eyeball	2	2 Octorok Eyeball	0	TRUE
+Yiga	Yiga Mask	2	Fire-Breath Lizalfos Tail	3	3 Fire-Breath Lizalfos Tail	0	TRUE
+Yiga	Yiga Mask	2	Puffshroom	3	3 Puffshroom	0	TRUE
+Yiga	Yiga Mask	3	Keese Eyeball	5	5 Keese Eyeball	0	TRUE
+Yiga	Yiga Mask	4	Ice-Breath Lizalfos Tail	5	5 Ice-Breath Lizalfos Tail	0	TRUE
+Yiga	Yiga Mask	4	Electric Lizalfos Tail	5	5 Electric Lizalfos Tail	0	TRUE
+Yiga	Yiga Mask	4	Black Hinox Horn	3	3 Black Hinox Horn	0	TRUE
+Yiga	Yiga Mask	4	Mighty Banana	10	10 Mighty Banana	0	TRUE
+Yiga	Yiga Tights	1	Octorok Eyeball	2	2 Octorok Eyeball	0	TRUE
+Yiga	Yiga Tights	2	Fire-Breath Lizalfos Tail	3	3 Fire-Breath Lizalfos Tail	0	TRUE
+Yiga	Yiga Tights	2	Puffshroom	3	3 Puffshroom	0	TRUE
+Yiga	Yiga Tights	3	Keese Eyeball	5	5 Keese Eyeball	0	TRUE
+Yiga	Yiga Tights	3	Ice-Breath Lizalfos Tail	5	5 Ice-Breath Lizalfos Tail	0	TRUE
+Yiga	Yiga Tights	4	Electric Lizalfos Tail	5	5 Electric Lizalfos Tail	0	TRUE
+Yiga	Yiga Tights	4	Black Hinox Horn	3	3 Black Hinox Horn	0	TRUE
+Yiga	Yiga Tights	4	Mighty Banana	10	10 Mighty Banana	0	TRUE
+Zonaite	Zonaite Helm	1	Soldier Construct Horn	5	5 Soldier Construct Horn	0	TRUE
+Zonaite	Zonaite Helm	2	Soldier Construct II Horn	5	5 Soldier Construct II Horn	0	TRUE
+Zonaite	Zonaite Helm	2	Captain Construct I Horn	5	5 Captain Construct I Horn	0	TRUE
+Zonaite	Zonaite Helm	2	Zonaite	5	5 Zonaite	0	TRUE
+Zonaite	Zonaite Helm	3	Soldier Construct III Horn	5	5 Soldier Construct III Horn	0	TRUE
+Zonaite	Zonaite Helm	3	Captain Construct II Horn	5	5 Captain Construct II Horn	0	TRUE
+Zonaite	Zonaite Helm	3	Large Zonaite	5	5 Large Zonaite	0	TRUE
+Zonaite	Zonaite Helm	4	Soldier Construct IV Horn	5	5 Soldier Construct IV Horn	0	TRUE
+Zonaite	Zonaite Helm	4	Captain Construct III Horn	5	5 Captain Construct III Horn	0	TRUE
+Zonaite	Zonaite Helm	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Zonaite	Zonaite Shin Guards	1	Soldier Construct Horn	5	5 Soldier Construct Horn	0	TRUE
+Zonaite	Zonaite Shin Guards	2	Soldier Construct II Horn	5	5 Soldier Construct II Horn	0	TRUE
+Zonaite	Zonaite Shin Guards	2	Captain Construct I Horn	5	5 Captain Construct I Horn	0	TRUE
+Zonaite	Zonaite Shin Guards	2	Zonaite	5	5 Zonaite	0	TRUE
+Zonaite	Zonaite Shin Guards	3	Soldier Construct III Horn	5	5 Soldier Construct III Horn	0	TRUE
+Zonaite	Zonaite Shin Guards	3	Captain Construct II Horn	5	5 Captain Construct II Horn	0	TRUE
+Zonaite	Zonaite Shin Guards	3	Large Zonaite	5	5 Large Zonaite	0	TRUE
+Zonaite	Zonaite Shin Guards	4	Soldier Construct IV Horn	5	5 Soldier Construct IV Horn	0	TRUE
+Zonaite	Zonaite Shin Guards	4	Captain Construct III Horn	5	5 Captain Construct III Horn	0	TRUE
+Zonaite	Zonaite Shin Guards	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Zonaite	Zonaite Waistguard	1	Soldier Construct Horn	5	5 Soldier Construct Horn	0	TRUE
+Zonaite	Zonaite Waistguard	2	Soldier Construct II Horn	5	5 Soldier Construct II Horn	0	TRUE
+Zonaite	Zonaite Waistguard	2	Captain Construct I Horn	5	5 Captain Construct I Horn	0	TRUE
+Zonaite	Zonaite Waistguard	2	Zonaite	5	5 Zonaite	0	TRUE
+Zonaite	Zonaite Waistguard	3	Soldier Construct III Horn	5	5 Soldier Construct III Horn	0	TRUE
+Zonaite	Zonaite Waistguard	3	Captain Construct II Horn	5	5 Captain Construct II Horn	0	TRUE
+Zonaite	Zonaite Waistguard	3	Large Zonaite	5	5 Large Zonaite	0	TRUE
+Zonaite	Zonaite Waistguard	4	Soldier Construct IV Horn	5	5 Soldier Construct IV Horn	0	TRUE
+Zonaite	Zonaite Waistguard	4	Captain Construct III Horn	5	5 Captain Construct III Horn	0	TRUE
+Zonaite	Zonaite Waistguard	4	Large Zonaite	10	10 Large Zonaite	0	TRUE
+Zora	Zora Armor	1	Lizalfos Horn	3	3 Lizalfos Horn	2	FALSE
+Zora	Zora Armor	2	Lizalfos Talon	5	5 Lizalfos Talon	2	TRUE
+Zora	Zora Armor	2	Hyrule Bass	5	5 Hyrule Bass	2	TRUE
+Zora	Zora Armor	3	Blue Lizalfos Horn	5	5 Blue Lizalfos Horn	2	TRUE
+Zora	Zora Armor	3	Lizalfos Tail	3	3 Lizalfos Tail	2	TRUE
+Zora	Zora Armor	3	Hearty Bass	3	3 Hearty Bass	2	TRUE
+Zora	Zora Armor	4	Black Lizalfos Horn	5	5 Black Lizalfos Horn	2	TRUE
+Zora	Zora Armor	4	Blue Lizalfos Tail	5	5 Blue Lizalfos Tail	2	TRUE
+Zora	Zora Armor	4	Opal	20	20 Opal	2	TRUE
+Zora	Zora Greaves	1	Lizalfos Horn	3	3 Lizalfos Horn	0	TRUE
+Zora	Zora Greaves	2	Lizalfos Talon	5	5 Lizalfos Talon	0	TRUE
+Zora	Zora Greaves	2	Hyrule Bass	5	5 Hyrule Bass	0	TRUE
+Zora	Zora Greaves	3	Blue Lizalfos Horn	5	5 Blue Lizalfos Horn	0	TRUE
+Zora	Zora Greaves	3	Lizalfos Tail	3	3 Lizalfos Tail	0	TRUE
+Zora	Zora Greaves	3	Hearty Bass	3	3 Hearty Bass	0	TRUE
+Zora	Zora Greaves	4	Black Lizalfos Horn	5	5 Black Lizalfos Horn	0	TRUE
+Zora	Zora Greaves	4	Blue Lizalfos Tail	5	5 Blue Lizalfos Tail	0	TRUE
+Zora	Zora Greaves	4	Opal	20	20 Opal	0	TRUE
+Zora	Zora Helm	1	Lizalfos Horn	3	3 Lizalfos Horn	0	TRUE
+Zora	Zora Helm	2	Lizalfos Talon	5	5 Lizalfos Talon	0	TRUE
+Zora	Zora Helm	2	Hyrule Bass	5	5 Hyrule Bass	0	TRUE
+Zora	Zora Helm	3	Blue Lizalfos Horn	5	5 Blue Lizalfos Horn	0	TRUE
+Zora	Zora Helm	3	Lizalfos Tail	3	3 Lizalfos Tail	0	TRUE
+Zora	Zora Helm	3	Hearty Bass	3	3 Hearty Bass	0	TRUE
+Zora	Zora Helm	4	Black Lizalfos Horn	5	5 Black Lizalfos Horn	0	TRUE
+Zora	Zora Helm	4	Blue Lizalfos Tail	5	5 Blue Lizalfos Tail	0	TRUE
+Zora	Zora Helm	4	Opal	20	20 Opal	0	TRUE
+	Ancient Hero's Aspect	1	Silver Bokoblin Horn	9	9 Silver Bokoblin Horn	0	TRUE
+	Ancient Hero's Aspect	1	Hinox Guts	9	9 Hinox Guts	0	TRUE
+	Ancient Hero's Aspect	1	Zonaite	15	15 Zonaite	0	TRUE
+	Ancient Hero's Aspect	2	Silver Moblin Horn	9	9 Silver Moblin Horn	0	TRUE
+	Ancient Hero's Aspect	2	Frox Guts	9	9 Frox Guts	0	TRUE
+	Ancient Hero's Aspect	2	Large Zonaite	10	10 Large Zonaite	0	TRUE
+	Ancient Hero's Aspect	3	Silver Lizalfos Horn	9	9 Silver Lizalfos Horn	0	TRUE
+	Ancient Hero's Aspect	3	Molduga Guts	9	9 Molduga Guts	0	TRUE
+	Ancient Hero's Aspect	3	Large Zonaite	15	15 Large Zonaite	0	TRUE
+	Ancient Hero's Aspect	4	Silver Lynel Mace Horn	9	9 Silver Lynel Mace Horn	0	TRUE
+	Ancient Hero's Aspect	4	Silver Lynel Saber Horn	9	9 Silver Lynel Saber Horn	0	TRUE
+	Ancient Hero's Aspect	4	Gleeok Guts	9	9 Gleeok Guts	0	TRUE
+	Champion's Leathers	1	Silent Princess	3	3 Silent Princess	0	TRUE
+	Champion's Leathers	1	Light Dragon's Scale	2	2 Light Dragon's Scale	0	TRUE
+	Champion's Leathers	2	Silent Princess	3	3 Silent Princess	0	TRUE
+	Champion's Leathers	2	Light Dragon's Talon	2	2 Light Dragon's Talon	0	TRUE
+	Champion's Leathers	2	Sundelion	10	10 Sundelion	0	TRUE
+	Champion's Leathers	3	Silent Princess	5	5 Silent Princess	0	TRUE
+	Champion's Leathers	3	Light Dragon's Fang	2	2 Light Dragon's Fang	0	TRUE
+	Champion's Leathers	3	Sundelion	15	15 Sundelion	0	TRUE
+	Champion's Leathers	4	Silent Princess	10	10 Silent Princess	0	TRUE
+	Champion's Leathers	4	Light Dragon's Horn	2	2 Light Dragon's Horn	0	TRUE
+	Champion's Leathers	4	Sundelion	20	20 Sundelion	0	TRUE
+	Sand Boots	0	Rupee	1200	1200 Rupee	0	TRUE
+	Sand Boots	1	Hightail Lizard	3	3 Hightail Lizard	0	TRUE
+	Sand Boots	2	Gibdo Bone	20	20 Gibdo Bone	0	TRUE
+	Sand Boots	2	Swift Carrot	5	5 Swift Carrot	0	TRUE
+	Sand Boots	3	Gibdo Guts	5	5 Gibdo Guts	0	TRUE
+	Sand Boots	3	Rushroom	10	10 Rushroom	0	TRUE
+	Sand Boots	3	Molduga Fin	5	5 Molduga Fin	0	TRUE
+	Sand Boots	4	Molduga Guts	5	5 Molduga Guts	0	TRUE
+	Sand Boots	4	Swift Violet	10	10 Swift Violet	0	TRUE
+	Sand Boots	4	Hearty Lizard	5	5 Hearty Lizard	0	TRUE
+	Snow Boots	0	Rupee	1300	1300 Rupee	1	FALSE
+	Snow Boots	1	Hightail Lizard	3	3 Hightail Lizard	1	TRUE
+	Snow Boots	2	Octorok Tentacle	5	5 Octorok Tentacle	1	TRUE
+	Snow Boots	2	Swift Carrot	5	5 Swift Carrot	1	TRUE
+	Snow Boots	3	Octo Balloon	5	5 Octo Balloon	1	TRUE
+	Snow Boots	3	Rushroom	20	20 Rushroom	1	TRUE
+	Snow Boots	4	Swift Violet	20	20 Swift Violet	1	TRUE
+	Snow Boots	4	Naydra's Scale	2	2 Naydra's Scale	1	TRUE
+	Tunic of Memories	0	Poe	400	400 Poe	0	TRUE
+	Tunic of Memories	1	Silent Princess	3	3 Silent Princess	0	TRUE
+	Tunic of Memories	1	Light Dragon's Scale	1	1 Light Dragon's Scale	0	TRUE
+	Tunic of Memories	2	Silent Princess	3	3 Silent Princess	0	TRUE
+	Tunic of Memories	2	Light Dragon's Talon	1	1 Light Dragon's Talon	0	TRUE
+	Tunic of Memories	2	Farosh's Horn	2	2 Farosh's Horn	0	TRUE
+	Tunic of Memories	3	Silent Princess	5	5 Silent Princess	0	TRUE
+	Tunic of Memories	3	Light Dragon's Fang	1	1 Light Dragon's Fang	0	TRUE
+	Tunic of Memories	3	Naydra's Horn	2	2 Naydra's Horn	0	TRUE
+	Tunic of Memories	4	Silent Princess	10	10 Silent Princess	0	TRUE
+	Tunic of Memories	4	Light Dragon's Horn	1	1 Light Dragon's Horn	0	TRUE
+	Tunic of Memories	4	Dinraal's Horn	2	2 Dinraal's Horn	0	TRUE
+	Shiek's Mask	1	Silent Princess	1	1 Silent Princess	0	TRUE
+	Shiek's Mask	1	Star Fragment	1	1 Star Fragment	0	TRUE
+	Shiek's Mask	2	Silent Princess	2	2 Silent Princess	0	TRUE
+	Shiek's Mask	2	Star Fragment	2	2 Star Fragment	0	TRUE
+	Shiek's Mask	3	Silent Princess	4	4 Silent Princess	0	TRUE
+	Shiek's Mask	3	Star Fragment	3	3 Star Fragment	0	TRUE
+	Shiek's Mask	4	Silent Princess	8	8 Silent Princess	0	TRUE
+	Shiek's Mask	4	Star Fragment	4	4 Star Fragment	0	TRUE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
+							FALSE
