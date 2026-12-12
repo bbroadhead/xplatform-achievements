@@ -1,0 +1,2405 @@
+﻿This walkthrough is a bullet point guide for players who don't want to keep referring back to paragraphs within a lengthy walkthrough, but do want to make sure that they don't miss anything that will prevent them from finding all items, mini medals, etc. 
+For most locations, the provided in-game map is all you need for general exploration. As you play through the game, you'll eventually gain the Nose for Treasure ability, which can be used to verify that all items in each area have been collected. Further into the game, you'll earn the spell Snoop is useful for finding items in your current location, as it'll highlight items around you, even hidden ones.  Following this guide should make it easier to verify that you've found everything.
+What this walkthrough will do:
+* Offer a minimalist walkthrough so you know what you need to do at any point in the game.
+* Point out items, mini medals, and achievements so you can easily complete the game 100%.
+What the walkthrough will not do:
+* Offer in-depth strategies for bosses.
+* In-depth Dungeon Walkthroughs. Basic directions will be provided to help navigate to all items, but other than that, using the map (new to this version of Dragon Quest II) makes most locations easy to navigate.
+Don't want a full walkthrough but want to double check a specific medal or scroll? We have specific guides for each:
+* Dragon Quest II HD-2D Remake: All Mini Medals Locations
+* Dragon Quest II HD-2D Remake: All Scrolls Locations
+Advertisement. Keep scrolling for more
+Author Note
+
+
+I'm Adam, the writer of this walkthrough. If you have any suggestions for me, or points of clarification needed, the best way to reach me is to email me at adam[at]rpgsite[dot]net. Sorry, I'm a bit old-fashioned like that. If you have a comment that you think may help out others on this page, feel free to add it to the comments section below, but there's a chance I may miss it. Thanks!
+Chapters
+1. Opening
+2. To Moonbrooke
+   * Thief's Key Item Collection
+3. Finding a Boat
+4. Revisiting Dragon Quest I
+5. Lighthouse and Star Sigil
+6. Exploring the Ocean
+7. Finally, a Full Party
+8. Mermaids, Faeries, and the Sun & Moon Sigils
+   * Magic Key Item Collection
+9. Thieves and the Water Sigil
+10. The Ocean Floor and the Soul Sigil
+11. The False Idol
+12. Awakening Rubiss
+13. Reaching Rendarak
+14. Finale
+   * Ultimate Key Item Collection
+15. Post Game
+1. Opening
+Starting Options
+* If you have save data for Dragon Quest III HD-2D Remake, you will get a notification about bonus items in special treasure chests.
+   * Dragon Quest I - In the Tantegel Inn
+   * Dragon Quest II - In the Midenhall Inn
+* You can choose between Dragon Quest I and Dragon Quest II at the start. For this walkthough, you should select Dragon Quest II, of course.
+* Select your video, language, and difficulty settings, and start the game.
+* After all of the opening cutscenes, you'll find yourself in the MIdenhall throne room.
+* In the menu, under Helpful Settings, you can simply turn on a toggle to show you Treasure Chest locations and Secret Spots, as well as objective markers. You can also adjust battle, difficulty, and text speeds in other available menus.
+   * While treasure chests and Secret Spots can be toggled to appear on the map, hidden items will still be hidden, and this guide will point these out.
+Midenhall Castle
+* You can't do much here yet, but you can pick up a few items.
+* Many doors and chests in the game are currently locked. Throughout Dragon Quest II, you'll gain three colored keys that unlock these doors. These are the Thief's Key, Magic Key, and Ultimate Key, which unlock Red, Blue, and Black locks, respectively. I'll make sure to note these doors/chests when we get those keys later in the game.
+* There's a portal on the west side of the castle that leads to Shipwright Shrine. We can't do much there yet, but we can pick up a few additional items.
+* Items
+   * Square floor panel NE of center stairs - Seed of Magic
+   * Barrel near east red door - Holy Water
+   * Pot in center west room - 3 gold
+   * Cabinet in the center west room - Plain Clothes
+   * Drawers in kitchen to the west - 14 gold
+   * Cabinet in kitchen bedroom - Feathered Cap
+   * Somewhat hidden pot on the left side of the kitchen - Seed of Luck
+   * Left statue in Church (trident icon) - Mini Medal (#1)
+   * Pot in SW room - Cypress Stick
+   * Pot left of the warp - Medicinal Herb
+Mini Medal Note
+
+
+Just like many other Dragon Quest games, Mini Medals return in Dragon Quest I & II HD-2D Remake. These are collectibles that can be turned in for unique items & equipment later in the game. There are 80 total Mini Medals to find in DQ2, and this guide will point them out as we pick them up.
+
+
+We also have a page that lists all the Mini Medals found in Dragon Quest II, if you simply want a checklist to see if you've collected them all.
+Shipwright's Shrine
+Advertisement. Keep scrolling for more
+* You can reach this location through a portal in Midenhall Castle. For now, just pick up a few items.
+* Items
+   * Pot on western pier - 15 gold
+   * Barrels on northern pier - Turban, 2x Antidotal Herbs
+   * Barrel on east dead end - Seed of Strength
+Midenhall (Town)
+* You need to speak to the Item Shopkeep to proceed.
+* After this, you need to speak to the guard captain in the castle for another scene.
+* Meet with the king on the front patio for yet another scene. You receive the Princess's Pledge key item.
+* There will be one last scene with the Chancellor, who gives you 200 gold for setting off to Leftwyne.
+* Items
+   * Pot left of the entrance of the castle, hidden behind the railing - Seed of Strength
+   * Pot on grassy ridge above the well - Medicinal Herb
+   * Barrel outside Inn (bed icon) - Antidotal Herb
+   * Pot near Item Shop sign (feather icon) - 3 gold
+   * Treasure chest in the Inn with bonus items
+      * Pre-order Bonus - Trouble-Free Travel Kit (Elevating Shoes, 3x Seed of Strength, 3x Seed of Defence, 3x Seed of Agility, 3x Seed of Life, 3x Seed of Magic)
+      * DQ3 save data bonus - Marvellous Makeover Kit (Cat Suit)
+      * These items can be obtained in normal gameplay later.
+   * Drawer in Inn - 9 gold
+   * Bag in Inn - Medicinal Herb
+   * Far NE corner of town - Seed of Defence
+   * Barrel near eastern construction - Medicinal Herb
+   * Chest inside eastern construction - Mini Medal (#2)
+   * Barrel near SW construction - 6 gold
+   * On the floor in the western room of the western construction - Bamboo Pole
+   * Barrel near W side of town - Chimaera Wing
+   * Barrel in the well - Seed of Stamina
+   * Cabinet in the well - 13 gold
+   * Other barrel in the well - Holy Water
+World Map - Midenhall Area
+Exploration Note
+
+
+While not as open-ended as the original in the beginning, Dragon Quest II is an open-ended game, especially once you gain the boat later in the game. Many story objectives can be done in any order, and feel free to explore how you want, but this page will explore through the world in a reasonable order.
+Enemy Note
+
+
+This page will list all enemies found in each area of the game. There is no trophy or achievement tied to this, but you can see a list of Defeated Monsters in the menu.
+Secret Spot Note
+
+
+Secret Spots are hidden outposts found on the world map that lead to a small explorable zone. These often have items or mini medals. Remember, you can turn on a setting in the menu to have Secret Spots appear on the map. They will start as vague pulsing rings, clueing you in on the location at first. Once entered, Secret Spots will be marked as a dot on the map.
+Shiny Spot Note
+
+
+'Shiny Spots' on the world map are simply items to pick up. Many times these are consumables, but sometimes you'll find decent equipment. For each section of the world map, we'll list out the Shiny Spots we've found.
+* Our goal at the moment is to head to Cannock, which is west of Midenhall. This section describes what can be found in the surrounding world map area on the way.
+* We'll also stop by the town of Leftwyne along the way to Cannock.
+* Enemies
+   * Slime
+   * Stark Raven
+   * Bunicorn
+   * Maulusc
+   * Ghost
+   * Iron Ant
+   * Dracky
+   * Ratscal
+   * Spirit
+* Shiny Spots
+   * 1) Just NW of Midenhall - Seed of Luck, Medicinal Herb
+   * 2) N of lake NW of Midenhall - Seed of Agility, Seed of Strength
+   * 3) SW of Secret Spot #1, between the mountain and the road - Leather Shield, Oaken Club
+   * 4) Dead end peninsula W of Midenhall - Seed of Stamina
+   * 5) Near desert W of Midenhall - Medicinal Herb, Antidotal Herb
+   * 6) On the road S of Cannock, just west of the road - Chimaera Wing, 
+   * 7) East of Cannock, near the bridge - Copper Sword, Musk, Medicinal Herb
+* Secret Spots
+   * Secret Spot #1 - NW of Midenhall in the mountains - Divine Dagger
+   * Secret Spot #2 - W of poison swamp W of Midenhall - Mini Medal (#3), 132 gold
+   * Secret Spot #3 - SW of Cannock in desert - Hardwood Headwear, Mini Medal (#4)
+   * Secret Spot #4 - E of Cannock, before the bridge - Plain Clothes, 5 gold, Magic Water, Antidotal Herb
+Leftwyne
+Advertisement. Keep scrolling for more
+* Leftwyne is located west of Midenhall.
+* Nothing to do here beside pick up items and buy stuff.
+* Items
+   * SW pot - Holy Water
+   * Barrel S of Inn - 10 gold
+   * Pot E of Inn - Antidotal Herb
+   * Garden E of Inn - Seed of Agility
+   * Bags in Inn - Medicinal Herb, 17 gold
+   * Drawers in Inn - Seed of Agility
+   * Barrel outside Weapon Shop (swords icon) - Seed of Luck
+   * Barrels inside Weapon Shop - Medicinal Herb, 7 gold
+   * Cabinets in Weapon Shop 2F - Leather Hat, Plain Clothes
+   * SW flowers in Weapon Shop 2F - Mini Medal (#5)
+   * Pot W of Item Shop - 3 gold
+Cannock
+* Cannock is located north of Leftwyne.
+* You simply need to enter the Cannock throne room for a scene
+* As you leave, the Princess of Cannock (default name: Matilda) will join as a guest for now. You can't change her equipment or items yet.
+* Items
+   * Pot near Item Shop sign - 6 gold
+   * Pot E of Item Shop near garden - Bamboo Pole
+   * Cabinet in SE house - Mini Medal (#6)
+   * Barrel outside Inn - Pot Lid
+   * Barrels south of Inn - Seed of Defence, 17 gold
+   * Bag on wall in Inn - 15 gold
+   * Pot in Inn - Medicinal Herb
+   * Far NW grate outside on floor near corner - Tangleweb
+   * Pot inside castle in the SE corner - Antidotal Herb
+   * Pot in prison area of the castle - Mini Medal (#7)
+   * Barrel in prison area of castle - Holy Water
+   * Cabinets in the Prince's/Princess's room to the north - Bronze Knife, Crack Scroll
+   * Bookshelf in the Prince's/Princess's room - 136 gold
+   * Pot in Cannock Castle 2F - 26 gold
+Scroll Note
+
+
+You'll pick up skill Scrolls throughout the game, which are new to the remake. These items allow you to teach one skill to one of your party members, and are consumed after use. Unlike Dragon Quest I, there are some Scrolls that can be taught to multiple party members. While there are some redundant scrolls throughout the game that allow a skill to be taught to multiple characters, there are some scrolls with only one copy, meaning a choice has to be made about who gets the spell or ability. Don't worry about this too much.
+
+
+There is an achievement for, eventually, learning all Spells & Abilities. For this achievement, you just need each ability to be taught to at least one person.
+
+
+We also have a page that lists all the Scrolls found in Dragon Quest II, if you simply want a checklist to see if you've collected them all.
+World Map - Cannock Area
+* This is a small section to finish off exploration in this area before heading to Wellspring of the Hero.
+* Enemies
+   * Dracky
+   * Ghost
+   * Ratscal
+   * Spirit
+   * Maulusc
+   * Iron Ant
+   * Bubble Slime
+   * Scorpion
+   * Magus
+* Shiny Spots
+   * 8) West of Cannock - Holy Water, 19 gold
+   * 9) U-shaped mountain NE of Cannock - 2x Antidotal Herb, Medicinal Herb
+* Secret Spots
+   * Secret Spot #5 - Just outside Wellspring of the Hero - Chain Sickle, 224 gold
+Wellspring of the Hero
+* There is a cutscene as you enter.
+* For this small dungeon, simply head through the linear path to the end. 
+* After you see the scene with the Keeper of the Wellspring, go ahead and use a Chimaera Wing to warp to Midenhall.
+* Items
+   * Center Chest - Chimaera Wing
+   * S Chest - Shell Armour
+   * Cabinets in B1 - Wayfarer's Clothes, 37 gold
+   * Pots in B1 - 10 gold, Seed of Wisdom
+   * NW Chest - Seed of Luck
+* Enemies
+   * Lunatick
+   * Antinibbler
+   * Magus
+   * Healslime
+Midenhall
+* Enter the throne room for a scene. 
+* After this, make your way back to Cannock
+Advertisement. Keep scrolling for more
+Cannock
+* Head back to the throne room for another scene.
+* After this, head to Leftwyne.
+Leftwyne
+* You'll see a scene when you enter.
+* Enter the Inn and you'll finally join up with the Prince of Cannock (default name: Caradoc).
+* If you want to control Caradoc in battle, make sure you use the in-battle menu to change his Tactics to "Follow Orders".
+2. To Moonbrooke
+Cannock
+* Head to the throne room yet again for another scene. You'll gain the Gwaelin's Gate Pass key item.
+* Maltida will leave the party here ;(
+* Head west to Gwaelin Gate.
+Gwaelin Gate
+* There will be a cutscene when you enter.
+* To the south, there is a warp that takes you to Shrine of Flames, but there's little to do here at the moment, and the enemies outside of it will wreck you.
+* At Shrine of Flames, you can pick up a hidden Seed of Life in front of the center warp, if you want to.
+World Map - Lake Area
+Advertisement. Keep scrolling for more
+* This section is for exploration on the World Map west of Cannock.
+* You can stop by Dreamer's Lake to add it to your map, but there's nothing to find there yet.
+* You want to head to Cave of the Lake to the NW.
+* Enemies
+   * Healslime
+   * Killerpillar
+   * Shade
+   * Fightgeist
+   * Army Ant
+   * Waspion
+* Shiny Spots
+   * 10) Desert west of Gwaelin's Gate - Wizard's Staff
+   * 11) NE of Dreamer's Lake - Strong Medicine
+   * 12) In the mountain path NE of Dreamer's Lake - Antidotal Herb, Dazzle-me-not, Thorn Whip
+* Secret Spots
+   * Secret Spot #6 - Mountains SW of Gwaelin's Gate - Mini Medal (#8), Slime Earrings (near center rock weed)
+   * Secret Spot #7 - Far NE of Dreamer's Lake - No items here.
+Cave of the Lake
+* There is a small cutscene when you enter.
+* Once again, simply make your way through the dungeon.
+* There is a boss fight at the NE corner of B2 with Abra and Cadabra.
+* After the boss fight, you'll obtain Bottomless Pot key item. Return to Gwaelin's Gate.
+* We'll get the locked chests later, of course.
+* Items B1
+   * East Chest - 42 gold
+   * NE puddle - Seed of Magic
+   * N chest - Chimaera Wing
+   * S chest - Feathered Cap
+   * SW barrels - 10 gold, Boomerang
+* Items B2
+* Note: There is a heal pad on this level, to the west
+   * NW Pot - Mini Medal (#9)
+   * NE chest - Chain Sickle
+   * W chest - Magic Water
+   * E pot (SE from heal pad) - 29 gold
+   * SW chests - 2x Strong Medicine, Dragon Scale
+* Enemies
+   * Spiked Hare
+   * Fightgeist
+   * Shade
+   * Antgobbler
+   * Drohl Drone
+   * Army Ant
+Gwaelin's Gate - Underground Passage
+* A scene will take place automatically when you enter.
+* After the scene, an item can be picked up here in the NE barrel - 62 gold
+* In the Underground Passage, take the SW exit first.
+* Items
+   * NW chest - Necklace of Immunity
+   * Center Barrel - Mini Medal (#10)
+   * SW pot - 50 gold
+* Enemies
+   * Drohl Drone
+   * Fightgeist
+   * Fat Rat
+Gwaelin's Gate - Island
+* Simply grab the items here, then take the other exit in the Underground Passage
+   * Barrel - Shell Shield
+   * Pot - Seed of Defence
+* Enemies (outside on world map)
+   * Spiked Hare
+   * Corpse Corporal
+   * Drackmage
+   * Fat Rat
+World Map - Center Continent
+* Head to Moonahan to the South.
+* Enemies
+   * Spiked Hare
+   * Cobra King
+   * Sentripede
+   * Drackmage
+   * Corpse Corporal
+   * Fat Rat
+   * Legerdeman
+* Shiny Spots
+   * 13) South of Gwaelin Gate - Wayfarer's Clothes, 2x Tombola Tickets
+   * 14) South of Gwaelin Gate, near the mountains - Feathered Cap, Propeller Blade Scroll
+* Secret Spots
+   * Secret Spot #8 - On north thin path of center continent - 2x Tombola Ticket, Seed of Magic (center rock)
+Tombola Note
+
+
+In the town of Moonahan, you will encounter your first Tombola counter. These are basically lottery raffles where you can pay Tombola Tickets and spin for prizes. Save at the church before using the Tombola, and reload your save if you spend too many tickets without getting the prizes that you want.
+
+
+Tombola Tickets are not limited items. Some enemies can drop them, and later in the game, you'll eventually gain access to simply buy more tickets with gold. So don't worry about being *too* stingy with your tickets.
+Advertisement. Keep scrolling for more
+Moonahan
+* There will be a cutscene when you first enter.
+* To proceed, talk to the Moonbrooke soldier in the NW part of town.
+* The Golden Claws are a strong weapon for the Prince of Midenhall for a significant chunk of the game, though they do increase the random encounter rate. If you want to get them before leaving town, it shouldn't take too many reloads to obtain. They can also be sold for 6,000 gold.
+* Items
+   * Barrel outside Inn - 18 gold
+   * Bags in inn - 49 gold, Tombola Ticket
+   * Pot west of Item/Equipment Shop - Medicinal Herb
+   * Barrel in Item/Equipment Shop - Tombola Ticket
+   * Pot in Church - Divine Dagger
+   * Barrel behind Church - Mini Medal (#11)
+   * Barrel left of Tombola stand - Seed of Wisdom
+   * Pot behind Inn - Torc of Truth
+   * Hidden pot east of the entrance to the church - 38 gold
+   * SW of the center flowerbed, check the chair - Tombola Ticket
+* Tombola Prizes
+   * Ultimate - Golden Claws
+   * 1st Class - Edged Boomerang
+   * 2nd Class - Dancer's Costume
+   * 3rd Class - Magic Water
+   * 4th Class - Antidotal Herb
+World Map - Moonbrooke Area
+* This exploration section accounts for the area between Moonahan and Moonbrooke, as well as the area around Moonbrooke.
+* Avoid the far NE coastal path around the mountains, for now. The enemies here are a bump in difficulty. We'll have to come back for a later objective with a larger party, anyway.
+* Stop by Deserted Village on the way to Moonbrooke (to the east).
+* For reference, Swamp Shrine is East of Moonbrooke.
+* For reference, Shrine West of Moonbrooke is, of course, West of Moonbrooke.
+* Enemies
+   * Badboon
+   * Legerdeman
+   * Corpse Corporal
+   * Smog
+   * Funghoul
+   * Dragonfry
+   * Somnol Ant
+   * Cumaulus
+   * Skeleton Scrapper
+* Shiny Spots
+   * 15) West of Deserted Village - Holy Water, Poison Moth Knife, 3x Tombola Ticket
+   * 16) Far NE of Moonbrooke in forest - 2x Dazzle-me-not, 2x Antidotal Herb
+   * 17) Short NE of Moonbrooke in forest - Leather Armour, Hardwood Headwear
+   * 18) NW of Moonbrooke in forest - Seed of Luck, Tangleweb, Seed of Stamina
+   * 19) Forest east of Shrine West of Moonbrooke - 2x Medicinal Herb, Seed of Agility
+   * 20) South of mountains S of Moonbrooke - Chimaera Wing, Sparring Suit
+   * 21) East of Moonbrooke in plains - Scale Shield, Iron Lance
+   * 22) Far E of Moonbrooke, on an island connected by bridges - 2x Medicinal Herb, Seed of Defence
+* Secret Spots
+   * Secret Spot #9 - To the east of Moonahan, north of Deserted Village - 307 gold, 3x Holy Water, 2x Dazzle-me-not
+   * Secret Spot #10 - NE of Moonbrooke near the end of mountain - No items here
+   * Secret Spot #11 - W of Moonbrooke on the way to Shrine West of Moonbrooke - Locked Red Chest, Steel broadsword (N of E rock), 316 gold (NE of E rock)
+   * Secret Spot #12 - SW of Swamp Shrine - Mini Medal (#12)
+Deserted Village
+* Deserted Village is located E of Moonahan
+* Nothing to find here yet, except for a few items
+* Items
+   * West Barrel - Seed of Strength
+   * East Pot - Chain Whip
+   * NW barrel (hidden by a house) - Leather Cape
+Moonbrooke
+* A scene will take place as you enter.
+* There are enemies here, so be aware.
+* Go through the dungeon. There will be a scene in the center courtyard. This scene will point you in the direction of Swamp Shrine, E of Moonbrooke.
+* After exploring Moonbrooke, before we head east to Swamp Shrine, we'll stop by the Shrine West of Moonbrooke, which is to the west.
+* Items
+   * Barrel in the NW section of the SE fountain square - 2x Antidotal Herb
+   * Pot in NW section of the SE fountain square - 2x Holy Water
+   * Pot near a south-center tree - Medicinal Herb
+   * Barrel just NW of the south-center tree - 169 gold
+   * Pot in the SE part of the center ring (the outer ring around the center, not the center itself) - 2x Unsealant
+   * Pot south of the NW room - Seed of Luck
+   * In the center of the circle at the north-center section of the map - Mini Medal (#13)
+   * Chest in NE room - Undead Undoer Scroll
+   * Cabinets in NW room - Scholar's Cap, Holy Lance
+   * Pot outside NW wall - 26 gold
+   * In the SW-most poison swamp, in the middle of the swamp, in an empty area with no trees - Seed of Magic
+   * Pot in poison approaching the entrance to the inner courtyard - 2x Dazzle-me-not
+   * Pot in B1 - 2x Magic Water
+   * Chest in B1 - Full Moon Ring
+   * Barrels in B1 - Fizzle-retardant Blouse, 58 gold
+* Enemies
+   * Smog
+   * Corpse Corporal
+   * Skeleton Scrapper
+   * Illerpillar
+   * Cumaulus
+   * Restless Armour
+Shrine West of Moonbrooke
+* Go ahead and stop here before you head to Swamp Shrine. There is a shop and two items to pick up for now.
+* Items
+   * Pots - Tombola Ticket, Pointy Hat
+Advertisement. Keep scrolling for more
+Swamp Shrine
+* Pick up Ra's Mirror in the center.
+* When ready, use a Chimaera Wing to head to Moonahan.
+* Items
+   * Bag at 8 o'clock - 490 gold
+   * Pot at 9 o'clock - Frizz Scroll
+   * In the middle of the swamp at 3 o'clock - Seed of Life
+Moonhan
+* Assuming you picked up Ra's Mirror, a scene will take place as you enter.
+* Use Ra's Mirror on the dog in the northern part of town for some scenes.
+* When the scene switches to night, speak with Caradoc north of the Inn.
+* After the scenes, the Princess of Moonbrooke (default name: Peronel) will join your party.
+   * Peronel starts with a bunch of useful abilities, including the Nose for Treasure ability, which points out hidden items on the current map. She also has Zoom, Evac, and Holy Protection.
+* Remember to set Peronel to "Follow Orders" in battle.
+* If you head to Shrine West of Moonbrooke now, you will see an optional scene.
+Midenhall
+* The shop will have new items.
+* Head to the throne room for a scene. You'll obtain the Mark of Midenhall.
+Cannock
+* The shops will have new items.
+* Head to the throne room for a scene. You'll obtain the Mark of Cannock.
+Moonbrooke
+* You'll see a scene as you enter. 
+* Head to the throne for a second scene. You'll obtain Thief's Key!
+* After the discussion, you'll be tasked to head to the Pillar of the Winds on the far E side of the continent.
+Advertisement. Keep scrolling for more
+2.5 Thief's Key Item Collection
+* Now that we have the Thief's Key, here are the red doors and chests you can now collect:
+* Items
+   * Red chest in Midenhall Castle 1F - Strength Ring
+   * Red door in Midenhall Castle 1F leads to a barrel in the prison - Crackle Scroll (1)
+      * You'll gain a second Crackle Scroll later. Hence why I labeled it '1'
+   * Red chest at Shipwright's Shrine - Mini Medal (#14)
+   * Red chest in Leftwyne Inn - Arriviste's Vest
+   * Red chests in Cave of the Lake - Hypnowhip, Sage's Elixir
+   * Red door in Moonahan - Leads to Defizzle Scroll
+   * Secret Spot #11 W of Moonbrooke - Stone Hardhat
+   * Red Chest in Moonbrooke B1 - Snooze Stick
+3. Finding a Boat
+World Map - Path to Pillar of the Winds
+* *Now* we'll head around the coastal path NE of Moonahan.
+* Enemies
+   * Scornet
+   * Restless Armour
+   * Somnol Ant
+   * Bewarewolf
+   * Crabid
+* Shiny Spots
+   * 23) Far NE dead end - Wizard's Staff, Silk Robe, 323 gold
+   * 24) On path to Pillar of the Winds, on west side of island connected by bridges SE of Swamp Shrine - 2x Dazzle-me-not, 3x Medicinal Herb, Strong Medicine
+   * 25) Just S of Pillar of the Winds - Chain Sickle, Bronze Armour
+* Secret Spots
+   * Secret Spot #13 - On the east coast of the center continent - 3x Moonwort Bulbs, 544 gold, Strong Medicine
+Pillar of the Winds
+* This dungeon is a little bit more difficult to navigate to follow than the earlier ones. If you follow the item list in order below, it should efficiently lead you through the area without missing anything.
+* [Entrance]
+   * SW barrels - Seed of Magic, Holy Water
+   * Right Diamond-shaped panel in the NW room - Ruby Wristband
+   * Chests in NE room - Cower Ring, 192 gold
+* [Take the SW stairs to 2F]
+   * NE chest - Thorn Whip
+   * NE pot - Mini Medal (#15)
+* [Take the SW stairs on 2F to 3F]
+   * NE pots - 2x Magic Water, Chimaera Wing, Seed of Wisdom
+* [Take the stairs from 3F to 4F]
+   * North-center panel - Seed of Magic
+   * SW chest - Magical Skirt
+   * NE pot - 3x Tombola Tickets
+* [Take the stairs from 4F up to 5F]
+   * SE Chest - 792 gold
+   * NE chest - Wind Sickles Scroll
+* [Take the spiral stairs from 5F up to 6F (Inner)]
+   * [Take the S staircase] - Zin Scroll
+   * [Take the E staircase] - Mini Medal (#16)
+* [Cast Zoom on Pillar of the Winds to return to the entrance]
+* [Take the NE staircase to 2F]
+* [Follow the outer path to 3F]
+   * Red Chest to the SW - Agility Ring
+* [Take the nearby stairs to 4F]
+* [Take the right staircase to 5F]
+* [Take the next staircase to 6F (Outer)]
+   * Pots near stairs - Strong Medicine, Dazzle-me-not
+   * Barrels on the S end - Tangleweb, 58 gold
+* [Return two floors down to 4F]
+* [Take the center staircase to 5F]
+   * Boss: Lumpfather. You'll be healed after the battle.
+* [Take the stairs down to 4F, then down to 3F]
+   * Chest - Top Hat
+* [Take the stairs down to 2F]
+   * Pick up the Windbraker. You need to head to Shrine West of Moonbrooke next.
+* Enemies
+   * Raven Lunatic
+   * Dirty Rat
+   * Darckolyte
+   * Scornet
+   * Bewarewolf
+Shrine West of Moonbrooke
+* After the scene, the guards will finally let you through.
+* Items
+   * Pot - Mini Medal (#17)
+   * Chest - Magic Water
+World Map - Dragon's Horn Area
+Advertisement. Keep scrolling for more
+* Your goal is to head along the path to Dragon's Horn in the NW.
+* Stop by the Oasis on the way.
+* Enemies
+   * Chimaera
+   * Bag O'Laughs
+   * Killipeda
+   * Dirty Rat
+   * Jackanape
+   * Mean Spirit
+   * Crabber Dabber Doo
+   * Mummy Boy
+   * Iron Scorpion
+   * Skeleton Soldier
+   * Mud Mannequin
+   * Chewlip
+* Shiny Spots
+   * 26) E Forest - Moonwort Bulb, 2x Medicinal Herb, Chimaera Wing
+   * 27) SE section of desert - Turban, 266 gold, Silk Apron
+   * 28) W of Oasis - Rapier, 2x Holy Water, 3x Tombola Ticket
+   * 29) Forest N of Oasis - 2x Unsealant, Seed of Luck
+   * 30) E of Dragon's Horn - Seed of Strength, Musk, Boomerang
+* Secret Spots
+   * Secret Spot #14 - E of Oasis - Seed of Defence, 413 gold, Showy Shield (a few steps W of SW rock)
+Oasis
+* Just some shops, as well as your second Tombola stall.
+* The Loyalty Card at the Tombola stall is worth getting, as it lowers all shop prices by 20%.
+* Items
+   * Barrel near Inn - Tombola Ticket
+   * Red Chest in Inn - 960 gold
+   * Pot near oasis rear - Seed of Life
+   * Near two rocks on the left side - Mini Medal (#18)
+* Tombola Prizes
+   * Ultimate - Loyalty Card
+   * 1st Class - Silver Platter
+   * 2nd Class - Rosewhip
+   * 3rd Class - Magic Water
+   * 4th Class - Chimaera Wing
+Dragon's Horn (South)
+* Make your way through the relatively straightforward dungeon and jump off 6F at the North.
+* Note that you can fall down floors through the center, so avoid getting too close to the edge.
+* 1F
+   * Pots NE of center - Medicinal Herb, 26 gold
+   * Chest in SE - Dragon Scale
+* 2F
+   * Barrel immediately to the E - Seed of Luck
+   * SW barrel - Coagulant
+   * Barrel past the stairs - 372 gold
+* 3F
+   * SW pots - Slime Earrings, Tombola Ticket
+   * NE chest - 1440 gold
+* 4F
+   * Pots immediately the SW - Strong Medicine, Seed of Agility
+   * Chest to the SW - Recovery Ring
+* 5F
+   * Pot W of the big hole - Moonwort Bulb
+   * SE chest - Black Pyjamas
+   * Barrel past stairs - Seed of Strength
+   * Pot past stairs - 44 gold
+* 6F
+   * Very center - Mini Medal (#19)
+* Enemies
+   * Skeleton Soldier
+   * Chewlip
+   * Mud Mannequin
+   * Vampire Cat
+   * Shaman
+   * Terrordactyl
+   * Madusa
+Dragon's Horn (North)
+* From the world map, head back into the tower. This is an optional area on the other side of the strait, but obviously, we'll want to pick up the items here.
+* [1F]
+   * Take SW stairs to a Ten Ton Toupee, then return and take E stairs to 2F.
+* [2F]
+   * NW pots - Seed of Stamina, 182 gold
+* [On 2F, take the W stairs]
+   * Follow the linear path to Robe of Serenity of 4F.
+*  [Return to 2F and take the center stairs up to 3F.]
+   * N Shiny Spot - Celestial Skein key item
+   * NW barrels - Seed of Strength, Strength Ring
+* [On 3F, take the west stairs]
+   * Follow the path to Soothing Song Scroll on 5F.
+* [Return to 3F and take the center stairs up to 4F. Then continue to 5F.]
+   * SE pots - Black Bandana, Full Moon Ring
+* 6F
+   * Very center - Mini Medal (#20)
+* Enemies
+   * Skeleton Soldier
+   * Mud Mannequin
+   * Vampire Cat
+   * Shaman
+   * Terrordactyl
+   * Madusa
+   * Big Badboon
+   * Hawk Man
+World Map - Rippleport Area
+* Feel free to stop by the Mountains North of Rippleport and Shrine North of Rippleport, before going to Rippleport.
+* Enemies
+   * Morphean Mushroom
+   * Betterfly
+   * Mud Mannequin
+   * Ram Raider
+   * Big Badboon
+   * Mummy
+* Shiny Spots
+   * 31) Just north of Dragon's Horn - 2x Moonwort Bulb, Dazzle-me-not, Seed of Wisdom
+   * 32) Desert NW of Rippleport - Steel Broadsword, Shell Shield
+   * 33) Just NW of Rippleport - Scale Shield, Leather Cape
+* Secret Spots
+   * Secret Spot #15 - NW of Dragon's Horn (North) - Seed of Defence, Seed of Stamina, 1388 gold (slightly hidden pot to the SW)
+Mountains North of Rippleport
+Advertisement. Keep scrolling for more
+* Just a few items for now.
+   * Left pot - Moonwort Bulb
+   * Right barrel - Seed of Strength
+Shrine North of Rippleport
+* This location is found tucked away in the NW side of the W mountain.
+* Items
+   * Barrel - Strong Medicine
+   * Yellow flowers E of the NW rock - Seed of Life
+   * W barrel downstairs - Boxer Shorts
+   * E barrel downstairs - 198 gold
+   * Bag on wall downstairs - 3x Magic Water
+Rippleport
+* Head to the NE part of town for a scene to take place.
+* After the scenes, you'll be pointed in the direction of Mountains North of Rippleport.
+* Items
+   * Bag in Item Shop - 410 gold
+   * Pot in Item Shop - Oomph Powder
+   * NW pot - Seed of Strength
+   * On the left side of the poison, in the poison itself - Banishing Bell
+   * Pot near SW well - Holy Water
+   * Pot in church - Necklace of Immunity
+   * Barrel outside the entrance of the Inn - 20 gold
+   * Drawers in Inn - Bronze Knife, Mini Medal (#21)
+   * Barrel next to eastern Item Shop stall - Medicinal Herb
+   * Barrels at the N pier in the Port building - Sparring Suit, 39 gold
+   * N Pot at the N pier in the Port building - Strong Medicine
+   * Cabinet inside the building inside the port - Tombola Ticket
+   * Bookshelf inside the building inside the port - Crackle Scroll (2)
+Mountains North of Rippleport
+* Head to the summit for a cutscene.
+* Here, there is an event fight against: Gremlin x2, Twisted Sister, Mummy Deerest
+Rippleport
+* See a cutscene with the mayor.
+* Rest at the Inn for another cutscene.
+* Head to the port for one more cutscene.
+* You now have a boat!
+4. Revisiting Dragon Quest I
+Advertisement. Keep scrolling for more
+Ocean Exploration (DQ1 map area)
+* Now that you have a boat, the game opens up significantly. You can complete upcoming story objectives in various orders, but this guide will generally stick to a sensible path through the game to avoid running into locations that are far too difficult for your current level.
+* For now, let's stick to the NW section of the map. You probably noticed the NW continent is basically the DQ1 world map itself, but shrunken a bit. First, sail south from Rippleport.
+* For ocean sections, we'll put Secret Spots, Shiny Spots, and notable locations in a single list. This should be a relatively natural order.
+   * Shiny Spot 34) In the ocean east of Rippleport - 2x Holy Water, 82 gold, Gold Mail
+   * Secret Spot #16 - In water SW of Rippleport - Mini Medal (#22), Pink Pearl (SW corner)
+   * Shiny Spot 35) In the inner NW ocean, NE of Oasis - Silk Apron, Slime Earrings, Silver Platter
+   * Stop by Lighthouse on the small island W of Moonbrooke to add it to your map, but don't explore it yet. You can't finish the location yet anyhow.
+   * Stop by Sanctum NE of Lighthouse - Mini Medal (#23) [left side of fountain]. We'll explore the landmass later.
+   * Stop by Shrine of the Spirit W of Sanctum for a few items - Magic Water (behind throne), Full Moon Ring (SW of throne)
+   * Shiny Spot 36) On land just to the E of Shrine of the Spirit - Medicinal Herb, Moonwort Bulb, Seed of Luck
+* Now let's head N of Rippleport
+* Dock at Galenholm to add it to your Zoom map. We'll explore it later.
+   * Secret Spot #17 - West of the mountains west of Cave of the Lake - 219 gold, Mini Medal (#24)
+* Enemies
+   * Merlusc
+   * Seaslime
+   * Man O'War
+   * Hawk Man
+   * Hocus Chimaera
+Before continuing on with ocean exploration, let's more-or-less explore the NW continent, which is the Dragon Quest I world map (but smaller). We'll do Galenholm first.
+Galenholm
+* We cannot proceed through the Grave of Galen yet, as we need the Ultimate Key.
+* Items
+   * N Pot on beach - Tangleweb
+   * S Pot on beach - Seed of Wisdom
+   * Barrel outside Inn - Holy Water
+   * Cabinets in Galenholm Inn - Wayfarer's Clothes, Shell Armour
+   * Barrel in Galenholm port building - Strong Medicine
+   * Chest on pier in port building - Mini Medal (#25)
+   * Pot on west side in the port building - Magic Water
+   * Pot near weapon shop - Oaken Club
+   * Cabinet in SW building - Dancer's Costume
+   * Barrel near Item Shop entrance - 61 gold
+World Map - Galenholm-Tantegel-Kol Area
+* We'll explore the northern part of the DQ1 continent first.
+* In case you don't remember from DQ1, Tantegel is SE of Galenholm, Erdrick's Hollow is N of Tantegel, Shrine of Rain is NE of Tantegel, and Kol is to the far NE of the continent. Stop by these places to add them to your Zoom map.
+* Enemies
+   * Shell Slime
+   * Slime
+   * She-Slime
+   * Scarewolf
+   * Skeleton
+   * Dracky
+* Secret Spots
+   * Secret Spot #18 - SE of Galenholm - No items here.
+   * Secret Spot #19 - Desert S of Kol - Garish Garb, 339 gold, Tangleweb
+* Shiny Spots
+   * 37) About halfway between Galenholm and Tantegel - Moonwort Bulb, 2x Antidotal Herb
+   * 38) North of Erdrick's Hollow - 2x Medicinal Herb, Dazzle-me-not, Seed of Agility
+   * 39) East of Kol - 2x Unsealant, Seed of Defence, Seed of Stamina
+   * 40) Near Quagmire Cave entrance - Musk, Coagulant, Magic Water
+Erdrick's Hollow
+* Nothing here except some items to pick up.
+* Items
+   * 1F NE chest - 164 gold
+   * 1F SW chest - Divine Dagger
+   * 2F Dead-end in center of map - Seed of Defence
+   * 2F pots on west side - Dragon Scale, Chimaera Wing
+   * 2F north-center chests - Buff Scroll, Kaclang Scroll
+   * 2F behind the Erdrick Monument - Mini Medal (#26)
+* Enemies
+   * Prestidigitator
+   * Dracky
+   * Bubble Slime
+   * Lunatick
+   * Ghost
+   * Skeleton
+Tantegel
+Advertisement. Keep scrolling for more
+* There is a short cutscene as you approach Tantegel Castle
+* Items
+   * Pot near weapon shop - Chimaera Wing
+   * Bag in Inn - 341 gold
+   * Barrel on W side inside Inn - 2x Medicinal Herb
+   * Pot S of Inn - Dazzle-me-not
+   * Barrel behind Item Shop - Tombola Ticket
+   * Barrel in Church 1F - Magic Water
+   * Pot in Church 2F - Unsealant
+   * Pot in N house 1F - Angel Bell
+   * Bookcase in N house 2F - Bang Scroll
+   * Chest in N house 2F - 1000 gold
+   * Just outside the N house, to the SE, E of a flowerbed, check the tree - Seed of Strength
+   * Pot on SE pier - Seed of Defence
+   * Barrel S by SE building - 264 gold
+   * Laundry in SE building 1F - Boxer Shorts
+   * Cabinet in SE building 2F - Leather Cape
+Tantegel Castle
+* There is a cutscene when you enter the 2F throne room.
+* Head out to the 2F balcony for another scene. You'll obtain the Rainbow Drop key item.
+* Items 1F
+   * Pot in SW kitchen - Moonwort Bulb
+   * Barrel in SW dining room - Pot Lid
+   * Pot behind healing old guy to the SE - Strong Medicine
+   * Pots just SE of healing guy - Seed of Wisdom, 17 gold
+* Items 2F West
+   * SE pot - Mini Medal (#27)
+* Items 2F East
+   * NE barrels - 42 gold, Coagulant
+   * NW chest - Noble Garb
+* Items Backyard
+   * West barrel - Seed of Agility
+   * Barrel in secret shrine to the SE - 156 gold
+* Items 2F Balcony
+   * N pot - Holy Water
+   * NW barrels - Seed of Luck, Strong Medicine
+Shrine of Rain
+* You can't do anything here yet, but stop by to add it to your map.
+Kol
+* Nothing here but items and shops
+* Items
+   * Pot outside Weapon Shop - Antidotal Herb
+   * Barrel inside Weapon Shop, to the SW - 92 gold
+   * Pot inside Weapon Shop, to the E - Medicinal Herb
+   * Barrel near W house - Steel Broadsword
+   * Pot inside W house - Seed of Strength
+   * Pot in Hot Spring - Plain Clothes
+   * Pot in Inn - Puff-Puff Scroll (1)
+   * Barrel just west of E Weapon Shop - Bamboo Pole
+   * In the well, on the east side - Mini Medal (#28)
+Quagmire Cave
+* Simply make your way through to the other side.
+   * NE chest - 510 gold
+   * Barrel in NW room - Plain Clothes
+   * Pot in room south of the barrel - Cypress Stick
+   * Barrel in SE corner of the N section - 2x Antidotal Herb
+* Enemies
+   * Raving Lunatick
+   * Drohl Diabolist
+   * Skeleton Soldier
+   * Muddy Hand
+   * Drackyma
+   * Mushroom Mage
+World Map - Rimuldar Area
+Advertisement. Keep scrolling for more
+* We are basically making our way to the Dragonlord's Castle, but making stops along the way.
+* Enemies
+   * Hocus Chimaera
+   * Hoodie
+   * Imp
+   * Scarewolf
+   * Dark Skeleton
+* Shiny Spots
+   * 41) West of Rimuldar - 6 gold, Antidotal Herb, 3x Tombola Ticket
+Rimuldar
+* Nothing here but shops and items.
+* Items
+   * Barrel S of Weapon Shop - Silver Platter
+   * Pot S of Weapon Shop - Dazzle-me-not
+   * Barrel in N house - Tombola Ticket
+   * Pot in N house - Unsealant
+   * Pot outside N house, to the left - Medicinal Herb
+   * Barrel S of the bridge, in the corner - Musk
+   * Pot near Inn entrance - Holy Water
+   * Pot in Church 1F - Mini Medal (#29)
+   * Pot on the center island, near the bridge - Seed of Strength
+   * Pot in NE corner (outer path) - 26 gold
+   * Pot in NW corner (outer path, N of the NW house) - 3x Tombola Ticket
+   * Pot in NW house - Ring of Clarity
+   * Barrel in NW house - Sap Scroll
+   * Pot in SW corner (outer path) - Seed of Luck
+* Tombola Prizes [this stall costs two tickets per spin]
+   * Ultimate - Gold Bracer
+   * 1st Class - Cat Suit
+   * 2nd Class - Gustarang
+   * 3rd Class - Dieamend
+   * 4th Class - Musk
+Dragonlord's Castle
+* Use the Rainbow Drop to access the Dragonlord Continent.
+* The Dragonlord's Castle layout is effectively the same as it was in Dragon Quest I.
+* Inspect the rear of the throne on 1F to proceed through the main path.
+* There's an event fight at SE B4 with Midnight Manguini and Goylin.
+* There's a warp unlocked on B6 that takes you back to the entrance. Make sure you take it once to activate it.
+* Speak with the Dragonlord for a scene. Then talk to your allies. Then speak with the Dragonlord again. You'll get Faded Blade key item.
+* 1F
+   * NE chest - Empty
+   * NW square panel - Mini Medal (#30)
+   * Square panel in the NW room - 6 gold
+* B1 (taken the east stairs down from 1F)
+   * Eastern dirt dead-end - Prayer Ring
+* B1 (main path)
+   * NW chest - Magic Water
+* B2
+   * We'll come back (much) later for the blue-locked chests.
+* B3
+   * SW chest - Cannibox
+   * Take the NE stairs to a secluded room - Ice Shield
+   * NW chest - Cannibox
+* B4
+   * NW chest - Cannibox
+   * Take the middle stairs back up to B3. Follow the path to get Zombie Mail and Battle Fork. 
+* B5
+   * SE chest - Staff of Sentencing
+* B6
+   * Red Chest in Chest room - Cannibox
+   * NW chests - Assassin's Stab Scroll, Kasap Scroll
+   * Barrels in first dirt area (outside the castle walls) - Angel Bell, Magic Water
+   * Pot on the far E dead end - Seed of Agility
+* Enemies
+   * Lump Wizard
+   * Green Dragon
+   * Scarewolf
+   * Hocus Chimaera
+   * Raving Lunatick
+   * Spitegeist
+World Map - Craggy Cave - Damdara Area
+* Now, let's explore the rest of the DQ1 NW continent. Start at Galenholm and head south.
+* You'll find Craggy Cave SW of Tantegel, and Damdara & Cantlin beyond that to the south.
+* Enemies
+   * Skeleton Soldier
+   * Mummy
+   * Walking Corpse
+   * Hell Nino
+   * Hocus Chimaera
+   * Knight Errant
+* Shiny Spots
+   * 42) West of Damdara - Chimaera Wing, Tanglewab, 37 gold
+   * 43) In forest S of mountain S of Damdara - Antidotal Herb, Strong Medicine, Seed of Stamina
+* Secret Spots
+   * Secret Spot #20 - SE of Damdara - Dieamend (a few steps E and N of the center palm tree), Mini Medal (#31, a few short steps W of palm tree), 1753 gold (between two NE boulders), Recovery Ring (a few steps S of N rock/plants)
+Craggy Cave
+* You can't get most items here yet since we don't have the Magic Key yet. It'll actually be quite a while before we get it, too.
+* For now, go down the SE stairs to B2
+   * Pots on E side - Seed of Defence, Seed of Luck
+* Enemies
+   * Sorcerer
+   * Raving Lunatick
+   * Drackyma
+   * Deadnaut
+   * Catula
+   * Antguzzler
+Damdara
+Advertisement. Keep scrolling for more
+* Items
+   * SW barrel - Medicinal Herb
+   * SE pot, near the ruined horse stables - Tangleweb
+   * In the center-east house ruins near the east exit of the area, near the wood pile - Seed of Magic
+   * Overturned Table near NE poison swamp - 408 gold
+   * Barrel inside the house - 427 gold
+   * Pot inside the house - Antidotal Herb
+   * NW pot west of NW poison - 17 gold
+   * Barrel in center area, NE of the center ruined building - Care Riviere
+   * Barrel in center area - Demon Demeaner Scroll
+* Enemies
+   * Hell Nino
+   * Mummy
+   * Betterfly
+   * Knight Errant
+   * Metal Slime
+   * Dark Skeleton
+Cantlin
+* Just Items and shops
+* Items
+   * NW barrel - Medicinal Herb
+   * Bank 1F near the candles - Mini Medal (#32)
+   * Cabinet in the Inn - Silk Robe
+   * Bag in the Inn - Seed of Defence
+   * Pot near N-most Equipment Shop - 2x Moonwort Bulb
+   * Far NE corner of Cantlin - 445 gold
+   * Eastern gravestone - Seed of Life
+   * Barrel right of S-most Equipment Shop - 32 gold
+   * Cabinets in back entrance of S-most Equipment Shop - Fishnet Stockings, Garter
+   * Cabinets in SW house - Sparring Suit, Bamboo Pole
+   * Pot near southern pond - Seed of Stamina
+   * In the north-south doorway passage on the west side of the West-mode building - 3x Tombola Ticket
+   * W house 2F Cabinets - Chain Mail, Iron Lance
+5. Lighthouse and Star Sigil
+Shrine of Rain
+* If you've gotten the Faded Sword from the Dragonlord, a scene will take place here.
+* As you proceed through the linear dungeon, there will be a handful of boss fights
+   * Boss fight with Scytan on 2F
+   * Boss fight with x2 Hot-Headed Winoceros on 4F
+   * Boss fight with Togrus Immensus at the top
+* After all the events and scenes here, you'll gain the Echo Flute and start the Sigil hunt proper, and more events will be available on the world map.
+* Items
+   * 1F NW pots -  54 gold, Seed of Defence
+   * 1F NE chest - Rousing Ring
+   * 1F Rear E chest - 2x Unsealant
+   * 2F right side square floor panel - Poison Moth Knife
+   * 3F west chest - Kabuff Scroll
+   * 4F west pots - 3x Strong Medicine, 2x Magic Water
+   * 5F east chest - Dream Blade
+   * 5F SW panel - Robe of Serenity
+   * 5F west pots - Seed of Luck, Mini Medal (#33)
+   * 5F center chest - Reheal Scroll
+   * 5F after the boss fight, check behind the Rubiss statue - Holy Talisman
+* Enemies
+   * Raving Lunatick
+   * Hell Nino
+   * Hocus Chimaera
+   * Lump Mage
+   * Stone Golem
+   * Lethal Armour
+Lighthouse
+* *Now* we'll do lighthouse, which is SE of Rippleport.
+* This dungeon can be a little tricky. Follow the item list in the order below, and you should be able to make your way through it while picking up everything there is to find.
+* Assuming you are not using Holy Protection to avoid all battles, this is a somewhat lengthy dungeon and can last 1-2 hours.
+* [1F]
+   * Chest just north of the entrance - Cower Ring
+   * Pot at far north-center dead-end - Seed of Agility
+   * Chest at left dead-end - Scale Shield
+   * Barrels at dead-end just left of the Scale Shield chest - 137 gold, 2x Medicinal Herb
+   * Pot at southern dead end (across the wall left of where the Cower Ring was) - Tangleweb
+   * Chest N of the center - 539 gold
+   * Just to the west of the very center of the map, on the circle - Musk
+   * Just the right of the very center - 3x Holy Water
+* [On 1F, take the NW Stairs to 2F]
+   * Pots to the west - Necklace of Immunity, Strong Medicine
+   * NE chest - Fizzle-retardant blouse
+   * SE chest - Wizard's Staff
+   * Take the NW 2F->3F stairs for 2x Angel Bells, 1030 gold
+   * Take the NE 2F->3F stairs for Cannibox
+* [Take either E 2F->3F stairs]
+   * Check the center room on 3F for Cannibox, 644 gold, Seed of Luck
+   * Check the middle of the four monuments to the east for Silver Tiara
+* [Return to 1F and then take the SE stairs to 2F, then to 3F]
+   * Pot in NE of this room - Magic Water
+* [Continue to 4F]
+   * SW barrel - 2x Strong Medicine, NE chest - Cannibox
+* [Continue to 5F]
+   * Chest - Multislice Scroll
+* [Return to 1F and then the SW stairs to 2F]
+   * Barrels on the path - Chimaera Wing, 2x Moonwort Bulb
+* [Continue to 3F]
+   * Event scene here with the Guardian of the Sigil
+   * Pots to the north-center - Care Riviere, Torc of Truth
+* [Take the Northern stairs up to the spiral tower part of the map]
+   * Center of tower on 5F - Seed of Magic
+* [Continue up to 6F, then 7F]
+   * N pot - 2x Tangleweb
+   * E barrels - Magic Water, Seed of Agility
+* [Return to 3F and take the western stairs (near where the scene was) up to 4F]
+   * E chest - 3x Magic Water
+   * Take NE stairs to 5F for 265 gold
+* [Take the SW stairs on 4F up to 5F, then continue up to 6F]
+   * NW chest - Cannibox
+   * Continue down the next stairs to a secluded room in 5F for Assassin's Dagger, Thief's Turban
+* [Return to 4F and then the NW-most spiral staircase up to 5F. Continue up to 6F, then up the 7F using the NW stairs.]
+* Another event scene here
+   * In between the two monuments near the SW stairs - Mini Medal (#34)
+   * Take the E of two staircases down for - Barrels - 2x Dazzle-me-not, 169 gold
+* [Follow the other staircase down a linear path until a boss fight with Nekomancer and 4x Gremlin]
+* After the long dungeon, you'll get Star Sigil, your first sigil of five.
+* Enemies
+   * Deadnaut
+   * Goregon
+   * Hawk Man
+   * Dread Admiral
+   * Dragonfly
+   * Garuda
+6. Exploring the Ocean
+Ocean Exploration - Middle Ocean and North Ocean
+Advertisement. Keep scrolling for more
+* Now, let's do a little more Ocean Exploring that we buffed up a bit in DQ1 world and Lighthouse
+* Warp to Moonahan to place your boat in the middle ocean.
+* Shiny/Secret Spots
+   * Shiny Spot 44) In ocean just SW of Moonahan - Black Bandana, Boomerang, 122 gold
+   * Secret Spot #21 - On island west of Moonahan - 1400g
+      * (Be careful of the enemies on this island. They are still very powerful at this point in the game).
+   * Shiny Spot 45) On island SE of Rimuldar - 9 gold, 
+   * Shiny Spot 46) In ocean just SE of Rimuldar - Rapier, Feathered Cap, Light Shield
+   * Shiny Spot 47) In water alcove NE of the Middle Ocean, SE of Dreamer Lake (or SW of Gwaelin Gate) - Ten Ton Toupee, Seed of Stamina, Seed of Defence
+* [Warp to Galenholm and let's circle eastward around the northern border now.]
+* Shiny/Secret Spots
+   * Shiny Spot 48) In ocean NW of Cave of the Lake - 2x Musk, 2x Coagulant, Rabbit Tail
+   * Secret Spot #22 - In ocean NE of Cave of the Lake - No Items here.
+   * Head far to the east
+   * Shiny Spot 49) On secluded beach near Wellspring of the Hero - Seed of Strength, 2x Antidotal Herb, Seed of Agility
+   * Shiny Spot 50) On far NE island - Oaken Club, Stone Hardhat, 2x Unsealant
+   * Secret Spot #23 - Near Shrine of Revelations in the NE ocean section of the world map - Sage's Elixir
+* Enemies
+* (You'll start running into stronger enemies up here, roughly north of Cannock.)
+   * King Squid
+   * Man O'War
+   * Gargoyle
+   * Merlusc
+   * Seaslime
+   * Merman
+Shrine of Revelations
+* Shrine of Revelations is found on a lone island at the far NE section of the map
+* There's nothing here at the moment except a few items.
+* Items
+   * N pots - Seed of Agility, Seed of Stamina
+World Map - Coast East of Midenhall
+* We'll make our way down the eastern coast of the east continent.
+* Shiny Spots
+   * 51) West of Shrine of Revelations north of poison-ringed lake - Antidotal Herb, Dazzle-me-not, Ruinous Shield (cursed)
+   * 52) In ocean E and slightly N of Shrine of Revelations, near islands - Magic Water, Silk Robe, Scholar's Cap
+   * 53) On coast NE of Midenhall, past the mountain - Medicinal Herb, Special Medicine
+* Enemies
+   * Iron Ant
+   * Slime
+   * Crone
+   * Stark Raven
+   * Lump Mage
+   * Ghost
+   * Prestidigitator
+   * Lump Wizard
+World Map - Island S of Midenhall
+* Careful, the enemies around the waters here are even more powerful. It might be best to avoid battles in the water for now.
+* Enemies
+   * Heedoo Voodoo
+   * Lump Mage
+   * Stone Golem
+   * Rampage
+* Shiny Spots
+   * 54) NW side of island S of Midenhall - Chimaera Wing, Angel Bell, Seed of Life
+   * 55) SW side of island S of Midenhall - 2x Unsealant, Seed of Defence, Dieamend
+   * 56) SE side of island S of Midenhall - Wayfarer's Clothes, 254 gold, Seed of Agility
+* Secret Spots
+   * Secret Spot #24 - NE side of island S of Midenhall - Mini Medal (#35), 6x Tombola Ticket
+   * Secret Spot #25 - In ocean SW of Shrine South of Midenhall - Mini Medal (#36, NE corner of area), Seed of Luck (E of the S rowboat), Coral Hairpin (NW of center rock formation), Magic Water (straight N of southern boat)
+Shrine South of Midenhall
+* Located to the far SE of the big island S of Midenhall
+* Items
+   * Chest - 5x Tombola Ticket
+   * Barrel - Leather Armour
+   * Here, there is a warp to Shrine North of Rippleport - 6x Tombola Ticket, Seed of Strength
+With that, we've explored most of the Northern half of the world map. We hold off on the donut-shaped island S of Midenhall yet, and the enemies in the eastern ocean are still tough. Onto the Western side of the map!
+Advertisement. Keep scrolling for more
+Ocean Exploration - Western Ocean
+* Warp to Shrine North of Rippleport, and now let's head down the W coast.
+   * Shiny Spot 57) In the water just off the coast SW of Dragon Tower - 2x Plains Clothes, Turban, Bronze Knife
+   * Stop by Isle of the Monarch of Medals about halfway down the map, we'll Zoom back to explore it in a bit.
+   * Shiny Spot 58) Far W center ocean, SW of Isle of the Monarch of Medals - 106 gold, Leather Cape, Ruby Wristband
+   * Shiny Spot 59) Far SW Ocean, W of the continent - 136 gold, Black Pyjamas, 209 gold
+   * Secret Spot #26 - Near the SE most island - Leather Dress, Seed of Agility, 626 gold
+* Enemies
+* Stronger enemies appear as you head south, roughly around the Isle of the Monarch of Medals
+   * Gargoyle
+   * Cold Boulder (Watch out for these guys' Kacrackle spell)
+   * Flython
+   * Merman
+   * Gargoyle
+   * King Squid
+Isle of the Monarch of Medals
+* Found in the western ocean west of Oasis, Zoom back and step back outside you went past it.
+* The 'Servant of Appello' just west of the main building can change your names.
+* Make sure to stop by here periodically to turn in your mini medals!
+* Items
+   * Statue at E dead end at 3 o'clock - Mini Medal (#37)
+   * At the SW dead end of the grassy path, near a bush - Mini Medal (#38)
+   * Down the ladder to the W on the secluded beach, SW of the ladder in the sand - Mini Medal (#39)
+   * Chest behind the waterfall at 11 o'clock - Ice Shield
+   * Chest at far N dead end - 2000 gold
+   * At the fountain near the entrance - Mini Medal (#40)
+   * Bag on tree to E side of building - Mini Medal (#41)
+   * Red Chests inside building - Rabbit Suit, Scholar's Specs
+7. Finally, a Full Party
+World Map - SW Continent
+* We want to stop by Beran on the SW continent here. Please read the storyline note below after.
+* Shiny Spots
+   * 60) Forest at S tip - Seed of Luck, Moonwort Bulb, Seed of Strength
+   * 61) W of north lake - Bronze Shield, Rapier, Full Moon Ring
+* Secret Spots
+   * Secret Spot #27 - E side of SW continent - No Items Here.
+* Enemies
+   * Treeface
+   * Rumble Bee
+   * Deadnaut
+   * Orc
+   * Cobra Kaiser
+   * Death Scorpion
+Storyline Note
+
+
+If you proceed with the storyline with Beran at the moment, you'll temporarily lose a party member. So, if you want to continue exploring for now with your party as-is, make sure not to speak with Caradoc while in Beran (you can still visit the town, add it to your map, and collect/buy items).
+
+
+However, when you *do* complete the storyline regarding Beran, you'll finally end up with a full 4-person party. So, complete this section of the game when you are done exploring the area nearby.
+
+
+For the purpose of this walkthrough, I am going to explore a few of the remaining areas of the world *before* proceeding with the story here. I'll let you know when I continue the story in Beran.
+Beran
+* There is a cutscene when you first enter.
+* As I said above, avoid talking to Caradoc for now, as I am going to explore a few of the nearby locations first before doing this event.
+* The Tombola stall is not open yet.
+* Items
+   * Barrel outside Tombola building (W of the bank) - Tombola Ticket
+   * SW pots on pier - Moonwort Bulb, Tombola Ticket
+   * W barrel on pier - Bamboo Pole
+   * S pot on pier - 37 gold
+   * Bag on wall in shops - Necklace of Immunity
+   * Pot inside near Tombola counter - Seed of Luck
+   * Barrel outside Inn - Medicinal Herb
+   * Pot in Inn, to the SW - Strong Medicine
+   * Barrels in Inn - Dazzle-me-not, 22 gold
+   * Barrel in church - Seed of Defence
+   * Pots in church basement - Magic Water, 2x Holy Water
+   * Chest in church basement - Magic Armor
+   * Pot E of NW house - Seed of Wisdom
+   * Bookshelf in NW house - Mini Medal (#42)
+   * Cabinet in NW house - Pointy Hat
+Advertisement. Keep scrolling for more
+Shrine North of Beran
+* Items
+   * Yellow flowers W of the Center path, about straight S of the western entrance to the building - 2300 gold
+   * Roadside monument on the west side of area - Dieamend
+   * SE pot - Seed of Life
+   * Red chest inside the building - Agility Ring
+Ocean Exploration - Southern Ocean
+* Note: Avoid the mountainous area north of Beran for now. The enemies here are a significant bump in difficulty.
+* Shiny Spots
+   * 62) In ocean E of Beran, just off the coast - 2x Holy Water, Magic Water, Angel Bell
+   * 63) Small island E of Beran - Wizard's Staff, Fizzle-retardant blouse, Bazoom Scroll (1)
+   * 64) In far S ocean, slightly W of center - Sparring Suit, Strength Ring
+   * 65) Near island NE of Shrine of Fire - Pot Lid, Leather Armor, Bamboo Pole
+* Secret Spots
+   * Secret Spot #28 - SE of Burrowell in Ocean - Locked Blue Chest
+World Map - Burrowell Area
+* Shiny Spots
+   * 66) East of Burrowell - Antidotal Herb, Unsealant, Seed of Strength
+   * 67) S of Bridge W of Burrowell - 3x Medicinal Herb, Seed of Agility,
+* Secret Spots
+   * Secret Spot #29 - NW of Burrowell - Mini Medal (#43), Seed of Stamina
+   * Secret Spot #30 - Island NE of Burrowell - Blue Locked Chest
+* Enemies
+   * Deadnaut
+   * Wyrtle
+   * Dread Admiral
+   * Walking Corpse
+   * Sorcerer
+   * Sabrecat
+   * Muddy Hand
+Burrowell
+* Burrowell is located on the S-center continent of the world map.
+* You'll see a scene the first time you enter here.
+* Simply stop by here for now. We'll do the item collection a bit later on.
+Beran
+* *Now* head to Beran and do the event there. Speak to Caradoc and you'll fight Brute Bat
+* Caradoc will be out of commission for a little bit, but you'll get him back soon enough.
+Advertisement. Keep scrolling for more
+Cannock
+* Scene when you enter, if you did the Beran event.
+* Head to Matilda's room for an optional scene.
+* Head to the throne for another scene. You'll now need to make your way back to Beran's Inn.
+Beran
+* You'll see a scene with Matilda.
+* Talk to the Aged Priest in the Inn to continue the scene. You'll obtain Forest's Favour key item.
+* Head to Yggdrasil's Arbour, E of Burrowell
+Yggdrasil's Arbour
+* Assuming you obtained the Forest's Favour, you'll see a scene here with Matilda.
+* At the end of the dungeon, you'll see a scene and obtain the Yggdrasil Leaf. You'll automatically be brought back to Beran after this.
+* Items
+* [First Screen]
+   * W dead end - Special Medicine
+   * E side, NW chest - Seed of Defence
+   * E side, SE chest - Mini Medal (#44)
+   * E side, SW chest - Seed of Luck
+   * Take the SE exit to a secluded area with Staff of Resurrection, then take the NE exit
+* [Second Screen]
+   * Small water at E dead end - Dieamend
+   * SW chests - Special Medicine, 2x Unsealant
+   * N chest - Seed of Magic
+* Enemies
+   * Cobra Kaiser
+   * Gnashturtium
+   * Treeface
+   * Muddy Hand
+   * Rumble Bee
+Beran
+* After all the scenes, talk to the Aged Priest to end this event. You'll gain Priest's Missive.
+* You'll finally have a full 4-person party.
+* Be sure to equip Matilda and Caradoc, and set Matilda to 'Follow Orders'
+Cannock
+* Head here for an optional scene with the King of Cannock.
+Advertisement. Keep scrolling for more
+8. Mermaids, Faeries, and the Sun & Moon Sigils
+Zahan
+* Zoom to Shipwright's Shrine, then hop to the next island and enter Zahan.
+* Enter the center building for a cutscene. Then talk to the fisherman on the E side of town.
+* After this, head south of Beran to the Mermaid-infested fishing spot
+* Items
+   * Pot in center building - Tangleweb
+   * Pot in center building 2F - Seed of Stamina
+   * Bag in center building 2F - 278 gold
+   * Barrel W of center building - Watermaul Wand
+   * Barrel SW of church priest - 2x Moonwort Bulb
+   * Bags in Inn - 2x Strong Medicine, Unsealant
+   * Pot near NW poison - Mini Medal (#45)
+   * NE pot - Seed of Agility
+   * Barrel left of Item Shop entrance - 28 gold
+   * Barrel SE of Item Shop entrance - Chimaera Wing
+   * SE pot - 41 gold
+* Enemies (outside)
+   * Dread Admiral
+   * Seaslime
+   * Merlusc
+   * Gargoyle
+Gaggle Rock
+* Gaggle Rock is found south of Beran.
+* Here, there is an event fight with Madder Merman x7, followed by a scene with two mermaids
+* When ready, speak with the mermaids again. You'll next have to head back to Zahan.
+* Items
+   * E pot - Angel Bell
+   * NW pot - Seed of Wisdom
+   * SW corner - Seed of Magic
+Zahan
+* Enter the southern building for a scene.
+Shipwright's Shrine
+* There is an event fight against Hula Ruler and Disco Demon. You'll obtain Pearl Earring afterward.
+* Examine the eastern statue bust for Sacred Claws. Now head back to Gaggle Rock.
+Gaggle Rock
+Advertisement. Keep scrolling for more
+* Watch a scene here with the mermaids.
+Zahan
+* Wander around the center of town, and you should initiate a scene with a dog. Head to the NE part of town and inspect in front of the dog for Gold Platter.
+Burrowell
+* Enter the E house for a scene. The choice here, like the rest of the game, is just for flavour and doesn't affect anything.
+* Head outside for another scene. You'll fight Boss: Succubeast. After the battle, you'll get Letter from the Chief key item.
+* Sleep at the Inn for another scene. 
+* Head to the E house and to the north for an optional scene.
+* Then head to Shrine of Flames.
+* Items
+   * Barrel in Surroundings - Oaken Club
+   * Pot in Surroundings - Dazzle-me-not
+   * Barrel in the stairwell - Scale Shield
+   * Barrels in front of Inn - Antidotal Herb, 3x Tombola Ticket
+   * Pot near S fountain - Tombola Ticket
+   * E pot - 3x Medicinal Herb
+   * Bookshelf in NW house - Boom Scroll
+   * Cabinet in NW house - Platinum Shield
+   * Drawers in Inn - 244 gold, Iron Headgear
+   * Pot in Inn - Seed of Stamina
+   * Pot in Church - Seed of Life
+   * Bags in E house - Torc of Truth, Full Moon Ring
+Shrine of Flames
+* Head to the E guards for a scene.
+* At the top of the shrine, you'll gain Sun Sigil, your second sigil.
+* Items
+   * Pot in the center-east - Seed of Agility
+   * Bag on Tree in the center of the map - 960 gold
+   * Barrels on far N plateau, east of the main shrine - Moonwort Bulb, Strong Medicine
+   * Behind the tablet at top - Seed of Strength
+* Enemies (outside)
+   * Muddy Hand
+   * Dragonfly
+   * Hell Nino
+   * Gargoyle
+   * Goregon
+Dirkandor
+* Warp to Dirkandor using the middle teleport at the Shrine of Flames. You'll start in the castle passage.
+* You'll have to leave town through the east and return through the main entrance.
+* There is a scene at the castle entrance if you have Faded Sword from the Dragonlord.
+* The is a scene inside the castle if you have Priest's Missive from completing the Beran event.
+* Speak to the king to start the 'trial' when ready. You'll have to win three event battles:
+   * 1 - 3x Hades Condor
+   * 2 - 2x Smackanape
+   * 3 - Striking Sabrecat
+* You'll get the Moon Sigil when done, your third sigil. After this, you'll get a message from Over-Seer at Shrine of Rain.
+* Items [rear passage]
+   * NW bookshelf in Passage - Service Call Scroll, Muster Strength Scroll
+   * SE pot in Passage - 2x Tombola Ticket
+* Items [main town]
+   * SE pot near item shop - 2x Dazzle-me-not
+   * SW barrel - Leather Hat
+   * Barrel near weapon shop entrance - Seed of Defence
+   * Pot in Church - Medicinal Herb
+   * Bag in Inn - Magic Water
+   * Pot in Inn - Seed of Luck
+   * NW pot near fortune teller - Coagulant
+   * Barrel near fortune teller - Holy Water
+   * NE chest - Beastly Bullwhip
+* Items [castle]
+   * SE barrel - 4x Tombola Ticket
+* Tombola Prizes
+   * Ultimate - Golden Bamboo Lance
+   * 1st Class - Glombolero
+   * 2nd Class - Platinum Sword
+   * 3rd Class - Oomph Powder
+   * 4th Class - Unsealant
+* Shiny Spots (outside)
+   * 68) East of Dirkandor - Iron Lance, Bronze Armour
+   * 69) SW of Dirkandor, on the lower half of the island - Seed of Wisdom, Seed of Luck
+* Secret Spots
+   * Secret Spot #31 SE of Dirkandor - No items here
+* Enemies (outside)
+   * Miasma
+   * Walking Corpse
+   * Whackanape
+   * Battering Ram
+   * Magic Marionette
+   * Metal Slime
+   * Cureslime
+Shrine of Rain
+Advertisement. Keep scrolling for more
+* Make your way back to the top for a cutscene. You'll be pointed in the direction of the mermaids.
+Gaggle Rock
+* Speak with the Mermaids for a scene. You'll gain Faerie Trumpet.
+* Now you need to head to Dreamer's Lake.
+Dreamer's Lake
+* Head up to the end of the stone pier for a cutscene. The Dreamer's Lake will now be called Faerie Palace.
+Potential Missable Enemy Note
+
+
+I'm not certain about this, but I think some of the enemies in Faerie Palace may in fact be missable. This is because Faerie Palace will no longer be a hostile area after you complete the events here, and I'm not certain the enemies here can be faced anywhere else. So, while you are here, be sure to defeat each of the four standard enemies here.
+Faerie Palace
+* Boss Fight: Belial - You'll gain Lorelei's Harp in the scene afterward. Then you have to head back to Gaggle Rock.
+* Items - Note, you can revisit the area after the boss fight to gather up the items free of random encounters, if you want
+* [1F]
+   * In the Center area, between the two left-most pillars - Sage's Elixir
+   * E room Red Chests - Magic Armour, Dieamend
+   * W room Red Chests (head west past the left stairs and around) - Miracle Slash Scroll, Insulatle Scroll
+* [2F - Left Stairs]
+   * S chest - Faerie Foil
+   * In between the benches at 7 o'clock - Seed of Magic
+* [2F - Right Stairs]
+   * Farthest N-center spot - Special Medicine
+* [3F]
+   * On the left side at the NW-most dead end near the brown patch of grass - Mini Medal (#46)
+* [3F Interior]
+   * Pick up Seed of Agility behind the throne after the boss fight
+* Enemies
+   * Shadow
+   * Hoodlum
+   * Heyedra
+   * Lump Shaman
+Gaggle Rock
+* Speak to the Mermaids for a cutscene. After the scenes, you'll be underwater.
+Advertisement. Keep scrolling for more
+Mersea
+* For now, you can just pick up some items here.
+* When ready, head to Mermaid's Sanctuary to the NE of Gaggle Rock.
+* Items
+   * Right in the center of town, between the 3 statues - Pink Pearl
+   * SW pot - 24 gold
+   * Chest in SW house - Silver Tiara
+   * Pot in SW house - 11 gold
+   * SW of Inn on the south ledge - Slime Earrings
+   * Pot just outside NE house - Magic Water
+   * Pot in NE house - 186 gold
+   * SW corner inside NE house - Divine Dagger
+   * NW corner of the Royal Square map - Scholar's Specs
+   * NE corner of Royal Square - 421 gold
+   * SW pot in Royal Square - Mini Medal (#47)
+Note: We'll start underwater world map exploration later.
+Mermaid Sanctuary
+* There is a cutscene when you enter.
+* This dungeon is the trickiest in the game so far, so we'll go step-by-step here.
+* Note: There is an item on B3 you won't be able to pick up until a little bit later.
+* Walkthrough
+   * On 1F, grab the SW chest for Angel Bell.
+   * On 1F, grab the two pots NE of the W stairs for Holy Water, Bronze Knife.
+   * On 1F, grab the NE chest for 633 gold.
+   * Take the W stairs to B1.
+   * On B1-west, grab the S pot for 30 gold.
+   * Take the W stairs to B2.
+   * On B2-west, grab the pot in the center for Necklace of Immunity.
+   * Head into the western room and grab Dragon Scale and 2x Magic Water from pots.
+   * Head back to B2-west and take the stairs down to B3.
+   * On B3-west, open the chest for Full Plate Armour.
+   * Head all the way back to 1F (leave and heal if you have to), then take the E stairs down to B1.
+   * In B1-east, grab the NE chest for Full Moon Ring.
+   * Head into the small N room.
+   * In B1-north, check near the center green coral for Oomph Powder.
+   * Head W to B1-NW, head down the far W stairs to B2.
+   * In B2-N, grab the chest for Butterfly Baton.
+   * Head into the north room and grab 348 gold from a pot.
+   * Return and head down the stairs to B3.
+   * In B3-north, grab the pot E of the stairs for Angel Bell.
+   * Take the E stairs back up to B2.
+   * In B2-East, grab the pot for 18 gold.
+   * An event battle with 2x Octopest will take place after this.
+   * After the battle, head into the E room and grab Enchanted Robes from the chest.
+   * Return to B2-east and take the *S* stairs up to B1.
+   * In B1-south, grab the chest for Battle Fork.
+   * In B1-south, grab the W dead-end pot for Magic Water.
+   * Take the S stairs down to B2.
+   * An event battle will take place here with 3x Yellowfink.
+   * After the battle, take the stairs down to B3.
+   * On B3-south, grab the E chest for Sage's Elixir,
+   * Head north into B4. Head N again for a boss.
+   * Boss: 2x Woman O'War, 2x Venomollusc, Toadalitarian
+   * After the boss, you'll be brought back to Mersea.
+* Enemies
+   * Cauldrones
+   * Jawtoise
+   * Tuskateer
+   * Octavian Pirate
+   * Neanderdrohl
+   * Mermaniac
+Mersea
+* After the scene, head N to the Royal Square for another scene. You get the Magic Key (finally!).
+* You'll be warped back to Faerie Castle.
+* A scene will take place as you attempt to leave. A new goal of finding seven living memories has been added to your objective.
+8.5 Magic Key Item Collection
+* Now that we have the Magic Key, we have a bunch of blue chests and doors to unlock.
+   * Midenhall Castle 1F east - Mighty Armlet, Dieamend, 2400 gold, Hawkeye Claw Scroll, Silver Cuirass
+   * Blue Door in Midenhall Castle B1 - Event fight with Wrecktor - drops Lightning Staff. Pick up Seed of Magic in the back-center of the cell afterward.
+   * Cannock Castle chest - Erdrick's Shield
+   * Cannock 2F Blue Door room - Rabbit Tail, Garter, Rabbit Ear
+   * You can open the door in Shrine West of Moonbrooke. The warp takes you back to Shrine of Flames.
+   * Blue Chest in Moonbrooke B1 - Bounce Scroll
+   * Blue Chest in Oasis Inn - Meteorite Bracer
+   * Blue Chest in Galenholm Inn - Rabbit Ears
+   * Blue Door in Galenholm Port - Cat Suit, 7x Tombola Ticket
+   * Blue Door in Grave of Galen - Hocus Hat
+   * Blue Door in Tantegel Inn - Mini Medal (#48)
+   * Blue Door in Tantegel Castle, east side - 2000 gold, Seed of Life, Angel Bell
+   * Tantegel castle backyard Shrine - 3x Tombola Ticket, Banishing Bell
+   * Tantegel Castle 2F west - 4x Tombola Ticket, Fishnet Stockings, Seed of Luck, Enchanted Robes
+   * Blue Chest in W Kol house - Orochi's Sword
+   * Blue Chest in Craggy Cave - Stealth Suit
+   * Blue Door at Rimuldar Inn - Snub Scroll
+   * Blue Chests Dragonlord's Castle B2 - Wasteband, Metal Slime Armour
+   * Blue Chest Dragonlord's Castle B6 - Mini Medal (#49)
+   * Blue Chest in Secret Spot #21 west of Moonahan - Mini Medal (#50)
+   * Blue Chests in Manor of the Monarch of Medals - 10x Tombola Ticket, Lightning Scroll (1)
+   * Blue Chest in Damdara house - Agility Gilet
+   * Blue Door in Cantlin NE house - 2400 gold
+   * Blue Chest in Shrine of Rain 1F - Spirit Bracer
+   * Blue Door in Zahan N building - Subtle Shuttle key item
+   * Blue Door in Shrine North of Rippleport - shortcut to Shrine South of Midenhall
+   * Blue Door in Beran Inn - 7x Tombola Ticket (NE corner of SE room)
+   * Blue Chest in Shrine North of Beran - Happy Hat
+   * Blue Chest in Secret Spot #28 SE of Burrowell - Pirate King's Pendant
+   * Blue Chest in Secret Spot #30  Island NE of Burrowell - Rabbit Suit
+   * Blue Door in Burrowell E house - 2x Tombola Ticket (plus a scene with Black Sanguini if you hadn't seen it yet)
+   * Blue Chest in Shrine of Flames - Flame Shield
+   * Warp to Dirkandor from Shrine of Flames (center square) and enter the Blue Door - Tectonic Plate, Divine Dagger
+   * Blue Chests in Faerie Palace - Tempest Shield, Prayer Ring, Dog Suit
+   * Blue Door in Quagmire Cave
+      * Blue Chest on B2 - Metal Slime Helm
+      * Red Chest on B2 - Dragon Slash Scroll
+      * Red Chest on B1 - Silver Claws
+   * Deserted Village Blue Door, S of stairs down - 3x Tangleweb
+      * This leads to the Den of Thieves
+9. Thieves and the Water Sigil
+Advertisement. Keep scrolling for more
+Den of Thieves
+* In this small area, there will be a boss fight against  Pillager, Wild Hog, Surgical Spirit
+* You'll gain Misplaced Key after the boss.
+* Items
+   * W pot - Thief's Turban
+   * NW Chest - Steal Sickle Scroll
+   * Far NE barrel - Padfoot Scroll
+   * NE barrel - Stealth Suit
+Moonahan Thief's Hideout
+* Head into the underground and approach the locked door.
+* Pick up a Seed of Magic just in front of the big fountain, behind the locked door.
+* In Thief's Hideout, you'll see a scene here. After which, you'll fight against 2x Grimlin, Sinister Minister
+* After the event, you'll gain Water Sigil, your fourth sigil of five.
+Mersea
+* Speak with the Mermaid Queen for a scene. She'll mark a new objective on your map.
+* The Tombola stall at Mersea is now open.
+   * In Mersea, one of the item shops will let you buy Tombola Tickets for gold, should you need them.
+* Tombola Prizes
+   * Ultimate - Gold Ring
+   * 1st Class - Mercury's Rapier
+   * 2nd Class - Dragontail Whip
+   * 3rd Class - Special Medicine
+   * 4th Class - Magic Water
+World Map - Rocky area SE of Oasis
+* We are going to sequence break *slightly* and explore the rocky mountainous area on the world map SE of Oasis (or North of Beran). The enemies here may be fairly tough, but they should be doable, and you'll gain good EXP.
+* Take your boat NW from the Mermaids' Sanctuary to start out.
+* Shiny Spots
+   * 70) SW island of the mountainous section - Chimaera Wing, Musk, Seed of Defence
+   * 71) Secluded Forest just east of the southernmost mountain in this area - Dazzle-me-not, Antidotal Herb
+   * 72) On landmass left of the bridge - 2x Strong Medicine, Seed of Agility
+   * 73) NW of poison swamp - Stone Hardhat, Scale Shield, Chain Sickle
+   * 74) Center top of this section, E of the "M"-shaped river - 2x Magic Water, Wizard's Robe
+   * 75) Forest NW of Secret Spot #32 - Seed of Luck, 2x Antidotal Herb, Seed of Stamina
+* Secret Spots
+   * Secret Spot #32 in the center desert - Wayfarer's Clothes, Mini Medal (#51)
+   * Secret Spot #33 Far E of this section - Seed of Wisdom, Seed of Strength, Snoop Scroll(!)
+      * This is primarily what we came here to get. The Snoop spell can be learned only by Matilda and will highlight any hidden items nearby. It'll make item collection much easier. You probably don't even need this guide anymore!
+* Enemies (land)
+   * Brainy Badboon
+   * Orc Chieftain
+   * Hades Condor
+   * Infernal Armour
+   * Vis Mager
+   * Toxic Zombie
+   * Treevil
+   * Voodoogooder
+      * These are summoned by Toxic Zombie, but can also be found normally elsewhere.
+* Enemies (water)
+   * Boat-Borer
+   * Handsome Crab
+   * Silhouette
+   * Squidzilla
+Slewse
+* Since we are here a little bit ahead of schedule, we are just picking up items here
+* Items
+   * Flower bed between benches E of church - Seed of Luck
+   * Pot in Church - Strong Medicine
+   * Barrel outside church - Leather Hat
+   * SW fountain - Seed of Agility
+   * Barrel near N-center house - 2x Moonwort bulb
+   * Cabinets in N-center house - Boxer Shorts, Mini Medal (#52)
+   * Pot outside to the E of N-center house - 2x Medicinal Herb
+   * Pot just below center house with a blue door - Seed of Wisdom
+   * Bookshelf in Blue Door center house - Egg-On Scroll
+   * Pot near Item Shop - []
+Advertisement. Keep scrolling for more
+World Map - Eastern Ocean
+* Start from Midenhall and let's go counterclockwise.
+* Shiny Spots
+   * 76) Ocean inlet W of Midenhall - Silk Apron, Silver Tiara
+   * 77) Secluded Beach west of Leftwyne - Wayfarer's Clothes, Rapier, 6x Tombola Ticket
+   * 78) On a beach SE of Pillar of the Winds - Dazzle-me-not, Seed of Wisdom, Seed of Defence
+   * 79) In the ocean roughly at the midpoint of a triangle with corners at Burrowell, Yggdrasil's Arbour, and an unnamed circle to the N (what will eventually be Volcanic Grotto) - Noble Garb, 416 gold, Lightning Scroll (2)
+* Enemies
+   * Sea Scorpion
+   * Silhouette
+   * Mermaniac
+   * Boat-Borer
+   * Squidzilla
+* Enemies on the beach SE of Pillar of the Winds
+* These enemies may be *very* hard right now, but if you eke out a few wins, you'll gain a lot of EXP. I'm just noting these now for reference.
+   * Berserker
+   * Heavy Hood
+   * Cyclops
+   * Troll
+   * Orc King
+10. The Ocean Floor and the Soul Sigil
+Underwater Exploration
+* Alright, it's finally time to explore some of the underwater areas now that we have Lorelai's Harp.
+* Note: There are some even deeper underwater areas we still cannot access. You'll gain the ability to explore these regions after a bit more story progression.
+* We are going to avoid the eastern ocean floor for now, since the enemies there are significantly more difficult.
+* You may run into a Ghost Ship while underwater. It'll show up as a purple boat like yours, and you'll see a moving icon on the minimap as well. I suggest entering it to add it to your Zoom list, but avoid exploring it for now. The boss is far too difficult to beat at this time.
+* Your main goal is to enter the Den of Iniquity dungeon, which is underwater near Lighthouse, but we'll do some exploration first.
+   * Shiny Spot 80) Underwater, N of Lighthouse - Chain Whip, Choker, Feathered Cap
+      * (You will find Den of Iniquity nearby, but we'll come back later)
+   * Living Memory (#1) - Underwater, NE of Lighthouse
+   * Shiny Spot 81) Underwater, just SW of Faerie Palace - Dragon Scale, Dragon Shield, Dieamend
+   * Shiny Spot 82) Underwater, W of Isle of the Monarch of Medals - 3x Holy Water, Divine Dagger, Dieamend
+   * Living Memory (#2) - Underwater, S of Isle of the Monarch of Medals
+   * Shiny Spot 83) Underwater, SE of Shrine of Revelations - Herme's Hat, Gusterang
+   * Shiny Spot 84) Underwater, E of Shrine South of Midenhall - 2x Angel Bell, Magic Water, Oomph Powder
+   * Shiny Spot 85) Underwater, SE of Mersea - Plain Clothes, Bronze Knife, Dragon Scale
+   * Shiny Spot 86) Underwater, NW of Mermaid's Sanctuary - 248 gold, Silver Platter, Pink Pearl
+   * Shiny Spot 87) Underwater, NE of Cave of the Lake - Wizard's Staff, 3x Phial of Water
+   * Shiny Spot 88) Underwater, NW of Galenholm - 881 gold, Noble Garb, 1267 gold
+   * Underwater Enemies
+      * Tuskateer
+      * Jawtoise
+      * Enemy Anemone
+      * Woolungasaurus
+      * Cobra Conger
+      * Octavian Pirate
+   * Underwater Enemies (Outer Ocean)
+      * Caludron
+      * King Squid
+      * Mermaniac
+   * Underwater Enemies (South/East ocean, these enemies are a bit more difficult)
+      * Pot Shot
+      * Terminonatator
+      * Wyrtoise
+      * Deploria
+      * Squidzilla
+Den of Iniquity
+* Located NW of the Lighthouse.
+* This dungeon isn't too complex, but I'll do another step-by-step walkthrough here.
+* Walkthrough
+   * No items in the first area.
+   * Cutscene when you enter.
+   * Check the floor grate to the West of the entrance - Cower Ring
+   * E room, in between the rose beds - Ruby Wristband
+   * NW pot - Musk
+   * Head down the stairs to the W to B1
+   * Pot in the SW room - Magic Water
+   * Pots to the dead east just to the E - 2x Moonwort Bulb, Seed of Agility
+   * Near the dress in the SW-most room - Mini Medal (#53)
+   * Fight 3x Shining Armour on B1-west - Get Symbol of Spite
+   * Barrels in NW room - Seed of Strength, Coagulant
+   * Barrel in the room in the E of the speakerphone in the NW corner - 74 gold
+   * Chest in the NE room - Kacrack Scroll
+   * Interact with the button in the other NE room.
+   * Return to 1F and go down the E stairs to B1
+   * Pots in NE rooms - Magic Water, 3x Dazzle-me-not
+   * Floor grate in NE room - 1197 gold
+   * Interact with the Button in the room in the SW part of the NE area, which will open the door in the center of B1
+   * SE chest - Hocus Hat
+   * Fight 3x Osteonaut in the s-center area - Get Symbol of Scorn
+   * Fight 3x Osteonaut in the center area - Get Symbol of Slyness 
+   * Open the 3x chests for Shield of Shame, Graco's Trident, 2469 gold
+   * Return to the entrance (heal up if you need to) and enter the N door.
+   * Boss: Mariella
+   * After the boss, you'll gain Soul Sigil
+      * This is your last Sigil
+* Enemies
+   * Skeleton Swordsman
+   * Infernal Armour
+   * Crone Ranger
+   * Sail Serpent
+   * Plated Goretoise
+   * Vis Mager
+Faerie Palace
+* Return to Faerie Palace and speak with Dream-Whisperer for a scene. You'll gain Spirit Bracer and 2x Sage's Elixir.
+Mermaids' Sanctuary
+Advertisement. Keep scrolling for more
+* At this point, the rubble (and monsters) have left Mermaids' Sanctuary, and you can pick up Psyche Swiper in the SE dirt patch on B3.
+Cantlin
+* Head to Cantlin for a scene.
+* Head to the W house for another scene.
+Tantegel
+* Head to Tantegel for a scene.
+* Head towards the Throne Room for another scene.
+Kol
+* Head to the hot springs in Kol for a scene. Then pick up the Faerie Flute, and another scene will follow.
+Firstborn Protector subevent
+* Talk to him again in Kol for another scene.
+* Meet him at the end of Erdrick's Hollow.
+* Meet him at the end of Quagmire Cave (through the former blue door and B2 area).
+* He'll head to Grave of Galen, but you won't be able to yet, as you need the Ultimate Key.
+11. The False Idol
+Advertisement. Keep scrolling for more
+Burrowell
+* Speak with Black Sanguini in E building for a cutscene.
+* Head right and speak with Roge Fastfinger for another cutscene. You'll gain the Floodgate Key.
+* There will be another scene as you leave the building.
+* There will be yet another scene as you leave Burrowell.
+Slewse
+* There will be a scene upon entering.
+* Use the Floodgate Key on the NW keyhole.
+World Map - Tower of the Moon Area
+* A short area, but a few unique things to note
+* Shiny Spot
+   * 89) E of Tower of the Moon - Musk, Chimaera Wing, 2x Seed of Defence
+* Enemies
+   * Toxic Zombie
+   * Whackolyte
+   * Goodybag
+   * Minidemon
+   * Silhouette
+   * Brainy Badboon
+   * Orc Chieftain
+Shrine East of Slewse
+* W chests - Icicle Dirk, Mini Medal (#54)
+* E chests - Oomph Powder, Kacrackle Slash Scroll
+Tower of the Moon
+* Another tricky dungeon, so here's a bullet-point walkthrough.
+   * Walk to the center for a fight with 6x Antlerkazam.
+   * Grab the NW chest for 2x Moonwort Bulbs.
+   * Go up the SW stairs and check the left floor square panel for Prayer Ring.
+   * Return to 1F and go up the S stairs to 2F.
+   * Grab the Harvest Moon Scroll in the N chest.
+   * On 2F, go down the SE stairs and fight the Mimic.
+   * Go back up to 2F, then take the W stairs up to 3F.
+   * On 3F-west, fight the Mimic.
+   * Return to 2F and take the center stairs up to 3F.
+   * On 3F, check the SE floor panel for Seed of Magic.
+   * On 3F, check the N-center alcove for Mini Medal (#55).
+   * Go up the N stairs to 4F.
+   * On 4F, open the SW chests for Hypnowhip Scroll, Scourge Whip.
+   * Take the E stairs up to 5F.
+   * On 5F, fight the Mimic to the NE.
+   * On 5F, open the chest in the SW for 2x Magic Water.
+   * Go down the SE stairs all the way to the bottom to fight a Mimic :|
+   * Work your way up to 6F and fight Boss: Lunagriff.
+   * After the battle, you'll gain Moonshard key item.
+   * Open the chest to the E with Spooky Aura Scroll (1)
+   * Return to Burrowell when ready.
+* Enemies
+   * Whackolyte
+   * Minidemon
+   * Rockbomb
+   * Cosmic Chimaera
+   * Smackanape
+   * Headhunter
+Advertisement. Keep scrolling for more
+Burrowell
+* Talk to Elmoo for a scene. You'll be given a new task to find Pazuzu's lair.
+Dirkandor
+* Speak with the king for a scene.
+* When ready, speak with him again to fight Boss: King of Dirkandor - Drops Nobleman's Knife
+* After the fight, you'll be sent to Beran.
+Beran
+* Speak to the Aged Priest in the church basement for a long scene.
+Volcanic Grotto
+* Head to the small ringed islands in the Eastern ocean, SW of Dirkandor, and use the Moonshard.
+* During this, you'll gain the ability to crush coral on the world map. We'll use this later.
+* Use Safe Passage in this dungeon to avoid taking damage from the floor tiles while exploring. You'll have to reapply it on each floor.
+* At the end of the dungeon on B6, you'll fight Pazuzu
+* Items
+* [B1]
+   * NE chest - 1220 gold
+   * Floor panel in SW-center room - Seed of Magic
+   * W chest - Serpent Sword
+* [B2]
+   * SE chest - Mimic
+   * N chest - Fire Blade
+   * S chest - Prayer Ring
+   * Head down the center-W stairs to fight a Mimic
+   * Head down the E-most stairs to obtain Mini Medal (#56), then down again for Focus Pocus Scroll.
+   * Take the NW stairs on B2 when ready to proceed.
+* [B3]
+   * Fight a Mimic and grab a Seed of Strength from the N chests.
+   * Go down the SW stairs for 630 gold, then return.
+   * Grab the chest in the NW corner of the large area for Magic Armour.
+   * Take any ladder down to B4
+* [B4]
+   * (You can just use Safe Passage to avoid damage rather than dealing with the ladders)
+   * S-chest - Mimic
+   * Center chest - Banishing Bell
+   * W chest - Flame Shield
+   * Take the W stairs down to B5
+* [B5]
+   * Boss: Pazuzu - You'll gain False Idol after
+   * Grab the Wailer's Mail (cursed) in the N chest when able
+   * Head to the Faerie Palace when ready.
+* Enemies
+   * Chasmonaut
+   * Magmalice
+   * Dancing Flame
+   * Bloody Hand
+   * Hunter Mech
+   * Living Statue
+12. Awakening Rubiss
+Faerie Palace
+Advertisement. Keep scrolling for more
+* Talk to Dream-Whisperer for a scene.
+Slewse
+* At this point, you can turn in the Subtle Shuttle and Celestial Skein to Don Calico (center house, B1) in Slewse. He will start making a dress. Zoom away from Slewse, and back, and you'll get Flowing Dress.
+Mersea
+* Talk to the Mermaid Queen for another long scene.
+* Head to the Sunken Ship underwater NW of Galenholm.
+Sunken Ship
+* Simply pick up the items and collect the Pearl Earring.
+* Items
+* [B1]
+   * N chest - Abracadabracus
+   * SE chest - Mini Medal (#57)
+   * Far SE barrels - 3x Holy Water, 289 gold
+* [1F]
+   * SE chest - Pirate's Hat
+   * S barrel - Rapier
+   * S pot - 2x Magic Water
+   * Center-east barrel - Chain Sickle
+   * Top center - Pearl Earring. You'll also obtain Letter in a Bottle during a cut scene.
+* Enemies
+   * Pot Shot
+   * Boat Borer
+   * Deploria
+   * Goocumber
+   * Enemy Anemone
+   * Neanderdrohl
+Mersea
+* Speak with the Queen for another scene.
+* After this, your boat can now sink even deeper.
+World Exploration - Slime Island
+Advertisement. Keep scrolling for more
+* Now that we can break through coral on the world map, there is one additional place we can explore
+* Head to Shrine West of Moonbrooke, sail S, break the coral, and head E.
+* In the lake S of Moonbrooke, you will find an island with slime enemies, including Liquid Metal Slimes. I will call this Slime Island.
+* Shiny Spot 89) - In lake S of Moonbrooke, SE of Slime Island - Holy Lance, White Shield, Holy Talisman
+* Secret Spot #34 - E of Slime Island - Metal Slime Sword, Black Locked Chest
+* Shiny Spot 90) E of Slime Island, further east past Secret Spot #34 - 2x Seed of Luck, Rabbit Tail, Happy Hat
+* Enemies (Island)
+   * Slime
+   * She-Slime
+   * Bubble Slime
+   * Healslime
+   * Cureslime
+   * Metal Slime
+   * Liquid Metal Slime (!)
+* Enemies (Ocean Surface)
+   * War-rus
+   * Tentacular
+   * Elysium Bird
+   * Merking
+* Enemies (Ocean Floor)
+   * Terminonatator
+   * Merking
+   * Deploria
+   * Shelligator
+   * Tentacular
+   * Octavian Sentry
+* Enemies (Land E of Slime Island, if you didn't kill them before)
+   * Berserker
+   * Heavy Hood
+   * Cyclops
+   * Troll
+   * Orc King
+* Enemies (On the island with Secret Spot #21 West of Moonahan)
+* (I'm not sure where else to put this, sorry)
+   * Geothaum
+   * Gold Golem
+   * Gold Digger
+Western Seabed Storeroom
+* This location is found underwater near Slime Island. Here, there will be some event battles with robot enemies guarding treasure rooms.
+* These guys hit hard, but are glass cannons. If you can get a few Kazaps off, you can win.
+* Right Side: Kill Overkilling Machine and 2x Killing Machine.
+   * R chests - Mini Medal (#58), Somatic Staff
+* Left Side: 2x Overkilling Machine
+   * L chests - Sword Dance Scroll, Pirate King's Pendant
+Beran
+* There's a new item shop here
+* The Tombola stand here is finally open.
+* Tombola Prizes
+   * Ultimate - Gold Rosary
+   * 1st Class - Blizzard Blade
+   * 2nd Class - Malevolash
+   * 3rd Class - Magic Water
+   * 4th Class Medicinal Herb
+Deep Underwater Exploration
+* After completing the Sunken Ship, you'll have the ability to dive even deeper underwater with your boat. Here's where you can find.
+* We'll list the treasures you can find, and then we'll go to each area for some more battles and items
+* Shiny Spots
+   * 91) Deep underwater W and slightly N of Beran - 3x Magic Water, 2x Dieamend
+   * 92) NE of Shrine South of Midenhall - Iron Mask, Mighty Armlet
+      * The Eastern Sea Lord's Lair is around here too, with a few items, covered next
+   * 93) Deep underwater SE of Dirkandor - Divine Dagger, Watermaul Wand, Sage's Elixir
+   * 94) Deep underwater SW of Yggdrasil's Arbour - Iron Lance, Ten Ton Toupee, Torc of Truth
+      * The Southern Sea Lord's Lair is east of here too, covered next
+   * 95) Deep underwater far S-center of the map - Ruinous Shield (cursed), Massacre Sword
+   * Living Memory #3 - Deep underwater far S-center of the map
+   * 96) Deep underwater SE of Gaggle Rock - 3207 gold
+   * 97) Deep underwater far S of Gaggle Rock - Iron Helmet, Steel Broadsword
+   * 98) Deep underwater far SW corner of the map - Coral Hairpin, Pink Pearl, Prayer Ring
+   * 99) Deep underwater Center of Map NW of Moonahan - Ice Shield, Spirit Bracer
+      * The Northern Sea Lord's Lair is around here too, covered next
+   * 100) Regular underwater SW of Leftwyne - Coral Hairpin
+   * 101) Regular underwater E of Swamp Shrine (head N from Volcanic Grotto) - Steel Helmet, Steel Broadsword
+   * Living Memory #4 - Deep underwater in ocean west of Midenhall (N from previous)
+      * The Shrine of Rubiss is near here, you can enter it to put it on your Zoom list
+   * 102) Deep underwater E of Deserted Village (NW from previous) - Turban, Slime Earrings, 7754 Gold
+      * The Northern Seabed Storeroom is near here, you can enter to get it on your Zoom list
+   * 103) Regular Underwater just S of Volcanic Grotto - Mountainclever
+      * The Southern Seabed Storeroom is located SW of here
+   * 104) In the water just SW of Midenhall - Magical Skirt, Boxer Shorts
+      * This was likely available earlier, but I only stumbled upon it now
+Eastern Sea Lord's Lair
+* Found E of Shrine South of Midenhall
+* No enemies here
+* Item
+   * NE chest - Mini Medal (#59)
+   * C chest - Dark Robe
+   * NW pots - 3768 gold, Dieamend
+Southern Sea Lord's Lair
+Advertisement. Keep scrolling for more
+* Found SE of Yggdrasil's Arbour
+   * NW chest - Elevating Shoes
+   * W-most gold pile - 8772 gold
+* Boss: Abysmerelda  - May be tricky at this point in the game, but I was able to beat her at this time
+   * N chest - Mini Medal (#60)
+   * Living Memory #5
+Northern Sea Lord's Lair
+* Found in the center Ocean deep underwater, S of Faerie Palace
+   * E gold pile - Mini Medal (#61)
+   * W chest - Gold Mail
+* Boss: Helliphantes
+   * N chest - Goddess Shield
+   * Living Memory #6
+Southern Seabed Storeroom
+* Located underwater SW of Volcanic Grotto
+* Fight Killing Machine
+   * Red Chests - Zombiesbane, Metal Slime Shield
+Northern Seabed Storeroom
+* Located deep underwater in the Ocean west of Midenhall
+* You need the Ultimate Key to unlock the doors anyway; might as well come back later rather than fight these guys now.
+Shrine of Rubiss
+* When ready to continue, enter the Shrine in the deep underwater section of the ocean west of Midenhall.
+* Head north for a battle with Atlas.
+* After the battle, head north for a scene with Rubiss. You'll obtain Eye of Rubiss key item.
+13. Reaching Rendarak
+Advertisement. Keep scrolling for more
+Beran / Shrine South of Rendarak
+* After gaining the Eye of Rubiss, head to the back of the Church in Beran and open the door with the False Idol.
+* As you enter Shrine South of Rendarak, there will be a scene.
+* After the scenes, leave to the world map and head west towards Passage to Rendarak in the poison area.
+* Items
+   * SE pot - Angel Bell
+   * NW pot - 451 gold
+   * NE corner inside the shrine - Seed of Agility
+   * Pot on Shrine 2F - Seed of Agility
+   * Chest on Shrine 2F - Scholar's Specs
+   * Barrel on Shrine 2F - 2x Tangleweb
+* Enemies (Outside on World Map)
+   * Berserker
+   * Heavy Hood
+   * Cyclops
+   * Troll
+   * Orc King
+Passage to Rendarak
+* A scene will take place next to the exit of L3.
+* [L1] 
+   * The three red chests on L1 are empty.
+* [B1 (there will be some potholes on L1 that force you to fall to B1)]
+   * SE chest - Seed of Strength
+   * NW corner in the poison - Seed of Luck
+   * There will be an optional scene by the three cairns in the center of the area
+   * From L1, take the upper left exit and follow the path to 3x Magic Water, Hocus Hat
+* [Either right staircase on L1 will lead to a mapless room]
+* [Mapless room]
+* This room (which is effectively L2) prevents you from using a map. Start from the upper staircase (the more northern staircase on L1). 
+   * From the upper staircase, head right, and then up when you can for an empty chest.
+   * Go back down to the east-west path, head right past one staircase, and go up the next staircase for a Seed of Wisdom.
+   * Go back down to the path, head right past one staircase, and go up the next staircase for an empty chest.
+   * Head south past the first east-west path onto the next east-west path. Head left, then down for an empty chest.
+   * Go back up to the path, head left past one staircase, and go down the next staircase for an empty chest.
+   * (at least opening the chests removes them from the Nose for Treasure results, right?)
+   * Head back to the path, head right to the next staircase, then up. You should see a ladder here, right of the green lanterns. Go up.
+* [L3]
+   * Left Blue chest - Kacrackle Scroll (1)
+   * NE chest - 1455 gold
+   * E chest - 4x Tombola Ticket
+   * S chest - Spiked Armour
+   * Take the SE exit to find Erdrick's Armour. Return to L3.
+   * Take the W exit to find Mad Cap. Return to L3.
+   * The NW exit to find 560 gold, Thanatos' Shield (cursed). Return to L3.
+   * Finally, take the NE exit to L5.
+* [L5]
+* There are A LOT of pitfalls here, so be careful.
+   * S chest - Mimic
+   * W chest - Seed of Wisdom
+   * E chest - Mimic
+   * N chest - Demon Whip (cursed)
+* [L4 (fall down)]
+   * NW chest - Mini Medal (#62)
+   * Center chest - Mimic
+   * SE chest - Mimic
+   * SW chest - Hapless Helm (cursed)
+   * Fall down in the SW corner of L4 again to enter a room with Thunderbolt Blade.
+   * You'll have to make your way back to L5.
+* Climb the SE ladder on L5 to L6, another mapless area.
+* [Mapless area 2]
+   * Fight 1-on-1 Hypermalediction - Drops Kacrackle Scroll (2)
+   * Head West to the next room. Pick up Dieamend on the ground in the far NW corner
+   * Head East from the center room now. Pick up Mini Medal (#63) from a chest in the relative center, as well as a Mimic in the NE corner
+   * To leave this second mapless room, head to the far NE corner (W, then N, then E from the Mimic chest). You'll pass by a healing square before a boss.
+   * Boss: Belial
+* You'll get the Mark of Moonbrooke after this
+* Enemies
+   * Ghoul
+   * Tearwolf
+   * Tyrannodactyl
+   * Eyelasher
+   * Armful
+   * Orc King
+   * Berserker
+   * Silvapithecus
+World Map - Rendarak Area
+* Here is the last section of the world map!
+* Shiny Spots
+   * 105) NE from the exit from Passage to Rendarak - Medicinal Herb, Moonwort Bulb, Seed of Defence
+   * 106) SW part of NE lake - Full Plate Armour, Steel Broadsword, 2x Strong Medicine
+   * 107) N-center in forest - Antidotal Herb, Seed of Agility
+   * 108) W of Center mountains - Fur Hood, Fizzle-Retardant Suit, Rune Staff
+   * 109) SW part of the map near Secret Spot #36 - 2x Dazzle-me-not, Seed of Magic
+* Secret Spots
+   * Secret Spot #35 - NE part of Rendarak - Seed of Strength, Blizzard Blade (W of SW rock), Mini Medal (#64)
+   * Secret Spot #36 - SW part of Rendarak - Malevolash, Dog Suit
+* Enemies
+   * Gigantes
+   * Archdemon
+   * Killing Machine
+   * Firn Fiend
+   * Frostburn
+   * Freezing Fog
+   * Batmandrill
+   * Blue Dragon
+Rendarak Shrine
+* Rendarak Shrine is found in the NE section of the Rendarak area.
+* There will be a scene as you enter the center building
+* Talk to the Priest to get Ultimate Key(!).
+   * We'll use this very soon.
+Shivering Shrine
+* Found near the Hall of Hargon to the West
+* Chest - Mini Medal (#65)
+* Pots - 2x Dazzle-me-not, Seed of Strength
+Advertisement. Keep scrolling for more
+Hall of Hargon
+* This is the final story dungeon.
+* During the opening scene, simply follow the events until you are told to use the Eye of Rubiss.
+* After you regain control, if you head forward, another cutscene will take place, leading to a battle with Mariella.
+* You can fight her now if you wish, but we'll complete this dungeon later.
+13.5 Ultimate Key Collection
+* Chest in Midenhall Well - Metal Slash Scroll (1)
+* Chest in Midenhall Castle - Mark of Erdrick
+* Pot in Midenhall Castle prison - 7x Tombola Ticket
+* Pots in Cannock Castle prison - Special Medicine, Seed of Magic
+* Black Chest near Moonbrooke Throne (also a scene here now that you have Mark of Moonbrooke) - Saviour's Staff
+* Cell in Tantegel Church, in the hay - 9x Tombola Ticket
+* Chests in Tantegel Castle 1F - Special Medicine, Great Helm, Bastard Sword, Oomph Powder
+* Chest in Tantegel Castle 2F west - Goddess's Tiara
+* Chest in Rippleport port inner building - Duplic Hat
+* Chest in Kol Well - 10x Tombola Ticket
+* Chests in Craggy Cave B2 - Demon Whip (cursed), Kafrizz Scroll, Showy Shield
+* Chest in Quagmire Cave B2 - Mighty Armlet
+* Rimuldar Church rear - 6x Tombola Ticket, Seed of Agility, 3400 gold
+* Dragonlord's Castle B6 chests - Sage's Stone, Dragon Robe
+* Dragonlord's Castle B5 chest - Mini Medal (#66)
+* Damdara Chest - Flame Armour
+* Chest in SE Cantlin equipment shop rear entrance - 5000 gold
+* Chest in Cantlin NE house - Somatic Staff
+* Cantlin W house 2F - 6x Tombola Ticket,
+* Chest at the top of Shrine of Rain - Shimmering Dress
+* Door in Beran, against N wall - Oomph Powder
+* Chest in Shrine North of Beran - Mini Medal (#67)
+* Burrowell E house - Seed of Agility, Mini Medal (#68)
+* Dirkandor Jail - Seed of Strength
+* Dirkandor Castle left cell - Mini Medal (#69)
+* Chests in Faerie Palace - Staff of Rain, Lyre of Ire, Elfin Elixir
+* Zahan rear building - Magic Bikini
+* Shrine East of Slewse - Falcon Blade, Flame Armour
+* Black Chest in Secret Spot #34 E of Slime Island (Start from Western Seabed Storeroom) - Meteorite Bracer
+* Black chests at Isle of the Monarch of Medals - Princess's Robe, Mirror Shield
+* Now that you have Mark of Erdrick, head to Sanctum to get Erdrick's Helm
+Northern Seabed Storeroom
+* Located deep underwater in the ocean west of Midenhall
+* Now we should be able to collect our prizes here.
+* Left Door: 3x Overkilling Machines
+   * Left Red Chests: Headsman's Axe, Mini Medal (#70)
+* East Door: 2x Uberkilling Machines
+   * East Red Chests: Kaboom Scroll, Dragon Dojo Duds
+* Center Door: 2x Overkilling Machines, 1x Uberkilling Machine
+   * Center Black Chests: Wild Side Scroll, Blessed Bikini
+Grave of Galen
+* Now that we have the Ultimate Key we can finish this dungeon.
+* Items
+   * Pots at the Dead End N of the SW stairs - Medicinal Herb, Holy Water
+   * Pot at dead end NE of the entrance - Seed of Strength
+   * Barrel at SE dead end - Plain Clothes
+   * Pot at SE dead end - Magic Water
+* [B2]
+   * S chest - 2000 gold
+   * SW barrels - 2x Chimaera Wing, Leather Hat
+   * Center pots - 86 gold, Seed of Agility
+   * Black Chest in center - Shimmering Dress
+* [B3, take SE stairs down from B2]
+   * NE barrel - Mini Medal (#71)
+   * Barrel at south-center dead end - Seed of Wisdom
+* [B3, take SW stairs down from B2]
+   * Chests at center-left - Kerplunk Dance Scroll, Dancer's Costume
+   * Floor panel before stairs to B4 - 714 gold
+* [B4]
+   * Take the center spiral staircase up and talk to Firstborn Protector here.
+* Enemies
+   * Dancing Flame
+   * Voodoogooder
+   * Skelegon
+   * Chasmonaut
+   * One-Man Army
+Ghost Ship
+* If you had previously run into the Ghost Ship prior to this point, it's now time to clear it.
+   * If you hadn't, you can only find it underwater. You'll likely see a moving purple icon on the minimap before you see the ship itself.
+   * We've confirmed that the Ghost Ship can be found in the "Center Ocean", south of the Fairie Palace. It can also be found in the area around the Lighthouse, or in the Eastern Ocean, south of Leftwyne.
+* The Ghost Ship is a small location. There's a boss at the front of the ship - Octavian
+* This boss was a challenge for me even at this point in the game. 
+   * Center Chest - Pandora's Box
+* Boss: Octavian - drops Ripple of Disruption Scroll
+   * Living Memory #7 after the boss
+   * NW chest - Empress Whip
+   * S pot - Pink Pearl
+   * S barrel - Magic Water
+   * S chest - Corsair's Coat
+* Enemies
+   * Walking Corpse
+   * Goocumber
+   * Cauldrone
+   * Deadnaut
+   * Miasma
+   * Shadow
+Advertisement. Keep scrolling for more
+Faerie Palace
+* After getting all seven Living Memories, return to Record-Keeper (2F, at about 7 o'clock) for Multiheal Scroll
+14. Finale
+Hall of Hargon
+* [1F]
+   * W chest - Choker
+   * E chest - Shield of Shame
+   * NW chest - Demon Spear
+   * NE chest - Wailer's Mail
+   * Interact with the pillar in the N center room for a scene
+* [2F]
+   * E chest - Mini Medal (#72)
+   * S chest - Ring of Clarity
+* [3F]
+* [4F]
+   * Chest - Wasteband
+   * Boss: Atlas
+* [5F]
+   * Center of NE circle - Seed of Luck
+   * Boss: Pazuzu
+   * NW chests - Double-Edged Sword, Mask of Implacability (cursed), Hate Mail (cursed)
+* [6F]
+   * On the floor just to the SE of the staircase heading to 5F - Dieamend
+   * Boss: Belial
+* [7F]
+   * There will be a warp back to the beginning you can use.
+   * Boss: Hargon
+* Enemies
+   * Umbra
+   * Wrecktor
+   * Hargonaut
+   * Dread Dragon
+   * Dragon Zombie
+   * Knight Aberrant
+   * Stone Guardian
+End Game (before post-game)
+* "Travel the world before heading home to Midenhall"
+* There will be scenes at each of the following locations. 'll go in reverse order. If you want, you can go straight to Midenhall for the credits.
+   * Rendarak Shrine
+   * Shrine of Rubiss
+   * Slewse
+   * Mersea
+   * Dirkandor
+   * Burrowell
+   * Zahan
+   * Beran
+   * Dragonlord's Castle
+   * Cantlin
+   * Rippleport
+   * Moonbrooke
+   * Cannock
+   * Midenhall
+* You'll be prompted to save your game.
+15. Post Game
+Faerie Palace
+* Load your save file in order to access the Post Game.
+* Speak with Record-Keeper. This will unlock the Cave of the Dwarves on your map, near Rimuldar.
+* Talk to a Faerie right at the entrance of the Palace. A warp will appear at the rear of Faerie Castle 1F, which takes you to Cloudsgate Citadel
+Advertisement. Keep scrolling for more
+Cloudsgate Citadel
+* Chests - 7x Tombola Ticket, Yggdrasil Dress Coat, Seed of Life
+* Bookshelf, rear room - Metal Slash Scroll (2)
+* Drawers, rear room - Mini Medal (#73)
+Citadel Tower
+* Items
+   * 1F - E chest - Seed of Life
+   * 1F - W chest - Special Medicine
+   * 2F - W chest - Mirror Shield
+   * 3F - E chest - Sage's Elixir
+   * 3F - SW chest - Godbird Robe
+   * 4F - NE chest - Mini Medal (#74)
+   * 4F - SW chest - Destructiball
+   * 5F - Center chest - Xenlon Hair Ring
+* Enemies
+   * Great Keeper
+   * Metal Chimaera
+   * Phoenix
+   * Baramonster
+   * Liquid Metal Slime
+   * Terror Troll
+   * Overkilling Machine
+Xenlon Rewards
+* Xenlon will grant wishes to the player if you defeat him within a certain number of turns
+   * For his first wish, you must beat him in 35 turns
+   * For the second wish, you must beat him in 25 turns
+   * For every subsequent wish, you must beat him in 15 turns
+* Here are the rewards you can choose:
+   * Obtain a Powerful Weapon - Rubiss's Sword
+   * Learn a Damage-Dealing Ability - Critical Claim Scroll (can get multiple)
+   * Learn a Magic-Magnifying Ability - Channel Anger Scroll (can get multiple)
+   * Learn the Secrets of Puff-Puff - Power Puff-Puff Scroll (can get multiple)
+      * Note: For the Achievement/Trophy "Master of Arts", you will need to get two copies of this scroll, as the abilities that the Prince of Midenhall and Peronel learn are distinct from each other.
+   * Play at a New Tombola Stall - New Tombola at Cloudsgate Citadel
+      * Cloudsgate Tombola (cost 3 tickets per spin)
+      * Note that the top prizes at this Tombola stall are even rarer than other Tombola stalls.
+         * Ultimate - Liquid Metal Sword
+         * 1st Class - Liquid Metal Armour
+         * 2nd Class - Liquid Metal Helm
+         * 3rd Class - Liquid Metal Shield
+         * 4th Class - Magic Water
+Cave of the Dwarves
+* You gain access to this place by speaking with Record-Keeper in Faerie Castle
+* [B1]
+   * West chest - Seed of Magic
+   * W pots - Seed of Strength, Chimaera Wing
+   * SE barrel - Seed of Agility
+   * Center Black Chest - Mini Medal (#75)
+   * Take any of the southern stairs down to B2
+* [B2-south]
+   * NW pots - Seed of Defence, Magic Water
+   * N chest - 5x Tombola Ticket
+   * NE barrel - 2x Tombola Ticket
+   * SE barrels - Seed of Wisdom, 24 gold
+   * W chests - 7200 gold, Sword of Ruin (cursed)
+   * Go up the SW stairs on B2 to a secluded room with Magic Water, 244 gold
+* [Return to B1 and take the NE stairs]
+   * N pot - 3x Unsealant
+   * Take the S stairs to a secluded room with Metal Wing Boomerang
+* [Take the NW stairs on B1, then head to the N stairs on B2-west]
+   * Pots - Special Medicine, Seed of Life
+* [Continue to B2-North]
+   * Pot - 198 gold
+   * Take the N stairs
+* [B3]
+   * Talk to the Dwarf for a scene. He'll unlock the Cave of Confusion, accessed from the well to the NW.
+* Items (B3)
+   * SW barrel - Seed of Stamina
+   * NW chest - Fog of War Scroll
+   * NW cabinet - Raging Bull Helm
+   * NW drawer - Elevating Vest
+   * W pots - 16 gold, Boxer Shorts
+   * Chest in Well - Mini Medal (#76)
+Cave of Confusion
+* This is a ~25-room dungeon. Each room is a retread of a location from one of the HD-2D games, including Dragon Quest III.
+* Only one exit from each room will lead to the next. The rest of the false exits will simply take you nowhere.
+* You cannot 'Zoom' or 'Evac' at will. Only certain floors have a Warp that takes you out of the dungeon.
+* [1st room (Passage to Rendarak)]
+   * NW barrel - Seed of Agility
+   * S barrel - Seed of Strength
+   * E barrel - 25 gold
+   * [Fall down near E barrel]
+* [2nd room (Volcanic Grotto)]
+   * Near west ladder - 24 gold
+   * [Go down the west ladder]
+* [3rd room (Dragonlord's Castle B4)]
+   * Near NE stairs - 23 gold
+   * [Go down NE stairs]
+* [4th room (Gwaelin's Gate)]
+   * West chest - Seed of Luck
+   * SW exit - 22 gold
+   * [Exit SW]
+* [5th room (Cave of the Lake)]
+   * N chest - Puff-Puff Scroll (2)
+   * SW chest - Pandora's Box
+   * [Exit SW]
+* [6th room (Wellspring of the Hero)] - Warp on this floor.
+   * S barrel - Seed of Defence
+   * E barrel - 20 gold
+   * N chest - Goddess Shield
+   * [Exit E]
+* [7th Room (Dragonlord's Castle B5)]
+   * W chest - Bazoom Scroll (2)
+   * E chest - Pandora's Box
+   * [Exit E]
+* [8th Room (Galen's Grave)]
+   * S pot - Seed of Magic, 2x Tombola Ticket
+   * S barrels - Mini Medal (#77), Seed of Wisdom
+   * SW chest - 18 gold
+   * [Exit SW]
+* [9th Room (Weeping Isle)]
+   * Near S-center exit - Dog Suit
+   * [Exit S]
+* [10th Room (Quagmire Cave)]
+   * Center Chest - Spooky Aura Scroll (2)
+   * N Chest - Seed of Stamina
+   * NW barrel - 16 gold
+   * [Exit NW]
+* [11th Room (Cave of the Dwarves)]
+   * W chest - Pandora's Box
+   * E Chest - Pandora's Box
+   * Barrel near W stairs - 15 gold
+   * [Exit W]
+* [12th Room (Craggy Cave)]
+   * In center of S room - Mini Medal (#78)
+   * Near SE exit - 14 gold
+   * Center of NE room - Seed of Agility
+   * Center of other NE room - 2x Tombola Ticket
+   * [Exit SE]
+* [13th room (Erdrick's Hollow)] - Warp on this floor.
+   * NW chest - Special Medicine
+   * SW chest - Seed of Defence
+   * SE chest - Pandora's Box
+   * [Exit SE]
+* [14th Room (Dragonlord's Castle)]
+   * NE chest - Pandora's Box
+   * SE shock panel - Meteorite Bracelet
+   * SW chest - Seed of Strength
+   * NW chest - Pandora's Box
+   * Near throne - 12 gold
+   * [Exit Throne]
+* [15th Room (staircase)]
+* [16th Room (Zoma's Citadel B2 from DQ3)]
+   * The arrow-shaped trap tiles change which way your character moves from your normal d-pad inputs. Just remember that, when on these tiles, pressing “up” will always move you in the direction the orange arrow is pointing.
+   * NW chest - Cat Suit
+   * N Chest - Pandora's Box
+   * [Exit N]
+* [17th Room (Baramos's Lair from DQ3)]
+   * Near NW exit - 9 gold
+   * [Exit NW]
+* [18th Room (Staircase)]
+* [19th Room (Bridge from DQ3 - Maw of the Necrogond)]
+* [20th Room (Gaia's Navel B1 from DQ3)] - Warp on this floor.
+   * NW pot - Seed of Luck
+   * SW pot - Mini Medal (#79)
+   * SE pot - Seed of Stamina
+   * S pot near stairs - 6 gold
+   * [Exit S]
+* [21st Room (Gaia's Navel B2 DQ3)]
+   * Center pot - Tombola Ticket
+   * SW pot - Seed of Wisdom
+   * NE pot - 5 gold
+   * [Exit NE]
+* [22nd Room (Gaia’s Navel B3 from DQ3)]
+   * Dead End chest, north path - Hunter's Moon
+   * Other chest - Pandora's Box
+   * [Take statue exit near Pandora's Box]
+* [23rd Room (Kidnapper's Cave from DQ3)]
+   * NE chest - Pandora's Box
+   * NW chest - Mad Cap
+   * Barrel, two rooms left of entrance - Mini Medal (#80)
+   * SE exit - 3 gold
+   * [Exit SE]
+* [24th Room (Path of Promise from DQ3)]
+   * E barrel - Exotoga
+   * Center Pot - Seed of Life
+   * SW pot - 2 gold
+   * [Take SW portal]
+* [25th Room (Dreamer's Tower B1 from DQ3)]
+   * In locked room (use Snoop) - Critical Claim Scroll, Elfin Elixir, Seed of Magic
+   * SE pot - Duplic Hat
+   * SW exit - 1 gold
+* [End]
+   * Gain Sphere of Light
+* Enemies
+   * Hardy Hand
+   * Golden Gloom
+   * Phoenix
+   * Baramonster
+   * Overkilling Machine
+   * Ashdemon
+   * Iron Knight
+* [2nd set]
+   * King Hydra
+   * Steely Statue
+   * Uberkilling Machines
+   * Archbashop
+   * Ashdemon
+   * Iron Knight
+Advertisement. Keep scrolling for more
+Dragonlord's Castle / Erdrick's Sword
+* After gaining Sphere of Light, talk to the Dragonlord's Great-Grandson
+* Head to Swordsmith in Kol's Equipment Shop 2F.
+* Head to Cantlin and talk to Scholar in the West house 2F.
+* Head to Tantegel and speak with the prisoner in the church prison.
+* Head to Craggy Cave and head down the SE stairs to find Orichalcum.
+* Return to Kol's swordsmith. You'll obtain Erdrick's Sword
+* Now, return to the Dragonlord's Great-Grandson and defeat him (he has two phases, just as in DQ1)
+* You'll obtain Erdrick's Supreme Sword and Erdrick's Supreme Shield
+True Ending
+* Defeat Hargon and Malroth once again. This time, the story will continue into an ultimate boss battle. 
+* In the new boss battle, use Erdrick's Supreme Sword as an Item, then defeat the boss.
+* More happens after this that I will not spoil.
+Final Items
+These aren't needed for achievements, but if you are missing some items in your in-game Item List, here are what I believe are the enemy-dropped only items and equipment to collect:
+* Dragon Claws -> Dropped by Dread Dragon
+* Falcon Blade of Ruin -> Dropped by Liquid Metal Slime
+* Gold Circlet -> Dropped by Gold Digger
+* War Drum -> Stolen from Bag O'Laughs, Rockbomb, or Uberkilling Machine. Dropped by Hardy Hand.
+I'm also missing one enemy, in-between Iron Scorpion and Jackanape. I will update this guide as soon as I find him!
