@@ -1,0 +1,446 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+	 IMPORTANT
+	 MAKE A COPY OF THIS DOCUMENT
+
+	The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+	 CLICK HERE TO MAKE A COPY
+
+
+
+
+
+
+
+
+	GUIDE BY	VERSION	LAST UPDATE
+	xenodusk	1.20	Sep 3, 2024
+
+	If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Items		Equipment
+	Characters		Monsters
+	Skills		Tamer Certificates
+	More Tips
+
+=== Achievements ===
+	
+ACHIEVEMENTS			0/43 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	The Beasts of Burden	Earned all achievements.
+FALSE		Gold	Card Collector	Completed your collection.
+FALSE		Silver	Item Collector	Collected all item cards.
+FALSE		Silver	Weapon Collector	Collected all equipment cards.
+FALSE		Silver	Antique Collector	Collected all key item cards.
+FALSE		Silver	Character Fanatic	Collected all character cards.
+FALSE		Silver	Jack-of-All-Trades	Collected all skill cards.
+FALSE		Silver	Master of Monsters	Collected all enemy cards.
+FALSE		Bronze	The Closed-Off Village	Completed the Tale of Departure.
+FALSE		Bronze	Emergence	Completed Chapter 1.
+FALSE		Bronze	Beginnings	Completed Chapter 2.
+FALSE		Bronze	A City Ablaze	Completed Chapter 3.
+FALSE		Bronze	Guiding Light	Completed Chapter 4.
+FALSE		Bronze	The Endwall	Completed Chapter 5.
+FALSE		Bronze	Newterra	Completed Chapter 6.
+FALSE		Gold	Past Is Prologue	Completed Chapter 7.
+FALSE		Bronze	Apprentice Tamer	Received a certificate marking you as an apprentice monster tamer from the wandering merchant.        
+FALSE		Bronze	Rookie Tamer	Received a certificate marking you as a rookie monster tamer from the wandering merchant.	
+FALSE		Bronze	Established Tamer	Received a certificate marking you as an established monster tamer from the wandering merchant.	
+FALSE		Bronze	Skilled Tamer	Received a certificate marking you as a skilled monster tamer from the wandering merchant.	
+FALSE		Bronze	Seasoned Tamer	Received a certificate marking you as a seasoned monster tamer from the wandering merchant.	
+FALSE		Silver	Expert Tamer	Received a certificate marking you as an expert monster tamer from the wandering merchant.	
+FALSE		Silver	Master Tamer	Received a certificate marking you as a master monster tamer from the wandering merchant.	
+FALSE		Silver	Legendary Tamer	Received a certificate marking you as a legendary monster tamer from the wandering merchant.	
+FALSE		Bronze	Filthy Rich!	Obtained more than 50,000G.
+FALSE		Bronze	Peak Performance	Reached MAX LV with one character.
+FALSE		Bronze	Powered Up	Began a game using saved data carried over.
+FALSE		Gold	Forebear Slayer	Defeated the Forebear lurking deep underground.
+FALSE		Bronze	Monstrous Power	Used a monster skill.
+FALSE		Bronze	A Strong Monster	Obtained a 3-star or better monster card.
+FALSE		Silver	A Precious Monster	Obtained a 5-star monster card.
+FALSE		Bronze	Easy Win	Defeated all enemies without taking any damage.
+FALSE		Bronze	Battle Tactics	Struck foes with elements they are weak to thrice in a single battle.
+FALSE		Bronze	Gem-Packed	Saved up the maximum amount of gems.
+FALSE		Bronze	Live and Let Live	Successfully fled a battle.
+FALSE		Bronze	A Memory in Sand	Defeated the Sandprowler Czar sealed within the Sand Ruins.
+FALSE		Bronze	Smeared in Blood	Solved the mystery of the bloodied doll.
+FALSE		Bronze	Dark Warrior	Emerged victorious from battle with the Dark Warrior.
+FALSE		Bronze	Player in the Making	Played at a game parlor for the first time.
+FALSE		Bronze	Rookie Player	Won a round on Simple at the game parlor.
+FALSE		Bronze	Seasoned Player	Won a round on Add Skills at the game parlor.
+FALSE		Bronze	Passionate Player	Won a round on Add Events at the game parlor.
+FALSE		Silver	Master Player	Won a round on Include All at the game parlor.
+
+=== Items ===
+	
+ITEM COLLECTOR	0/32 completed  
+
+✓	Item	How to get it
+FALSE	Salve	Item Shop
+FALSE	Quality Salve	Item Shop
+FALSE	Supreme Salve	Item Shop
+FALSE	Omnisalve	Item Shop
+FALSE	Quality Omnisalve	Item Shop
+FALSE	Antidote	Item Shop
+FALSE	Curative	Item Shop
+FALSE	Defroster	Item Shop
+FALSE	Unsealer	Item Shop
+FALSE	Dispeller	Item Shop
+FALSE	Pepper-Upper	Item Shop
+FALSE	Serum	Item Shop
+FALSE	Panacea	Item Shop
+FALSE	Omnipanacea	Item Shop
+FALSE	Invigorant	Item Shop
+FALSE	Protectorant	Item Shop
+FALSE	Inspirilixir	Item Shop
+FALSE	Supreme Inspirilixir	Chest in Subsurface Ruins - Urbania (among other locations)
+FALSE	Bomb	Item Shop
+FALSE	Soothstone	Item Shop
+FALSE	Large Soothstone	Chest in Subsurface Ruins - Urbania (among other locations)
+FALSE	Oil Pot	Item Shop
+FALSE	Corrosive	Item Shop
+FALSE	Destruct-o-Box	Item Shop
+FALSE	Zapsmoke	Item Shop
+FALSE	Bellweather	Item Shop
+FALSE	Smoke Bomb	Item Shop
+FALSE	Little Gold Nugget	Potential reward after battles
+FALSE	Medium Gold Nugget	Potential reward after battles
+FALSE	Chunky Gold Nugget	Potential reward after battles
+FALSE	Bill of Good Fortune	Item Shop
+FALSE	Bill of Godly Fortune	Item Shop
+
+=== Equipment ===
+	
+WEAPON COLLECTOR	0/55 completed  
+
+✓	Item	How to get it
+FALSE	Guardian's Blades	Default weapon
+FALSE	Steel Blades	Armorer Shop
+FALSE	Mercenary's Blades	Armorer Shop
+FALSE	Hawksblade	Armorer Shop
+FALSE	Flashpoint	Chest in Subsurface Ruins - Cinema
+FALSE	Iron Sword	Default weapon
+FALSE	Mercenary's Sword	Armorer Shop
+FALSE	Mistralblade	Armorer Shop
+FALSE	Evilsbane	Armorer Shop
+FALSE	Dark Honor	Chest in Subsurface Ruins - Urbania (close to the Proto-Gargoyle NPC)
+FALSE	Sacred Staff	Default weapon
+FALSE	Magic Staff	Armorer Shop
+FALSE	Thunderstaff	Armorer Shop
+FALSE	Sage's Staff	Armorer Shop
+FALSE	Godsguide	Chest in Subsurface Ruins B3 (southeast)
+FALSE	Tamer's Whip	Default weapon
+FALSE	Femme Fatale's Whip	Armorer Shop
+FALSE	Dragontwist Whip	Armorer Shop
+FALSE	Shepherd's Lament	Chest in Subsurface Ruins B4 (southeast)
+FALSE	Iron Armor	Default armor
+FALSE	Knight's Armor	Armorer Shop
+FALSE	Frostmail	Armorer Shop
+FALSE	Darkmail	Armorer Shop
+FALSE	Heavensgrace	Obtained during the Bloodied Doll quest (see Other tips)
+FALSE	Simple Breastplate	Default armor
+FALSE	Steel Breastplate	Armorer Shop
+FALSE	Knight's Chainmail	Armorer Shop
+FALSE	Warrior's Mail	Armorer Shop
+FALSE	Wild God's Breastplate	Defeat the Dark Warrior in Snowfield
+FALSE	Traveler's Apparel	Default armor
+FALSE	Adventurer’s Attire	Armorer Shop
+FALSE	Martialist’s Garb	Armorer Shop
+FALSE	Spangle Dancewear	Armorer Shop
+FALSE	Stardust Raiment	Event in Endwall > get a map > go to Snowfield, north from the flowerfield
+FALSE	Ring of Protection	Armorer Shop
+FALSE	Firestay Ring	Armorer Shop
+FALSE	Waterstay Ring	Armorer Shop
+FALSE	Windstay Ring	Armorer Shop
+FALSE	Lightningstay Ring	Armorer Shop
+FALSE	Lightstay Ring	Armorer Shop
+FALSE	Darkstay Ring	Armorer Shop
+FALSE	Poisonstay Ring	Armorer Shop
+FALSE	Numbstay Ring	Armorer Shop
+FALSE	Freezestay Ring	Armorer Shop
+FALSE	Bindstay Ring	Armorer Shop
+FALSE	Cursestay Ring	Armorer Shop
+FALSE	Ring of Life	Armorer Shop
+FALSE	Ring of Compassion	Armorer Shop
+FALSE	Ring of Evasion	Armorer Shop
+FALSE	Gemstone Ring	Armorer Shop
+FALSE	Ring of Bravery	Talk to the Proto-Wererat NPC in Subsurface Ruins B2, south from the 4-way crossroads
+FALSE	Ring of Perseverance	Chest in Newterra
+FALSE	Ring of Sharpness	Chest in Endwall 99F
+FALSE	Ring of Omnipotence	Complete the final monster request from the Wandering Merchant
+FALSE	Evilbane Ring	Obtained after starting a New Game+
+
+=== Characters ===
+	
+CHARACTER FANATIC	0/40 completed  
+
+✓	Character	Note
+Note: This section contains spoilers. For visual reference, please check out my character card album.
+FALSE	Guard	Story progression
+FALSE	Sharp-Dressed Guard	Story progression
+FALSE	L'gol	Story progression
+FALSE	Pulche	Story progression
+FALSE	Tralis	Story progression
+FALSE	Guard's Mother	Story progression
+FALSE	Elderly Man	Story progression
+FALSE	Girl	Story progression
+FALSE	Young Man	Story progression
+FALSE	Old Woman	Story progression
+FALSE	Senator	Story progression
+FALSE	Soldier	NPC in Steelborough
+FALSE	Mysterious Woman	NPC in Steelborough
+FALSE	Man	NPC in Steelborough
+FALSE	Mature Woman	NPC in Steelborough; flipside from Village of Light
+FALSE	Ringmaster	Story progression
+FALSE	Clown	Story progression
+FALSE	Acrobat	Story progression
+FALSE	Burly Boy	Story progression
+FALSE	Mild-mannered Woman	NPC in Desert Circus
+FALSE	Aristocrat	Story progression
+FALSE	Orphan	Story progression
+FALSE	Overheated Man	NPC in City of Flame
+FALSE	Knowledgeable Old Woman	NPC in City of Flame
+FALSE	Wandering Merchant	Complete all of his monster requests
+FALSE	Guru	Story progression
+FALSE	Apothecary	NPC in Village of Light
+FALSE	Amicable Old Man	NPC in Village of Light
+FALSE	Boy in Flower Crown	NPC in Steelborough; flipside from Village of Light
+FALSE	Old Woman	Story progression
+FALSE	Blacksmith	Talk to him once in each city/area where he appears
+FALSE	Item Shop Girl	Talk to her once in each city/area where she appears
+FALSE	Pet Shop Owner	Talk to him once in each city/area where he appears
+FALSE	Innkeeper	Story progression
+FALSE	Game Parlor Reception	Talk to him once in each city/area where he appears
+FALSE	Iron Figure	Story progression
+FALSE	Scarred Monster	Story progression
+FALSE	Fairy	Story progression
+FALSE	Mizar	Story progression
+FALSE	True L'gol	Story progression
+
+=== Monsters ===
+	
+MASTER OF MONSTERS	0/54 completed  
+
+✓	Monster	Location
+For visual reference, please check out my bestiary card album.
+FALSE	Slime	Early game areas (Desert, Mine, etc.)
+FALSE	Venomslime	Wasteland; Lake of Fire
+FALSE	Wasp	Desert; Ruined Edifice
+FALSE	Voltwasp	Sand Ruins; Endwall
+FALSE	Devilwasp	Endwall; Newterra; Subsurface Ruins B4
+FALSE	Wolf	Desert; Wasteland; Snowfield
+FALSE	Garm	Subsurface Ruins B2
+FALSE	Iron Tortoise	Mine B1; Desert (Circus area)
+FALSE	Magma Tortoise	Ruined Edifice F1; Urbania
+FALSE	Ice Tortoise	Snowfield; Endwall
+FALSE	Furball	Mine B1; Desert (Circus area)
+FALSE	Mouthy Furball	Endwall; Urbania
+FALSE	Lesser Troll	Mine B1; Subsurface Ruins B2
+FALSE	Troll	Subsurface Ruins B2
+FALSE	Proto-Troll	Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Centaur	Mine; Sand Ruins; Urbania
+FALSE	Red Fungo	Sand Ruins; Lake of Fire; Urbania
+FALSE	Gold Fungo	Endwall; Subsurface Ruins B2; Urbania
+FALSE	Orc Child	Sand Ruins; Subsurface Ruins B2
+FALSE	Orc Wildling	Endwall; Newterra; Subsurface Ruins B2
+FALSE	Skull Soldier	Sand Ruins; Ruined Edifice
+FALSE	Lost Soul	Ruined Edifice; Urbania
+FALSE	Proto-Skull Soldier	Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Wererat	Wasteland; Ruined Edifice
+FALSE	Proto-Wererat	Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Dryad	Sand Ruins; Newterra; Subsurface Ruins B3
+FALSE	Salamander	Wasteland; Subsurface Ruins B4
+FALSE	Undine	Newterra; Subsurface Ruins B2
+FALSE	Sprite	Subsurface Ruins B3; Subsurface Ruins B4; Urbania
+FALSE	Ghost	Ruined Edifice; Snowfield; Subsurface Ruins B2
+FALSE	Tailtoad	Lake of Fire; Endwall
+FALSE	Darktoad	Newterra; Urbania
+FALSE	Proto-Darktoad	Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Ogre	Wasteland; Lake of Fire; Ruined Edifice; Subsurface Ruins B2
+FALSE	Death Crawler	Ruined Edifice; Urbania
+FALSE	Gargoyle	Ruined Edifice; Subsurface Ruins B2
+FALSE	Living Statue	Urbania
+FALSE	Proto-Gargoyle	Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Snowy Treant	Snowfield; Endwall
+FALSE	Wraith	Story progression
+FALSE	Seastone	Subsurface Ruins B2; Subsurface Ruins B4; Urbania
+FALSE	Yeti	Subsurface Ruins B2
+FALSE	Proto-Yeti	Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Magemoth	Newterra; Urbania; Subsurface Ruins B2
+FALSE	Wyvern	Endwall; Urbania
+FALSE	Aquarock	Wasteland (near the entrance to Snowfield); Endwall; field events (don't roll a 6 when encountering a rock)
+FALSE	Fearock	Wasteland (close to City of Flame); Endwall; field events (don't roll a 6 when encountering a rock)
+FALSE	Fury Aberrant	Subsurface Ruins B2; Subsurface Ruins B3; Urbania
+FALSE	Malice Aberrant	Subsurface Ruins B2; Subsurface Ruins B3; Urbania
+FALSE	The  Forebear	Secret boss after completing the story
+FALSE	Frost Primal	Story progression
+FALSE	Steel Primal	Story progression
+FALSE	Flame Primal	Story progression
+FALSE	Fused Mizar	Story progression
+
+=== Skills ===
+	
+Jack-of-All-Trades		0/61 completed  
+
+✓	Skill	Monster	How or where to get it
+The easiest way to get many of these skills is to buy them in the Roving Market.
+FALSE	Defend	None	Default skill
+FALSE	Slash	None	Default skill
+FALSE	Dreaming Maiden	None	Level up the protagonist
+FALSE	Lightproof	None	Level up the protagonist
+FALSE	Starseek	None	Level up the protagonist
+FALSE	Slice	None	Default skill
+FALSE	Will to Live	None	Level up L'gol
+FALSE	Darkproof	None	Level up L'gol
+FALSE	Revenge	None	Level up L'gol
+FALSE	Deliberate	None	Default skill
+FALSE	Inquisitive	None	Level up Pulche
+FALSE	Doubleproof	None	Level up Pulche
+FALSE	Applied Knowledge	None	Level up Pulche
+FALSE	Whip Strike	None	Default skill
+FALSE	Drain Whip	None	Level up Tralis
+FALSE	Innocence	None	Level up Tralis
+FALSE	Training's Reward	None	Level up Tralis
+FALSE	Poison Sludge	Slime	Pet Shop
+FALSE	Deadly Poison Sludge	Venomslime	Pet Shop
+FALSE	Stab	Wasp	Desert; Ruined Edifice
+FALSE	Electric Stinger	Voltwasp	Pet Shop
+FALSE	Envenoming Stinger	Devilwasp	Pet Shop
+FALSE	Chomp	Wolf	Desert; Wasteland; Snowfield
+FALSE	Dark Breath	Garm	Subsurface Ruins B2
+FALSE	Shell Guard	Iron Tortoise	Pet Shop
+FALSE	Flamebreath	Magma Tortoise	Pet Shop
+FALSE	Freezebreath	Ice Tortoise	Pet Shop
+FALSE	Heal	Furball	Mine B1; Desert (Circus area)
+FALSE	First-Rate Healing	Mouthy Furball	Endwall; Urbania
+FALSE	Intimidate	Lesser Troll	Pet Shop
+FALSE	Rampage	Troll; Proto-Troll	Subsurface Ruins B2; Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Spark Bolt	Centaur	Pet Shop
+FALSE	Absorb	Red Fungo	Pet Shop
+FALSE	Vigor Spore	Gold Fungo	Pet Shop
+FALSE	Orcish Power	Orc Child	Pet Shop
+FALSE	Assault	Orc Wildling	Pet Shop
+FALSE	Frenzy	Skull Soldier;
+Proto-Skull Soldier	Pet Shop
+FALSE	Great Blast	Lost Soul	Pet Shop
+FALSE	Slice	Wererat; Proto-Wererat	Pet Shop
+FALSE	Galestorm	Dryad	Pet Shop
+FALSE	Firestorm	Salamander	Pet Shop
+FALSE	Rain Call	Undine	Pet Shop
+FALSE	Lightning	Sprite	Subsurface Ruins B3; Subsurface Ruins B4; Urbania
+FALSE	Soulstrike	Ghost	Pet Shop
+FALSE	Water Jet	Tailtoad; Proto-Tailtoad	Lake of Fire; Endwall; Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Croak	Darktoad	Pet Shop
+FALSE	Helmsplitter	Ogre	Pet Shop
+FALSE	Drain Life	Death Crawler	Pet Shop
+FALSE	Lightstorm	Gargoyle	Pet Shop
+FALSE	Protect	Living Statue; Proto-Gargoyle	Ruined Edifice; Subsurface Ruins B2; Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Soothing Waters	Snowy Treant	Pet Shop
+FALSE	Charge Spell	Wraith	Pet Shop
+FALSE	Rejuvenate	Seastone	Subsurface Ruins B2; Subsurface Ruins B4; Urbania
+FALSE	Spur On	Yeti; Proto-Yeti	Subsurface Ruins B2; Subsurface Ruins B3; Subsurface Ruins B4
+FALSE	Soothing Flutter	Magemoth	Newterra; Urbania; Subsurface Ruins B2
+FALSE	Tornado Divve	Wyvern	Pet Shop
+FALSE	Frost	Aquarock	Pet Shop
+FALSE	Flatten	Fearock	Pet Shop
+FALSE	Forebear's  Guidance	The Forebear	Postgame boss
+FALSE	Metal Punisher	Steel Primal	Story progression
+FALSE	Flare Punisher	Flame Primal	Story progression
+
+=== Tamer Certificates ===
+	
+Tamer certificates
+Icon	Trophy/Achievement	How to get it
+	Apprentice Tamer	Show a Wolf skill card with a rarity of 2★ (or higher) to the Wandering Merchant.
+Monster location: Desert, Wasteland and Snowfield.
+	Rookie Tamer	Show an Orc Child skill card with a rarity of 2★ (or higher) to the Wandering Merchant.
+Monster location: Sand Ruins and Subsurface Ruins B2.
+	Established Tamer	Show a Venomslime skill card with a rarity of 2★ (or higher) to the Wandering Merchant.
+Monster location: Wasteland and Lake of Fire.
+	Skilled Tamer	Show a Gargoyle skill card with a rarity of 2★ (or higher) to the Wandering Merchant.
+Monster location: Ruined Edifice and Subsurface Ruins B2.
+	Seasoned Tamer	Show an Ice Tortoise skill card with a rarity of 3★ (or higher) to the Wandering Merchant.
+Monster location: Snowfield and Endwall.
+	Expert Tamer	Show a Tailtoad skill card with a rarity of 3★ (or higher) to the Wandering Merchant.
+Monster location: Lake of Fire and Endwall.
+	Master Tamer	Show a Magemoth skill card with a rarity of 3★ (or higher) to the Wandering Merchant.
+Monster location: Newterra, Urbania and Subsurface Ruins B2.
+	Legendary Tamer	Show a Seastone skill card with any rarity to the Wandering Merchant.
+Monster location: Subsurface Ruins B2, Subsurface Ruins B4 and Urbania.
+
+=== More tips ===
+	
+ADDITIONAL TIPS
+Icon	Trophy/Achievement	How to get it
+	Filthy Rich!	I got this naturally by progressing throught the story, but if you reach the end without getting this, though, the late game bosses offer a huge bunch of money which will put you closer to the 50,000G required. You can then save your game, sell all your stuff in a shop (the best equipment sells for a lot of money) and then load your save after getting the achievement.
+
+The encounters on Subsurface Ruins B3 and B4 give a lot of EXP and gold compared to other areas. You can also farm the Dark Knight fight as many times you want for a 1500G reward.
+	Forebear Slayer	After completing the game, reload your last save and go outside the Subsurface Ruins (you need to backtrack to Subsurface Ruins B4 to use a Bellweather).
+
+Once outside, an event will trigger letting you know that something might have happened back at home. Fast travel to the Desert and go to the protagonist's home to encounter this game's secret boss.
+	A Memory in Sand	In order to complete this sidequest, you need to trigger a series of events in the eastern Desert area (the area near the Circus and the Sand Ruins) and inside the Sand Ruins.
+1. Find a chest close to the Sand Ruins, near some mountains in the north, and step on the tile below the chest. This will trigger an event where you will obtain a Tarnished Bangle.
+2. Enter the Sand Ruins. Keep going until you reach Sand Ruins B1. Once in that floor, look for a breakable wall to the east of the stairs and, from there, go north to find a Weathered Stela.
+3. Interact with it and use the Tarnished Bangle to trigger a fight against a Skull Soldier. Once you defeat it, you will complete the Sandprowler Czar sidequest and receive this achievement.
+	Smeared in Blood	Just like the previous achievement, this one involves a series of events in Newterra.
+1. Once you reach the northern side of Newterra, look for a chest with a Supreme Salve in the northwestern corner. Go east from that chest to trigger an event involving 3 Darktoads. 
+2. Defeat the Darktoads and you will receive a Bloodied Doll as a reward.
+3. Go back to the Silent Village (town in the southern side of Newterra).
+4. Take the doll to the Claw-Marked Ruin (the house closest to the entrance). You will trigger an event and receive the Heavensgrace armor as a reward, as well as this achievement for completing the sidequest.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Click here to make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Voice of Cards: The Beasts of Burden".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+ FEATURES 
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you have crossed-out yet, change the filter on the checkbox column to only show the ones with the value "FALSE".
+
+This is not limited to checkboxes. For example, if you want to see which equipment you can buy in Unionville, you should click on the filter icon next to the "Location" column, clear the filter and select "Unionville" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	September 20th, 2022	Official release.
+1.01	July 11th, 2023	Added "Other guides" section.
+1.20	September 3rd, 2024	Added "Index" section. Replaced all the external images with in-document images. Changed the overall design and size of the document to be consistent with my other guides.
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+VOICE OF CARDS: THE ISLE DRAGON ROARS CHECKLIST
+
+VOICE OF CARDS: THE FORSAKEN MAIDEN CHECKLIST
