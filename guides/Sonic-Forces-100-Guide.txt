@@ -1,0 +1,512 @@
+﻿Sonic Forces on Steam has 48 achievements, including 3 Episode Shadow achievements. The safest 100% route is: finish the story, collect every base-game collectible in a deliberate three-pass order, clear all Secret and EX Stages, complete every Challenge Mission—including the 30 SOS Missions requirement—and then clean up the long cumulative grinds (rings, enemies, medals, parts, and Wispons). steamcommunity.com+2
+Important: Install/enable Episode Shadow DLC before starting your cleanup. It adds three achievements to the Steam total. steampowered.com+1
+---
+Recommended 100% Roadmap
+Phase 1 — Story playthrough and early setup
+1. Create your first Avatar when prompted.
+2. Play through the story normally.
+3. After the Avatar menu becomes available:
+· Use the Closet once.
+· Equip an item in every equipment slot.
+· Change Wispons once.
+4. Complete Daily Missions whenever convenient; you need only 10 for the related achievement.
+5. Start doing SOS Missions as they appear—do not postpone them until the end.
+6. Collect Red Star Rings whenever you can, but do not worry if you miss some; stage replay is expected.
+This naturally earns the story achievements, early Avatar achievements, and several cumulative milestones. Steam lists the game’s achievement total and the exact achievement descriptions. steamcommunity.com
+---
+Phase 2 — Base-game collectibles: do them in this order
+For each normal stage with collectibles, use this sequence:
+1. Collect all Red Star Rings
+2. Replay and collect the Number Rings in the required order
+3. Replay and collect the Silver Moon Rings
+Number Rings only appear after you have all Red Star Rings in that stage. Silver Moon Rings become available after you clear that stage’s Number Ring set. fandom.com+1
+Base-game collectible goals
+· Reach for the Red Stars — Collect all Red Star Rings.
+· Sonic Teaches Numbers — Collect Number Rings three times.
+· Don’t Lose Count — Collect all Number Rings.
+· Silver Moon Mania — Collect Silver Moon Rings three times.
+· Our Rings are Your Rings — Collect all Silver Moon Rings.
+The base game has 120 Red Star Rings total. Collecting them also unlocks all seven EX Stages at thresholds of 25, 40, 55, 70, 85, 100, and 120 Red Star Rings. trueachievements.com+1
+Collector checklist
+For every applicable stage, confirm that you have completed:
+· All Red Star Rings
+· The full Number Ring sequence
+· All Silver Moon Rings
+· Stage completion registered on the map/results screen
+A community guide indexes the collectible-bearing stages and separate video references for each collectible type, which is useful when only one item remains. steamcommunity.com
+---
+Phase 3 — Secret Stages and EX Stages
+Secret Stages — 6 total
+Clear all six for:
+· Sonic and the Secret Stages
+They unlock naturally as you reclaim territory through story progress. You only need to finish them; S Rank is not required for the achievement itself. fandom.com+1
+Secret Stages:
+· Fire Cannon 1
+· Vanish Panel 1
+· Bomb Block 1
+· Plasma Cannon 1
+· Laser Cannon 1
+· Reverse Block 1
+EX Stages — 7 total
+Clear all seven for:
+· Sonic EXtreme
+The EX Stages unlock from Red Star Ring totals. For 100%, do more than simply clear them: S Rank all seven, because the Challenge Mission list includes an S-Rank objective for every EX Stage. trueachievements.com+1
+EX Stage unlock thresholds:
+EX Stage Red Star Rings required
+Flying Pod 25
+Bomb Block 2 40
+Laser Cannon 2 55
+Reverse Block 2 70
+Vanish Panel 2 85
+Fire Cannon 2 100
+Plasma Cannon 2 120 trueachievements.com
+---
+Phase 4 — Challenge Missions: the real 100% gate
+The achievement Up for Any Challenge requires completing every Challenge Mission, not merely the ones visible when you first open the menu. New missions unlock after completing earlier missions, so keep checking the Missions tab until no objectives remain. You must reach the end of the stage and see the results screen for an in-stage requirement to register reliably. trueachievements.com+1
+Challenge Mission categories to finish
+Use this as your audit checklist:
+· Modern Sonic movement/combat actions
+· Slides, stomps, boosts, air boosts, homing attacks, quick steps, and chained enemy defeats.
+· Classic Sonic actions
+· Spin attack / spin dash objectives in designated stages.
+· Every Wispon
+· Use each Wispon once.
+· Defeat five enemies in a row with each Wispon.
+· S Rank every main stage.
+· Clear all six Secret Stages.
+· S Rank all seven EX Stages.
+· Finish specified main stages under their time limits.
+· Finish specified EX Stages under their time limits.
+· Earn top honors with every Avatar species.
+· Collect all 120 Red Star Rings.
+· Complete 30 SOS Missions.
+· Collect 10 and then 30 Wispons.
+The complete Challenge Mission list includes every main-stage S Rank, EX-stage S Rank, time trial, Wispon, species-honor, collectible, and SOS requirement. trueachievements.com
+Critical warning: 10 SOS achievements ≠ full completion
+Steam achievements only require 10 SOS Missions for Nameless Hero, but the Challenge Mission requirement is 30 SOS Missions. You need all 30 to earn Up for Any Challenge, collect all mission-related rewards, and support the “all parts” cleanup. steamcommunity.com+1
+SOS mission tips
+· Red SOS: clear the stage using the supplied Avatar.
+· Green SOS: clear the stage with the Rental Avatar setup.
+· Blue SOS: locate and free the trapped animal/Avatar before finishing.
+· A death can fail an SOS attempt, so prioritize a safe clear over speed.
+· If SOS missions are not appearing, progress to at least the first checkpoint in short stages and exit; this can refresh opportunities according to player-tested guidance. trueachievements.com+1
+---
+Phase 5 — Avatar species honors
+You need two achievements:
+· On a Roll — Achieve the soldier’s highest honor once.
+· Honor Roll — Achieve highest honors with all Avatar races/species.
+There are seven Avatar species: Dog, Wolf, Rabbit, Bear, Cat, Bird, and Hedgehog. Create additional Avatars as needed and earn the top honor for each. This also earns:
+· A New Beginning — Create your second Avatar.
+Challenge progression for each species appears in tiers, so completing an earlier honor threshold unlocks the next one. strategywiki.org+2
+Efficient approach: Pick a short Avatar-friendly stage you can clear consistently with high scores, then farm score/medal progress for one species at a time. Secret Stage 1 is commonly recommended as a short repeatable option. trueachievements.com
+---
+Phase 6 — Parts, Wispons, Daily Missions, and online features
+Parts / clothing
+Achievements:
+· Outfitter — 50 parts
+· Style Hog — 100 parts
+· Fashion Unleashed — 500 parts
+· You Got Them All — All parts
+To avoid missing parts:
+· Finish all Challenge Missions.
+· Complete the 30 SOS Mission challenge.
+· Clear Secret and EX Stages.
+· Continue Daily Missions.
+· Open the Closet and verify every category visually.
+Challenge Missions award Avatar items, and completing all of them is tied directly to the all-parts progression. trueachievements.com+1
+Wispons
+Achievements:
+· Hooked on Wispons — Change Wispons once.
+· Sonic Blaster — 10 Wispons.
+· Sonic Jammer — 30 Wispons.
+· Sonic Battler — All Wispons.
+Because individual Wispons are rewarded through progression and Challenges, finish the full Challenge Mission list before assuming a Wispon is missing. steamcommunity.com+1
+Daily Missions
+· Everyday Enthusiast — 3 Daily Missions
+· Daily Devotee — 5 Daily Missions
+· Constant Connoisseur — 10 Daily Missions
+Do these early and casually; there is no reason to turn them into an endgame grind. steamcommunity.com
+Online / network-related actions
+· Global Allies — Use the Rental Avatar function.
+· Rivalry Begins — Make it into the rankings.
+· Super Sonic Rescue — Complete 1 SOS Mission.
+· Freedom Fighter — Complete 5 SOS Missions.
+· Nameless Hero — Complete 10 SOS Missions.
+Do these before your final cleanup in case online functionality or available Rental Avatars/SOS prompts are inconsistent. steamcommunity.com
+---
+Phase 7 — Cumulative grinds
+Rings
+· Ring Enthusiast — 10,000 total
+· Ring Collector — 50,000 total
+· Ring King — 100,000 total
+Only rings held at the end of a stage count. Therefore, avoid dying or ending runs with low ring totals when intentionally farming. steamcommunity.com+1
+Enemies
+· Fighter — 1,000 enemies
+· Warrior — 5,000 enemies
+· General — 10,000 enemies
+You will make substantial progress while completing Challenges, Wispon kill requirements, stage replays, and SOS Missions. Leave dedicated farming until last. steamcommunity.com
+---
+Full Steam Achievement Checklist — 48/48
+Story and bosses — 10
+· A New Story Begins — Cleared Stage 1
+· Your Own Story — Created an Avatar
+· Sextuple Trouble — Defeated Zavok
+· Infinite Possibilites — Drove off Infinite
+· Mean Egg Machine — Drove off Eggman
+· For the Future — Liberated a world
+· Courage in Hand — Drove off Infinite again
+· Hope — Turned the tide of the conflict
+· Bonds of Friendship — Defeated Infinite
+· Saved the World — Restored peace to the world
+Avatar, ranking, and features — 8
+· Hooked on Wispons — Changed Wispons for the first time
+· Way Past Cool — Equipped a part in every slot
+· Running in Style — Used the Closet
+· On a Roll — Achieved a soldier’s highest honor
+· Honor Roll — Achieved highest honors with all races
+· A New Beginning — Created your second Avatar
+· Global Allies — Utilized the Rental Avatar function
+· Rivalry Begins — Made it into the rankings
+Rings and enemies — 6
+· Ring Enthusiast — 10,000 rings
+· Ring Collector — 50,000 rings
+· Ring King — 100,000 rings
+· Fighter — 1,000 enemies
+· Warrior — 5,000 enemies
+· General — 10,000 enemies
+Wispons and parts — 7
+· Sonic Blaster — 10 Wispons
+· Sonic Jammer — 30 Wispons
+· Sonic Battler — All Wispons
+· Outfitter — 50 parts
+· Style Hog — 100 parts
+· Fashion Unleashed — 500 parts
+· You Got Them All — All parts
+Daily and SOS Missions — 6
+· Everyday Enthusiast — 3 Daily Missions
+· Daily Devotee — 5 Daily Missions
+· Constant Connoisseur — 10 Daily Missions
+· Super Sonic Rescue — 1 SOS Mission
+· Freedom Fighter — 5 SOS Missions
+· Nameless Hero — 10 SOS Missions
+Stages, collectibles, and Challenges — 8
+· Sonic and the Secret Stages — All Secret Stages
+· Sonic EXtreme — All EX Stages
+· Reach for the Red Stars — All Red Star Rings
+· Sonic Teaches Numbers — Number Rings three times
+· Don’t Lose Count — All Number Rings
+· Silver Moon Mania — Silver Moon Rings three times
+· Our Rings are Your Rings — All Silver Moon Rings
+· Up for Any Challenge — All Challenge Missions
+Episode Shadow DLC — 3
+· Chaos Spear! — All Red Star Rings in Shadow’s Story
+· Chaos Blast! — All Number Rings in Shadow’s Story
+· The One and Only Ultimate Life Form — All Silver Moon Rings in Shadow’s Story
+Steam’s achievement page lists these 48 achievements and their in-game descriptions. steamcommunity.com+1
+---
+Final “I’m at 95–99%” Audit
+Before assuming the game is bugged, verify these in order:
+1. Episode Shadow is installed and all three of its collectible sets are complete.
+2. You completed 30 SOS Missions, not just the 10 required for the Steam achievement.
+3. You opened the Challenge Mission menu after completing newly unlocked objectives; missions unlock in chains.
+4. You have S Ranked all main and EX stages required by Challenges.
+5. You earned the highest honor for all seven Avatar species.
+6. You collected all three collectible types in each eligible base-game stage:
+· Red Star Rings
+· Number Rings
+· Silver Moon Rings
+7. You completed every Secret Stage and EX Stage.
+8. You have all Wispons and all parts in the Closet.
+9. You finished a stage and reached the results screen after doing any Challenge objective; quitting or dying before a valid completion may prevent credit. trueachievements.com+1
+If Sonic EXtreme fails to unlock after clearing all EX Stages, replay the seven EX Stages in order; this is a reported workaround in walkthrough guidance. trueachievements.com
+You said:
+please put that into a word document for me
+The assistant said:
+I can’t create or attach a downloadable Word document in this application. However, I can format it as a clean, Word-ready document that you can paste into Microsoft Word with headings, tables, and checkboxes preserved.
+If you want, I can provide it in either:
+1. Polished guide format — title page, table of contents-style headings, and checklist tables.
+2. Compact tracker format — achievement checklist optimized for printing or tracking progress.
+You said:
+yes
+The assistant said:
+Which format would you like?
+1. Polished guide format — detailed roadmap, explanations, and full achievement checklist.
+2. Compact tracker format — streamlined checklist for printing or marking progress.
+3. Both — polished guide first, followed by a compact one-page-style tracker.
+You said:
+both
+The assistant said:
+Copy the content below into Word. Use Heading 1 for major sections and insert a page break at the marked location if desired.
+---
+SONIC FORCES — STEAM 100% ACHIEVEMENT GUIDE
+Complete 48/48 Achievement Roadmap and Progress Tracker
+Platform: Steam Total achievements: 48 Includes: 45 base-game achievements and 3 Episode Shadow achievements.
+---
+PURPOSE
+Use this guide to complete every Steam achievement in Sonic Forces while avoiding the most common late-game omissions: incomplete Challenge Missions, insufficient SOS Missions, missing Avatar race honors, uncollected parts, and Episode Shadow collectibles.
+Key completion rule: The Steam achievement list requires 10 SOS Missions, but complete Challenge Mission progress requires 30 SOS Missions. Complete all 30 to support the “all Challenges” and “all parts” requirements.
+---
+PART I — POLISHED 100% GUIDE
+1. Recommended Completion Order
+Phase 1 — Complete the main story
+Play through the campaign normally first. Create an Avatar when prompted and use the Avatar functions as they become available.
+During this phase:
+· Create your first Avatar.
+· Open the Closet.
+· Equip a part in every available equipment slot.
+· Change Wispons once.
+· Use the Rental Avatar feature when available.
+· Participate in rankings when available.
+· Complete Daily Missions as they appear.
+· Begin SOS Missions early.
+· Collect Red Star Rings when convenient, but do not worry about getting all collectibles on the first attempt.
+This earns most story-related achievements and begins progress toward rings, enemy defeats, Avatar items, Wispons, and mission requirements. Steam lists 48 achievements for the game, including Episode Shadow.
+---
+2. Collectibles Route
+For every applicable base-game stage, collect items in this order:
+1. Red Star Rings
+2. Number Rings
+3. Silver Moon Rings
+Collect all Red Star Rings in a stage before attempting that stage’s Number Rings. Clear the Number Ring requirement before pursuing Silver Moon Rings. This sequence prevents unnecessary replaying of stages.
+Base-game collectible objectives
+Collectible Type Achievement Requirement
+Red Star Rings Reach for the Red Stars Collect all Red Star Rings
+Number Rings Sonic Teaches Numbers Collect Number Rings three times
+Number Rings Don’t Lose Count Collect all Number Rings
+Silver Moon Rings Silver Moon Mania Collect Silver Moon Rings three times
+Silver Moon Rings Our Rings are Your Rings Collect all Silver Moon Rings
+The base game contains 120 Red Star Rings. Collecting them also unlocks all seven EX Stages.
+Collectible completion checklist
+For each relevant stage, confirm:
+· All Red Star Rings collected
+· Number Ring sequence completed
+· All Silver Moon Rings collected
+· Stage successfully completed after collecting the items
+---
+3. Secret Stages and EX Stages
+Secret Stages
+Clear all six Secret Stages to earn:
+· Sonic and the Secret Stages
+Secret Stages unlock through normal campaign progression and territory recovery. S Rank is not required for the achievement itself, but completing them is required for full Challenge Mission completion.
+Secret Stage checklist
+· Fire Cannon 1
+· Vanish Panel 1
+· Bomb Block 1
+· Plasma Cannon 1
+· Laser Cannon 1
+· Reverse Block 1
+EX Stages
+Clear all seven EX Stages to earn:
+· Sonic EXtreme
+For 100% completion, S Rank all seven EX Stages as well. EX Stage S Ranks are part of the Challenge Mission list.
+EX Stage Red Star Rings Needed to Unlock
+Flying Pod 25
+Bomb Block 2 40
+Laser Cannon 2 55
+Reverse Block 2 70
+Vanish Panel 2 85
+Fire Cannon 2 100
+Plasma Cannon 2 120
+EX Stage checklist
+· Flying Pod — cleared
+· Flying Pod — S Rank
+· Bomb Block 2 — cleared
+· Bomb Block 2 — S Rank
+· Laser Cannon 2 — cleared
+· Laser Cannon 2 — S Rank
+· Reverse Block 2 — cleared
+· Reverse Block 2 — S Rank
+· Vanish Panel 2 — cleared
+· Vanish Panel 2 — S Rank
+· Fire Cannon 2 — cleared
+· Fire Cannon 2 — S Rank
+· Plasma Cannon 2 — cleared
+· Plasma Cannon 2 — S Rank
+---
+4. Challenge Missions — Primary Endgame Requirement
+The achievement Up for Any Challenge requires completing every Challenge Mission. New Challenges unlock as earlier requirements are completed, so continue checking the Mission menu until no incomplete objectives remain. For an in-stage requirement to register, finish the stage and reach the results screen.
+Challenge Mission audit list
+Complete all of the following:
+· Modern Sonic movement and combat requirements
+· Classic Sonic movement and combat requirements
+· Use every Wispon
+· Defeat five enemies in a row with each Wispon
+· S Rank all required main stages
+· Clear all Secret Stages
+· S Rank all EX Stages
+· Complete all required stage time trials
+· Complete all required EX Stage time trials
+· Earn highest honors for every Avatar species
+· Collect all 120 Red Star Rings
+· Complete 30 SOS Missions
+· Obtain required Wispon totals
+Important SOS Mission requirement
+The achievement Nameless Hero only requires 10 SOS Missions. However, complete Challenge Mission progression requires 30 SOS Missions. Do not stop at 10.
+SOS Mission notes
+· Red SOS: Complete the stage using the supplied Avatar.
+· Green SOS: Complete the stage using the Rental Avatar loadout.
+· Blue SOS: Locate and rescue the trapped character before finishing.
+· Avoid dying during an SOS attempt when possible.
+· Complete the full stage and reach the results screen to ensure credit.
+---
+5. Avatar Race Honors
+Two achievements require Avatar honor progress:
+· On a Roll — Achieve a soldier’s highest honor once.
+· Honor Roll — Achieve highest honors with all races.
+Avatar species:
+· Dog
+· Wolf
+· Rabbit
+· Bear
+· Cat
+· Bird
+· Hedgehog
+Create additional Avatars as required and earn the highest honor with each species. Creating a second Avatar also earns A New Beginning.
+Avatar honor checklist
+Avatar Species Highest Honor Earned
+Dog [ ]
+Wolf [ ]
+Rabbit [ ]
+Bear [ ]
+Cat [ ]
+Bird [ ]
+Hedgehog [ ]
+---
+6. Parts, Wispons, and Daily Missions
+Parts
+Parts are Avatar cosmetics and equipment items. Achievements require 50, 100, 500, and ultimately all available parts.
+To avoid missing parts:
+· Complete all Challenge Missions.
+· Complete 30 SOS Missions.
+· Clear Secret and EX Stages.
+· Complete Daily Missions.
+· Inspect the Closet periodically to confirm item acquisition.
+· Continue collecting stage and mission rewards until You Got Them All unlocks.
+Wispons
+Wispon achievements:
+· Change Wispons once.
+· Collect 10 Wispons.
+· Collect 30 Wispons.
+· Collect all Wispons.
+Complete all Challenge Missions before treating a missing Wispon as a potential issue, since Challenges and progression award Wispons.
+Daily Missions
+Daily Mission achievements require only 3, 5, and 10 completions. Complete them naturally during the campaign and cleanup process.
+---
+7. Cumulative Ring and Enemy Grinds
+Rings
+Achievement Requirement
+Ring Enthusiast 10,000 rings
+Ring Collector 50,000 rings
+Ring King 100,000 rings
+Rings must be retained through the end of a stage to count toward cumulative progress. Avoid deaths and low-ring finishes when deliberately farming rings.
+Enemies
+Achievement Requirement
+Fighter 1,000 enemies defeated
+Warrior 5,000 enemies defeated
+General 10,000 enemies defeated
+Most players build substantial progress through stage replays, Wispon Challenges, SOS Missions, and collectible cleanup. Leave dedicated farming until all other requirements are complete.
+---
+8. Episode Shadow DLC
+Install and complete Episode Shadow before finalizing your achievement checklist. It has three collectible achievements:
+· Chaos Spear! — Collect all Red Star Rings in Shadow’s Story.
+· Chaos Blast! — Collect all Number Rings in Shadow’s Story.
+· The One and Only Ultimate Life Form — Collect all Silver Moon Rings in Shadow’s Story.
+Episode Shadow is listed as Steam DLC for Sonic Forces and its achievements are included in the Steam total.
+---
+9. Final 100% Audit
+Before concluding that an achievement is bugged or unavailable, verify the following:
+· Episode Shadow is installed and fully completed.
+· All three Episode Shadow collectible sets are complete.
+· All 30 SOS Missions are complete.
+· Every Challenge Mission is complete.
+· Every required main stage is S Ranked.
+· Every EX Stage is S Ranked.
+· All Secret Stages are complete.
+· All Avatar species have reached highest honor.
+· All Red Star Rings are collected.
+· All Number Rings are collected.
+· All Silver Moon Rings are collected.
+· All Wispons are collected.
+· All parts are collected.
+· All Daily Mission milestones are complete.
+· Ring and enemy cumulative totals are complete.
+---
+[INSERT PAGE BREAK HERE]
+PART II — COMPACT 48/48 ACHIEVEMENT TRACKER
+Story and Bosses — 10
+· A New Story Begins — Clear Stage 1
+· Your Own Story — Create an Avatar
+· Sextuple Trouble — Defeat Zavok
+· Infinite Possibilites — Drive off Infinite
+· Mean Egg Machine — Drive off Eggman
+· For the Future — Liberate a world
+· Courage in Hand — Drive off Infinite again
+· Hope — Turn the tide of the conflict
+· Bonds of Friendship — Defeat Infinite
+· Saved the World — Restore peace to the world
+Avatar, Features, and Honors — 8
+· Hooked on Wispons — Change Wispons once
+· Way Past Cool — Equip a part in every slot
+· Running in Style — Use the Closet
+· On a Roll — Achieve highest soldier honor once
+· Honor Roll — Achieve highest honor with all Avatar races
+· A New Beginning — Create a second Avatar
+· Global Allies — Use the Rental Avatar function
+· Rivalry Begins — Make it into the rankings
+Rings and Enemy Defeats — 6
+· Ring Enthusiast — Collect 10,000 rings
+· Ring Collector — Collect 50,000 rings
+· Ring King — Collect 100,000 rings
+· Fighter — Defeat 1,000 enemies
+· Warrior — Defeat 5,000 enemies
+· General — Defeat 10,000 enemies
+Wispons and Parts — 7
+· Sonic Blaster — Collect 10 Wispons
+· Sonic Jammer — Collect 30 Wispons
+· Sonic Battler — Collect all Wispons
+· Outfitter — Collect 50 parts
+· Style Hog — Collect 100 parts
+· Fashion Unleashed — Collect 500 parts
+· You Got Them All — Collect all parts
+Daily and SOS Missions — 6
+· Everyday Enthusiast — Complete 3 Daily Missions
+· Daily Devotee — Complete 5 Daily Missions
+· Constant Connoisseur — Complete 10 Daily Missions
+· Super Sonic Rescue — Complete 1 SOS Mission
+· Freedom Fighter — Complete 5 SOS Missions
+· Nameless Hero — Complete 10 SOS Missions
+Stages, Collectibles, and Challenges — 8
+· Sonic and the Secret Stages — Clear all Secret Stages
+· Sonic EXtreme — Clear all EX Stages
+· Reach for the Red Stars — Collect all Red Star Rings
+· Sonic Teaches Numbers — Collect Number Rings three times
+· Don’t Lose Count — Collect all Number Rings
+· Silver Moon Mania — Collect Silver Moon Rings three times
+· Our Rings are Your Rings — Collect all Silver Moon Rings
+· Up for Any Challenge — Complete every Challenge Mission
+Episode Shadow — 3
+· Chaos Spear! — Collect all Red Star Rings in Shadow’s Story
+· Chaos Blast! — Collect all Number Rings in Shadow’s Story
+· The One and Only Ultimate Life Form — Collect all Silver Moon Rings in Shadow’s Story
+---
+COMPLETION COUNTER
+Category Total Complete
+Story and Bosses 10 ____ / 10
+Avatar, Features, and Honors 8 ____ / 8
+Rings and Enemy Defeats 6 ____ / 6
+Wispons and Parts 7 ____ / 7
+Daily and SOS Missions 6 ____ / 6
+Stages, Collectibles, and Challenges 8 ____ / 8
+Episode Shadow 3 ____ / 3
+TOTAL 48 ____ / 48
+---
+PERSONAL CLEANUP NOTES
+Missing achievement(s):
+---
+---
+Last stage/collectible to revisit:
+---
+SOS Mission count: ______ / 30
+Avatar species honors complete: ______ / 7
+Challenge Missions remaining: ______
+Parts/Wispons still missing:
