@@ -1,0 +1,570 @@
+﻿https://www.playstationtrophies.org/game/final-fantasy-x-hd/guide/
+Section 01. Overview
+* Estimated Trophy Difficulty: 7/10 (Platinum Difficulty Rating)
+* Offline Trophies: 34 (20   8   5   1  )
+* Online Trophies: 0
+* Approximate time to   : 90 - 120 Hours
+* Minimum Number of Playthroughs Needed: 1
+* Number of Missable Trophies: 1 - Master Linguist   
+* Glitched Trophies: None
+* Does difficulty affect trophies: N/A
+* Do cheat codes disable trophies: N/A
+
+
+Section 02. Introduction
+
+Before we begin, this guide is based off the Japanese version of the game. However, this is an HD release of a game with an abundance of information for an English version. If there are changes in names from the PS2 version we would appreciate the feedback to ensure 100% accuracy.
+
+Final Fantasy X HD is one half of the X/X-2 HD Remaster of games released over a decade ago on the PS2. They're both HD Remasters of the International Version of the game, which means there may be changes in the game from how you remember it; this is because there were small tweaks in in the game aside from the extra content.
+
+When going for this Platinum you should take note of the one missable trophy. It requires you to collect all 26 Al Bhed Primers and if you miss one of the ones that can be missed, you'll have to restart the entire game. Take note that some can be missed and obtained later, but it's best to earn them at the earliest possible moment.
+
+Section 2.1 - Important Links
+Split Infinity's Walkthrough
+Cloister of Trials Guide
+Monster Arena / Stat Building Guide
+Celestial Weapons Guide
+Dark Aeons / Penance Guide
+Yojimbo FAQ
+Blitzball FAQ
+
+
+Section 03. Walkthrough
+
+When you start and play the game you'll notice that it is very linear. You'll need to take notice of the Al Bhed Primers as they appear immediately at the beginning of the game and you should always obtain them immediately. You should also make a note to find the Destruction Sphere item in every Temple as that's a requirement to earn Anima. As you continue through the game, it opens up a bit when you reach the Calm Lands and then completely opens up when you gain the Airship. Once you have the Airship you'll be able to return to previous areas, but be warned that some places now have Dark Aeons guarding them and things you may have originally missed will now be blocked until you defeat the Dark Aeon.
+
+Items/Trophies Blocked by Dark Aeons
+Besaid Village
+Jecht Sphere (Messenger from the Past)
+Al Bhed Primer 02 (Master Linguist)
+Besaid Temple (Feel the Pain)
+Valefor's Second Overdrive (Not trophy-related, but useful)
+
+Lake Macalania
+Macalania Temple (Feel the Pain)
+
+Yunalesca's Lair
+Sun Sigil (Not trophy-related, used to power up Tidus's Celestial Weapon)
+Once you've gained the Airship, you are near the end of the game. You can go ahead and beat the game or instead explore the side content to earn trophies before you finish the game. Whether you clear the game first or not doesn't matter as this is the time when all side events are possible.
+
+When you've beaten the game, you should take the time to watch the Eternal Calm video for its trophy. You do this by choosing it from the main menu when you first boot up the game. The first option is the game while the second option is a roughly 15 minute video of what happens in-between X and X-2. Go ahead and watch the video for your first trophy; you have to let it run all the way through otherwise you won't get credit.
+
+Story Related Trophies
+  The Right Thing
+  All Together
+  Heartstrings
+    Overcoming the Past
+    The Destination of Hatred
+    The Eternal Calm
+
+Section 3.1 - Sphere Grid Type
+
+When starting a brand new game, the game asks you what Sphere Grid type you would like to use; you can choose Standard or Expert. The differences between the two grids is that the Standard is how most people probably remember the game and was the only option before the International Version. It has characters following a path that gives them specific stat boosts and abilities that can later be left by using Key Spheres.
+
+The Expert Grid is a smaller and more open grid where everyone starts in the same location, but the player gets to choose how the characters can grow. This grid allows for characters to learn abilities from what would be another characters path much earlier and doesn't require as many Key Spheres. Both have their strengths and weaknesses, but the deciding factor should be how familiar you are with the game. If you're not familiar with the game or the bosses I recommend using the Standard Grid, where if you are very familiar with the game you should use the Expert Grid.
+
+
+Section 3.2 - End Game Method
+
+
+When you reach the end of the game you'll still have trophies to do; the big three are defeating the two Super Bosses (Nemesis and Penance), and maximizing the Sphere Grid for your party, on top of whatever else you need to accomplish. While there's no wrong way to go about this, there are two possible ways to perform this step; one is by powering up your party and having them perform what's required, the other is by building Yojimbo and having him do all the work. There is one warning you should take heed of; there is a trophy for hitting an enemy for 99999 damage. Zanmato is not damage based, and so you would have to build a magic or strength stat to perform that at the least.
+
+While there's no real difference in the end result or time spent, the method at which you go about it differs greatly. The Yojimbo method requires you to buy his trust and pay him sufficiently to where he'll regularly use his Zanmato attack which can destroy any enemy in one hit. This does make the fights a lot shorter, but at the same time getting him to that level requires massive amounts of gil. The other method requires building your party's stats properly and equipping them with proper gear so they'll be able to function and defeat whatever enemy they come across.
+
+Regardless of what method you choose, you'll have to fill up the Sphere Grid for all party members as well. If you rely on Yojimbo too much, your party members may not have enough kills to utilize the Don Tonberry Sphere Level trick. However, at the same time you won't have to grind the various stat spheres and can just overload on a simple stat type that's easy to obtain. While there's no guaranteed best method, it's best to choose which one you want to follow. Both have their pros and cons, but you should follow what you want. If you do not use the Yojimbo method, I would advise using a team of Tidus, Wakka, and Rikku as they have the best Overdrives in the game.
+
+Outside of building towards the end game, you should go ahead and finish off any trophies you may have skipped in the main game; collecting Jecht Spheres, Al Bhed Primers, Bribing Enemies, Stealing with Rikku, and any others you haven't completed. The game is very open ended with its trophies, just be sure you get the Al Bhed Primers as it's the only time missable trophy.
+
+Trophies Earned
+  Speaking in Tongues
+  Teamwork!
+  A Talent for Acquisition
+  Show Off!
+  Striker
+  Chocobo License
+  Lightning Dancer
+  It's All About the Money
+  Feel the Pain
+  Delta Attack!
+  Theater Enthusiast
+  Chocobo Rider
+  Power Strike
+  Under the Table
+  Messenger from the Past
+  Megastrike
+  Chocobo Master
+  Sphere Master
+  Blitzball Master
+  Learning!
+  Summon Master
+  Weapon Master
+  A Journey's Catalyst
+  Master Linguist (Missable)
+  Perfect Sphere Master
+  Perseverance
+  Overcoming the Nemesis
+  Completion
+[PST Would Like To Thank Kheapathic for this Roadmap]
+FINAL FANTASY X HD TROPHY GUIDE
+ Printable Guide 
+
+Show completed trophies
+Show secret trophies
+34 trophies (    1     5     8     20     3  )
+   *      * Completion
+   *  
+   *      * Obtain all available trophies
+   *  (39)
+   * It's the Platinum trophy and as the description says, obtain all other trophies to earn this one.
+   *      * Speaking in Tongues
+   *  
+   *      * Find 1 Al Bhed Primer
+   *  (6)
+   * There are 26 Al Bhed Primers throughout Spira; some are missable and some aren't. Simply find one and you'll earn this trophy. The first primer is obtainable on the Al Bhed ship at the start of the game.
+
+See Master Linguist for a complete list.
+   *      * Teamwork!
+   *  
+   *      * Win a blitzball match
+   *  (12)
+   * You will have to play at least 17 Blitzball matches to earn the Platinum, and will be required to win a majority of them. Simply win one Blitzball match to earn this trophy. This trophy can be earned by winning the storyline game at Luca Stadium.
+
+See Blitzball Master for details about playing.
+   *      * The Right Thing
+   *  
+   *      * Clear the Besaid Cloister of Trials
+   *  (1)
+   * This trophy is storyline-related and cannot be missed. Near the start of the game you'll find yourself going through the Besaid Cloister of Trials. Upon making it through the trials you'll earn this trophy.
+
+You'll have to earn the item via the Destruction Sphere in this Cloister of Trials to earn Anima and the Feel the Pain trophy. Failing to do so before earning the Airship will result in Besaid Temple being blocked by Dark Valefor.
+
+See Feel the Pain for details.
+   *      * A Talent for Acquisition
+   *  
+   *      * Steal successfully with Rikku 200 times
+   *  (10)
+   * This trophy is very direct in its wording; with Rikku successfully steal items 200 times. Rikku starts with the "Steal" ability and you can steal from every enemy in the game. This trophy can also be earned by using the "Mug" ability. So keep stealing and this trophy will pop on the 200th successful steal.
+   *      * All Together
+   *  
+   *      * All party members come together
+   *  (2)
+   * This trophy is storyline-related and cannot be missed. You will earn this trophy after crossing the Moonflow and having Rikku join your group.
+   *      * Heartstrings
+   *  
+   *      * View the "Underwater Date" scene
+   *  (1)
+   * This trophy is storyline-related and cannot be missed. After escaping Bevelle, your party will be in Macalania Woods. Talk to Yuna in the water to view a FMV and earn this trophy.
+   *      * Show Off!
+   *  
+   *      * Win a blitzball tournament
+   *  (19)
+   * This trophy requires you to play a Blitzball tournament and win. This is selectable from the Blitzball menu you can select at save spheres; if tournament isn't selectable exit and re-enter the Blitzball menu until it is. Now play through and win the 3 games it takes to end a tournament. You will have to do this at least twice on your way to Blitzball Master.
+
+See Blitzball Master for more details about playing.
+   *      * Striker
+   *  
+   *      * Learn the Jecht shot
+   *  (7)
+   * This trophy is only obtainable when you take the ferry from Kilika to Luca. There is a Blitzball on the deck near the stern of the ship. Interact with the Blitzball to start a minigame where Tidus has to clear his head of Jecht's taunts. When successful at the minigame, Tidus learns the Jecht Shot and you earn this trophy. The earliest you can obtain this trophy is during the storyline ferry ride between Kilika and Luca, but can be obtained at any time by taking the same ferry from Kilika once you get the airship.
+   *      * Chocobo License
+   *  
+   *      * Pass all chocobo training
+   *  (2)
+   * This is obtainable once you reach the Calm Lands. You'll need to find the Chocobo Trainer (she changes positions in the Calm Lands depending on how you enter the area) and tell her you want to ride chocobos. She'll put you through 4 training exercises and when you pass them all you'll earn this trophy and be able to ride chocobos.
+
+This is a prerequisite to Chocobo Rider.
+   *      * Lightning Dancer
+   *  
+   *      * Dodge 200 lightning strikes and obtain the reward
+   *  (88)
+   * This trophy can be very difficult, but also easy depending on how you approach it. Once you enter the Thunder Plains, you'll have lightning coming down and striking you randomly; you'll need to press   (EN)/  (JP) to dodge the lightning when you see the screen flash white. If you press it fast enough you'll dodge the lightning, if not you'll get struck; you'll need to dodge 200 consecutive strikes and get the reward to earn this trophy. You'll have to count your dodges as the trophy is only rewarded once you get the item for 200 consecutive dodges. Keep in mind you can't leave the area or use the save sphere to keep your dodge count.
+
+Before you attempt this you should get a piece of armor with the No Encounters ability; attempting this with random battles is nigh impossible, but also speeds up the process. Now on the left side, near the middle of the southern half of the Thunder Plains is a crater; there's a lightning tower just south and a little niche to the east. Every time you approach this crater lightning will strike, approaching the crater literally forces the game to send a lightning strike. You can dodge this strike, then take a few steps away and go back towards the crater to force and dodge another lightning strike.
+
+This method is not only effective and relatively safe, it helps offset the upscale lag input. The HD version has lag input and so with a random lightning strike even if you see the screen flash white, you'll probably be too late to press the button to dodge. By using this area you can compensate for the lag and press the button at the right time to dodge the lightning. If that's not going well for you and you have an older model TV, you can swap out the HD/PbPrG cables with AV cables to get rid of the lag.
+
+Once you've dodged 200 (or more) lightning strikes, head to the Travel Agency that's between the North and South halves of the Thunder Plains. There will be a chest outside with various items for your lightning dodging prowess. The final item will be the Venus Crest / Fire Star Holy Seal for Lulu's Ultimate Weapon. Once you get that item you will earn the trophy.
+
+   *      * Feel the Pain
+   *  
+   *      * Obtain Anima
+   *  (7)
+   * This trophy will be near the end of the game as you'll be required to have the Airship to reach the temple holding Anima; however, there is also another set of actions you must do before you can reach Anima. The first thing you'll need to do is obtain the item in the six regular temples of Spira; Besaid, Kilika, Djose, Macalania, Bevelle, and Zanarkand. These items are obtained by utilizing the Destruction Sphere in each Cloister of Trials and opening the hidden chest. Note that you automatically earn the item in Bevelle, while you'll have to go back to Zanarkand and clear it a second time to obtain the item.
+
+With that step finished; on the Airship use the search function and check the cloudy archipelago in the south-west portion of the map to find Baaj Temple. The coordinates should be anywhere between; X = 11 to 16, Y = 57 to 63. With the temple found, it's now selectable from the Airship List, so go there. You'll be in the area Tidus washed up in after his first encounter with Sin. Move along the narrow path and jump into the water, swim to the doorway, and defeat the giant fish that attacked him at the start of the game. With the enemy dead, go ahead and enter the doorways until you're in a room with a shield and six statues. Interact with each statue to activate it; when all six statues are active the shield will lower and you'll be able to enter the Chamber of the Fayth. If you've not obtained the item from any of the six temples, the statue will not activate and you will not be able to enter the Chamber of the Fayth. With the shield down, enter the Chamber of the Fayth, listen to the Fayth's story and afterwards you'll have Anima and this trophy.
+
+See the Cloister of Trials Guide for specific temple details.
+   *      * It's All About the Money
+   *  
+   *      * Obtain Yojimbo
+   *  (4)
+   * This trophy is obtainable once you reach the Calm Lands. After leaving the Calm Lands but before reaching Mount Gagazet you'll have to cross a bridge and there will be an alternate path under the bridge. Go down this bridge to a new area and there's a cave entrance near a save sphere; it's inside this cave you can obtain Yojimbo. There is some story with this cave, but there are also plenty of fiends so be aware of their presence. Once you reach the back of the cave you'll enter into a fight against Yojimbo himself.
+
+Yojimbo isn't that powerful as long as you have a good defense stat; he himself has a good defense stat and a weak magic defense stat. The only thing to watch out for is if he gets a full Overdrive Meter you will have to have Yuna come in and summon an Aeon to take his next attack. Once Yojimbo is down, use the teleporter and have it move you north (up) to the Chamber of the Fayth.
+
+Warning: Before you negotiate his price, Yojimbo will want to know how you'll use his power; you have three options available to you. If you plan to use him in the end game, select the third option which is something like "To defeat the most powerful enemies." What you choose here determines his likelihood to perform a Zanmato powerful enough to take out powerful enemies. Even if you don't plan to use him for the end game, it's the best option.
+
+After answering his question he'll want you to pay him for him to join you; you can negotiate him lower but be careful because he will refuse you if you go too low. He first quote is 250,000 Gil, which you can cut down to 125,001 Gil. This will get him to lower his price to 225,000 Gil; you can cut it down to 112,502 Gil. This will get him to lower his price to 202,500; from here you can undercut but not a lot. Some claim to have gotten him down to 180,000; but I was never that lucky. If you undercut his third offer he'll turn you down and you'll have to renegotiate the price again; if you offer enough he'll join you and you'll earn this trophy.
+
+See the Yojimbo FAQ if you plan to use him in the end game.
+   *      * Delta Attack!
+   *  
+   *      * Obtain Magus Sisters
+   *  (2)
+   * This trophy is obtainable once you have the airship, though you can perform most of the requirements once you reach Mount Gagazet. This trophy has three parts and the order doesn't matter as long as you perform all parts. The first part in the Calm Lands requires you to be able to ride a chocobo (see Chocobo License) as this is required to reach Remiem Temple. Once you can reach Remiem Temple you'll be able to have Aeon Duels with Belgemine; you should also notice the doorway blocked by a glowing shield in the back of the temple. You can challenge her Aeons and once you defeat her Bahamut, she'll give you the Flower Scepter; this is an item that can break one of the shields on the door in the back of the temple.
+
+The other part is in the Calm Lands, you need to open up the Monster Arena. This is first done by capturing at least one of every fiend in the Calm Lands. Once that is done you'll need to capture at least one of every fiend in Mount Gagazet. Once you've done that return to the Monster Arena and the attendant will give you the Blossom Crown; this is an item that can break one of the shields on the door in the back of Remiem Temple.
+
+Now with those two items you'll have to earn the other two optional summons; Anima and Yojimbo. If you do not have those two summons you'll not be able to break the seal in the back of the temple. Once you have both items and the two optional summons you can break the seals. Yuna will enter the Chamber of the Fayth and when she comes out you'll have the Magus Sisters as well as this trophy.
+
+See Feel the Pain for Anima details.
+See It's All About the Money for Yojimbo details.
+   *      * Theater Enthusiast
+   *  
+   *      * Buy every sphere at the Luca Theater
+   *  (8)
+   * This trophy is pricey as it requires you to spend 426,000 Gil and is obtainable once you reach the final dungeon of the game; this is because you have music and movie spheres, and movie spheres can only be bought once you see the FMV they pertain to. Once you have access to the final dungeon, return to Luca and enter the theater; it's the path heading north when walking away from the stadium area. Once there you can talk to the two short NPC's standing around; the one on the right sells movie spheres and the one on the left sells music spheres.
+
+You need to buy all 50 movie spheres (at 5,000 gil a piece) from the attendant on the right. You also need to buy 68 music spheres (at 2,000 gil a piece) from the attendant on the left. With this you may notice the trophy doesn't appear. After buying all the music spheres, talk to the attendant again and he'll sell you 3 more spheres for 40,000 gil. Once you have all 50 movie spheres and 71 music spheres you'll earn this trophy. If you don't want to lose all that gil, save your game, get the trophy then reload your save.
+   *      * Chocobo Rider
+   *  
+   *      * Win a race with a catcher chocobo with a total time of 0:0:0
+   *  (85)
+   * This trophy can be very difficult and is obtainable once you reach the Calm Lands. The first order of business is to get the ability to ride chocobos (see Chocobo License). Now with that you'll need to challenge the Chocobo Trainer to her fourth training exercise and win with a time of 0:0:0 to earn this trophy.
+
+This can be a very frustrating trophy as it is partially luck-based in regards to the birds spawning. Keep in mind that for every balloon you get, you get 3 seconds knocked off your total time and for every bird you hit you get 3 seconds added to your total time. There's not much advice to give aside from practice and hope for the best. The bird's spawn is somewhat random while the balloons seem to have a few different sets of where they spawn.
+
+The advice I can give is at the start, do not try to go for balloons closer to the Chocobo Trainer; as veering into her lane will put her in front of you and then she'll be able to grab the balloons in the starting area. The other piece of advice is when you see birds coming for you, do not try to grab any balloons. You should turn 90 degrees to dodge them and do not risk a balloon if birds are coming for you.
+
+   *      * Power Strike
+   *  
+   *      * Do 9999 damage or more in a single attack
+   *  (11)
+   * This trophy isn't that difficult to pull off as long as you level your characters during the regular storyline. This can be done with either physical or magical damage and by a regular character or an Aeon. Keep in mind that elemental weaknesses do 150% of damage and can help you reach 9999. I personally earned this trophy in the Via Purifico by using Ixion's Overdrive against the Sahagin enemies.
+
+This trophy can stack with Megastrike.
+   *      * Under the Table
+   *  
+   *      * Spend 100,000 gil or more in bribes
+   *  (9)
+   * This trophy can be earned in one bribe or across multiple bribes. Simply use the bribe skill and spend at least 100,000 Gil across multiple bribes and you'll earn this trophy.
+   *      * Messenger from the Past
+   *  
+   *      * Obtain all Jecht Spheres
+   *  (7)
+   * This trophy consists of 10 Jecht Spheres that are scattered all over Spira. Luckily, none are missable. You can first start collecting Jecht Spheres once you reach Macalania Woods and defeat the Spherimorph boss. There will be a scene afterwards and you'll earn your first Jecht Sphere; from that point on you can collect the Jecht Spheres. The one Jecht Sphere to be wary of is the one in Besaid as it will become blocked once you get the Airship and the Dark Aeons appear. One final note is Auron receives additional Overdrives for finding more Jecht Spheres.
+
+Second Overdrive: Shooting Star
+Obtain 1 Jecht Sphere
+
+Third Overdrive: Banishing Blade
+Obtain 3 Jecht Spheres
+
+Fourth Overdrive: Tornado
+Obtain all 10 Jecht Spheres
+
+Jecht Sphere Locations
+ 
+These are just numbered for simplicity, they can be collected in any order after the first one in Macalania Woods.
+
+#1. Macalania Woods
+Storyline-related, defeat Spherimorph in Macalania Woods.
+
+#2. Besaid Village
+To the right of the temple, not on the stone walkway.
+
+#3. S.S. Liki (Ship from Besaid to Kilika)
+It's on the bridge of the ship.
+
+#4. Luca
+In the back of the hallway outside of the Locker Room on the right.
+
+#5. Mi'hen Highroad
+The southernmost end of the Old Road. Where you find the Mars Crest.
+
+#6. Mushroom Rock Road - Precipice
+South of the elevator that led to the prepping area for Operation Mi'hen.
+
+#7. Moon Flow - South
+On the southern end of the Moonflow, not far from the Save Sphere.
+
+#8. Thunder Plains - South
+On the right side of the Southern Half of the Thunder Plains.
+
+#9. Macalania Woods - South
+To the right of the Save Sphere at the entrance to Macalania Woods.
+
+#10. Mount Gagazet
+In a small niche path on the first screen of Mount Gagazet after the Ronso.
+   *      * Mega Strike
+   *  
+   *      * Deal 99999 damage with one attack
+   *  (5)
+   * This trophy can take a while to earn as you will need a weapon with Break Damage Limit. I would recommend using a character's Celestial Weapon as on top of having Break Damage Limit, they have other criteria that assists the character doing more damage; Tidus, Wakka, Kimahri, and Rikku's weapon do more damage the closer to your Max HP you are. Auron's does more the further away from his Max HP is. Lulu and Yuna do more the closer to their Max MP they are. If you're not using the Yojimbo method in the end game this trophy should come naturally as you work to max out your stats.
+
+If you are using Yojimbo and not maxing your stats, you'll need to work a bit to earn this trophy. Keep in mind you can also get a Critical Hit with a physical attack or use an Elemental Weakness with a magical attack. Some Overdrives also do a single hit for more damage and you can use those to also raise the damage potential. You should also be attacking an enemy with a very low defense/magic defense stat and if not the enemy should be susceptible to Armor Break or Mental Break to cancel out their defenses. There are many ways to reach that damage potential but nothing is better than having a high or maxed out strength/magic stat. You'll earn this trophy once you hit an enemy for 99999 in a single hit.
+   *      * Chocobo Master
+   *  
+   *      * Get 5 treasure chests during the Chocobo Race at Remiem Temple and win the race
+   *  (42)
+   * You can get this trophy when you first reach the Calm Lands; you'll have to be able to ride chocobos (see Chocobo License) and then head to Remiem Temple. When there you'll have to win the Chocobo Race while collecting 5 chests during the race. You'll earn the trophy at the end of the race. This can be very difficult to pull off, as there's no way to sabotage the other chocobo and so it comes down to individual skill. The one thing to note is the controls can feel wonky and will take some time to get used to. This is the main problem as you move slower when grinding the walls of the path and not staying in the middle.
+
+There are numerous chests you can get in the race, but there are specific chests you should focus on getting to earn this trophy.
+
+Chest 1 - Stay on the path from the start and get the chest at the end.
+You'll jump down to the lower path after looting this chest.
+
+Chest 2 - Head up the ramp to your immediate right then turn around and grab the chest.
+You'll jump down to the lower path after looting this chest (same as chest 1).
+
+Chest 3 - Head up the ramp to your immediate right and go straight and grab the chest.
+You'll jump down to a lower path after looting this chest.
+
+Chest 4 - Run straight on the path you land on after the previous chest and loot the chest at the end.
+You'll fly over the small gap after looting this chest.
+
+Chest 5 - Run straight and go up one of the two possible ramps to your right. The ramp requires you to turn around, but once up the ramp continue heading the way you originally were then loot the chest at the end.
+You'll jump near to the ending of the race after looting this chest.
+
+From here dash left and down the path to finish the race. If you're barely head of the other chocobo you can hold left and hopefully cut him off and cross the finish line before it can.
+   *      * Sphere Master
+   *  
+   *      * Complete a Sphere Grid for one character
+   *  (13)
+   * This trophy is one of the more time-consuming trophies in the game. It requires you to fill up every single node on the Sphere Grid with a stat enhancement and then have one of the characters activate every single node on the Sphere Grid. This will require unlocking all Sphere Locks and grinding stat spheres from the Monster Arena to fill in the Sphere Grid.
+
+See Perfect Sphere Master for additional details.
+   *      * Blitzball Master
+   *  
+   *      * Unlock all slot reels
+   *  (9)
+   * This trophy requires you to get all overdrives for Wakka; he starts with one (Element Reels) and can earn three more through the Blitzball minigame. You can start playing the Blitzball minigame once you clear the storyline Blitzball Tournament in Luca. While you can play Blitzball that early, there's a few reasons why you should hold off on doing so. The first one is that the Reels only appear after Wakka takes part in so many battles, I believe you need to clear 450 for access to all reels. The other reason is that it's not until the end of the game do you have access to some of the best Blitzball players, which can speed this process up as you'll have to go through at least 16 games and win a majority of them.
+
+After partaking in enough battles the first slots (Attack Reels) can appear as a 1st place reward in a Tournament. If you know you've completed enough battles and it's not there as a prize; you can exit and re-enter the Blitzball Menu to cycle the Tournament and its prizes. It'll take precisely 3 exits/re-enters to cycle a Tournament. So instead of playing through countless games, use this method to cycle the prizes and then win the Tournament for the Attack Reels.
+
+The second slots (Status Reels) can appear as a 1st place reward in a League, after winning the Attack Reels. Much like the Tournament games, the League prizes can be cycled by choosing the Reset Data option at the bottom of the Blitzball Menu. You should also be aware that even though it cycles the prizes, your team will be reset to their default level; some characters go below level 3 which means they won't have any access to abilities (Tidus with Jecht Shot for example). However, if you manage to pick up the better players you should be able to overpower the opposing team. Keep in mind that a League consists of 10 games and 1st place is rewarded to who has the most points at the end of the league. Winning a game gives you 3 points, tying a game gives you 1 point, losing a game gives no points.
+
+The third slots (Auroch Reels) can appear as a 1st place reward in a Tournament. Just like before with the Attack Reels you can manipulate the game into what prizes the Tournament offers. Win the Tournament for the final Reels and the trophy.
+
+See Blitzball FAQ for details about playing.
+   *      * Learning!
+   *  
+   *      * Learn to use all enemy abilities
+   *  (6)
+   * This trophy requires you to have Kimahri learn all 12 of his overdrives; he starts with one and must learn the 11 others by using Lancet on specific enemies. You can learn the overdrives in any order and the trophy will pop once you get the final overdrive. Many of his overdrives can be learned during his solo fight with Biran and Yenke Ronso; but some attacks requires you to Lancet them immediately after they use that ability.
+
+Kimahri Blue Magic
+Jump
+Kimahri has Jump from the start of the game.
+
+Seed Cannon
+Learned during a tutorial in Kilika Woods.
+
+Self-Destruct
+Learned from Bomb on Mi'hen Highroad.
+Learned from Grenade on Mount Gagazet.
+Learned from Puroboros in Omega Ruins
+Learned from Biran Ronso during Biran/Yenke Boss Fight.
+
+Fire Breath
+Learned from Dual Horn on Mi'hen Highroad.
+Learned from Valaha in Cavern of the Stolen Fayth.
+Learned from Grendel on Mount Gagazet.
+Learned from Yenke Ronso during Biran/Yenke Boss Fight.
+
+Stone Breath
+Learned from Basilisk on Djose Highroad.
+Learned from Anacondaur in Calm Lands.
+Learned from Yenke Ronso during Biran/Yenke Boss Fight.
+
+Aqua Breath
+Learned from Chimera in Macalania Woods.
+Learned from Chimera Brain in Calm Lands.
+Learned from Yenke Ronso during Biran/Yenke Boss Fight.
+
+Thrust Kick
+Learned from YKT-63 in Bevelle.
+Learned from YKT-11 in Zanarkand.
+Learned from Biran Ronso during Biran/Yenke Boss Fight.
+
+Bad Breath
+Learned from Marboro in Calm Lands/Cavern of the Stolen Fayth.
+Learned from Great Marboro in Omega Ruins/Inside Sin.
+Learned from Biran Ronso during Biran/Yenke Boss Fight.
+
+Doom
+Learned from Ghost in Cavern of the Stolen Fayth.
+Learned from Wraith in Omega Ruins.
+Learned from Biran Ronso during Biran/Yenke Boss Fight.
+
+White Wind
+Learned from Dark Flan in Mount Gagazet.
+Learned from Yenke Ronso during Biran/Yenke Boss Fight.
+
+Mighty Guard
+Learned from Behemoth in Mount Gagazet/Zanarkand.
+Learned from King Behemoth in Inside Sin.
+Learned from Biran during Biran/Yenke Boss Fight.
+
+Nova
+Learned from Omega Weapon in Omega Ruins.
+Learned from Nemesis in Monster Arena.
+   *      * Summon Master
+   *  
+   *      * Obtain all Aeons
+   *  (1)
+   * This trophy requires Yuna to get all Aeon summons available in the game. You receive Valefor, Ifrit, Ixion, Shiva, and Bahamut as you go through the storyline. But to earn this trophy you'll also need to earn Yojimbo, Anima, and the Magus Sisters. Once you obtain the last Aeon you'll earn this trophy.
+
+See It's All About The Money for Yojimbo details.
+See Feel the Pain for Anima details.
+See Delta Attack! for Magus Sister details.
+   *      * Weapon Master
+   *  
+   *      * Obtain all Celestial Weapons
+   *  (19)
+   * This trophy requires you to earn the Celestial Weapon for every character; you do not need to power them up with the Crests or Sigils. This trophy will pop once you obtain the final Celestial Weapon. While it is not required to power any of the weapons up, if you're not using the Yojimbo method I advise doing so if only for the characters you plan to use.
+
+See Celestial Weapons Guide for details.
+   *      * Master Linguist
+   *  
+   *      * Find all 26 Al Bhed Primers
+   *  (12)
+   * (Missable) This is the only missable trophy and it requires you to obtain all 26 of the Al Bhed Primers in the game; some which are only obtainable in a small section of the game. Luckily not many of them are completely missable, but I still advise going slow and using multiple saves to ensure you don't miss a single Primer.
+#01. Al Bhed Ship
+On the ship with Rikku and Brother once they rescue Tidus. On the other side of the ship across from the Save Sphere.
+This Primer can be obtained from the Oasis on Bikanel Island if you miss it.
+
+#2. Besaid Village
+Inside the Crusaders Tent, near the desk at the entrance. Vision is obscured by NPC's depending on where you are in the story.
+This Primer can be blocked by Dark Valefor if you don't get it before getting the Airship.
+
+#3. S.S. Liki - Engine Room
+Inside the Engine Room of the Ship that transports you from Besaid to Kilika; it's near the bottom of the screen.
+
+#4. Kilika - Tavern
+On the bar that's inside the Tavern in Kilika, accessible once Yuna performs The Sending during the storyline.
+
+#5. S.S. Winno - Bridge
+On the floor of the bridge of the Ship that transports you from Kilika to Luca.
+
+#6. Luca Stadium - Left Locker Hallway
+On the floor of the hallway outside of the left-side locker room in Luca. May be obscured by NPC's depending on where you are in the story.
+
+#7. Luca Theater - Lobby
+On the floor near, on the left just south of the stairs.
+
+#8. Mi'hen High Road - Travel Agency
+Automatically gifted by Rin.
+
+#9. Mi'hen High Road - Path
+In the screen north of the Travel Agency, as the path wraps around it's on the grass near the final bend where Maechen and Shelinda are.
+
+#10. Mushroom Rock Road - Precipice
+Near the end of the area before the final rock platform that leads to the elevator. There's a small path that hooks around to the left. Search the ground near the end of the curved path, it's hard to see on the ground.
+
+#11. Djose Highroad
+About halfway through this path, it's blocked by a rock pillar where the camera shifts view.
+
+#12. Moonflow - North Side
+On the Northern Side of the Moonflow, up the ramp and to the left.
+
+#13. Guadosalam - House
+There's a house on the far left side of the area. The Primer is inside the house on the floor.
+
+#14. Thunder Plains - Travel Agency
+Talk to Rikku to have Rin appear. Talk to Rin and when he asks how your study of Al Bhed is going, say it's going well.
+If you fail this, it can be obtained at the Oasis on Bikanel Island.
+
+#15. Macalania Woods - Northern Exit
+In the area where Auron clears the trees to show Tidus something important. There's a path to the south-right, it's along that path and difficult to see.
+
+#16. Lake Macalania - Outside Travel Agency
+Literally right outside the Agency, to the left of the door.
+
+#17. Sanubia Desert - Central
+This is the third area you're in once arriving on Bikanel Island; the one with the Save Sphere in the Middle of the area. Left of the Save Sphere are empty buildings, inside the building to the right of the exit of the area.
+
+#18. Sanubia Desert - Central
+Using the Save Sphere in #17 as the same point of reference. Head north and it's near the sign that's near the area exit.
+
+#19. Al Bhed Home - Outside (Missable)
+Right when you approach the Al Bhed Home, before heading inside check near the rubble on the left side.
+
+#20. Al Bhed Home - Quarters (Missable)
+When you enter the Al Bhed Home you'll eventually be in a narrow hallway and the camera will shift to an odd angle. Move forward until it fixes itself, now go back the way you came and check the door to the left. Inside the door you'll be attacked. Clear the enemies then check the bed for the Primer.
+
+#21. Al Bhed Home - Hallway (Missable)
+In the same hallway as mentioned in #20. When you move forward there will be a three-way split. The left has a Save Sphere on it, head to the right path and the Primer is on the ground in the back corner.
+
+#22. Bevelle Temple - Pre-Cloister of Trials (Missable)
+After a specific storyline event you'll be in Bevelle and you'll be making your way to the Cloister of Trials. There's a small area with a set of stairs and you'll watch the party leave through a door in the back. The Primer is on the ground just to the right of the stairs.
+
+#23. The Calm Lands
+The Calm Lands is a vast area, this Primer is on a small ledge in the far North-West part of the area. Not that far to the left from where the Chocobo Trainer usually sits.
+
+#24. Remiem Temple
+You'll need to be able to ride a chocobo to reach Remiem Temple first (see Chocobo License). Once you reach the temple go across the bridge and down the left side path. The Primer is on the ground slightly past the sphere.
+
+#25. Cavern of the Stolen Fayth
+Deep in the Cave is a Save Sphere. The Primer is on the ground in the dead end to the left of the Save Sphere.
+
+#26. Omega Ruins
+Deep in the Omega Ruins is a circlular area with 4 chests facing each other. The Primer is against the wall near the left side torch on the wall.
+   *      * Perfect Sphere Master
+   *  
+   *      * Complete the Sphere Grids for all main characters
+   *  (38)
+   * This trophy is the most time-consuming trophy in the game. It requires you to fill up every single node on the Sphere Grid with a stat enhancement and then have all of the characters activate every single node on the Sphere Grid. This will require unlocking all Sphere Locks and grinding stat spheres from the Monster Arena to fill in the Sphere Grid. This trophy can be made slightly easier by choosing the Expert Grid over the Standard Grid, as the Expert Grid has fewer nodes to fill up.
+
+The main problem with this trophy is getting everyone Sphere Levels so they can move around the Grid. There's a method to quickly gain Sphere Levels involving the Monster Arena. First you should unlock and fight One-Eye at the Monster Arena until he drops a character's weapon with the Triple AP ability and one to two empty slots. He's unlocked by capturing at least one of four different types of Floating Eye enemy types. With that in place, customize the weapon with the Overdrive -> AP ability and the Triple Overdrive ability. With the weapon equipped, put your character on Stoic Overdrive Mode.
+
+Now in the Monster Arena fight a Don Tonberry. When the Tonberry is far away he'll counter every attack with his Grudge that does 100 damage for every kill that character's made; this can stack all the way up to 99999 damage. If a character gets hit for maximum damage they'll earn a boatload of AP and earn immense Sphere Levels at the end of the battle, especially when hit multiple times. You should note that once the Tonberry gets 4 turns he'll be too close to counter-attack with Grudge; from here you can finish him off or run away and still get your AP.
+
+To optimize this process your party should be equipped with armor that has Auto-Phoenix and Auto-Haste. This allows your party to automatically revive the character who dies and they can get multiple turns in before the Tonberry gets too close.
+
+If your character isn't getting hit that much by Grudge, you can farm kills with them at the Monster Arena by using a controller with auto-fire or by simply going to low level areas and earning them kills. If that's too boring for you, you can keep that character's weapon equipped then go to Omega Ruins and grind kills there. Just be sure they get at least one turn or they'll get no AP.
+
+One final note is when you think you're nearing the end of a character's grid, select a Master Sphere and use it to scan for any possible missed nodes. You can use it to activate a node from anywhere on the Grid, but they're rare so try to conserve them and keep them to check for any missed nodes.
+   *      * Perseverance
+   *  
+   *      * Defeat Penance
+   *  (39)
+   * Penance is the most powerful boss in the game and was unique to the International Version of the game. If you're not using Yojimbo it's a very long fight, not difficult but is a very slow fight. Your party should have maximum stats and a high (120+) luck stat to be able to defeat it. To simply fight it you'll need to defeat all the Dark Aeons to get it to appear. Once there you can select to fight it from the Airship destination list. Whether you choose to use Yojimbo or not, once it's dead you'll earn this trophy.
+
+See Dark Aeons / Penance Guide for details
+   *      * Overcoming the Nemesis
+   *  
+   *      * Defeat Nemesis
+   *  (26)
+   * Nemesis is the most powerful boss selectable in the Monster Arena and was the most powerful boss before the International Version of the game. If you're not using Yojimbo it's a decently long fight. Your party should have maximum stats, yet he doesn't need a high luck stat to hit. To fight him you'll have to capture 10 of every fiend in all of Spira; and then defeat all of the Species Conquest, Area Conquest, and Original Creation fiends in the Monster Arena. Once you've done that talk to the Attendant and he'll unlock Nemesis for a fight in the Original Creation list. Whether you choose to use Yojimbo or not, once it's dead you'll earn this trophy.
+
+See Monster Arena / Stat Building Guide for details.
+   *      * A Journey's Catalyst
+   *  
+   *      * View "Eternal Calm"
+   *  (5)
+   * This can easily be one of the first trophies you get. At the main menu where you select what game you want to play there are four options; "Eternal Calm" is the second option from the top. Choose it and sit through the video to earn this trophy. The video is about 15 minutes long and you have to sit through the entire video or you won't earn the trophy.
+ 
+Secret trophies
+      *         * Overcoming the Past
+      *  
+      *         * Defeat Yunalesca
+      *  (21)
+      * This trophy is storyline-related and cannot be missed. You mist fight Yunalesca upon reaching the final area of Zanarkand. She has three forms, each equally powerful with their own unique styles of combat. You don't get to rest between forms and must defeat all three to earn this trophy.
+
+See Split Infinity's Walkthrough for details.
+      *         * The Destination of Hatred
+      *  
+      *         * Defeat Seymour Omnis
+      *  (7)
+      * This trophy is storyline-related and cannot be missed. You meet and fight Seymour a total of 4 times, his final time being as Seymour Omnis which you fight when Inside Sin. Defeat Seymour for good to earn this trophy.
+
+See Split Infinity's Walkthrough for details.
+
+      *         * The Eternal Calm
+      *  
+      *         * Defeat Yu Yevon
+      *  (17)
+      * This trophy is storyline-related and cannot be missed. Yu Yevon is the final boss of the game and isn't that difficult of a fight. Defeat him to beat the game and earn this trophy.
+
+See Split Infinity's Walkthrough for details.
