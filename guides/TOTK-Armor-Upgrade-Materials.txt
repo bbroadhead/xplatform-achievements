@@ -1,0 +1,429 @@
+=== Sheet1 ===
+Set	Pieces	Basic	1★		2★		3★		4★		Total Materials			Need							Total Materials			Search
+Hylian		TRUE	FALSE		FALSE		FALSE		FALSE		Bokoblin Horn	15		15							Bokoblin Horn	15		Type Material Below:	Need	Image
+		TRUE	FALSE		FALSE		FALSE		FALSE		Blue Bokoblin Horn	15		15							Blue Bokoblin Horn	15		star fragment	103
+		TRUE	FALSE		FALSE		FALSE		FALSE		Bokoblin Fang	9		9							Bokoblin Fang	9
+			5		5		20		30		Amber	150		150	60	90					Amber	665
+					3		3		5		Bokoblin Guts	24		24	9	15					Bokoblin Guts	45
+							5		5		Black Bokoblin Horn	15		15							Black Bokoblin Horn	15
+											Silver Bokoblin Horn	15		15							Silver Bokoblin Horn	24
+																					Chuchu Jelly	15
+			1★		2★		3★		4★		Total Materials			Need							Keese Eyeball	30
+Soldier		TRUE	FALSE		FALSE		FALSE		FALSE		Chuchu Jelly	15		15							Moblin Guts	15
+		TRUE	FALSE		FALSE		FALSE		FALSE		Bokoblin Guts	9		9							Flint	367
+		TRUE	FALSE		FALSE		FALSE		FALSE		Keese Eyeball	15		15							Lizalfos Tail	18
+			5		5		30		5		Moblin Guts	9		9							Hinox Guts	33
+			3		3		3		5		Flint	90		90							Lynel Hoof	15
+							3		30		Lizalfos Tail	9		9							Lynel Guts	30
+											Hinox Guts	9		9							Red Chuchu Jelly	24
+											Lynel Hoof	15		15							Warm Safflina	9
+											Lynel Guts	15		15							Sunshroom	15
+											Amber	90		90							Fire Keese Wing	45
+																					Fire-Breath Lizalfos Tail	48
+			1★		2★		3★		4★		Total Materials			Need							Fire-Breath Lizalfos Horn	30
+Snowquill		TRUE	FALSE		FALSE		FALSE		FALSE		Red Chuchu Jelly	24		24	9	15					Ruby	121
+		TRUE	FALSE		FALSE		FALSE		FALSE		Warm Safflina	9		9							Moblin Horn	9
+		TRUE	FALSE		FALSE		FALSE		FALSE		Sunshroom	15		15							Moblin Fang	15
+			3		5		5		10		Fire Keese Wing	15		15							Fireproof Lizard	15
+					3		5		5		Fire-Breath Lizalfos Tail	39		39	9	30					Blue Moblin Horn	15
+							3		5		Fire-Breath Lizalfos Horn	15		15							Smotherwing Butterfly	24
+											Ruby	15		15							Black Moblin Horn	15
+																					Lizalfos Horn	9
+			1★		2★		3★		4★		Total Materials			Need							Hyrule Bass	15
+Flamebreaker		TRUE	FALSE		FALSE		FALSE		FALSE		Moblin Horn	9		9							Lizalfos Talon	15
+		TRUE	FALSE		FALSE		FALSE		FALSE		Moblin Fang	15		15							Hearty Bass	9
+		TRUE	FALSE		FALSE		FALSE		FALSE		Fireproof Lizard	15		15							Blue Lizalfos Horn	15
+			3		5		5		5		Blue Moblin Horn	15		15							Black Lizalfos Horn	15
+					5		15		30		Flint	135		135	45	90					Blue Lizalfos Tail	15
+							3		5		Smotherwing Butterfly	24		24	9	15					Opal	376
+											Black Moblin Horn	15		15							White Chuchu Jelly	24
+																					Cool Safflina	9
+			1★		2★		3★		4★		Total Materials			Need							Chillshroom	15
+Zora		TRUE	FALSE		FALSE		FALSE		FALSE		Lizalfos Horn	9		9							Ice Keese Wing	39
+		TRUE	FALSE		FALSE		FALSE		FALSE		Hyrule Bass	15		15							Ice-Breath Lizalfos Tail	54
+		TRUE	FALSE		FALSE		FALSE		FALSE		Lizalfos Talon	15		15							Ice-Breath Lizalfos Horn	30
+			3		5		3		5		Hearty Bass	9		9							Sapphire	121
+					5		3		5		Lizalfos Tail	9		9							Yellow Chuchu Jelly	33
+							5		20		Blue Lizalfos Horn	15		15							Electric Lizalfos Horn	33
+											Black Lizalfos Horn	15		15							Voltfruit	15
+											Blue Lizalfos Tail	15		15							Zapshroom	15
+											Opal	60		60							Electric Lizalfos Tail	39
+																					Electric Safflina	24
+			1★		2★		3★		4★		Total Materials			Need							Topaz	121
+Desert Voe		TRUE	FALSE		FALSE		FALSE		FALSE		White Chuchu Jelly	24		24	9	15					Blue Nightshade	24
+		TRUE	FALSE		FALSE		FALSE		FALSE		Cool Safflina	9		9							Sunset Firefly	15
+		TRUE	FALSE		FALSE		FALSE		FALSE		Chillshroom	15		15							Silent Shroom	24
+			3		5		5		10		Ice Keese Wing	15		15							Sneaky River Snail	15
+					3		5		5		Ice-Breath Lizalfos Tail	39		39	9	30					Sundelion	75
+							3		5		Ice-Breath Lizalfos Horn	15		15							Stealthfin Trout	30
+											Sapphire	15		15							Silent Princess	72
+																					Keese Wing	18
+			1★		2★		3★		4★		Total Materials			Need							Rushroom	39
+Rubber		FALSE	FALSE		FALSE		FALSE		FALSE		Yellow Chuchu Jelly	33		33	9	24					Electric Keese Wing	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Electric Lizalfos Horn	18		18	3	15					Hightail Lizard	21
+		FALSE	FALSE		FALSE		FALSE		FALSE		Voltfruit	15		15							Hot-Footed Frog	30
+			3		8		5		5		Zapshroom	15		15							Swift Violet	90
+			1		5		5		5		Electric Lizalfos Tail	39		39	15	24					Mighty Thistle	15
+							8		8		Electric Safflina	24		24							Razorshroom	9
+											Topaz	15		15							Lynel Saber Horn	15
+																					Lynel Mace Horn	9
+			1★		2★		3★		4★		Total Materials			Need							Blue-Maned Lynel Saber Horn	9
+Stealth		FALSE	FALSE		FALSE		FALSE		FALSE		Blue Nightshade	24		24	9	15					Blue-Maned Lynel Mace Horn	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Sunset Firefly	15		15							Razorclaw Crab	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Silent Shroom	24		24							White-Maned Lynel Saber Horn	15
+			3		5		8		10		Sneaky River Snail	15		15							White-Maned Lynel Mace Horn	15
+					5		5		10		Sundelion	30		30							Bladed Rhino Beetle	9
+									5		Stealthfin Trout	30		30							Luminous Stone	450
+											Silent Princess	15		15							Horriblin Guts	39
+																					Gibdo Bone	50
+			1★		2★		3★		4★		Total Materials			Need							Molduga Jaw	9
+Climbing		FALSE	FALSE		FALSE		FALSE		FALSE		Keese Wing	9		9							Boss Bokoblin Horn	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Rushroom	9		9							Blue Boss Bokoblin Horn	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Electric Keese Wing	15		15							Boss Bokoblin Fang	9
+			3		5		10		20		Hightail Lizard	15		15							Black Boss Bokoblin Horn	9
+			3		5		8		10		Hot-Footed Frog	30		30							Silver Boss Bokoblin Horn	9
+											Ice Keese Wing	24		24							Molduga Guts	23
+											Swift Violet	60		60							Gleeok Guts	18
+											Fire Keese Wing	30		30							Sticky Lizard	24
+																					Horriblin Horn	15
+			1★		2★		3★		4★		Total Materials			Need							Blue Horriblin Horn	15
+Barbarian		FALSE	FALSE		FALSE		FALSE		FALSE		Mighty Thistle	15		15							Sticky Frog	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Razorshroom	9		9							Black Horriblin Horn	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Lynel Saber Horn	15		15							Aerocuda Wing	63
+			3		5		3		3		Lynel Mace Horn	9		9							Aerocuda Eyeball	42
+					2		3		3		Blue-Maned Lynel Saber Horn	9		9							Gibdo Wing	24
+					2		3		3		Blue-Maned Lynel Mace Horn	9		9							Gleeok Wing	36
+											Razorclaw Crab	9		9							Deep Firefly	39
+											White-Maned Lynel Saber Horn	15		15							Dark Clump	15
+											White-Maned Lynel Mace Horn	15		15							Frox Fang	9
+											Bladed Rhino Beetle	9		9							Zonaite	150
+																					Frox Fingernail	9
+			1★		2★		3★		4★		Total Materials			Need							Obsidian Frox Fang	9
+Radiant		FALSE	FALSE		FALSE		FALSE		FALSE		Luminous Stone	225		225	30	45	60	90			Blue-White Frox Fang	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Bokoblin Guts	3		3							Large Zonaite	190
+		FALSE	FALSE		FALSE		FALSE		FALSE		Moblin Guts	6		6							Frox Guts	18
+			10		15		20		30		Horriblin Guts	9		9							Brightbloom Seed	24
+			1		2		3		3		Gibdo Bone	30		30							Brightcap	15
+							10		3		Lynel Guts	9		9							Giant Brightbloom Seed	105
+											Molduga Jaw	9		9							Glowing Cave Fish	39
+																					Diamond	27
+			1★		2★		3★		4★		Total Materials			Need							Fire Fruit	9
+Royal Guard		FALSE	FALSE		FALSE		FALSE		FALSE		Bokoblin Guts	9		9							Summerwing Butterfly	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Boss Bokoblin Horn	9		9							Fire Like Stone	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Blue Boss Bokoblin Horn	9		9							Warm Darner	15
+			3		3		3		3		Boss Bokoblin Fang	9		9							Large Zonai Charge	114
+			3		3		3		3		Black Boss Bokoblin Horn	9		9							Gleeok Flame Horn	15
+									3		Hinox Guts	9		9							Sizzlefin Trout	30
+											Silver Boss Bokoblin Horn	9		9							Shock Fruit	9
+											Molduga Guts	9		9							Thunderwing Butterfly	9
+											Gleeok Guts	9		9							Shock Like Stone	15
+																					Electric Darner	15
+			1★		2★		3★		4★		Total Materials			Need							Gleeok Thunder Horn	15
+Froggy		FALSE	FALSE		FALSE		FALSE		FALSE		Sticky Lizard	24		24	9	15					Voltfin Trout	30
+		FALSE	FALSE		FALSE		FALSE		FALSE		Horriblin Horn	15		15							Ice Fruit	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Blue Horriblin Horn	15		15							Winterwing Butterfly	15
+			3		5		5		5		Sticky Frog	15		15							Ice Like Stone	15
+					5		5		10		Black Horriblin Horn	15		15							Cold Darner	15
+									10		Horriblin Guts	30		30							Gleeok Frost Horn	15
+											Opal	30		30							Chillfin Trout	30
+																					Octorok Eyeball	6
+			1★		2★		3★		4★		Total Materials			Need							Puffshroom	9
+Glide		FALSE	FALSE		FALSE		FALSE		FALSE		Keese Wing	9		9							Eletric Lizalfos Tail	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Aerocuda Wing	63		63	15	18	30				Black Hinox Horn	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Aerocuda Eyeball	42		42	18	24					Mighty Bananas	30
+			3		5		6		10		Gibdo Wing	24		24							Soldier Construct Horn	15
+					6		8		8		Gleeok Wing	36		36							Soldier Construct II Horn	15
+									12												Captain Construct I Horn	15
+																					Captain Construct II Horn	15
+			1★		2★		3★		4★		Total Materials			Need							Soldier Construct III Horn	15
+Depths		FALSE	FALSE		FALSE		FALSE		FALSE		Deep Firefly	9		9							Captain Construct III Horn	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Dark Clump	15		15							Soldier Construct IV Horn	15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Frox Fang	9		9							Dazzlefruit	60
+			3		5		20		5		Zonaite	60		60							Star Fragment	103
+					3		3		10		Frox Fingernail	9		9							Swift Carrot	10
+							3		3		Obsidian Frox Fang	9		9							Gibdo Guts	5
+											Blue-White Frox Fang	15		15							Molduga Fin	5
+											Large Zonaite	30		30							Hearty Lizard	5
+											Frox Guts	9		9							Octorok Tentacle	5
+																					Octo Balloon	5
+			1★		2★		3★		4★		Total Materials			Need							Naydra's Scale	8
+Miner		FALSE	FALSE		FALSE		FALSE		FALSE		Brightbloom Seed	90		24	9	15					Light Dragon's Scale	3
+		FALSE	FALSE		FALSE		FALSE		FALSE		Brightcap	15		15							Light Dragon's Talon	3
+		FALSE	FALSE		FALSE		FALSE		FALSE		Giant Brightbloom Seed	105		105							Farosh's Horn	5
+			10		20		15		20		Deep Firefly	30		30							Shard of Light Dragon's Fang	1
+					5		10		10		Glowing Cave Fish	15		39	9	30					Naydra's Horn	5
+							5		3		Large Zonaite	30		30							Light Dragon's Horn	3
+											Diamond	9		9							Dinraal's Horn	5
+																					Light Dragon's Fang	2
+			1★		2★		3★		4★		Total Materials			Need							Silver Moblin Horn	9
+Ember		FALSE	FALSE		FALSE		FALSE		FALSE		Fire Fruit	9		9							Silver Lizalfos Horn	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Fire-Breath Lizalfos Horn	15		15							Silver Lynel Saber Horn	9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Summerwing Butterfly	15		15							Silver Lynel Mace Horn	9
+			3		5		5		5		Fire Like Stone	15		15							Hinox Toenail	15
+					5		5		10		Warm Darner	15		15							Dinraal's Scale	3
+							5		10		Large Zonai Charge	45		45	15	30					Hinox Tooth	15
+											Gleeok Flame Horn	15		15							Dinraal's Claw	3
+											Sizzlefin Trout	30		30							Shard of Dinraal's Fang	3
+																					Naydra's Claw	3
+			1★		2★		3★		4★		Total Materials			Need							Shard of Naydra's Fang	3
+Charged		FALSE	FALSE		FALSE		FALSE		FALSE		Shock Fruit	9		9							Farosh's Scale	3
+		FALSE	FALSE		FALSE		FALSE		FALSE		Electric Lizalfos Horn	15		15							Farosh's Claw	3
+		FALSE	FALSE		FALSE		FALSE		FALSE		Thunderwing Butterfly	9		9							Shard of Farosh's Fang	3
+			3		5		5		5		Shock Like Stone	15		15							Acorn	30
+					3		5		10		Electric Darner	15		15							Courser Bee Honey	15
+							3		5		Large Zonai Charge	24		24	9	15					Energetic Rhino Beetle	9
+											Gleeok Thunder Horn	15		15							Shard of Farosh's Spike	15
+											Voltfin Trout	30		30							Shard of Naydra's Spike	15
+																					Shard of Dinraal's Spike	15
+			1★		2★		3★		4★		Total Materials			Need
+Frostbite		FALSE	FALSE		FALSE		FALSE		FALSE		Ice Fruit	9		9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Ice-Breath Lizalfos Horn	15		15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Winterwing Butterfly	15		15
+			3		5		5		5		Ice Like Stone	15		15
+					5		5		10		Cold Darner	15		15
+							5		10		Large Zonai Charge	45		45	15	30
+											Gleeok Frost Horn	15		15
+											Chillfin Trout	30		30
+
+			1★		2★		3★		4★		Total Materials			Need
+Yiga		FALSE	FALSE		FALSE		FALSE		FALSE		Octorok Eyeball	6		6
+		FALSE	FALSE		FALSE		FALSE		FALSE		Puffshroom	9		9
+		FALSE	FALSE		FALSE		FALSE		FALSE		Fire-Breath Lizalfos Tail	9		9
+			2		3		5		5		Ice-Breath Lizalfos Tail	15		15
+					3		5		3		Keese Eyeball	15		15
+									10		Eletric Lizalfos Tail	15		15
+											Black Hinox Horn	9		9
+											Mighty Bananas	30		30
+
+			1★		2★		3★		4★		Total Materials			Need
+Zonaite		FALSE	FALSE		FALSE		FALSE		FALSE		Soldier Construct Horn	15		15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Soldier Construct II Horn	15		15
+		FALSE	FALSE		FALSE		FALSE		FALSE		Zonaite	15		15
+			5		5		5		10		Captain Construct I Horn	15		15
+					5		5		5		Large Zonaite	45		45	15	30
+					5		5		5		Captain Construct II Horn	15		15
+											Soldier Construct III Horn	15		15
+											Captain Construct III Horn	15		15
+											Soldier Construct IV Horn	15		15
+
+			1★		2★		3★		4★		Total Materials			Need
+Vah Ruta Divine Helm		FALSE	FALSE		FALSE		FALSE		FALSE		Opal	55		55	5	10	15	25
+			5		10		15		25		Zonaite	15		15	5	10
+			5		10		5		10		Large Zonaite	15		15	5	10
+							5		10		Dazzlefruit	15		15	5	10
+
+			1★		2★		3★		4★		Total Materials			Need
+Vah Medoh Divine Helm		FALSE	FALSE		FALSE		FALSE		FALSE		Sapphire	21		21	1	4	6	10
+			1		4		6		10		Zonaite	15		15	5	10
+			5		10		5		10		Large Zonaite	15		15	5	10
+							5		10		Dazzlefruit	15		15	5	10
+
+			1★		2★		3★		4★		Total Materials			Need
+Vah Rudania Divine Helm		FALSE	FALSE		FALSE		FALSE		FALSE		Ruby	21		21	1	4	6	10
+			1		4		6		10		Zonaite	15		15	5	10
+			5		10		5		10		Large Zonaite	15		15	5	10
+							5		10		Dazzlefruit	15		15	5	10
+
+			1★		2★		3★		4★		Total Materials			Need
+Vah Naboris Divine Helm		FALSE	FALSE		FALSE		FALSE		FALSE		Topaz	21		21	1	4	6	10
+			1		4		6		10		Zonaite	15		15	5	10
+			5		10		5		10		Large Zonaite	15		15	5	10
+							5		10		Dazzlefruit	15		15	5	10
+
+			1★		2★		3★		4★		Total Materials			Need
+Ruby
+Circlet		FALSE	FALSE		FALSE		FALSE		FALSE		Ruby	22		22	2	4	6	10
+			2		4		6		10		Flint	8		8	3	5
+			3		5		1		2		Star Fragment	3		3	1	2
+
+			1★		2★		3★		4★		Total Materials			Need
+Sapphire Circlet		FALSE	FALSE		FALSE		FALSE		FALSE		Sapphire	22		22	2	4	6	10
+			2		4		6		10		Flint	8		8	3	5
+			3		5		1		2		Star Fragment	3		3	1	2
+
+			1★		2★		3★		4★		Total Materials			Need
+Diamond 
+Circlet		FALSE	FALSE		FALSE		FALSE		FALSE		Diamond	18		18	2	3	5	8
+			2		3		5		8		Flint	8		8	3	5
+			3		5		1		2		Star Fragment	3		3	1	2
+
+			1★		2★		3★		4★		Total Materials			Need
+Topaz Earrings		FALSE	FALSE		FALSE		FALSE		FALSE		Topaz	22		22	2	4	6	10
+			2		4		6		10		Flint	8		8	3	5
+			3		5		1		2		Star Fragment	3		3	1	2
+
+			1★		2★		3★		4★		Total Materials			Need
+Opal
+Earrings		FALSE	FALSE		FALSE		FALSE		FALSE		Opal	22		66	6	12	18	30
+			6		12		18		30		Flint	8		55	5	10	15	25
+			5		10		15		25
+
+			1★		2★		3★		4★		Total Materials			Need
+Amber Earrings		FALSE	FALSE		FALSE		FALSE		FALSE		Amber	22		125	10	20	35	60
+			10		20		35		60		Flint	8		55	5	10	15	25
+			5		10		15		25
+
+			1★		2★		3★		4★		Total Materials			Need
+Sand Boots		FALSE	FALSE		FALSE		FALSE		FALSE		Hightail Lizard	3		3
+			3		20		5		5		Gibdo Bone	20		20
+					5		10		10		Swift Carrot	5		5
+							5		5		Gibdo Guts	5		5
+											Rushroom	10		10
+											Molduga Fin	5		5
+											Molduga Guts	5		5
+											Swift Violet	10		10
+											Hearty Lizard	5		5
+
+			1★		2★		3★		4★		Total Materials			Need
+Snow Boots		FALSE	FALSE		FALSE		FALSE		FALSE		Hightail Lizard	3		3
+			3		5		5		2		Octorok Tentacle	5		5
+					5		20		20		Swift Carrot	5		5
+											Octo Balloon	5		5
+											Rushroom	20		20
+											Naydra's Scale	2		5
+											Swift Violet	20		20
+
+			1★		2★		3★		4★		Total Materials			Need
+Tunic of Memories		FALSE	FALSE		FALSE		FALSE		FALSE		Silent Princess	21		21	3	3	5	10
+			3		3		5		10		Light Dragon's Scale	1		1
+			1		1		1		1		Light Dragon's Talon	1		1
+					2		2		2		Farosh's Horn	2		2
+											Shard of Light Dragon's Fang	1		1
+											Naydra's Horn	2		2
+											Light Dragon's Horn	1		1
+											Dinraal's Horn	2		2
+
+			1★		2★		3★		4★		Total Materials			Need
+Champion's Leathers		FALSE	FALSE		FALSE		FALSE		FALSE		Silent Princess	21		21	3	3	5	10
+			3		3		5		10		Light Dragon's Scale	2		2
+			2		2		2		2		Light Dragon's Talon	2		2
+					10		15		20		Sundelion	45		45	10	15	20
+											Light Dragon's Fang	2		2
+											Light Dragon's Horn	2		2
+
+			1★		2★		3★		4★		Total Materials			Need
+Sheik's
+Mask		FALSE	FALSE		FALSE		FALSE		FALSE		Silent Princess	15		15	1	2	4	8
+			1		2		4		8		Star Fragment	10		10	1	2	3	4
+			1		2		3		4
+
+			1★		2★		3★		4★		Total Materials			Need
+Ancient Hero's
+Aspect		FALSE	FALSE		FALSE		FALSE		FALSE		Silver Bokoblin Horn	9		9
+			9		9		9		9		Hinox Guts	9		9
+			9		9		9		9		Zonaite	15		15
+			15		10		15		9		Silver Moblin Horn	9		9
+											Frox Guts	9		9
+											Large Zonaite	25		25	10	15
+											Silver Lizalfos Horn	9		9
+											Molduga Guts	9		9
+											Silver Lynel Saber Horn	9		9
+											Silver Lynel Mace Horn	9		9
+											Gleeok Guts	9		9
+
+			1★		2★		3★		4★		Total Materials			Need
+Fierce Deity Mask		FALSE	FALSE		FALSE		FALSE		FALSE		Hinox Toenail	5		5
+			5		5		2		2		Dinraal's Scale	1		1
+			1		1		1		1		Hinox Tooth	5		5
+											Dinraal's Claw	1		1
+											Hinox Guts	2		2
+											Shard of Dinraal's Fang	1		1
+											Lynel Guts	2		2
+											Dinraal's Horn	1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Fierce Deity Armor		FALSE	FALSE		FALSE		FALSE		FALSE		Hinox Toenail	5		5
+			5		5		2		2		Naydra's Scale	1		1
+			1		1		1		1		Hinox Tooth	5		5
+											Naydra's Claw	1		1
+											Hinox Guts	2		2
+											Shard of Naydra's Fang	1		1
+											Lynel Guts	2		2
+											Naydra's Horn	1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Fierce Deity Boots		FALSE	FALSE		FALSE		FALSE		FALSE		Hinox Toenail	5		5
+			5		5		2		2		Farosh's Scale	1		1
+			1		1		1		1		Hinox Tooth	5		5
+											Farosh's Claw	1		1
+											Hinox Guts	2		2
+											Shard of Farosh's Fang	1		1
+											Lynel Guts	2		2
+											Farosh's Horn	1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Awakening		FALSE	FALSE		FALSE		FALSE		FALSE		Luminous Stone	225		225	30	45	60	90
+		FALSE	FALSE		FALSE		FALSE		FALSE		Star Fragment	12		12	3	3	3	3
+		FALSE	FALSE		FALSE		FALSE		FALSE
+			10		15		20		30
+			1		1		1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Cap of the Wild		FALSE	FALSE		FALSE		FALSE		FALSE		Acorn	10		10
+			10		5		3		3		Farosh's Scale	2		2
+			2		2		2		2		Courser Bee Honey	5		5
+							5		10		Farosh's Claw	2		2
+											Energetic Rhino Beetle	3		3
+											Shard of Farosh's Fang	2		2
+											Shard of Farosh's Spike	15		15	5	10
+											Star Fragment	3		3
+											Farosh's Horn	2		2
+
+			1★		2★		3★		4★		Total Materials			Need
+Tunic of the Wild		FALSE	FALSE		FALSE		FALSE		FALSE		Acorn	10		10
+			10		5		3		3		Naydra's Scale	2		2
+			2		2		2		2		Courser Bee Honey	5		5
+							5		10		Naydra's Claw	2		2
+											Energetic Rhino Beetle	3		3
+											Shard of Naydra's Fang	2		2
+											Shard of Naydra's Spike	15		15	5	10
+											Star Fragment	3		3
+											Naydra's Horn	2		2
+
+			1★		2★		3★		4★		Total Materials			Need
+Trousers of the Wild		FALSE	FALSE		FALSE		FALSE		FALSE		Acorn	10		10
+			10		5		3		3		Dinraal's Scale	2		2
+			2		2		2		2		Courser Bee Honey	5		5
+							5		10		Dinraal's Claw	2		2
+											Energetic Rhino Beetle	3		3
+											Shard of Dinraal's Fang	2		2
+											Shard of Dinraal's Spike	15		15	5	10
+											Star Fragment	3		3
+											Dinraal's Horn	2		2
+
+			1★		2★		3★		4★		Total Materials			Need
+Hero		FALSE	FALSE		FALSE		FALSE		FALSE		Ruby	63		63	3	12	18	30
+		FALSE	FALSE		FALSE		FALSE		FALSE		Star Fragment	12		12	3	3	3	3
+		FALSE	FALSE		FALSE		FALSE		FALSE
+			1		4		6		10
+			1		1		1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Time		FALSE	FALSE		FALSE		FALSE		FALSE		Amber	300		300	30	60	90	120
+		FALSE	FALSE		FALSE		FALSE		FALSE		Star Fragment	12		12	3	3	3	3
+		FALSE	FALSE		FALSE		FALSE		FALSE
+			10		20		30		40
+			1		1		1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Wind		FALSE	FALSE		FALSE		FALSE		FALSE		Opal	165		165	15	30	45	75
+		FALSE	FALSE		FALSE		FALSE		FALSE		Star Fragment	12		12	3	3	3	3
+		FALSE	FALSE		FALSE		FALSE		FALSE
+			5		10		15		25
+			1		1		1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Twilight		FALSE	FALSE		FALSE		FALSE		FALSE		Topaz	63		63	3	12	18	30
+		FALSE	FALSE		FALSE		FALSE		FALSE		Star Fragment	12		12	3	3	3	3
+		FALSE	FALSE		FALSE		FALSE		FALSE
+			1		4		6		10
+			1		1		1		1
+
+			1★		2★		3★		4★		Total Materials			Need
+Sky		FALSE	FALSE		FALSE		FALSE		FALSE		Sapphire	63		63	3	12	18	30
+		FALSE	FALSE		FALSE		FALSE		FALSE		Star Fragment	12		12	3	3	3	3
+		FALSE	FALSE		FALSE		FALSE		FALSE
+			1		4		6		10
+			1		1		1		1
+
+=== Sheet3 ===
