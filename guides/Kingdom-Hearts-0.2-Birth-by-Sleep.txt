@@ -1,0 +1,260 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+		 IMPORTANT
+		The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+
+
+
+		 MAKE A COPY 
+
+
+
+
+
+		GUIDE BY	VERSION	LAST UPDATE
+		xenodusk	1.00	August 18, 2024
+
+		If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Treasures
+	Objectives
+	More Tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/15 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Bronze	Wandering in the Dark	Begin a journey to escape the Dark World.
+FALSE		Bronze	Flow of Time	Complete the Castle Town episode.
+FALSE		Bronze	False Temptations	Complete the World Within episode.
+FALSE		Bronze	Real or Illusion?	Complete the Forest of Thorns episode.
+FALSE		Bronze	Into the Depths of Darkness	Complete KINGDOM HEARTS 0.2 Birth by Sleep - A fragmentary passage -.
+FALSE		Bronze	Treasure Hunter	Open all treasure chests in the Dark World.
+FALSE		Gold	Ambitious	Complete all objectives.
+FALSE		Bronze	Undefeated	Complete the story without having to Retry or Continue.
+FALSE		Bronze	Heartless Hunter	Defeat 500 Heartless.
+FALSE		Bronze	Ice Queen	Execute Spellweaver's Finish command 5 times.
+FALSE		Silver	Proud Player/Critical Competitor	Complete the game in Proud or Critical Mode.
+FALSE		Bronze	A Magical Finale	Execute all Magic Situation Commands.
+FALSE		Bronze	Shotlock Star	Earn an Excellent rating in Shotlock.
+FALSE		Bronze	Dark Explorer	Walk a long distance within a single map.
+FALSE		Bronze	Fashionista	Equip an item in all wardrobe slots.
+
+=== Objectives ===
+	Ambitious				0/51 completed  
+
+If you need help completing a certain objective, I recommend checking out this guide for detailed explanations in video format.
+✓	No.	Objective	Unlock condition	How to get it	Reward
+FALSE	1	Defeat the Shadows	Available from the start	Defeat 30 Shadows	Figaro
+FALSE	2	Defeat the Flutterings	Encounter a Fluttering	Defeat 45 Flutterings	Coil (Pink)
+FALSE	3	Defeat the Flame Cores	Encounter a Flame Core	Defeat 40 Flame Cores	Cyber Antennae
+FALSE	4	Defeat the Neoshadows	Encounter a Neoshadow	Defeat 30 Neoshadows	Antennae
+FALSE	5	Defeat the Water Cores	Encounter a Water Core	Defeat 20 Water Cores	Mecha (Blue)
+FALSE	6	Defeat the Earth Cores	Encounter an Earth Core	Defeat 20 Earth Cores	Classy (Yellow)
+FALSE	7	Test of Strength I	Available from the start	Raise Aqua to Level 60	Royal Pauldron
+FALSE	8	Test of Strength II	Complete Test of Strength I	Raise Aqua to Level 70	Astral Ornament
+FALSE	9	Test of Strength III	Complete Test of Strength II	Raise Aqua to Level 80	Venus's Tiara
+FALSE	10	Master of Counters	Available from the start	Defeat 5 Heartless using the Counter Blast	Flawless Wings
+FALSE	11	Master of Fire	Unlock magic	Use fire-based magic to defeat 30 Heartless	Cyber Blades
+FALSE	12	Master of Ice	Unlock magic	Use ice-based magic to defeat 30 Heartless	Blades
+FALSE	13	Master of Lightning	Unlock magic	Use lightning-based magic to defeat 30 Heartless	Mystic Pauldron
+FALSE	14	Frozen Rail Ride	Unlock magic	Use ice-based magic to create a rail, then ride the rail a long distance	Flawless Arm Guards
+FALSE	15	Ice Breaker	Unlock magic	Freeze at least 5 Heartless and shatter 5 of them	Grace (Purple)
+FALSE	16	Magic Advantage	Unlock magic	Some Heartless are weak to certain types of magic; use the right type to hit an enemy for extra damage	Voltaic Arm Plate
+FALSE	17	Fight and Flight	Unlock Doubleflight	Defeat 5 Heartless while in midair	Radiant Ornament
+FALSE	18	Excellent Aim	Unlock the shotlock	Earn an Excellent rating 6 times in a row using Shotlock	Diamond (White)
+FALSE	19	Stylish Moves	Unlock style change	Use a Style Change to defeat 50 Heartless	Diamond (Green)
+FALSE	20	A Fine Finish	Unlock style change	Activate Spellweaver's Finish command	Classy (Blue)
+FALSE	21	Wardrobe Weaver	Unlock style change	Equip an item in all wardrobe slots, then activate Spellweaver's Finish command	Ribbons
+FALSE	22	Trendsetter	Complete another objective	Equip an item in a wardrobe slot	Mecha (Pink)
+FALSE	23	Streetlamp Striker	Available from the start	Hit 20 streetlamps	Grace (Blue)
+FALSE	24	Top of the Town	Available from the start	Climb to the highest point	Wings
+FALSE	25	Starlit Wish	Available from the start	Watch for a meteor shower	Arm Guards
+FALSE	26	Heartless That Dwell	Reach The World Within	Defeat all of the Heartless in the room	Mecha (Yellow)
+FALSE	27	Mystery Within	Reach The World Within	Solve the mystery of the World Within and win the battle	Stitching
+FALSE	28	Treasure Within	Reach The World Within	Uncover the mystery of the World Within and obtain the special item	Arm Plate
+FALSE	29	Gem Gatherer	Enter the Mines area in The World Within	Find the brightest of jewels in the mines where the Seven Dwarfs work	Marie
+FALSE	30	Connected	Reach the rocks with the star formation in the Mines area	Discover the secret in the mirror tied to the mysterious rocks	Lace (Crystal)
+FALSE	31	Queen of the Rink	Find the first mirror leading to the phantom Aqua fight	Perform a spin during the fight with the Phantom Aqua	Royal Tiara
+FALSE	32	Defeat The Darksides	Encounter the first Darkside at the Rocky Path	Defeat 3 Darksides that stand in Aqua's way	Diamond (Blue)
+FALSE	33	Prickly Problem	Reach the Forest of Thorns	Destroy 50 ivy branches	Coil (White)
+FALSE	34	Fairy Bouquet	Reach the Forest of Thorns	Find flowers that represent Flora, Fauna, and Merryweather	Minnie Ears (Blue Bow)
+FALSE	35	Work Together with King Mickey	Reach the Depths of Darkness	Link with King Mickey 5 times	Minnie Ears (Red Bow)
+FALSE	36	Turn the Tide	Revisit Castle Town after beating the game or during NG+	Defeat the Demon Tower with Spellweaver's Finish command	Cheshire Cat
+FALSE	37	Treasure Hunt in the Castle Town	Revisit Castle Town after beating the game or during NG+	Open all of the Treasure Chests in the Castle Town	Coil (Yellow)
+FALSE	38	Lingering Memories in the Castle Town	Revisit Castle Town after beating the game or during NG+	Find lingering memories in the Castle Town	Pulse Blades
+FALSE	39	Treasure Hunt in the World Within	Revisit The World Within after beating the game or during NG+	Open all of the Treasure Chests in the World Within	Minnie Ears (White Bow)
+FALSE	40	Lingering Memories in the World Within	Revisit The World Within after beating the game or during NG+	Find lingering memories in the World Within	Warrior's Arm Plate
+FALSE	41	Flawless Victory	Revisit The World Within after beating the game or during NG+	Defeat the third phantom Aqua without taking any damage	Lustrous Wings
+FALSE	42	In the Mirror	Complete Quest for the Zodiac	Enter the mirror that appears in the middle of the 12 zodiac symbols and win all battles	Tiara
+FALSE	43	Quest for the Zodiac	Revisit The World Within after beating the game or during NG+	Find and restore the light of the 12 zodiac symbols	Pauldron
+FALSE	44	Treasure Hunt in the Forest of Thorns	Revisit Forest of Thorns after beating the game or during NG+	Open all of the Treasure Chests in the Forest of Thorns	Classy (White)
+FALSE	45	Lingering Memories in the Forest of Thorns	Revisit Forest of Thorns after beating the game or during NG+	Find lingering memories in the Forest of Thorns	Pulse Antennae
+FALSE	46	Slide Along the Ivy Rails	Revisit Forest of Thorns after beating the game or during NG+	Use Rail Slide to dodge the Darksides' attacks without taking any damage	Lustrous Arm Guards
+FALSE	47	Keeper of the Orb	Revisit Forest of Thorns after beating the game or during NG+	Defeat the Darkside supporting the dark orb without taking any damage	Lace (Floral)
+FALSE	48	Treasure Hunt in the Depths of Darkness	Revisit Depths of Darkness after beating the game or during NG+	Open all of the Treasure Chests in the Depths of Darkness	Grace (Pink)
+FALSE	49	Lingering Memories in the Depths of Darkness	Revisit Depths of Darkness after beating the game or during NG+	Find lingering memories in the Depths of Darkness	Iron Ornament
+FALSE	50	Combined Strength	Revisit Depths of Darkness after beating the game or during NG+	Link with King Mickey to defeat the Demon Tower	Polka Dots
+FALSE	51	Critical Conquest	Beat the game	Defeat the Demon Tide on Critical Mode	Crisscross
+
+=== Treasures ===
+	Treasure Hunter	0/41 completed  
+
+✓	Reward	How to find it
+	Main Road
+FALSE	Potion	In the middle of the road, after the ice rail.
+	Castle Town
+FALSE	Castle Town Area Map	Big chest in the broken bridge to the castle, before the doors leading to the town.
+FALSE	Ether	From the save point in the fountain square, go towards the eastern area. The chest is behind a house, next to some barrels.
+FALSE	Potion	From the save point in the fountain square, go towards the western area. The chest is below a crystalline platform.
+FALSE	Potion	From the save point in the fountain square, go towards the northern area and take the upper path. The chest is on a floating rooftop.
+FALSE	Ether	From the save point in the fountain square, go towards the northern area and drop down to the lower area (the one where you find a gear piece). The chest is next to a street lamp.
+FALSE	Virgo Relic	Post-game only. From the save point in the fountain square, go towards the northern area. Right after the archway, look to the left to find the chest between a street lamp and two barrels.
+FALSE	Aries Relic	Post-game only. From the save point in the fountain square, go towards the northeastern area. You will find the chest next to a street lamp and some boxes.
+FALSE	Sagittarius Relic	Post-game only. On top of the uppermost destroyed house that is floating above the fountain square. Jump and Air Slide across the floating debris to reach it.
+FALSE	Aquarius Relic	Post-game only. From the save point in the fountain square, go towards the western area. The chest is hidden in the area with jumping platforms, next to some broken stairs.
+	The World Within
+FALSE	The World Within Area Map	Big chest after the initial area.
+FALSE	Mega-Potion	On top of the ruined archways surrounding the plaza. To reach it, jump onto the broken column along the west wall. From there, jump to the top of the closest mirror chamber and keep jumping through the roofs until you're able to reach the upper platform above the archways.
+FALSE	Mega-Ether	Go through the mirror in the east chamber. In the reflection, you will see which of the treasure chests actually contains the reward. Go inside the mirror and open that chest.
+FALSE	Potion	Go through the mirror in the northeast chamber. The chest is upside-down next to a glowing column. Hit the column and then choose to rotate the room to open the chest.
+FALSE	Hi-Potion	Go through the mirror in the northeast chamber. The chest is upside-down near the mirror chamber. Look for a glowing column, rotate the room and find your way to the mirror chamber.
+FALSE	Hi-Potion	Go through the mirror in the north chamber. Keep walking up the stairs. After changing areas twice, the chest will be in a room next to the starting point.
+FALSE	Megalixir	Go through the mirror in the west chamber. The chest is on a floating platform. To reach it, use the mirror to stop the ramp accordingly.
+FALSE	Hi-Potion	Go through the mirror in the west chamber. The chest is at the end of this area, near the mirror.
+FALSE	Cancer Relic	Post-game only. Behind the north mirror chamber.
+FALSE	Pisces Relic	Post-game only. Go through the mirror in the north chamber. Turn the camera around and you will see the chest.
+FALSE	Gemini Relic	Post-game only. Go through the mirror in the northeast chamber. The chest is in the upright version of the room, around the middle area.
+FALSE	Leo Relic	Post-game only. Go through the mirror in the west chamber. The chest is next to a fallen column.
+FALSE	Libra Relic	Post-game only. Go through the mirror in the west chamber. The chest is in a corner of the third platform of the area (the biggest).
+	Forest of Thorns
+FALSE	Forest of Thorns Area Map	Big chest after the initial area, next to the tree branch railway.
+FALSE	Mega-Potion	On a platform in the first big area. Ride the railway to reach the upper side.
+FALSE	Ether	Near the Rocky Path save point, behind some red vines. Burn them with Firaga.
+FALSE	Potion	Climb the path from the Rocky Path save point. A little after you reach an opening, there will be a hidden path to the left. Make your way up and burn the red vines you see up top. The chest is there.
+FALSE	Ether	After the previous chest, keep climbing up the path and, once you reach a bifurcation, take the path to the left. You will eventually see red vines and the chest behind them. Use Firaga to obtain it.
+FALSE	Hi-Potion	From the previously mentioned bifurcation, now take the path to the right. Midway through, look to the right and you will see the chest on a ledge in the northeast corner.
+FALSE	Hi-Potion	In the big area of the Rocky Path, you will find this chest in the ground level, in a room in the west side.
+FALSE	Potion	After leaving the big area of the Rocky Path, you will see a bifurcation with a deadend on one side and a circular room on the other. Climb down the former and find the chest.
+FALSE	Potion	From the bifurcation mentioned above, follow the circular path to the south and you will find the chest hidden in a lower level.
+FALSE	Mega-Potion	In a room after the circular room mentioned above.
+FALSE	Taurus Relic	Post-game only. After the initial room, below the tree branch railway.
+FALSE	Scorpio Relic	Post-game only. After the first big area, keep going forward and, once you reach a bifurcation, follow the path to the west. The chest is there.
+	Depths of Darkness
+FALSE	Depths of Darkness Area Map	Big chest found shortly after the beginning of the area.
+FALSE	Mega-Ether	Slide down the ramp leading to the lower level. The chest is in the northeast side.
+FALSE	Hi-Potion	Along the straight path, hugging the eastern wall.
+FALSE	Mega-Ether	Shortly after the chest above, hugging the western wall.
+FALSE	Elixir	In the sandy area, around the middle area hugging the northern wall.
+FALSE	Capricorn Relic	Post-game only. In the southeast side of the sandy area, on top of a pillar.
+
+=== More Tips ===
+	
+OTHER GUIDES
+	Leveling up tips
+	For this game, there is no magically fast leveling up method. There is no EXP Boost, EXP Walk or anything like that in this game. I will explain a couple of methods, though.
+
+Method 1: Depths of Darkness
+
+The most popular one is to clear all the Heartless in Depths of Darkness repeteadly. After reaching the sandy area, you turn back, use the save point to teleport to another area, then comeback to Depths of Darkness, and repeat. That's it. A few tips, though:
+
+ - Use your magic as much as possible. Use Thundaga to clear large waves of enemies, and Blizzaga to deal with the Flame Cores and Water Cores.
+ - Use your enhanced magic commands wisely. If there are only 2 enemies left, using Thundaja on them is kind of a waste. Save it for the next round of enemies.
+ - Use the Shotlock to deal with enemies that you find hard dealing with. I personally prefer to use it against Earth Cores. You can also use it while your MP bar is charging.
+ - Don't forget about the Heartless in the hidden lower level.
+
+This method should give around 40k EXP per 4-5 minutes.
+
+Method 2: The World Within
+
+An alternative method is repeating a fight in The World Within. Go through the mirror in the north chamber. Climb up the stairs and interact with the mirror at the end of the stairs. Repeat this two more times. After the third stairs mirror screen, turn back around and you will see a proper mirror. Interact with it and it will take you to the fight we will use to level up.
+
+In this fight, all you have to do is use Thundaga a few times, then Thundaja. This should have dealt with most enemies except for the Flame Cores. Let this Flame Cores defeat you (it shouldn't take long in Critical Mode), and select "Retry". Unlike "Continue", "Retry" does keep the EXP that you earned during the battle that you lost, so this allows us to repeat the battle confortably without going through the multiple mirrors.
+
+Alternatively, if you don't like waiting for the enemy to defeat you (which can take longer the more you level up), you can defeat the Flame Cores with Blizzaga. You will then return to the main area. Follow the same process to repeat the fight as needed.
+
+This method gives around 15k EXP per 1-2 minutes.
+
+Note: Please note that there is no reward for reaching level 99. The objectives only require reaching level 80.
+	Where to find the lingering memories
+	Lingering memories are shiny collectibles. There is one in each world/area:
+ - Castle Town: on a rooftop around the west side of the main area.
+ - The World Within: on top of a pillar near the east mirror chamber.
+ - Forest of Thorns: in the big area of the Rocky Path, you will find this in the ground level, in a room in the west side.
+ - Depths of Darkness: On the wall at the bottom of the lower area. 
+	Phantom Aqua secret boss
+	Phantom Aqua is arguably one of the most challenging battles of the series. She's an enhanced version of the boss you encounter multiple times during the story, with many new (and deadly) attack patterns. In order to unlock this boss, you need to obtain all zodiac relics (they are found in treasure chests only available after beating the game).
+
+Doing so will unlock a new mirror in the middle of the main area in The World Within. This mirror contains a boss rush challenge, ending with the encounter against Phantom Aqua. In order to defeat her, you will need to become extremely familiar with her moveset. Learn which attacks you can block with Barrier and which need to be avoided with Cartwheel. Digest her attack patterns and make the most of her openings to deal damage. This guide thoroughly explains this boss's patterns. You will complete Objective 42 after winning this battle.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Kingdom Hearts 0.2 Birth by Sleep - A fragmentary passage -".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you haven't crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see only the Dalmatians located in Hollow Bastion, you should click on the filter icon next to the "World" column, clear the filter and select "Hollow Bastion" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	August 18, 2024	Initial release.
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS FINAL MIX Checklist
+
+KINGDOM HEARTS Re: Chain of Memories Checklist
+
+KINGDOM HEARTS II FINAL MIX Checklist
+
+KINGDOM HEARTS Birth by Sleep FINAL MIX Checklist
+
+KINGDOM HEARTS Dream Drop Distance Checklist
+
+KINGDOM HEARTS III Re Mind Checklist
+
+[COMING SOON] KINGDOM HEARTS Melody of Memory Checklist
