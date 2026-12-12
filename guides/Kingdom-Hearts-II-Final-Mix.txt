@@ -1355,3 +1355,406 @@ FALSE	Frozen Pride+	Lost Illusion x1, Tranquility Crystal x1, Tranquility Gem�
 FALSE	Save the King	Orichalcum x1, Twilight Crystal x3, Twilight Gem x5, Twilight Stone x7, Twilight Shard x9, Serenity Crystal x1	Obtain the King Recipe in a chest at the Ship Graveyard: Seadrift Row (Port Royal)
 FALSE	Save the King+	Orichalcum x1, Twilight Crystal x3, Twilight Gem x5, Twilight Stone x7, Twilight Shard x9	Create a Save the King
 FALSE	Ultima Weapon	Orichalcum+ x13, Orichalcum x1, Mythril Crystal x1, Dense Crystal x1, Twilight Crystal x1, Serenity Crystal x3, Energy Crystal x1	Obtain an Ultimate Recipe in a chest at the Mansion: Basement Corridor (Twilight Town)
+
+=== Synthesis Lists ===
+	Synthesis Lists	0/54 completed  
+
+See Synthesis Materials for information on where to get them.
+✓	Condition	Reward
+FALSE	Get 1 type of Material.	Elixir
+FALSE	Get 5 types of Materials.	Free Development 1
+FALSE	Get 10 types of Materials.	AP Boost
+FALSE	Get 15 types of Materials.	Megalixir
+FALSE	Get 20 types of Materials.	Free Development 2
+FALSE	Get 25 types of Materials.	AP Boost
+FALSE	Get 30 types of Materials.	Defense Boost
+FALSE	Get 35 types of Materials.	AP Boost
+FALSE	Get 40 types of Materials.	Power Boost
+FALSE	Get 45 types of Materials.	AP Boost
+FALSE	Get 50 types of Materials.	Magic Boost
+FALSE	Get 55 types of Materials.	Orichalcum
+FALSE	Get all Materials.	Orichalcum+
+FALSE	Obtain total amount of 50 or more.	Serenity Shard
+FALSE	Obtain total amount of 100 or more.	Serenity Stone
+FALSE	Obtain total amount of 250 or more.	Serenity Gem
+FALSE	Obtain total amount of 500 or more.	Serenity Crystal
+FALSE	Obtain total amount of 1,000 or more.	Orichalcum
+FALSE	Obtain all dense Materials.	Serenity Gem
+FALSE	Obtain all twilight Materials.	Serenity Crystal
+FALSE	Obtain all mythril Materials.	AP Boost
+FALSE	Obtain all remembrance Materials.	Serenity Crystal
+FALSE	Obtain all tranquility Materials.	Serenity Crystal
+FALSE	Obtain all bright Materials.	Defense Boost
+FALSE	Obtain all energy Materials.	Power Boost
+FALSE	Obtain all serenity Materials.	Magic Boost
+FALSE	Obtain all rank C Materials.	Serenity Shard
+FALSE	Obtain all rank B Materials.	Serenity Stone
+FALSE	Obtain all rank A Materials.	Manifest Illusion
+FALSE	Obtain all rank S Materials.	Lost Illusion
+FALSE	Obtain 30 or more Blazing Shards.	Sell at Shop
+FALSE	Obtain 25 or more Blazing Stones.	Sell at Shop
+FALSE	Obtain 20 or more Blazing Gems.	Sell at Shop
+FALSE	Obtain 30 or more Frost Shards.	Sell at Shop
+FALSE	Obtain 25 or more Frost Stones.	Sell at Shop
+FALSE	Obtain 20 or more Frost Gems.	Sell at Shop
+FALSE	Obtain 30 or more Lightning Shards.	Sell at Shop
+FALSE	Obtain 25 or more Lightning Stones.	Sell at Shop
+FALSE	Obtain 20 or more Lightning Gems.	Sell at Shop
+FALSE	Obtain 30 or more Lucid Shards.	Sell at Shop
+FALSE	Obtain 25 or more Lucid Stones.	Sell at Shop
+FALSE	Obtain 20 or more Lucid Gems.	Sell at Shop
+FALSE	Obtain 30 or more Power Shards.	Sell at Shop
+FALSE	Obtain 25 or more Power Stones.	Sell at Shop
+FALSE	Obtain 20 or more Power Gems.	Sell at Shop
+FALSE	Obtain 30 or more Dark Shards.	Sell at Shop
+FALSE	Obtain 25 or more Dark Stones.	Sell at Shop
+FALSE	Obtain 20 or more Dark Gems.	Sell at Shop
+FALSE	Obtain 30 or more Dense Shards.	Sell at Shop
+FALSE	Obtain 25 or more Dense Stones.	Sell at Shop
+FALSE	Obtain 20 or more Dense Gems.	Sell at Shop
+FALSE	Obtain 30 or more Twilight Shards.	Sell at Shop
+FALSE	Obtain 25 or more Twilight Stones.	Sell at Shop
+FALSE	Obtain 20 or more Twilight Gems.	Sell at Shop
+
+=== Gummi Missions ===
+	Gummi Missions		0/27 completed  
+
+✓	Mission	EX Mission	Reward
+FALSE	Asteroid Sweep 1	Fly a Gummi Ship with 50 or more speed!	EX: Caterpillar/G
+Rank S: Patterned Skins A
+Rank A: Neon Orb/G
+Rank B: Mini-Propeller/G
+Rank C: Fira/G
+Rank D: Thundara/G
+Rank E: Laser Upgrade
+FALSE	Asteroid Sweep 2	Fly a Gummi Ship with 100 or more power!	EX: Shuriken/G
+Rank S: Highwind α Model
+Rank A: Propeller/G
+Rank B: Large Shield/G
+Rank C: Fira/G
+Rank D: Saw/G
+Rank E: Gravira/G
+FALSE	Asteroid Sweep 3	Fly a Gummi Ship with 250 or more power!	EX: Figure/G Set
+Rank S: Flat Helm/G
+Rank A: Hurricane/G
+Rank B: Thruster/G
+Rank C: Radar/G
+Rank D: Gugnir/G
+Rank E: Masamune/G
+FALSE	Stardust Sweep 1	Fly a Gummi Ship set with 12 or more Wing Gummies!	EX: Flag/G
+Rank S: Patterned Skins B
+Rank A: Rotor/G
+Rank B: Shield/G
+Rank C: Solid Helm/G
+Rank D: Blizzara/G
+Rank E: Cannon Upgrade
+FALSE	Stardust Sweep 2	Fly a Gummi Ship with only Projectile Gummies as Weapon Gummies!	EX: Boomerang/G
+Rank S: PuPu Model
+Rank A: Thruster/G
+Rank B: Parabola/G
+Rank C: Blizzara/G
+Rank D: Radar/G
+Rank E: Orichalcum/G
+FALSE	Stardust Sweep 3	Fly a Gummi Ship set with 20 or more Projectile Gummies!	EX: Strike/G
+Rank S: Bubble Helm/G
+Rank A: Sonic Turbo/G
+Rank B: Booster/G
+Rank C: Drill/G
+Rank D: Antenna/G
+Rank E: Comet/G
+FALSE	Phantom Storm 1	Fly a Highwind model from the sample blueprints!	EX: Mast/G
+Rank S: Realistic Skins
+Rank A: Hurricane/G
+Rank B: Flat Helm/G
+Rank C: Cannon Upgrade
+Rank D: Gravira/G
+Rank E: Auto-Life
+FALSE	Phantom Storm 2	Fly a Gummi Ship with 50 or less HP!	EX: Strike/G
+Rank S: Tonberry Model
+Rank A: Storm/G
+Rank B: Sonic Turbo/G
+Rank C: Radar/G
+Rank D: Gungnir/G
+Rank E: Thundara/G
+FALSE	Phantom Storm 3	Fly a Gummi Ship and Teeny Ship with a combination of 20 or less HP!	EX: Caterpillar/G
+Rank S: Drill/G
+Rank A: Storm/G
+Rank B: Large Rotor/G
+Rank C: Bridge/G
+Rank D: Blizzara/G
+Rank E: Thundaga/G
+FALSE	Splash Island 1	Fly a Gummi Ship set with the Formation Change Ability!	EX: Flag/G
+Rank S: Decal Skins
+Rank A: Neon Bar/G
+Rank B: Screw Propeller/G
+Rank C: Bridge/G
+Rank D: AP Limit Upgrade
+Rank E: Heal Upgrade
+FALSE	Splash Island 2	Fly an Invincible model from the sample blueprints!	EX: Boomerang/G
+Rank S: Moogle Model
+Rank A: Storm/G
+Rank B: Round Light/G
+Rank C: Antenna/G
+Rank D: Laser Upgrade
+Rank E: Thundaga/G
+FALSE	Splash Island 3	Fly a Gummi Ship with no Weapon Gummies!	EX: Mast/G
+Rank S: Solid Helm/G
+Rank A: Storm/G
+Rank B: Screw Propeller/G
+Rank C: Firaga/G
+Rank D: Blizzaga/G
+Rank E: Meteor/G
+FALSE	Floating Island 1	Fly a special model Ship!	EX: Moon Ring/G
+Rank S: Variety Skins A
+Rank A: Propeller/G
+Rank B: Shell/G
+Rank C: Sphere Helm/G
+Rank D: Orichalcum/G
+Rank E: Active Formation
+FALSE	Floating Island 2	Fly a Gummi Ship with 4 or more Lock-on Gummies!	EX: Caterpillar/G
+Rank S: Mandragora Model
+Rank A: Large Rotor/G
+Rank B: Cost Converter
+Rank C: Excalibur/G
+Rank D: Firaga/G
+Rank E: Graviga/G
+FALSE	Floating Island 3	Fly without any Teeny Ships!	EX: Figure/G
+Rank S: Sphere Helm/G
+Rank A: Square Light/G
+Rank B: Mini-Propeller/G
+Rank C: Saw/G
+Rank D: Firaga/G
+Rank E: Ultima/G
+FALSE	Ancient Highway 1	Fly a Gummi Ship set with 8 or more Wheel Gummies!	EX: Figure/G
+Rank S: Variety Skins B
+Rank A: Cyclone/G
+Rank B: Wheel/G
+Rank C: Slash Upgrade
+Rank D: Firaga/G
+Rank E: Auto-Regen
+FALSE	Ancient Highway 2	Fly a Gummi Ship set with 8 or more Abilities!	EX: Caterpillar/G
+Rank S: Chocobo Model
+Rank A: Angel/G
+Rank B: Shell/G
+Rank C: AP Limit Upgrade
+Rank D: Fira/G
+Rank E: Ultima/G
+FALSE	Ancient Highway 3	Fly a Gummi Ship and Teeny Ship with a combination of 80 or more speed!	EX: Boomerang/G
+Rank S: Saw/G
+Rank A: Neon Orb/G
+Rank B: Wheel/G
+Rank C: Sphere Helm/G
+Rank D: Gravira/G
+Rank E: Infinity/G
+FALSE	Broken Highway 1	Fly a Gummi Ship set with 6 or more Shield Gummies!	EX: Caterpillar/G
+Rank S: Neon Skins A
+Rank A: Typhoon/G
+Rank B: Booster/G
+Rank C: Large Shield/G
+Rank D: Blizzaga/G
+Rank E: Medal Converter
+FALSE	Broken Highway 2	Fly a Gummi Ship set with 2 or more Slash Gummies!	EX: Figure/G
+Rank S: Cactuar Model
+Rank A: Darkness/G
+Rank B: Wheel/G
+Rank C: Big Bridge/G
+Rank D: Blizzara/G
+Rank E: Masamune/G
+FALSE	Broken Highway 3	Fly a Gummi Ship set with 4 or more Slash Gummies!	EX: Strike/G
+Rank S: Gungnir/G
+Rank A: Neon Bar/G
+Rank B: Wheel/G
+Rank C: Solid Helm/G
+Rank D: Thundara/G
+Rank E: Excalibur/G
+FALSE	Sunlight Storm 1	Fly alongside a Teeny Ship set with 4 or more Impact Gummies!	EX: Figure/G Set
+Rank S: Neon Skins B
+Rank A: Sonic Turbo/G
+Rank B: Large Shell/G
+Rank C: Thundaga/G
+Rank D: AP Limit Upgrade
+Rank E: Draw
+FALSE	Sunlight Storm 2	Fly a Falcon Model from the sample blueprints!	EX: Shuriken/G
+Rank S: Cait Sith Model
+Rank A: Neon Orb/G
+Rank B: Drill/G
+Rank C: Parabola/G
+Rank D: Slash Upgrade
+Rank E: Infinity/G
+FALSE	Sunlight Storm 3	Fly a Gummi Ship with a cost of 400 or less!	EX: Strike/G
+Rank S: Bridge/G
+Rank A: Cyclone/G
+Rank B: Typhoon/G
+Rank C: Orichalcum/G
+Rank D: Comet/G
+Rank E: Graviga/G
+FALSE	Assault of the Dreadnought 1	Fly a Gummi Ship set with 2 or more Ultima Gummies!	EX: Shuriken/G
+Rank S: Mushroom Model
+Rank A: Vortex/G
+Rank B: Big Bridge/G
+Rank C: Excalibur/G
+Rank D: Meteor/G
+Rank E: Cost Converter
+FALSE	Assault of the Dreadnought 2	Fly a Gummi Ship with dimensions of 3 x 3 x 3 or smaller!	EX: Caterpillar/G
+Rank S: Fenrir Model
+Rank A: Square Light/G
+Rank B: Vortex/G
+Rank C: Large Shell/G
+Rank D: Auto-Regen
+Rank E: Drain/G
+FALSE	Assault of the Dreadnought 3	Fly a Gummi Ship set with a Drain Gummi!	EX: Bomb/G
+Rank S: Big Bridge/G
+Rank A: Darkness/G
+Rank B: Angel/G
+Rank C: Meteor/G
+Rank D: Graviga/G
+Rank E: Firaga/G
+
+=== Gummi Ship Blueprints ===
+	Gummi Ship Blueprints	0/40 completed  
+
+✓	Model	How to get it
+FALSE	Highwind	Default
+FALSE	Highwind Lv.1	Obtain the following materials: Material/G x31, Blizzard/G x1, Thunder/G x2, Bubble Helm/G x1
+FALSE	Highwind Lv.2	Obtain the following materials: Material/G x44, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1
+FALSE	Highwind Lv.3	Obtain the following materials: Material/G x49, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1
+FALSE	Highwind Lv.4	Obtain the following materials: Material/G x52, Blizzard/G x1, Gravity/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1
+FALSE	Highwind Lv.5	Obtain the following materials: Material/G x72, Fire/G x1, Blizzard/G x1, Gravity/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1
+FALSE	Highwind Lv.6	Obtain the following materials: Material/G x112, Fire/G x1, Blizzard/G x1, Comet/G x1, Thunder/G x2, Vernier/G x4, Bubble Helm/G x1
+FALSE	Highwind Lv.7	Obtain the following materials: Material/G x82, Fire/G x1, Blizzard/G x1, Thunder/G x3, Vernier/G x4, Bubble Helm/G x1
+FALSE	Highwind Lv.8	Obtain the following materials: Material/G x122, Fire/G x1, Blizzard/G x1, Comet/G x1, Ultima/G x1, Vernier/G x2, Bubble Helm/G x1
+FALSE	Highwind Peak	Obtain the following materials: Material/G x138, Fire/G x1, Blizzard/G x1, Comet/G x1, Thunder/G x3, Vernier/G x4, Bubble Helm/G x1
+FALSE	Invincible Lv.1	Obtain the following materials: Material/G x31, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1, Square Light/G x1
+FALSE	Invincible Lv.2	Obtain the following materials: Material/G x38, Fire/G x3, Thunder/G x1, Bubble Helm/G x1
+FALSE	Invincible Lv.3	Obtain the following materials: Material/G x44, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Flat Helm/G x1, Square Light/G x2
+FALSE	Invincible Lv.4	Obtain the following materials: Material/G x60, Fire/G x1, Thunder/G x1, Sphere Helm/G x1
+FALSE	Invincible Lv.5	Obtain the following materials: Material/G x81, Fire/G x2, Blizzard/G x1, Thunder/G x1, Vernier/G x2, Booster/G x1, Bubble Helm/G x1
+FALSE	Invincible Lv.6	Obtain the following materials: Material/G x81, Fire/G x2, Blizzard/G x1, Thunder/G x1, Vernier/G x2, Booster/G x1, Bubble Helm/G x1
+FALSE	Invincible Lv.7	Obtain the following materials: Material/G x113, Fira/G x1, Blizzara/G x1, Thunder/G x1, Booster/G x1, Bubble Helm/G x1, Shield/G x1
+FALSE	Invincible Lv.8	Obtain the following materials: Material/G x50, Firaga/G x1, Blizzaga/G x1, Thunder/G x1, Booster/G x1, Sphere Helm/G x1, Round Light/G x2
+FALSE	Invincible Peak	Obtain the following materials: Material/G x169, Fire/G x1, Fira/G x1, Blizzara/G x1, Meteor/G x1, Booster/G x1, Bubble Helm/G x1, Shield/G x1
+FALSE	Falcon Lv.1	Obtain the following materials: Material/G x39, Fire/G x1, Blizzard/G x2, Gravity/G x1, Thunder/G x1, Vernier/G x2, Flat Helm/G x1
+FALSE	Falcon Lv.2	Obtain the following materials: Material/G x48, Fire/G x4, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Flat Helm/G x1
+FALSE	Falcon Lv.3	Obtain the following materials: Material/G x52, Fira/G x1, Blizzara/G x1, Thunder/G x2, Vernier/G x2, Flat Helm/G x1
+FALSE	Falcon Lv.4	Obtain the following materials: Material/G x47, Fire/G x1, Fira/G x1, Blizzara/G x1, Thundara/G x1, Vernier/G x2, Flat Helm/G x1
+FALSE	Falcon Lv.5	Obtain the following materials: Material/G x68, Fire/G x4, Blizzard/G x2, Thunder/G x2, Vernier/G x2, Solid Helm/G x1
+FALSE	Falcon Lv.6	Obtain the following materials: Material/G x108, Fire/G x2, Blizzara/G x1, Comet/G x1, Thunder/G x2, Vernier/G x2, Solid Helm/G x1
+FALSE	Falcon Lv.7	Obtain the following materials: Material/G x77, Fira/G x1, Blizzard/G x1, Gravira/G x1, Thunder/G x2, Vernier/G x2, Solid Helm/G x1, Radar/G x1
+FALSE	Falcon Lv.8	Obtain the following materials: Material/G x28, Firaga/G x1, Blizzaga/G x1, Ultima/G x1, Vernier/G x2, Solid Helm/G x1
+FALSE	Falcon Peak	Obtain the following materials: Material/G x126, Blizzaga/G x1, Graviga/G x1, Meteor/G x1, Thunder/G x1, Vernier/G x2, Solid Helm/G x1
+FALSE	Highwind α	Achieve Rank S in Mission 2 of Asteroid Sweep
+FALSE	PuPu	Achieve Rank S in Mission 2 of Stardust Sweep
+FALSE	Tonberry	Achieve Rank S in Mission 2 of Phantom Storm
+FALSE	Moogle	Achieve Rank S in Mission 2 of Splash Island
+FALSE	Mandragora	Achieve Rank S in Mission 2 of Floating Island
+FALSE	Chocobo	Achieve Rank S in Mission 2 of Ancient Highway
+FALSE	Cactuar	Achieve Rank S in Mission 2 of Broken Highway
+FALSE	Cait Sith	Achieve Rank S in Mission 2 of Sunlight Storm
+FALSE	Mushroom	Achieve Rank S in Mission 1 of Assault of the Dreadnought
+FALSE	Fenrir	Achieve Rank S in Mission 2 of Assault of the Dreadnought
+FALSE	Kingdom Model	Received as treasure in Mission 2 of Asteroid Sweep
+FALSE	Secret Model	Achieve Rank S in Mission 3 of Assault of the Dreadnought
+
+=== More Tips ===
+	
+more tips
+	Leveling up tips - "Level Master" achievement
+	The best method to level up fast in KH2FM is defeating Nobodies in The World That Never Was.
+
+Recommendations:
+ - For Sora: Equip the Gull Wing keyblade. In the abilities menu, turn on Experience Boost. Other recommended abilities are Defender, Damage Control, Second Chance and Once More (and any other ability, really, but those four will boost your survivability).
+ - For Donald, Goofy, and Riku: Remove all their healing items, and turn off Donald's Donald Cure and Riku's Cure Potion. We do not want to be healed.
+ - Set up shortcuts for Thunder, Fire and Reflect magic.
+
+Strategy:
+This leveling method consists on getting hit until your HP is lower than 50% (large Nobodies hit hard, so that shouldn't take too long), and then grind EXP by defeating Nobodies in The World That Never Was. We want our HP to be lower than 50% because that triggers the Experience Boost abilities, and we farm EXP by defeating Nobodies because none of them drop HP orbs (they only drop MP orbs), so we won't be healed above 50%. It doesn't really matter which route you take to defeat Nobodies. My favourite route consists on going from the top of the castle (the area before the final boss) down to the entrance of the castle, but feel free to follow any route or even mix them up for fun. If you use the Final Form (I recommend equipping the Ultima Weapon as the second keyblade), you should be able to obliterate Nobodies with magic. This also helps you level up the Final Form, so, with this method, you actually kill two birds with one stone.
+
+Note:
+ - Please take into account that using the Final Form will fully heal you, so make sure that you use it before getting hit below 50% HP.
+	"My Hero" achievement
+	Sometimes, when Sora is defeated in battle, King Mickey may come to his rescue. This can only happen in certain boss battles: Shan-Yu (Land of the Dragons, 1st visit), Thresholder and Possessor (Beast's Castle, 1st visit), Shadow Stalker/Dark Thorn (Beast's Castle, 1st visit), Cerberus (Olympus Coliseum, 1st visit), Hydra (Olympus Coliseum, 1st visit), Blizzard Lord and Volcanic Lord (Agrabah, 1st visit), Storm Rider (Land of the Dragons, 2nd visit), Xaldin (Beast's Castle, 2nd visit), Grim Reaper (1st battle, Port Royal, 2nd visit), Armored Xemnas (1st battle, The World That Never Was).
+	Sephiroth secret boss - "One-Winged Angel" achievement
+	Sephiroth is a secret boss unlocked after completing the second visit to Space Paranoids. You can find him by going to the Dark Depths in Hollow Bastion. The closest save point is in the Crystal Fissure. You can find tips and trick at the Kingdom Hearts Wiki.
+	Organization XIII replicas - "To Rule Them All" achievement
+	The Organization XIII Data Replicas are a set of secret bosses located in the Garden of Assemblage. This place can be found in the depths of The Cavern of Remembrance, a dungeon unlocked during the second visit to Hollow Bastion. In order to fully explore it, however, you will need to level up most Drive Forms to make use of their Growth abilities. The enemies in the depths of the area are also tough to deal with, so it is usually recommended to explore this after beating the game.
+
+Once you reach the Garden of Assemblage, you will be able to fight strengthened data versions of all the Organization members you have defeated in the game (both during the story and in the form of Absent Silhouettes). For tips and tricks, I recommend checking their movesets at the Kingdom Hearts Wiki.
+	"Lingering Will" achievement
+	Lingering Will is arguably the strongest boss in the game. It is unlocked after finishing the game, and it can be accessed through a portal that appears in the Hall of the Cornerstone, in Disney Castle. As mentioned, this boss can be a tough challenge, so I strongly recommend to check his moveset at the Kingdom Hearts Wiki or watching this videoguide.
+	Torn Pages location - "Always Together" achievement
+	To complete the story of the 100 Acre Wood, you will have to find 5 Torn Pages scattered throughout the worlds. They're easy to spot and don't require anything special to be accessed.
+
+1. Treasure chest in Disney Castle's Library.
+2. Treasure chest in the Oasis (Pride Lands).
+3. Treasure chest in the Crystal Fissure (Hollow Bastion).
+4. Treasure chest in the Throne Room (The Land of Dragons).
+5. Treasure chest in the Ruined Chamber (Agrabah).
+	Atlantica requirements - "Kindred Spirits" achievement
+	To complete the story of Atlantica, you will have to complete the 5 musical minigames it includes. These have different requirements that you should unlock naturally during your playthrough.
+
+1. Swim This Way: can be done during your initial visit to the world.
+2. Part of Your World: learn the Magnet magic spell.
+3. Under the Sea: raise your Drive Gauge to 5.
+4. Ursula's Revenge: learn the Magnera magic spell.
+5. A New Day is Dawning: learn the Thundaga magic spell.
+	"Corroded by Darkness" achievement
+	If you haven't gotten this achievement by the time you're done with the other achievements, there is a way to increase the odds of getting the Antiform: using the Two Become One keyblade. Its unique passive, Light & Darkness, greatly increases the odds of turning into the Antiform or the Final Form when using the Valor, Wisdom, Limit and Master Forms. If you have already unlocked the Final Form, then the Light & Darkness ability will only trigger the Antiform. You can exploit this to easily unlock this achievement.
+
+Please note that there are certain conditions under which the Light & Darkness ability will not work: when using a form outside of battle, when using a form while an ally is knocked-out or incapacitated or when using a form while Sora is fighting solo.
+	"Craftsman" achievement
+	In order to get this achievement, you will have to complete all Synthesis Notes in Jimminy's Journal. This includes reaching Moogle Level 9 (you will achieve this naturally while working towards the other objectives), obtaining all 60 types of materials, completing all 54 collection lists, and synthesizing all 59 recipes.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Kingdom Hearts II Final Mix".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you haven't crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see only the Dalmatians located in Hollow Bastion, you should click on the filter icon next to the "World" column, clear the filter and select "Hollow Bastion" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	June 13, 2024	Initial release.
+1.01	June 19. 2024	Minor fixes.
+1.02	July 20. 2024	Added more links in Other guides, fixed some errors and other minor changes.
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS FINAL MIX Checklist
+
+KINGDOM HEARTS Re: Chain of Memories Checklist
+
+KINGDOM HEARTS Birth by Sleep FINAL MIX Checklist
+
+KINGDOM HEARTS Dream Drop Distance Checklist
+
+KINGDOM HEARTS 0.2 Birth by Sleep -A fragmentary passage- Checklist
+
+KINGDOM HEARTS III Re Mind Checklist
+
+[COMING SOON] KINGDOM HEARTS Melody of Memory Checklist
