@@ -1,0 +1,415 @@
+Lunar Remastered Collection Guide - Lunar Silver Star Story Walkthrough
+by Chao Min Wu on 17 April, 2025
+Welcome to RPG Site's minimalist guide for Lunar: Silver Star Story Complete, the first game in the Lunar Remastered Collection. This classic RPG is rather straightforward by modern standards—progress hinges on talking to the right NPCs and heading to story destinations, though unlike contemporary games, it won’t hold your hand with objective markers (that’s where this guide shines). For Boss Combat, MP management is the key to success. If you enter boss fights with a good amount of MP, you’ll rarely struggle. For trophy hunters, beware two notorious challenges: "open every red chest" achievement, and a collection of Bromides (missable items granted by talking to NPCs or examining objects at specific moments).
+In this article
+Lunar Remastered Collection
+Be warned, this game lacks any auto-save feature. Make a habit of saving manually at every opportunity, and always keep multiple backup saves. If you encounter a Game Over, you’ll revert to your last save.
+More info →
+×
+Note: This guide can also be applied to the original PlayStation release. However, keep in mind that the original Working Designs version includes some gameplay changes, such as boss scaling and reduced silver found in treasure chests.
+Instructions for getting some of the bromides are also completely different. For instructions on how to get them on the PSX version, it will be highlighted with PSX version text.
+Main Walkthrough Table of Contents
+Burg
+White Dragon Cave Weird Woods
+Saith
+Old Hag's Forest Meribia Meribian Sewers Cave of Trials Vane
+Nanza Pass Nanza Lann
+Lann Island Crystal Tower Location Revisit Reza
+Meryod Woods Meryod Damon Spire Red Chest
+Iluk
+Red Dragon Cave Lyton
+Blue Dragon Shrine
+Tamur	×
+Myght's Tower
+Black Dragon Cave Forbidden Forest Myght's Tower Revisit
+ Epilogue
+Burg
+ Objective
+ After regaining control, leave to the NE and head to the springs to see a movie scene.
+ Head to the house located northwest of town. Talk to Alex's father to receive a Dagger, Sling, and Flame Ring.
+ Head to the basement and grab all the treasures.
+ Talk to Ramus by the town entrance on the west side.
+ Leave town and take the northeast path, and it will lead to a cave.
+ Tip 1: Unlike most RPGs, Lunar doesn't feature traditional inns for healing.
+Instead, you can fully restore your party's HP and MP by examining the statue of Athena found in towns.
+ Tip 2: You'll notice a distinctive red chest in Ramus' house (the big one in the center) early on—but don't waste time trying to open it yet! These treasures require a key you won't obtain until much later.
+ Treasure and Items: Dagger, Sling, Flame Ring, Dragonfly Wing, Herb, Star Light, Angel's Tear, Garbage Can Lid (Red Chest)
+White Dragon Cave
+Objective
+ Head to the center part of the cave to find the dragon.
+ Proceed to the left room where you'll encounter ice pillars blocking your path. To clear the way, lure the gorilla-type enemies into charging at the pillars - their attacks will shatter the ice. Continue deeper into the chamber until you reach the final treasure containing the Dragon Ring.
+ Show the ring to the dragon.
+ You can leave by looking for the exit or use the Dragonfly Wing to warp out instantly.
+ Treasure: Herb x4, Star Light, Dragon Ring, 500 Silver, Dragon Diamond (Story Item)
+ Return to Burg and examine the Athena statue.
+ Head to the general store and talk to the shopkeeper.
+ Return to the path to Alex's house, Ramus will start a conversation.
+ Before going anywhere else, head to the weapon shop. Then talk to the guy upstairs to help Ramus. Doing this is required to get some of the bromides at the end of the game. Collecting all of the bromides is needed to complete all the trophies/achievements.
+ Then leave town and head to the forest to the west.
+ Tip 1: There is a trophy for winning a battle without a weapon equipped. Once you have acquired this, equip the weapons Alex's father gave you.
+ Tip 2: Use AI battle to acquire another trophy. Then hold down the trigger buttons to adjust the battle speed for another trophy. (You will not get this trophy if you have already earned it in Lunar Eternal Blue).
+ Tip 3: When a party member falls in battle, there's a small chance Nall will swoop in to revive them. This not only saves you in a pinch but also unlocks a trophy when it occurs.
+ Trivia: Ramus does not gain any other stats but HP whenever he levels up.
+ Bromide Step: Talk to the man upstairs in the weapon shop and pay him back the money Ramus owes him. This is required to get some bromides for later.
+ About Bromides: Bromides are usually found by talking to specific NPCs or examining objects at a specific time; they're easily missable.
+Weird Woods
+ Objective
+ Navigate through the forest until Ramus leaves.
+ Return to Burg and then head to the path to Alex's house for an event.  Talk to Luna inside Alex's house.
+ Talk to Alex's parents, Alex's mom will give you 1000 silver.  Talk to Luna again.
+ Talk to Alex's parents to end the night.
+ Talk to Ramus near the west exit, then leave Burg to the Weird Woods.  Navigate through the woods until you're surrounded by monsters.
+ When the mysterious stranger offers assistance, be sure to accept his help. Refusing will trigger an extremely difficult battle that doesn't advance the story - Even if you win without his assistance, you will be forced to beg for his help again (This loops three times before it ends).
+ Exit out to the world's map, head south until you find the town of Saith.
+ Treasure: Antidote x6, Herb x4, Wrath Ring (Red Chest, hidden to the NE near the exit)
+ Reminder: You cannot get the Red Chests yet. They are just listed here for
+reference.	×
+Saith
+Objective
+ Go to the Pub and talk to Brett in the back corner. Bet several rounds with him.
+ If the scene with Brett doesn't take place, talk around with NPCs around the pier again, and return.
+ After the event, talk to Brett again to get the Fortune Cane.
+ Leave town and go to the northwest path to the Old Hag's Forest.  Try to grind and save up at least 2000 to 3000 Silver.
+ Treasure and Items: Protection Ring (Red Chest), Fortune Cane (Event)
+Old Hag's Forest
+ Objective
+ Navigate through the forest, there are empty treasure chest here that lures monsters. Opening them will unlock a trophy.
+ On the way, you'll run into Nash, your 4th party member  At the north end, you will find the Sea Hag's House.
+ Talk to the sea hag and trade the cane for the sea chart.  Return to Saith and talk to the Sea Captain at the pier.
+ Agree to slay the monster for him to engage in a boss fight.  After defeating the boss, talk to Luna.
+ While inside the ship, use the 2000 to 3000 Silver to buy 2 to 3 bars of soap. You will need them to unlock a cutscene for later. You can also get by with 2000 Silver, as there is an event that will give you a bar of soap and a red chest later in the game that contains another bar of soap.
+ Talk to Ramus and Nash on the ship.
+ If you talk to Luna twice, it will advance the story.  Head to the deck to view another event.
+ The following day, head to the ship's bow to land in Meribia.
+ Treasure: Herb x3, Monster Chest x4, Star Light, 800 Silver, Silver Light (Red Chest in Hag's House)
+ Boss Tip 1: Buffing characters is key to victory and can be applied twice before diminishing returns set in. If Luna is at level 9, she gains access to Cascade Song, which boosts a party member’s attack. Using it on Alex can make his Sword Dance deal massive damage.
+ Boss Tip 2: Bosses have different starting animations for their attacks. You can use this gimmick to anticipate some of their attacks.
+ Bromide (1/13): Mia's Bromide 1 - Automatically when the 4th party member joins. It's equipped to his accessory slot.
+Meribia
+Objective
+ Head to the main castle and talk to Master Mel for an event, and then a
+ Exit out of the west part of town. Then look for the fortune teller's house at the very left end of Meriba.
+ Head back to the main city. Then look for the shop next to the armor shop.
+Ramus is trying to sell the Dragon Diamond here.
+ Agree to the offer, then head to the backroom to the sewers.
+ Treasure: 2000 Silver (Red Chest)
+Meribian Sewers
+Objective
+ Purchase a Dragonfly Wing from the General Store.
+ Navigate through the dungeon, you can lower bridges by examining the blue switch on the walls.
+ Note: Two treasure chests, as well as the Red Chest, that you see near the end of the dungeon can be reached through Mel's Castle.
+ When you reach the basement level, you'll see the Thief. Don't talk to him yet. Speaking with him will start a boss fight
+ Before you move another step, take off the stuff you have equipped on Ramus. Or at least, make sure he doesn't have anything important on him.
+ Exit the dungeon using a Dragonfly Wing.  Talk to Dross.
+ Leave Meribia through the north gate (west of the castle) and travel south to find the spring of transmission. Nash will make a comment about Vane along the way.
+ Talk to the man guarding the springs.
+ Leave and head to the Shrine of Athena to the west, and head to the depths of the temple for an event with Phacia. You'll get an Application.
+ PSX Version: After meeting Phacia, talk to the girl beside her. Make sure you talk to her twice, as this step is required to get a bromide for later.
+ Bring the application form to the man working at the springs.
+ Meribian Sewers Treasure: Star Light x4, 250 Silver x2, Herb x2, Antidote x2, Silver Light (Red Chest)
+ PSX Version Bromide Step: Phacia Bromide - Talk to the woman next to Phacia,	× this step is required to get her bromide later.
+Cave of Trial
+ There is a boss waiting at the end, since items are prohibited, make sure you have a decent amount of MP to win.
+ Note: This dungeon has a dinosaur-like enemy called Chiro - Lunar's equivalent of the 'Metal Slime' from Dragon Quest. These elusive foes will typically flee from battle immediately, but if you're quick enough to defeat one, you'll be rewarded with massive silver and EXP gains. As a bonus, taking down a Chiro for the first time also unlocks a trophy. This trophy can also be earned in Lunar Eternal Blue.
+ Treasure: 500 Silver x3, Healing Ring, Soap (Red Chest)
+Vane
+ Objective
+ Head inside the magic guild building for an event. (North building)  Find Mia's room for an event (Stairs to the west)
+ Find Luna in the hallway on the eastern stairs.
+ After you meet with Ghaleon, be sure to upgrade your equipment at the armor and weapon shops.
+ There are also expensive accessories in the accessory shop, but you probably won't be able to buy these yet.
+ Leave Vane with the transmission sigil.	×
+ On the world's map, head to the mountain pass located southwest.
+Nanza Pass
+ Navigate through the pass until you reach the fort.
+ Treasure: Confusion Chest (Trap) x2, Herb x2, 100 Silver x2
+Nanza
+ Objective
+ Talk to the guard standing by the gate to get into the fort.  Talk to the guard standing by the west gate.
+ Now you must talk to several people to find clues about Kyle.
+ Start heading to the tower in the middle to the top part of the fort, and talk to the guy with blue hair at the northeast corner.
+ Then enter the tower to the southeast and talk to the girl upstairs.
+ Head to the basement and in the cafeteria, talk to the girl at the first table.
+ Check the room to the north and talk to the guy with blue hair.  Check the center prison cell to the left for an event.
+ After meeting Kyle, leave by talking to the guard on the west side.  Navigate through the passage until you exit to the world map.
+ Look for the port town to the northwest.
+  Treasure (Barrier Fortress Basement): Crystal Pendant (Red Chest)
+ Treasure (Second part of Pass): Confusion Chest, Star Light
+Lann
+ Objective
+ Purchase a Dragonfly Wing from the General Store.
+ Head to the house in the center, approach the girl with robes to see an event.
+ Talk to the man by the pier to use the boat.
+  Treasure: Silver Light (Red Chest)
+Lann Island
+Objective
+ PSX Version: When you reach the island, immediately return to Lann and talk to the man you borrowed the boat from. Repeat this again, until he makes a comment about Jessica. This step is required to get Jessica's bromide for later.
+×
+ Objective
+ Then return to Lann Island.
+ Lann Island has a different set of confusion chests. When opened, these chests scramble your directional controls, making navigation more difficult until the effect wears off.
+ Reach the end of the island and approach the man by the tent to engage in a boss fight.
+ The man is roughly on the NW side of the island.  Use the Dragonfly Wing to instantly leave the island.
+ Alternatively, you can just use Jessica's Escape Litany magic from the menu.
+ Navigate through Nanza Pass so you can return to Vane using the teleporter.
+ Head to the throne room in the magic guild.
+ Talk to Ghaleon and Mia multiple times until an event appears.  Wait for an event scene.
+ Talk to the woman with the mask in the prison cell.
+ Leave the prison and look for a blue door to the Crystal Tower.
+ Lann Island Treasure: 600 Silver x3, Confusion Chest x5, 1000 Silver, Fresh Ring
+ PSX Bromide Step: Jessica's Bromide 2 - Talk to the man who loaned you the boat. You will need to talk to this guy much later in the game to get Jessica's Bromide, but this is a critical first step.
+Crystal Tower
+Objective
+ Unequip your weapons to proceed with the tower.
+ You may want to buy some Star Lights at the accessory shop in Vane.
+ Reach the top of the tower for a boss fight.  Afterwards, leave Vane.
+ PSX Version: Head to Althena's Shrine and talk to the girl in the back, she will give you Phacia's Bromide.
+ Talk to Master Mel, Jessica, Ghaleon in Mel's Castle.
+ Meribia is north of Vane, remember?
+ Leave the room, return, and talk to Ghaleon again.
+ In Jessica's room, talk to Luna and Jessica until an event appears.  Talk to Jessica until she leaves.
+ Talk to Ghaleon by the harbor to the east in Meribia. Tell him that you're
+ready. After scenes, you'll end up back in Saith.	×
+Crystal Tower Treasure: 1000 Silver, 1500 Silver, Star Light, 500 Silver, Angel Ring
+PSX Version Bromide (2/13): Phacia's Bromide - Talk to the girl in the back of Althena's Shrine.
+ While Ghaleon is traveling with you, his weapon has elemental properties. When you reach Weird Woods, his normal attack can deal over 600 damage to the Gorgon which will earn you the over 500 damage trophy.
+ Head to the White Dragon Cave, south of Burg.  Move to where Quark is for an event.
+ When you regain control, head to the basement and examine the shelves to get Luna's Bromide.
+ Head to Dyne's Monument (north of Alex's house) and talk to Laike.
+ Laike will hand over the White Dragon Wings, you can use this to fast travel to locations you have visited before, and also as a tool to escape dungeons.
+ Fast travel to Meribia.
+ Defeat the monsters around you during the event, and then head to the castle. You'll have to take the long way around the city due to boxes.
+ Go to the arena side for an event.
+ PSX version: Check Black Rose Street (The west part of Meribia). There is a man you can talk to get Royce's Bromide.
+ Fast travel to Vane, and a boss fight will ensue.  Talk to Nash and Mia until they join your party.
+ Then go to Nanza and head to the center to trigger another boss fight.
+ DO NOT TALK TO KYLE. Instead, look for Kyle's bed; examining it will give you one of Jessica's Bromides. It's the bed with the red diamonds in the NE part of the basement area.
+ Talk to Kyle to recruit him, then warp back to Althena's Shrine, in the rear altar room, talk to the girl on the far right, twice to get another one of Jessica's bromides.
+ Once Kyle joins the party, warp to Meribia and head to Ramus' store. He will sell you the Rememberizer Key Item and some bromides. These include Xenobia's, Phacia's, and Royce's Bromides.
+ Assuming you are playing the Remaster, you should have 7 Bromides at this point. 6 more to go.
+ Return to Nanza and take the southeast exit to the world map.  Head to the nearby town of Reza.
+ Bromide (2/13): Luna's Bromide 2 - Examine the shelves by the treasure chest in the basement.
+ PSX Version Bromide (4/13): Royce's Bromide - Talk to the man at Black Rose Street.
+ Bromide (3/13): Jessica's Bromide 4 - Examine Kyle's Bed before recruiting him.
+ Bromide (4/13): Jessica's Bromide 1 - After recruiting Kyle, head back to Althena's Shrine and talk to one of the girls twice.
+ Bromide (5/13): Xenobia's Bromide - Purchase from Ramus' Store after Kyle joins the party.
+ Bromide (6/13): Phacia's Bromide - Purchase from Ramus' Store after Kyle joins the party.
+ Bromide (7/13): Royce's Bromide - Purchase from Ramus' Store after Kyle joins the party.
+Reza
+Objective
+ Head to the town center for an event. You will temporarily lose the	×
+function to fast travel.
+ Head to the pub to the north and talk to the bartender working there.
+ Make sure to upgrade equipment at the weapon shop and armor shop here.
+ Hot Springs requires a bar of soap to use; this one is for males only and has two movie scenes. Watch the two scenes by using two bars of soap.
+ Then head to the forest just NW of the hot springs.
+  Treasure: Silver Light (Red Chest)
+Meryod Woods
+ Objective
+ Navigate through the forest until you reach the north exit to the world map.
+ Head to the village to the north.
+ Treasure: 2000 Silver x2, Fortune Ring (Red Chest)
+Meryod
+ Objective
+ Go past the bridge northeast for an event.
+ Find all your friends and talk to them, Nash, Jessica, and Mia.  Then talk to Kyle at the pub for an event.
+ Go through the forest again, there is a boss fight right at the south exit.  Once you exit the forest, go to the tower to the southeast.
+  Treasure: Silver Light (Red Chest)
+Damon Spire
+Objective
+ Navigating through the spire requires you to step on the red glass switches to open the gate around.
+ This is easier than it looks at first glance. Simply step on as many red switches as possible to open as many doors as possible.
+ At the end of each floor, Damon will ask you a series of questions. Usually, your friends will answer them for you.
+ The last one requires picking the right choices to advance the story. Even if you pick the wrong one, the game will just force you to pick the right one before the story can go forward.
+ When you talk to Damon at the top of the tower, he will hand over the Thieves' Guide.
+ Leave the tower, you can use Jessica's Escape Litany to warp out.
+ Head to Reza and talk to the bartender. You will also get the Thieves'	×
+Crest. This will let you open all the red chests that were locked.
+ Head to their secret hideout in the back.
+ Talk to Lily three times, she's the girl in the room just before the hideout.
+Doing this step will get you a powerful accessory for later.
+ Head back inside the hideout and talk to the leader, and then the man with blue hair to get the blueprints.
+ Damon Spire Treasures: Empty Chest x4, Star Light x4, Sage's Clothes (for Jessica), Spirit Bandana (for Nash), Ice Pendant
+Red Chest
+ Red Chest 1 (Garbage Can Lid): Burg - Check the 2nd Floor of the Mayor's House (Ramus' Room).
+ Red Chest 2 (Wrath Ring): Weird Woods - Northeast of the area where you were rescued by Laike.
+ Red Chest 3 (Silver Light): Old Hag's House - Check the basement of the hag's house.
+ Red Chest 4 (Protection Ring): Saith - Check the house located in the southwest corner. It is located upstairs.
+ Red Chest 5 (2000 Silver): Meribia - head to the house south of Ramus' store.
+ Red Chest 6 (Silver Light): Meribia Sewers - Found by going through the sewer passage in Mel's Castle.
+ Red Chest 7 (Soap): Vane's Cave of Trial - Found on the second floor.
+ Red Chest 8 (Devil Ring): Vane - Northwest corner by the Althena Statue.
+ Red Chest 9 (Crystal Pendant): Nanza - Found in the basement area, in the very south corner of the map.
+ Red Chest 10 (Silver Light): Nanza Pass - This is found in the southeast pass on the route to Reza.
+  Red Chest 11 (Silver Light): Lann - Behind the first house you come across.
+  Red Chest 12 (Silver Light): Reza - West part of town.
+ Red Chest 13 (Fortune Ring): Meyrod Forest - Northwest part of the forest.
+ Red Chest 14 (Silver Light): Meyrod - Southwest corner of the map, located behind a house.
+Iluk and Iluk Field
+Objective
+ To proceed with the story, fast travel to Iluk. If this location is not on your list, it is the town just south of Reza.
+ Head to the large house at the north end to find an inventor. Talk to him and hand over the blueprints.
+ Go outside and find the stairs to go down. Talk to the man there and he will tell you can find Fluffy Bugs in the fields.
+ Head out through the north exit to Iluk Field.
+ Navigate through the fields. In the NW corner, you'll see a blue orb enemy that stays still and does not chase you. This is the enemy you want to fight.
+ Afterwards, return to Iluk. Heal up using the Althena Statue.
+ Head to the inventor's house, talking to him will bring you to the Red	× Dragon Cave.
+Treasure (Field): Crystal Bracelet (for Nash), Healing Ring, Spook Hairpin (for Mia), 3000 Silver
+Objective
+ In the Red Dragon Cave, many enemies are weak towards ice. Don't switch to fire attribute equipment until you leave the dungeon.
+ This is also a one-time-only dungeon, so make sure you pick up all the items here.
+ Navigate through the dungeon until you reach the end, and you will encounter a boss fight.
+ Part way through the dungeon, you'll get a free full heal for your party.
+ You'll get several HP and MP healing items from normal encounter drops. Be sure to use these as needed.
+ Treasure: Star Light x8, Barrier Ring, Rainbow Tiara (for Jessica), Angel Ring, Flame Sword, 2000 Silver, 10000 Silver, Dragon Shield (from story event, for Alex)
+ You get the Flame Sword by interacting with a lava spout near another chest
+ Leave the dungeon and examine the balloon.  You will end up in Reza.
+ Approach Laike for an event.
+ Teleport to Meyrod. You can now cross the bridge northeast.
+ You can buy new weapons at the weapon shop in Meyrod.
+ On the world's map, to the east is another hot spring, this one is for girls. However, the monsters here are extremely strong (they're as strong as enemies in the final dungeon), and you can get through the forest by constantly fleeing. It is recommended that you come here a little bit stronger. If you manage to get through, you can view two cutscenes if you have two bars of soap.
+Lyton
+ Objective
+ Go to the house in the very north and talk to the elder.  You can buy better armor in the SE building.
+ Enter through the small shrine to the east.
+ Navigate through the dungeon until you reach a puzzle to fix the music.
+ Watch out for cracks in the floor.
+ Push a stone to block the very left hole and another rock to block the far right hole.
+ Return to town and talk to the Elder.  Head to the north exit.
+ After the quick scene, talk to Kyle and Jessica, then Nash and Mia.  Move close to the shrine for an event.
+ Head down to the Blue Dragon Shrine.
+ Treasure (Shrine): Wisdom Robe (for Nash), Star Light, 5000 Silver
+Blue Dragon Shrine
+ Objective
+ Navigate through the dungeon, enemies here are weak to fire, so you can start using the Flame Sword you found in the Red Dragon Cave.
+ At the end of the dungeon, talk to the Blue Dragon for an event scene.
+Then grab the treasure in the last room.
+ Leave the room and return to the Blue Dragon for another event.
+ Leave the room, use Jessica's Escape Litany to exit the dungeon, and then leave Lyton.
+ Head east to Tamur Pass.
+ Treasure: Angel's Tear, 10000 Silver, Ruby Tiara (for Jessica), Angel Ring, Jewel Bracelet (for Nash), Chiro's Tail, Dragon Armlet (for Mia), Dragon Helmet (from story event, for Alex)
+Tamur Pass and Tamur
+ Objective
+ Navigate through the valley, there is an enemy encounter at the end.  Once you're at Tamur, stock up on new equipment.
+ Talk to Laike at the north exit.
+ Leave, on the world's map, go to the tower northeast.
+ Treasure: Star Light, Shiro's Tail, Wind Cane (for Mia), Angel's Tear, Healing Nut, Dark Helmet (for Kyle)
+Myght's Tower
+of Alex's elemental attacks or just flee from combat.
+ On the first floor, the solution to the puzzle is to go through the doors in this order (Planet, Star, Sun, Moon).
+ Navigate through the dungeon until you reach the top.
+ Navigation in Myght's Tower can be a bit of a maze. Keep in mind: the left platforms always go up, while the right platforms always go down.
+ Once you get all the items, talk to Myght, and Laike will leave your party.  Return to Tamur.
+ Find your friends at the pub.
+ Go to the north part of town for an event battle.
+ Take the north exit to the world map and go to the forest to the southeast.
+ Treasure: Silver Light, Barrier Ring, 1000 Silver, Healing Nut, Crystal Sword (for Alex)
+Lost Woods
+ Objective
+ Navigate through the forest. As you reach the center-south end, you will see an event scene.
+ Move to the left path of the forest for another event.
+ Return to the top center and rest for the night. You won't be able to get some items until you see this rest scene.
+ The path down south will be cleared.
+ When you arrive at the campsite, head to the large southern tent to find Tempest and talk to him.
+ Look for the biggest tent on the north side of the camp to talk to the clan's elder.
+ The tent above Tempest's is an item shop, if you need it.
+ Head to the northeast exit.
+ Treasure: Chiro's Tail, Holy Hairpin (for Mia), Healing Nut x2, Silver Light, Dark Shield (for Kyle), Star Bracelet (for Nash)
+Black Dragon Cave
+ Objective
+ Navigate through the cave, and at the halfway point, Tempest will temporarily join you.
+ As you go higher, you will get another event scene to receive the last Dragon item: Dragon Armor for Alex.
+ Head to the top for a boss encounter.
+ After defeating the boss, leave the cave (use the Dragon Wing you just got) and reunite with your friends at Tempest's tent.
+ Talk to Tempest right afterwards to get the Master Sword.
+ Talk to the village chief in Lann, and you will get an accessory for later.
+ PSX Version: Fast Travel to Lann and talk to the man that you borrowed the boat from. If you remember to talk to him immediately after borrowing his boat, he will give you one of Jessica's Bromides.
+ Treasure: Dragon Bandanna (for Nash), Dream Bow (for Nash), Angel Ring, Trap Chest (MP Drain) x3, Silver Light x2, Healing Nut, Dark Armor (for Kyle), Dark Sword (for Kyle), Dragonfly Wing
+ PSX Version Bromide (8/13): Jessica's Bromide 2 - Talk to the man you borrow the boat from in Lann. Will only give you the bromide if you remember to talk
+to him right after borrowing the boat.	×
+Forbidden Forest
+Objective
+from the screen to avoid combat. Of course, you can also flee from combat.
+ Engaging in fights with the monsters here is pretty pointless, as they're ridiculously strong and provide hardly any EXP and silver.
+ If you reach the end, you will find another one of Althena's springs. Just remember, you will need a bar of soap to use the springs, and there are two scenes.
+ Treasure: 10000 Silver
+Myght's Tower Revisit
+ Objective
+ To continue the story, fast travel to Myght's Tower and speak to Myght.
+ Afterwards, talk to all your friends and then go upstairs for an event with the airship.
+ After this event, you can get another bromide. Fast travel to Iluk and look for the house in the top right corner. Talk to the man there about a magazine, and you will get one of Mia's Bromides.
+ Then fast travel to Reza. Head to the thieves' hideout.
+ Talk to the guy next to the deflated hot air balloon and buy the engine for 30,000 Silver.
+ Return to Myght's Tower and speak to Myght.  Then talk to Laike.
+ Talk to Kyle and Jessica. Then talk to Mia.  Take off with the airship.
+ On the world's map, head to the gate to the east.
+ Bromide (8/13): Mia's Bromide 4 - After the event at the top of Myght's Tower, head to Iluk and talk to the man in the top right house.
+Talon
+Objective
+ Talon is composed of a town and a mine. There isn't any Althena statue here to restore your health. However, the guy who works at the inn can heal you.
+ Navigate through Talon until you go into the mine. The mine will be a dungeon so there are treasures and enemies placed around.
+ Once you reach the event, head back and talk to the green miner
+to rescue the trapped miner, and a forced enemy battle will occur.	×
+ When you find the Althena Statue, there is an event, and taking the north
+exit will lead to a series of boss battles.
+ After the boss battle, exit to the world map. Head to the giant tank- looking fortress.
+ Treasure (Mine): Healing Nut x3, Silver Light x2, Star Light x2, Protection Ring, Hell Armlet (for Jessica), Holy Robe (for Mia), Devil Pendant, Refresher Ring, Angel's Tear, Fire Tiara (for Jessica)
+Ruid
+ Objective
+ Navigate through the fortress, this entire town is basically a dungeon.  Once you get to the top, there will be a boss fight.
+ Head upstairs to view a cinematic. After the event scene, you will need to manually walk out of the dungeon.
+ PSX Version: On the world map, make Talon your first destination. The miner you rescued earlier will now reward you with Xenobia’s Bromide.
+ Once you're done with the Frontier, walk all the way to your airship for an event.
+ PSX Version Only: When you regain control in Vane, all your party members will be separated. During this part, DO NOT talk to Nash. Instead, go to the Magic Guild and look for a classmate in the bottom right room. Talking to him multiple times should give you Mia's Bromide.
+ Once you have collected the bromide (if you are on PSX), go talk to Nash by the entrance.
+ Then, meet Mia back at the Magic Guild to the north. Go down the stairs here for events and another anime scene.
+ After the event scene, make your final preparations, such as stocking items.
+ Talk to the Chief in Lann and select the first option. You will get the Ghaleon's Tear accessory from him. This will only work if you remembered to visit him when you became a Dragonmaster for the first time.
+ Talk to Lily in Reza. If you remember to talk to her three times when you first visit the Thieves Guild, she will give you the Gale Ring.
+ Visit Damon in Damon Spire (warp to Iluk and head east), talk to him, and he will give you the Hell Ring.
+ When all your preparations are done, visit the Grindery that is parked right next to Vane.
+ Treasure: Silver Light x 2, Star Light, Fortune Ring, Dark Mace (for Jessica), Healing Nut, Fire Armlet (for Mia), Tri-Ring
+ PSX Version Bromide (9/13): Xenobia's Bromide - After the Grindery leaves, return to Talon and talk to the Miner you have rescued to get the bromide.
+ PSX Version Bromide (10/13): Mia's Bromide 2 - When you regain control in Vane, do not talk to Nash. Instead, go to the Magic's Guild and talk to the classmate in the bottom right room to get the bromide from him.
+Grindery
+Objective
+ Grindery is a massive dungeon with a lot of items. There are several layers to the dungeon and several event scenes in each layer.
+ When you reach the top, there will be a boss fight.
+ After the boss fight and scenes, there will be an event fight. In this battle, survive for a few turns before the story continues.
+Afterwards, you will return to Meribia. This is the final section to stock
+up. There are no healing spots in the final dungeon, so bring a hefty	×
+amount of Star Light to restore MP.
+ During this part, if you talk to Ramus, he will sell you all his stuff for free.
+There is a trophy for reaching 100,000 silver. You probably have this trophy already, but if you're missing funds, you should just buy all the Star
+ To move on with the story, go to the pub. Talk to Nash and Kyle.
+ The pub is to the south. There's a guy passed out to the left of it.  After talking to Nash and Kyle, talk to Jessica and Mia in the castle in
+Mel's Room.
+ Bring Mia and Jessica with you. Then talk to Nash and Kyle for an event.  Talk to Laike when you are ready to go to the final dungeon
+ Examine the sword to go to the Final Dungeon.
+ Grindery Treasures: Healing Nut x 2, Saint Clothes (for Jessica), Silver Light x 2, Angel Ring, Stone Bracelet (for Nash), Insane Shield (for Kyle), Healing Ring, Holy Bandana (for Nash), Insane Helmet (for Kyle), Phantom Ribbon (for Mia), Star Light
+ Bromide (9/13): Mia's Bromide 2 - Talk to Ramus in his store after the appearance of Althena's Fortress.
+ Bromide (10/13): Jessica's Bromide 2 - Talk to Ramus in his store after the appearance of Althena's Fortress.
+Althena's Fortress
+ Objective
+ Remember to equip Althena's Sword on Alex.
+ Navigate through the final dungeon, there are three distinctive layers to the final dungeon.
+ At the end of each layer, there is a boss fight awaiting.
+ In the first layer, there is a story event around the mid-point, this scene will cause your characters to start with a status ailment in battle.
+ The warping puzzle in the second layer can be solved by going in the following order: (White, Red, Blue, Black).
+ As mentioned earlier, there are three different layers to the dungeon; however, the last layer has no healing spots, so make sure you have Star Light to restore MP.
+ There is also a trophy for players playing on PlayStation, Xbox, and Steam, if you level your characters to level 50.
+ After defeating the second boss in the fortress, the next room leads to the final boss.
+ PSX Version Only: Once you have defeated the final boss and regained control, go to your inventory and use Alex's Ocarina.
+ Move to the top for an event.
+ Treasure: Silver Light x3, Holy Mace, Dragon Cane, Starlight Bow, Insane Armor, Aegis Robe, Holy Clothes, Insane Sword, Detonator Armlet, Sage's Robe, Spook Armlet, Spirit Talisman
+Epilogue
+Objective
+ During the epilogue, you can wander around Meribia to speak to familiar faces.
+ If you help Ramus repay his debt early in Burg, he’ll sell the last two Bromides needed for the "A Bromider's Journey" trophy.
+ Also, remember to buy the Rememberizer from him, it's sold by the bunny worker for 65000 Silver: This item lets you rewatch all animated cutscenes,
+If you have all the cutscenes unlocked, you will get the "Remember This"
+Trophy the moment you buy the Rememberizer. If the trophy did not pop,	×
+then you're probably missing a scene from visiting the Althena Springs.
+ If you want to see the ending, talk to Laike at the port.
+Bromide (11/13): Luna's Bromide 1 - Talk to Ramus at his store, and he will give you Bromide. (Only if you help pay his debt).
+Bromide (13/13): Mia's Bromide 3 - Read above.
