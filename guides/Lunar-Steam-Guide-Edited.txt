@@ -1,0 +1,640 @@
+﻿[b][u]Whispers of Destiny[/u][/b]
+[b]Burg[/b]
+Objective:
+* After regaining control, leave northeast and head to the springs to view a scene.
+
+* Visit Alex’s house northwest of town and talk to his father to receive the Dagger, Sling, and Flame Ring.
+
+* Collect all treasures from the basement.
+
+* Speak with Ramus by the west town entrance.
+
+* Exit town via the northeast path to reach the cave.
+
+Tip: Lunar doesn’t use inns for healing. Examine the Statue of Althena in towns to fully restore HP and MP.
+Tip: The red chest in Ramus’s house cannot be opened yet—it requires a special key obtained later.
+Treasure: Dagger, Sling, Flame Ring, Dragonfly Wing, Herb, Star Light, Angel’s Tear, Garbage Can Lid (Red Chest)
+[b]White Dragon Cave[/b]
+Objective:
+   * Proceed left, lure the gorilla-type enemies into breaking ice pillars to advance.
+
+   * Obtain the Dragon Ring from the final treasure and show it to the dragon.
+
+Achievement: [L1] Dragon Approved – Cleared the White Dragon’s Trial
+After the event, either find the exit manually or use a Dragonfly Wing to warp out.
+Treasure: Herb ×4, Star Light, Dragon Ring, 500 Silver, Dragon Diamond (Story Item)
+Return to Burg and examine the Althena Statue. Visit the general store, then return toward Alex’s house for an event with Ramus.
+Warning: Talk to the man upstairs in the weapon shop to help Ramus pay his debt. This is essential for unlocking late-game bromides.
+Before heading west to the forest, unequip your weapon and win a battle to earn:
+Achievement: [L1] Bare-Handed Bravery – Fought enemies with no weapons
+Then enable AI battle and change battle speed to earn:
+      * [L1/L2] The AI Awakens… – Used AI Battle Commands for the first time
+
+      * [L1/L2] Can You Keep Up? – Changed the battle speed for the first time
+
+When Nall revives a downed ally, you’ll also unlock:
+Achievement: [L1] Get Back on Your Feet! – Had Nall revive someone mid-battle
+Trivia: Ramus only gains HP when leveling.
+[b]Weird Woods[/b]
+Objective:
+         * Navigate the woods until Ramus departs.
+
+         * Return to Burg for events at Alex’s house. Talk to Luna, then Alex’s parents, then Luna again to end the night.
+
+         * Meet Ramus at the west exit and leave Burg together.
+
+         * Accept Laike’s help when ambushed; refusing only loops the encounter.
+
+         * Exit to the world map and head south to Saith.
+
+Treasure: Antidote ×6, Herb ×4, Wrath Ring (Red Chest, hidden northeast near exit)
+[b]Saith[/b]
+Objective:
+            * At the pier, talk to the shopkeeper, then townsfolk about Brett and the Sea Chart.
+
+            * Go to the Pub, talk to Brett, and bet several rounds.
+
+            * After winning, speak to Brett again for the Fortune Cane.
+
+            * Leave town northwest to reach Old Hag’s Forest.
+
+Tip: Grind for 2000–3000 Silver before leaving; you’ll need it soon.
+Treasure: Protection Ring (Red Chest), Fortune Cane (Event)
+[b][u]Through Shadows[/u][/b]
+[b]Old Hag’s Forest[/b]
+Objective:
+               * Navigate the forest. Opening certain empty chests triggers mimic fights.
+
+Achievement: [L1] You Never Know ’Til You Try! – Got caught in a treasure chest trap
+                  * Meet Nash, who joins as the fourth party member.
+
+                  * At the north end, trade the Fortune Cane for the Sea Chart.
+
+                  * Return to Saith, talk to the Captain, and agree to defeat the monster.
+
+Tip: While aboard the ship, buy at least two Bars of Soap (four total needed for achievements). You can buy the remaining ones later, but at least two now are mandatory.
+Boss Strategy: Buff characters—Luna’s Cascade Song (Lv9) can be applied twice before diminishing returns. Using it on Alex dramatically increases Sword Dance damage.
+Bosses telegraph some attacks with unique animations; watch for them.
+After victory, talk to Luna twice to advance, then go to the deck for a scene.
+Next day, approach the ship’s bow to land in Meribia.
+Treasure: Herb ×3, Monster Chest ×4, Star Light, 800 Silver, Silver Light (Red Chest in Hag’s House)
+Bromide (1/13): Mia’s Bromide 1 – Automatically equipped on Nash when he joins.
+[b][u]Binding of Will[/u][/b]
+[b]Meribia[/b]
+Objective:
+                     * Head to the main castle and speak with Master Mel for an event and a one-on-one duel.
+(Winning or losing has no story consequence.)
+
+                     * Upgrade your equipment at the city shops — the central district has the best gear.
+
+                     * Exit west to find the fortune-teller’s house at the far left edge of town.
+
+                     * Return to the city and visit the shop beside the armor shop where Ramus is attempting to sell the Dragon Diamond.
+
+                     * Accept the buyer’s offer, then head to the back room to enter the sewers.
+
+Treasure: 2,000 Silver (Red Chest)
+[b]Meribian Sewers[/b]
+Objective:
+                        * Purchase a Dragonfly Wing from the general store before entering.
+
+                        * Navigate the dungeon; lower bridges by pressing blue wall switches.
+
+                        * Note: two treasure chests and one Red Chest near the end can later be reached from Mel’s Castle.
+
+                        * When you reach the basement level, you’ll see a thief — speaking to him begins a boss fight.
+Make sure you’re ready.
+
+Tip: You do [i]not[/i] need to unequip Ramus before the battle. He leaves afterward, but you can remove items from him safely before the departure cutscene.
+Achievement: [L1] Fraud Buster – Defeated the Fake Dragonmaster
+After the fight, exit using a Dragonfly Wing.
+Talk to Dross, then leave Meribia through the north gate (west of the castle).
+Travel south to the spring of transmission; Nash will comment about Vane en route.
+Talk to the man guarding the spring, then visit the Shrine of Althena west of the springs to meet Phacia and receive an Application Form.
+Return to the springs and hand it over.
+Treasure: Star Light × 4, 250 Silver × 2, Herb × 2, Antidote × 2, Silver Light (Red Chest)
+[b]Cave of Trial[/b]
+Objective:
+                           * Items are prohibited inside. Use MP wisely and rely on skills.
+
+                           * Each floor’s examiner offers a full heal before the next stage.
+
+                           * Defeat the boss at the top to pass the trial.
+
+Tip: This cave contains the rare enemy Chiro (similar to a Dragon Quest Metal Slime). Defeating one grants huge EXP and Silver.
+Achievement: [L1/L2] Professional Hunter – Defeated Chiro for the first time
+Treasure: 500 Silver × 3, Healing Ring, Soap (Red Chest)
+[b][u]Vane[/u][/b]
+Objective:
+                              * Enter the Magic Guild (north building) for a scene.
+
+                              * Visit Mia’s room (west stairs) and find Luna on the eastern stairs.
+
+                              * After meeting Ghaleon, upgrade gear at the shops; accessories are pricey but optional for now.
+
+                              * Leave Vane using the transmission sigil.
+
+                              * On the world map, head southwest to the mountain pass.
+[b][u]Nanza Pass[/u][/b]
+Objective:
+                                 * Navigate through the pass; beware trapped “confusion” chests.
+
+                                 * Continue until reaching the fort.
+
+Treasure: Confusion Chest × 2, Herb × 2, 100 Silver × 2
+[b]Nanza Fort[/b]
+Objective:
+                                    * Speak to the guard at the gate to enter.
+
+                                    * Question NPCs to learn of Kyle’s whereabouts.
+
+                                    * Explore all towers and cells until finding him in the middle tower’s basement prison.
+
+                                    * After meeting Kyle, leave through the west gate and exit to the world map.
+
+                                    * Proceed northwest to the port town of Lann.
+
+Treasure: Crystal Pendant (Red Chest, Fort Basement)
+Additional Treasure in Pass Return: Confusion Chest, Star Light
+[b][u]Lann and Lann Island[/u][/b]
+[b]Lann[/b]
+Objective:
+                                       * Purchase a Dragonfly Wing.
+
+                                       * Visit the central house and speak to the robed girl for an event.
+
+                                       * Talk to the man by the pier to take the boat.
+
+Treasure: Silver Light (Red Chest)
+[b]Lann Island[/b]
+Objective:
+                                          * The island contains “confusion” chests that scramble movement.
+
+                                          * Advance northwest to find the man near the tent and trigger the boss fight.
+
+Achievement: [L1] Calming the Storm – Defeated Tempest
+Tip: Use Jessica’s Escape Litany or a Dragonfly Wing to leave instantly afterward.
+Return through Nanza Pass and teleport back to Vane.
+In the guild, speak repeatedly with Ghaleon and Mia to progress the story, then follow events leading to the prison scene and the Crystal Tower.
+Treasure: 600 Silver × 3, Confusion Chest × 5, 1,000 Silver, Fresh Ring
+[b][u]Paths Unfold[/u][/b]
+[b]Crystal Tower[/b]
+Objective:
+                                             * Before entering, unequip weapons to progress. Consider buying extra Star Lights from Vane’s accessory shop.
+
+                                             * Climb the tower and defeat the boss at the top.
+
+                                             * Afterward, return to Meribia for scenes with Mel, Jessica, and Ghaleon.
+
+Tip: The tower’s puzzles are linear; focus on activating switches in each chamber before ascending.
+Treasure: 1,000 Silver, 1,500 Silver, Star Light, 500 Silver, Angel Ring
+After returning to Mel’s Castle:
+                                                * Speak with Ghaleon again after leaving the room and re-entering.
+
+                                                * Visit Jessica’s room for an event with Luna.
+
+                                                * Meet Ghaleon at the harbor (east side of Meribia) and agree when he asks if you’re ready.
+You’ll automatically travel back to Saith.
+[b][u]Location Revisit[/u][/b]
+Objective:
+                                                   * With Ghaleon in the party, revisit earlier locations to trigger new events.
+
+                                                   * In the Weird Woods, Ghaleon’s normal attacks can exceed 500 damage—this unlocks:
+
+Achievement: [L1] Pack a Punch – Dealt 500 damage in one attack
+                                                      * Travel to the White Dragon Cave south of Burg and meet Quark.
+
+                                                      * After the event, check the basement of Alex’s house for a collectible.
+
+Bromide (2/13): Luna’s Bromide 2 – Examine the shelves in Alex’s basement after meeting Quark with Ghaleon. (Collect before Jessica rejoins.)
+                                                         * Visit Dyne’s Monument north of Alex’s house to meet Laike and receive the White Dragon Wings.
+These enable fast travel and dungeon escape.
+
+Tip: Use the Wings frequently to save time and access earlier red chests.
+                                                            * Travel to Meribia for an event battle, then to the castle for another scene.
+
+                                                            * Fly to Vane to trigger a boss fight.
+
+                                                            * Afterward, talk to Nash and Mia to rejoin them.
+
+                                                            * Proceed to Nanza for another fight.
+
+Warning: Before recruiting Kyle, examine his bed in the basement (the one with red diamond sheets).
+Bromide (3/13): Jessica’s Bromide 4 – Found on Kyle’s bed in Nanza before speaking to him.
+After recruiting Kyle, warp to Althena’s Shrine.
+Speak to the girl on the far right twice to receive another collectible.
+Bromide (4/13): Jessica’s Bromide 1 – Talk to the girl twice in Althena’s Shrine after recruiting Kyle.
+Return to Meribia and visit Ramus’s store. He now sells valuable items and bromides.
+Bromide (5/13): Xenobia’s Bromide – Purchase from Ramus after Kyle joins.
+Bromide (6/13): Phacia’s Bromide – Purchase from Ramus after Kyle joins.
+Bromide (7/13): Royce’s Bromide – Purchase from Ramus after Kyle joins.
+Tip: Buy these immediately. Ramus’s stock changes later and they will become unavailable.
+Afterward, travel southeast from Nanza to reach Reza.
+[b][u]Reza[/u][/b]
+Objective:
+                                                               * Head to the town center for an event; fast travel will be temporarily disabled.
+
+                                                               * Visit the northern pub and talk to the bartender.
+
+                                                               * Upgrade your weapons and armor before leaving.
+
+                                                               * Add Iluk to your teleport list by visiting it south of Reza.
+
+                                                               * Northeast of Iluk is a hot spring—bring soap!
+
+Achievement: [L1] Hot Spring Connoisseur – Watched an event at Althena’s Springs
+Tip: Save before using the springs. View both male bath scenes by reloading to ensure both unique cutscenes are unlocked.
+Treasure: Silver Light (Red Chest)
+[b][u]Meryod Woods[/u][/b]
+Objective:
+                                                                  * Navigate through the forest to the north exit and reach Meryod Village.
+
+Treasure: 2,000 Silver × 2, Fortune Ring (Red Chest)
+[b][u]Meryod[/u][/b]
+Objective:
+                                                                     * Cross the bridge northeast for an event.
+
+                                                                     * Speak with all your companions—Nash, Jessica, and Mia—then talk to Kyle at the pub.
+
+                                                                     * Re-enter the forest to the south for a boss encounter.
+
+                                                                     * Upon victory, exit the forest and travel southeast to the tower.
+
+Treasure: Silver Light (Red Chest)
+[b][u]The Keeper’s Test[/u][/b]
+[b]Damon’s Spire[/b]
+Objective:
+                                                                        * Step on red glass switches to open surrounding gates. Activate as many as possible to progress smoothly.
+
+                                                                        * Answer Damon’s questions at each floor; wrong answers simply loop until corrected.
+
+                                                                        * Speak to Damon at the summit to receive the Thieves’ Guide.
+
+                                                                        * Exit using Jessica’s Escape Litany or a Dragonfly Wing.
+
+Back in Reza:
+                                                                           * Give the Thieves’ Guide to the bartender to obtain the Thieves’ Crest, which unlocks all Red Chests.
+
+                                                                           * Visit Lily (the girl before the hideout) and talk to her three times—this unlocks a future reward.
+
+                                                                           * Speak to the thief who stole the White Dragon Staff for a Bar of Soap.
+
+                                                                           * Exit and re-enter to trigger another event, then talk to the leader and blue-haired thief to get the blueprints.
+
+Treasure: Empty Chest × 4, Star Light × 4, Sage’s Clothes (Jessica), Spirit Bandana (Nash), Ice Pendant
+[b][u]Red Chest Collector’s Guide[/u][/b]
+Opening all Red Chests grants:
+Achievement: [L1] Crimson Collector – Open all red treasure chests
+Use your new Thieves’ Crest to revisit earlier zones:
+                                                                              1. Burg – Garbage Can Lid (Mayor’s House, 2F)
+
+                                                                              2. Weird Woods – Wrath Ring (NE of rescue area)
+
+                                                                              3. Old Hag’s House – Silver Light (Basement)
+
+                                                                              4. Saith – Protection Ring (SW house, upstairs)
+
+                                                                              5. Meribia – 2,000 Silver (House south of Ramus’s shop)
+
+                                                                              6. Meribia Sewers – Silver Light (accessible from Mel’s Castle)
+
+                                                                              7. Vane – Soap (Cave of Trial, 2F)
+
+                                                                              8. Vane – Devil Ring (NW corner near Althena Statue)
+
+                                                                              9. Nanza – Crystal Pendant (Fort Basement, south corner)
+
+                                                                              10. Nanza Pass – Silver Light (Southeast path to Reza)
+
+                                                                              11. Lann – Silver Light (Behind first house)
+
+                                                                              12. Reza – Silver Light (West town side)
+
+                                                                              13. Meryod Woods – Fortune Ring (NW section)
+
+                                                                              14. Meryod – Silver Light (Behind southwest house)
+[b][u]Innovation and Fire[/u][/b]
+[b]Iluk and Iluk Field[/b]
+Objective:
+                                                                                 * Fast travel to Iluk (if not available, it’s the town just south of Reza).
+
+                                                                                 * Visit the large house at the north end to meet the inventor and deliver the blueprints.
+
+                                                                                 * Exit and descend the stairs to speak with the man below—he’ll mention [i]Fluffy Bugs[/i] in the fields north of town.
+
+                                                                                 * Head north to Iluk Field and look for a stationary blue orb enemy in the northwest corner—defeat it to progress.
+
+                                                                                 * Return to Iluk, heal at the Althena Statue, and visit the inventor again to trigger travel to the Red Dragon Cave.
+
+Treasure (Field): Crystal Bracelet (Nash), Healing Ring, Spook Hairpin (Mia), 3,000 Silver
+[b][u]Red Dragon Cave[/u][/b]
+Objective:
+                                                                                    * Most enemies here are weak to ice—avoid fire-based weapons until after leaving.
+
+                                                                                    * This is a one-time-only dungeon; make sure to collect all treasures before finishing.
+
+                                                                                    * Midway through, you’ll receive a full-party heal.
+
+                                                                                    * Defeat the boss at the end of the cave.
+
+Treasure: Star Light × 8, Barrier Ring, Rainbow Tiara (Jessica), Angel Ring, Flame Sword, 2,000 Silver, 10,000 Silver, Dragon Shield (Story, for Alex)
+Tip: Interact with a lava spout near another chest to obtain the Flame Sword.
+After the event, exit the cave and examine the balloon to return to Reza.
+Approach Laike for a brief scene, then fast travel to Meryod. The bridge northeast is now repaired, allowing passage east.
+Tip: Buy new weapons in Meryod before continuing.
+To the east lies another hot spring (female only). The monsters in this forest are extremely powerful, equivalent to final dungeon strength.
+If you wish, flee through to reach the spring and view two scenes using Bars of Soap.
+Warning: Save before viewing. Reload if you get the same scene twice; there are two male and two female cutscenes total.
+All four are required for the “Remember This?” achievement later.
+Continue north to the village of Lyton.
+[b][u]Silence Before the Storm[/u][/b]
+[b]Lyton[/b]
+Objective:
+                                                                                       * Visit the elder’s house at the far north and speak to him.
+
+                                                                                       * Purchase new armor in the southeast shop if needed.
+
+                                                                                       * Enter the small shrine to the east and navigate through the dungeon.
+
+                                                                                       * Solve the music puzzle:
+
+                                                                                          * Push a stone to block the far-left hole and another to block the far-right hole.
+
+                                                                                             * Return to town and speak with the Elder again, then head to the north exit.
+
+                                                                                             * After a brief scene, talk to Kyle and Jessica, then Nash and Mia.
+
+                                                                                             * Move toward the shrine to trigger an event leading to the Blue Dragon Shrine.
+
+Treasure (Shrine): Wisdom Robe (Nash), Star Light, 5,000 Silver
+[b][u]Blue Dragon Shrine[/u][/b]
+Objective:
+                                                                                                * Proceed through the dungeon; enemies are weak to fire, so equip the Flame Sword.
+
+                                                                                                * At the end, speak to the Blue Dragon to trigger an event.
+
+                                                                                                * Afterward, collect treasure in the final room.
+
+                                                                                                * Return to the Blue Dragon for a second event to receive his blessing.
+
+Achievement: [L1] Connected Hearts – Summoned the Blue Dragon Temple
+                                                                                                   * Exit the dungeon using Jessica’s Escape Litany or a Dragonfly Wing.
+
+                                                                                                   * Leave Lyton and travel east to Tamur Pass.
+
+Treasure: Angel’s Tear, 10,000 Silver, Ruby Tiara (Jessica), Angel Ring, Jewel Bracelet (Nash), Chiro’s Tail, Dragon Armlet (Mia), Dragon Helmet (Story, for Alex)
+[b][u]Tamur Pass and Tamur[/u][/b]
+Objective:
+                                                                                                      * Travel through the valley; there is an enemy encounter at the end.
+
+                                                                                                      * Once in Tamur, buy new gear and talk to Laike at the north exit.
+
+                                                                                                      * Head to the tower northeast on the world map.
+
+Treasure: Star Light, Chiro’s Tail, Wind Cane (Mia), Angel’s Tear, Healing Nut, Dark Helmet (Kyle)
+[b][u]Myght’s Tower[/u][/b]
+Objective:
+                                                                                                         * Most enemies fall easily to Laike’s physical attacks; use Alex’s elemental spells for resistant foes.
+
+                                                                                                         * Puzzle door order (first floor): Planet → Star → Sun → Moon.
+
+                                                                                                         * Remember: left platforms go up, right platforms go down.
+
+                                                                                                         * Climb to the top and meet Myght; Laike leaves the party afterward.
+
+Treasure: Silver Light, Barrier Ring, 1,000 Silver, Healing Nut, Crystal Sword (Alex)
+Return to Tamur and talk to your friends at the pub.
+Proceed north for an event battle, then take the southeast forest path to continue the story.
+[b][u]Paths of Renewal[/u][/b]
+[b]Lost Woods[/b]
+Objective:
+                                                                                                            * Navigate through the forest. Upon reaching the center-south area, a short event will occur.
+
+                                                                                                            * Move left to trigger another scene, then return to the upper-center section and rest for the night.
+(You can’t collect some items until after this rest event.)
+
+                                                                                                            * Once morning comes, the southern path clears. Head south to reach the nomadic camp of Pao.
+
+Treasure: Chiro’s Tail, Holy Hairpin (Mia), Healing Nut × 2, Silver Light, Dark Shield (Kyle), Star Bracelet (Nash)
+[b]Pao Village[/b]
+Objective:
+                                                                                                               * Visit the large southern tent to meet Tempest.
+
+                                                                                                               * Enter the large northern tent to speak with the clan’s elder.
+
+                                                                                                               * You can restock at the smaller northern-east tent (item shop).
+
+                                                                                                               * Exit northeast to leave the area. Jessica and Mia will be unavailable temporarily.
+[b][u]Black Dragon Cave[/u][/b]
+Objective:
+                                                                                                                  * Proceed through the cave while Tempest temporarily joins.
+
+                                                                                                                  * Halfway through, an event grants Alex the Dragon Armor.
+
+                                                                                                                  * Continue climbing until you reach the summit for a boss encounter.
+
+Achievement: [L1] A New Legend – Became a Dragonmaster
+After defeating the boss, use the newly obtained Dragon Wings to leave instantly.
+Rejoin your companions at Tempest’s tent.
+Speak to Tempest again to receive the Master Sword.
+Then visit the village chief in Lann for a brief follow-up event—he’ll later send you an accessory.
+Treasure: Dragon Bandanna (Nash), Dream Bow (Nash), Angel Ring, Trap Chest (MP Drain) × 3, Silver Light × 2, Healing Nut, Dark Armor (Kyle), Dark Sword (Kyle), Dragonfly Wing
+[b][u]Forbidden Forest[/u][/b]
+Objective:
+                                                                                                                     * Return to the dangerous forest near Meryod, now accessible.
+
+                                                                                                                     * With Alex’s Dragonmaster ability “Dragon Grief,” clear enemies quickly or flee from combat to conserve time.
+
+                                                                                                                     * At the end of the forest lies another Althena’s Spring.
+
+Tip: Bring at least one Bar of Soap to trigger the event scenes here.
+Achievement Progress: These hot-spring cutscenes are required for [L1] Remember This? – Watched all anime cutscenes.
+Warning: Save before viewing. If you receive the same scene twice, reload to see both unique variants (male/female sets).
+Treasure: 10,000 Silver
+[b][u]Song of the Silver Star[/u][/b]
+[b]Myght’s Tower Revisit[/b]
+Objective:
+                                                                                                                        * Fast travel to Myght’s Tower and speak with Myght to continue the story.
+
+                                                                                                                        * Talk to all companions, then go upstairs to trigger an event involving the airship. (Nash will temporarily leave the party.)
+
+                                                                                                                        * After the event, head to Iluk. Enter the top-right house and talk to the man about a magazine.
+
+Bromide (8/13): Mia’s Bromide 4 – Obtained in Iluk by speaking to the man in the top-right house after the airship event at Myght’s Tower.
+                                                                                                                           * Return to Reza and visit the Thieves’ Hideout.
+
+                                                                                                                           * Speak to the man next to the deflated hot-air balloon and purchase the Engine for 30,000 Silver.
+
+                                                                                                                           * Go back to Myght’s Tower and deliver the Engine to Myght.
+
+                                                                                                                           * Talk to Laike, then Kyle and Jessica, then Mia, to advance the story.
+
+                                                                                                                           * Once ready, board the airship.
+
+                                                                                                                           * On the world map, head to the eastern gate for the next sequence.
+[b]Talon[/b]
+Objective:
+                                                                                                                              * Talon is both a town and dungeon. The innkeeper can heal you—there’s no Althena Statue here.
+
+                                                                                                                              * Explore thoroughly; the mines contain several treasures and mandatory fights.
+
+                                                                                                                              * After the first event, return and talk to the green miner to rescue a trapped worker, triggering a battle.
+
+                                                                                                                              * Continue to the Althena Statue deeper inside to trigger another event.
+
+                                                                                                                              * The north exit leads to consecutive boss fights.
+
+After victory, leave the mine and return to the world map. Proceed to the large fortress ahead.
+Treasure (Mine): Healing Nut × 3, Silver Light × 2, Star Light × 2, Protection Ring, Hell Armlet (Jessica), Holy Robe (Mia), Devil Pendant, Refresher Ring, Angel’s Tear, Fire Tiara (Jessica)
+[b]Ruid[/b]
+Objective:
+                                                                                                                                 * Explore the fortress carefully—it functions entirely as a dungeon.
+
+                                                                                                                                 * Fight your way to the top and defeat the boss.
+
+                                                                                                                                 * After the cinematic, manually walk out of the dungeon to return to the overworld.
+
+                                                                                                                                 * Backtrack through Talon Mine to reach your airship for another event.
+
+Then return to Vane:
+                                                                                                                                    * Speak to Nash outside the Magic Guild, then meet Mia inside for events and a new animated scene.
+
+Achievement: [L1] Redemption Arc – Nash re-joins the party
+Preparation Phase:
+                                                                                                                                       * Make final item purchases and upgrades.
+
+                                                                                                                                       * Visit Lann’s Chief (if you met him post-Dragonmaster) to receive the Ghaleon’s Tear accessory.
+
+                                                                                                                                       * Talk to Lily in Reza; if you previously spoke to her three times at the Thieves’ Guild, she now gives you the Gale Ring.
+
+                                                                                                                                       * Visit Damon in his spire (warp to Iluk and go east) to receive the Hell Ring.
+
+When ready, head to the Grindery parked near Vane. (Warping to Althena’s Shrine will place you nearby.)
+Treasure: Silver Light × 2, Star Light, Fortune Ring, Dark Mace (Jessica), Healing Nut, Fire Armlet (Mia), Tri-Ring
+[b][u]Grindery[/u][/b]
+Objective:
+                                                                                                                                          * Approach the fortress for multiple event battles.
+
+                                                                                                                                          * Grindery is a massive multi-layer dungeon filled with strong enemies and several cutscenes.
+
+                                                                                                                                          * Ascend to the top and defeat the main boss.
+
+                                                                                                                                          * After the victory scene, survive a short scripted battle to progress the story.
+
+                                                                                                                                          * You’ll return to Meribia afterward—stock up for the finale.
+
+Tip: There are no healing spots in the final dungeon. Bring plenty of Star Lights to restore MP.
+Optional Achievement Progress: If you still haven’t reached 100,000 Silver total, exploit Ramus’s generosity here.
+He will sell you his entire stock for free; buy Star Lights and resell them to farm Silver.
+Achievement: [L1] It’s Raining Silver! – Collected a total of 100,000 Silver
+After this event, Ramus will also provide new bromides.
+Bromide (9/13): Mia’s Bromide 2 – Obtain from Ramus in his store after Althena’s Fortress appears.
+Bromide (10/13): Jessica’s Bromide 2 – Also from Ramus in his store after Althena’s Fortress appears.
+To proceed, visit the pub in Meribia.
+                                                                                                                                             * Talk to Nash and Kyle, then Jessica and Mia in Mel’s Room at the castle.
+
+                                                                                                                                             * Reunite all party members, then speak to Laike at the port to confirm readiness for the final mission.
+
+                                                                                                                                             * Examine the sword to enter Althena’s Fortress.
+
+Treasure: Healing Nut × 2, Saint Clothes (Jessica), Silver Light × 2, Angel Ring, Stone Bracelet (Nash), Insane Shield (Kyle), Healing Ring, Holy Bandana (Nash), Insane Helmet (Kyle), Phantom Ribbon (Mia), Star Light
+[b][u]Epilogue and Awakening[/u][/b]
+[b]Althena’s Fortress[/b]
+Objective:
+                                                                                                                                                * Equip [b]Althena’s Sword[/b] on Alex immediately upon entering.
+This triggers recognition as the True Dragonmaster.
+
+Achievement: [L1] True Scales of Power – Became a True Dragonmaster
+                                                                                                                                                   * Explore the fortress carefully—it spans three distinct layers, each culminating in a boss battle.
+
+                                                                                                                                                   * Midway through the first layer, a story scene will automatically inflict status ailments on your party.
+
+                                                                                                                                                   * Second-layer puzzle solutions:
+
+                                                                                                                                                      * Touch corner circles in this order: White → Red → Blue → Black.
+
+                                                                                                                                                      * For warp puzzles, repeat the same pattern (White → Red → Blue → Black).
+
+                                                                                                                                                         * In the star-shaped warp room, activate all four corner switches.
+
+                                                                                                                                                         * In the circular chamber, hit switches in counter-clockwise order: Red → Black → White → Blue.
+
+                                                                                                                                                         * In electric-barrier rooms, lure enemies into the barriers to disable them.
+
+Tip: The final layer contains no healing points. Carry Star Lights to sustain MP and Healing Nuts for emergencies.
+Achievement: [L1] Experienced Fighter – Reached Level 50
+                                                                                                                                                            * After defeating the second major boss, proceed through the next room to face the final battle at the top of the fortress.
+
+Achievement: [L1] Crumbling Reign – Defeated the Magic Emperor Ghaleon
+Treasure: Silver Light × 3, Holy Mace (Jessica), Dragon Cane (Mia), Starlight Bow (Nash), Insane Armor (Kyle), Aegis Robe (Mia), Holy Clothes (Jessica), Insane Sword (Kyle), Detonator Armlet (Jessica), Sage’s Robe (Nash), Spook Armlet (Mia), Spirit Talisman
+[b][u]Epilogue[/u][/b]
+Objective:
+                                                                                                                                                               * After the ending sequence, you regain free movement around Meribia.
+
+                                                                                                                                                               * If you helped Ramus repay his debt early in Burg, he now sells the final bromides.
+(If you skipped that event, you will permanently miss “A Bromider’s Journey.”)
+
+Bromide (11/13): Luna’s Bromide 1 – Speak to Ramus at his store.
+Bromide (12/13): Jessica’s Bromide 3 – Sold by Ramus if you paid his early-game debt.
+Bromide (13/13): Mia’s Bromide 3 – Sold by Ramus under the same condition.
+Achievement: [L1] A Bromider’s Journey – Collected all bromides
+                                                                                                                                                                  * Purchase the [b]Rememberizer[/b] from Ramus’s bunny worker for 65,000 Silver. This item allows viewing every animated cutscene.
+Owning all unlocked scenes automatically grants:
+
+Achievement: [L1] Remember This? – Watched all anime cutscenes available on the Rememberizer
+Optional Epilogue Scenes:
+                                                                                                                                                                     * Mel’s Castle (Kyle & Jessica)
+
+                                                                                                                                                                     * Far west of town (Nash & Mia)
+
+                                                                                                                                                                     * Pub (Tempest & Fresca)
+
+To complete the story, speak with Laike at the port.
+Achievement: [L1] Savior of the Silver Star – Watched the ending for [i]Lunar: Silver Star Story[/i]
+[b][u]Walkthrough Completion Summary[/u][/b]
+[b]Achievement Checklist:[/b]
+                                                                                                                                                                        * The Real Adventure Begins – Embark on a new journey
+
+                                                                                                                                                                        * Dragon Approved – Cleared the White Dragon’s Trial
+
+                                                                                                                                                                        * Bare-Handed Bravery – Fought enemies with no weapons
+
+                                                                                                                                                                        * The AI Awakens… – Used the AI Battle Commands for the first time
+
+                                                                                                                                                                        * Can You Keep Up? – Changed the battle speed for the first time
+
+                                                                                                                                                                        * Get Back on Your Feet! – Had Nall revive someone mid-battle
+
+                                                                                                                                                                        * You Never Know ’Til You Try! – Got caught in a treasure chest trap
+
+                                                                                                                                                                        * Fraud Buster – Defeated the Fake Dragonmaster
+
+                                                                                                                                                                        * Professional Hunter – Defeated Chiro for the first time
+
+                                                                                                                                                                        * Calming the Storm – Defeated Tempest
+
+                                                                                                                                                                        * Pack a Punch – Dealt 500 damage in one attack
+
+                                                                                                                                                                        * Hot Spring Connoisseur – Watched an event at Althena’s Springs
+
+                                                                                                                                                                        * Crimson Collector – Opened all red treasure chests
+
+                                                                                                                                                                        * Connected Hearts – Summoned the Blue Dragon Temple
+
+                                                                                                                                                                        * A New Legend – Became a Dragonmaster
+
+                                                                                                                                                                        * Redemption Arc – Nash re-joins the party
+
+                                                                                                                                                                        * It’s Raining Silver! – Collected a total of 100,000 Silver
+
+                                                                                                                                                                        * True Scales of Power – Became a True Dragonmaster
+
+                                                                                                                                                                        * Crumbling Reign – Defeated the Magic Emperor Ghaleon
+
+                                                                                                                                                                        * Experienced Fighter – Reached Lv50
+
+                                                                                                                                                                        * A Bromider’s Journey – Collected all bromides
+
+                                                                                                                                                                        * Remember This? – Watched all anime cutscenes
+
+                                                                                                                                                                        * Savior of the Silver Star – Watched the ending
