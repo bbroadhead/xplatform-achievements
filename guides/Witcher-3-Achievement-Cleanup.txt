@@ -1,0 +1,108 @@
+﻿Master Marksman
+
+
+Get the crossbow from the Toussaint tourney.
+
+
+First, max out the Lightning Reflexes and Anatomical Knowledge skills, and naturally don't forget to activate them. If necessary, use a Potion of Clearance (available at various shopkeepers) to get the required character points. Now go to a Blacksmith and get about 100 to 150 Precision Bolts. Most Blacksmiths have them, but I used Hattori in Novigrad. If he doesn't have enough of them, just exit the shop menu and re-enter it to replenish his stock. Lower the difficulty to "Just the Story!" to make things easier (another reason to save this achievement for last if you want to get 'Ran the Gauntlet' or 'Walked the Path'). Trust me, you'll appreciate every bit that helps shorten the grinding process.
+
+
+After completing these preparations go to Devil's Pit, a Deserter's camp in Velen. This is a very nice spot to get some other combat achievements you might have missed as well. Sheathe your sword to max the damage output of your crossbow. If you're doing this post-game, you should be able to one shot enemies using your crossbow, so you won't have the problem of accidentally killing them with a critical hit when trying to lower their health. When shooting them, I think it's best to aim for the top of the head, but sadly, there's no way to be sure about it. Contrary to what some players believe, the screen shaking is NOT the game counting a headshot, but the game counting a critical hit, as I got this achievement to pop when the screen didn't shake at all.
+
+
+Once you've cleaned out all the Deserters, fast travel to Vizima (loads quickly), then travel back to Devil's Pit again and the enemies will be back. Now get ready to repeat this process many times (unless you're lucky)...
+
+
+Some additional tips:
+
+
+Axii (with Delusion skill maxed out) will help keep your opponents still, making it easier to aim for their head. Although, when you have the Lightning Reflexes skill maxed out, this isn't really necessary.
+
+
+If you're having trouble hitting the enemies because they've surrounded you, lure them to the gate. There's an invisible wall there which they're unable to pass. Here you can take all the time you need to headshot them without worrying about enemies interrupting you.
+
+
+Some people think nonhumans include monsters, but they don't. By nonhumans the game means elves and dwarves (not that this matters if you just stick to Devil's Pit).
+
+
+
+
+
+
+
+
+
+
+Humpty Dumpty
+
+
+Part 1: The setup. This was my setup when I received the trophy. It's by no means a perfect setup so feel free to give any advice as it would be greatly appreciated. This includes the exact location of Kear Almhult.
+ r/witcher - The Witcher 3 | Humpty Dumpty, the Kear Almhult method. A guide to get the trophy. 
+
+Part 2: Now you're on Skellige, this illustrates the best place to go to get your 10 Humpty Dumpty kills.
+Tip: Don't forget to hard save before you start so that you can reset if the trophy isn't rewarded.
+ r/witcher - Part 2:  The Kear Almhult method. 
+
+Part 2: The Kear Almhult method.
+
+
+Alternatives:
+* An easy location to do this is at the Devil's Pit. Simply lure all the bandits up to the higher platforms, having them as close to the edges as possible (parrying helps), then use Aard to blast them over the edge. You may need to repeat this several times before they'll actually die, depending where they land.
+* If you already finished In the Eternal Fire's Shadow while getting the good ending (friendly NPCs move into the Pit), one alternative might be Herbalist's Hut. East of it, 3 bandits will always spawn. Lure them on top of the cliff, stand near edge, wait for one of the 1-handed bandits to attack, then sidestep and Aard him flying. Don't bother trying to do this with 2-handed vagabond, as you can't send him flying. Just kill him.
+* As there are not enough bandits to get the achievement in one round at both locations, once you've killed everybody, teleport to another map then come back to the area and the bandits will have re-spawned.
+* It's easier to do this on lower difficulties as the fly effect is substantially decreased at higher settings making it harder to send opponents flying.
+* If on a higher setting where you're aiming for Ran the Gauntlet or Walked the Path, create a save prior to changing difficulty if aiming for this achievement.
+* Petri's Philter and having Aard Intensity can help intensify the flying effect while Tawny Owl will allow you to cast Aard quickly.
+* The bandits that respawn North West of Trottheim sometimes won't work for the achievement.
+
+
+Hasta La Vista
+
+
+Go to Yantra, east of Novigrad. There you will find multiple cows. Freeze one with a Northern Wind bomb and while frozen, shoot it with any arrow. It should only take one. Once it is killed, Geralt should say the title of the achievement and it should pop.
+
+
+Enemy of My Enemy
+
+
+You should equip your steel sword in hand so that the enemy you affect does enough damage to kill the other. Just use any strategy you have to get 1 npc low on health and MAKE SURE to equip your sword (right or left on dpad) as the enemy affected is attacking. Took me 20 mins to farm this on the famous skellige spot for kills.
+
+
+If you're on death march easy place to farm is bandit camp northeast of Alness (North-northeast of Vegelbud Residence) there's three lvl 7 bandits will respawn indefinitely. Just attack two blackjack bandits till their health low and cast Axii on the axe wielding bandit. Fast travel to vizima, rinse & repeat 10 times
+Overkill
+
+
+Broadhead (100% bleed) Puffball then Igni.
+
+
+That is the Evilest Thing
+
+
+Equip the dragons dream bomb into your bombs slot, light the enemy on fire with igni then throw the bomb at them.
+
+
+Return to Sender
+
+
+Max out arrow deflection. Near the Novigrad Gate in Oxenfurt, there are two soldiers, just attack them and then keep your distance.
+
+
+Can Quite Anytime I Want
+
+
+Either you get acquired tolerance and metabolic control which both increase toxicity.
+
+
+Or you get fast metabolism. Which makes potion toxicity drop back to 0 a few seconds after drinking a potion making it near impossible to overdose.
+
+
+Power Overwhelming
+
+
+White Orchard - start at the Place of Power in the north (Aard) go south to the one at White Orchard cemetery (Igni), west to Axii, far south to one of the Quen stones (south of Broken Bridge), then east to Yrden (near the abandoned site).
+
+
+Killed It
+
+
+High powered Nilfgaard deck. As many spies as possible. Normal play first hand, lose second, crush everything third.
