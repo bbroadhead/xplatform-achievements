@@ -1077,3 +1077,462 @@ FALSE	Evanescent Crystal	Berserker	See Enemies
 FALSE	Illusory Crystal	Demon Tower	See Enemies
 FALSE	Orichalcum	 Treasures	See Treasures
 FALSE	Orichalcum+	 Treasures	See Treasures
+
+=== Synthesis Recipes ===
+	Synthesis Recipes		0/88 completed  
+
+See Synthesis Materials for information on where to get them.
+✓	Recipe	Materials	How to unlock it
+FALSE	Mega-Potion	Lucid Shard x3, Soothing Shard x3, Pulsing Shard x3, Hungry Stone x1	Obtain 12 different synthesis materials
+FALSE	Ether	Wellspring Shard x2, Lightning Shard x2, Writhing Shard x2	-
+FALSE	Hi-Ether	Wellspring Stone x3, Lightning Stone x3, Writhing Stone x3, Hungry Shard x1	Obtain 12 different synthesis materials
+FALSE	Mega-Ether	Wellspring Stone x3, Lightning Stone x3, Writhing Stone x3, Hungry Gem x1	Obtain 20 different synthesis materials
+FALSE	Refocuser	Blazing Shard x3, Lightning Shard x3, Lucid Shard x3, Hungry Shard x1	Obtain 20 different synthesis materials
+FALSE	Hi-Refocuser	Blazing Stone x3, Lightning Stone x3, Lucid Stone x3, Hungry Stone x1	Obtain 32 different synthesis materials
+FALSE	Elixir	Wellspring Crystal x3, Frost Gem x2, Sinister Stone x2, Sinister Shard x2, Hungry Gem x2	Obtain 42 different synthesis materials
+FALSE	Megalixir	Wellspring Crystal x3, Frost Crystal x2, Sinister Crystal x2, Sinister Gem x2, Hungry Crystal x2	Obtain 50 different synthesis materials
+FALSE	Strength Boost	Wellspring Gem x5, Soothing Crystal x2, Pulsing Crystal x2, Writhing Crystal x2, Hungry Crystal x1	Obtain 22 different synthesis materials
+FALSE	Magic Boost	Wellspring Gem x5, Blazing Crystal x2, Frost Crystal x2, Lightning Crystal x2, Hungry Crystal x1	Obtain 22 different synthesis materials
+FALSE	Defense Boost	Wellspring Gem x5, Lucid Crystal x2, Twilight Crystal x2, Sinister Gem x2, Hungry Crystal x1	Obtain 22 different synthesis materials
+FALSE	AP Boost	Wellspring Stone x3, Betwixt Shard x3, Twilight Shard x3, Hungry Stone x1, Hungry Shard x2	Obtain 8 different synthesis materials
+FALSE	Ultima Weapon	Orichalcum+ x7, Wellspring Crystal x2, Lucid Crystal x2, Pulsing Crystal x2	Obtain 58 different synthesis materials
+FALSE	Warhammer+	Mythril Stone x2, Fluorite x1, Pulsing Gem x1, Hungry Shard x1	Obtain 18 different synthesis materials
+FALSE	Astrolabe+	Mythril Crystal x2, Electrum x1, Lightning Gem x2, Pulsing Gem x2, Hungry Stone x1	Obtain 42 different synthesis materials
+FALSE	Heartless Maul	Illusory Crystal x1, Damascus x2, Writhing Crystal x1, Writhing Gem x2	Obtain 48 different synthesis materials
+FALSE	Heartless Maul+	Illusory Crystal x1, Damascus x2, Writhing Crystal x1, Writhing Gem x2, Hungry Gem x2	Obtain 52 different synthesis materials
+FALSE	Save the Queen	Orichalcum x1, Frost Crystal x1, Lucid Crystal x1, Soothing Crystal x1	Obtain 55 different synthesis materials
+FALSE	Save the Queen+	Orichalcum x1, Frost Crystal x1, Lucid Crystal x1, Soothing Crystal x1, Hungry Crystal x1	Obtain 58 different synthesis materials
+FALSE	Clockwork Shield+	Mythril Stone x2, Fluorite x2, Lucid Gem x1, Hungry Shard x1	Obtain 18 different synthesis materials
+FALSE	Aegis Shield+	Mythril Gem x2, Adamantite x1, Frost Gem x2, Pulsing Gem x2, Hungry Stone x1	Obtain 42 different synthesis materials
+FALSE	Nobody Guard	Evanescent Crystal x1, Damascus x2, Betwixt Gem x2, Twilight Gem x2	Obtain 48 different synthesis materials
+FALSE	Nobody Guard+	Evanescent Crystal x1, Damascus x2, Betwixt Gem x2, Twilight Gem x2, Hungry Gem x3	Obtain 52 different synthesis materials
+FALSE	Save the King	Orichalcum x1, Blazing Crystal x1, Lightning Crystal x1, Pulsing Crystal x1	Obtain 55 different synthesis materials
+FALSE	Save the King+	Orichalcum x1, Blazing Crystal x1, Lightning Crystal x1, Pulsing Crystal x1, Hungry Crystal x1	Obtain 58 different synthesis materials
+FALSE	Buster Band	Mythril Crystal x2, Wellspring Crystal x1, Wellspring Gem x2, Twilight Gem x2	Obtain 45 different synthesis materials
+FALSE	Buster Band+	Mythril Crystal x2, Wellspring Crystal x1, Wellspring Gem x2, Twilight Gem x2, Hungry Gem x1	Obtain 50 different synthesis materials
+FALSE	Fire Bangle	Mythril Shard x3, Blazing Stone x2, Blazing Shard x5	Obtain 2 different synthesis materials
+FALSE	Fira Bangle	Mythril Shard x3, Blazing Stone x2, Blazing Shard x5, Hungry Shard x1	Obtain 10 different synthesis materials
+FALSE	Firaga Bangle	Mythril Gem x3, Blazing Gem x2, Blazing Stone x5	Obtain 25 different synthesis materials
+FALSE	Firaza Bangle	Mythril Gem x3, Blazing Gem x2, Blazing Stone x5, Hungry Stone x1	Obtain 38 different synthesis materials
+FALSE	Fire Chain	Orichalcum x1, Blazing Stone x3, Sinister Stone x1, Sinister Shard x2	Complete Photo Mission #8
+FALSE	Blizzard Choker	Mythril Shard x3, Frost Stone x2, Frost Shard x5	Obtain 4 different synthesis materials
+FALSE	Blizzara Choker	Mythril Shard x3, Frost Stone x2, Frost Shard x5, Hungry Shard x1	Obtain 10 different synthesis materials
+FALSE	Blizzaga Choker	Mythril Gem x3, Frost Gem x2, Frost Stone x5	Obtain 25 different synthesis materials
+FALSE	Blizzaza Choker	Mythril Gem x3, Frost Gem x2, Frost Stone x5, Hungry Stone x1	Obtain 38 different synthesis materials
+FALSE	Blizzard Chain	Orichalcum x1, Frost Stone x3, Sinister Stone x1, Sinister Shard x2	Complete Photo Mission #12
+FALSE	Thunder Trinket	Mythril Shard x3, Lightning Stone x2, Lightning Shard x5	Obtain 4 different synthesis materials
+FALSE	Thundara Trinket	Mythril Shard x3, Lightning Stone x2, Lightning Shard x5, Hungry Shard x1	Obtain 10 different synthesis materials
+FALSE	Thundaga Trinket	Mythril Gem x3, Lightning Gem x2, Lightning Stone x5	Obtain 25 different synthesis materials
+FALSE	Thundaza Trinket	Mythril Gem x3, Lightning Gem x2, Lightning Stone x5, Hungry Stone x1	Obtain 38 different synthesis materials
+FALSE	Thunder Chain	Orichalcum x1, Lightning Stone x3, Sinister Stone x1, Sinister Shard x2	Complete Photo Mission #9
+FALSE	Shadow Anklet	Mythril Shard x3, Writhing Stone x2, Writhing Shard x5	Obtain 2 different synthesis materials
+FALSE	Dark Anklet	Mythril Stone x3, Writhing Stone x2, Writhing Shard x5, Hungry Shard x1	Obtain 15 different synthesis materials
+FALSE	Midnight Anklet	Mythril Gem x3, Writhing Gem x2, Writhing Stone x5	Obtain 28 different synthesis materials
+FALSE	Chaos Anklet	Mythril Gem x3, Writhing Gem x2, Writhing Stone x5, Hungry Stone x1	Obtain 40 different synthesis materials
+FALSE	Dark Chain	Orichalcum x1, Writhing Stone x3, Sinister Stone x1, Sinister Shard x2	Complete Photo Mission #19
+FALSE	Elven Bandanna	Mythril Shard x3, Soothing Stone x2, Soothing Shard x5	Obtain 4 different synthesis materials
+FALSE	Divine Bandanna	Mythril Gem x3, Soothing Gem x2, Soothing Stone x5	Obtain 28 different synthesis materials
+FALSE	Aqua Chaplet	Orichalcum x1, Soothing Stone x3, Sinister Stone x1, Sinister Shard x2	Complete Photo Mission #18
+FALSE	Wind Fan	Mythril Shard x3, Lucid Stone x2, Lucid Shard x5	Obtain 8 different synthesis materials
+FALSE	Storm Fan	Mythril Gem x3, Lucid Gem x2, Lucid Stone x5	Obtain 28 different synthesis materials
+FALSE	Aero Armlet	Orichalcum x1, Lucid Stone x3, Sinister Stone x1, Sinister Shard x2	Complete Photo Mission #17
+FALSE	Acrisius	Mythril Crystal x3, Blazing Crystal x1, Frost Crystal x1, Lightning Crystal x1	Obtain 40 different synthesis materials
+FALSE	Acrisius+	Mythril Crystal x3, Blazing Crystal x1, Frost Crystal x1, Lightning Crystal x1, Hungry Gem x1	Obtain 50 different synthesis materials
+FALSE	Cosmic Chain	Orichalcum x1, Lucid Crystal x1, Soothing Crystal x1, Writhing Crystal x1, Hungry Crystal x1	Obtain 55 different synthesis materials
+FALSE	Petite Ribbon	Orichalcum x1, Sinister Crystal x1, Betwixt Crystal x1, Hungry Crystal x1, Hungry Shard x3	Complete Photo Mission #20
+FALSE	Firefighter Rosette	Mythril Stone x2, Wellspring Shard x2, Blazing Shard x6	Complete Photo Mission #1
+FALSE	Umbrella Rosette	Mythril Stone x2, Wellspring Shard x2, Soothing Shard x6	Complete Photo Mission #2
+FALSE	Mask Rosette	Mythril Stone x2, Wellspring Shard x2, Lucid Shard x6	Complete Photo Mission #3
+FALSE	Snowman Rosette	Mythril Stone x2, Wellspring Shard x2, Frost Shard x6	Complete Photo Mission #13
+FALSE	Insulator Rosette	Mythril Stone x2, Wellspring Shard x2, Lightning Shard x6	Complete Photo Mission #11
+FALSE	Ability Ring+	Mythril Shard x2, Lucid Shard x6	Obtain 2 different synthesis materials
+FALSE	Technician's Ring+	Mythril Stone x2, Lucid Stone x6	Obtain 12 different synthesis materials
+FALSE	Skill Ring+	Mythril Gem x2, Lucid Gem x6	Obtain 18 different synthesis materials
+FALSE	Cosmic Ring	Mythril Crystal x2, Lucid Gem x3, Pulsing Gem x3, Hungry Gem x2	Complete Photo Mission #4
+FALSE	Phantom Ring	Mythril Crystal x2, Pulsing Gem x1, Pulsing Stone x3	Obtain 35 different synthesis materials
+FALSE	Orichalcum Ring	Orichalcum x1, Pulsing Crystal x1, Pulsing Gem x3	Obtain 45 different synthesis materials
+FALSE	Sorcerer's Ring	Mythril Crystal x2, Sinister Gem x1, Sinister Stone x3	Obtain 35 different synthesis materials
+FALSE	Wisdom Ring	Orichalcum x1, Sinister Crystal x1, Sinister Gem x3	Obtain 45 different synthesis materials
+FALSE	Soldier's Earring	Mythril Stone x2, Pulsing Stone x3, Pulsing Shard x6	Complete Photo Mission #5
+FALSE	Fencer's Earring	Mythril Gem x3, Pulsing Gem x3, Pulsing Stone x6	Complete Photo Mission #14
+FALSE	Mage's Earring	Mythril Stone x2, Blazing Stone x3, Lightning Stone x3, Soothing Stone x3	Complete Photo Mission #6
+FALSE	Slayer's Earring	Mythril Gem x3, Blazing Gem x3, Lightning Gem x3, Soothing Gem x3	Complete Photo Mission #15
+FALSE	Moon Amulet	Mythril Stone x2, Pulsing Stone x3, Writhing Stone x3	Complete Photo Mission #7
+FALSE	Star Charm	Mythril Gem x3, Pulsing Gem x3, Writhing Gem x3	Complete Photo Mission #16
+FALSE	Draw Ring	Mythril Shard x3, Pulsing Shard x5, Betwixt Stone x1, Twilight Stone x1	Complete Photo Mission #10
+FALSE	Blazing Crystal	Wellspring Crystal x1, Blazing Gem x2, Blazing Stone x3, Blazing Shard x5	Obtain 30 different synthesis materials
+FALSE	Frost Crystal	Wellspring Crystal x1, Frost Gem x2, Frost Stone x3, Frost Shard x5	Obtain 30 different synthesis materials
+FALSE	Lightning Crystal	Wellspring Crystal x1, Lightning Gem x2, Lightning Stone x3, Lightning Shard x5	Obtain 30 different synthesis materials
+FALSE	Lucid Crystal	Wellspring Crystal x1, Lucid Gem x2, Lucid Stone x3, Lucid Shard x5	Obtain 32 different synthesis materials
+FALSE	Pulsing Crystal	Wellspring Crystal x1, Pulsing Gem x2, Pulsing Stone x3, Pulsing Shard x5	Obtain 30 different synthesis materials
+FALSE	Writhing Crystal	Wellspring Crystal x1, Writhing Gem x2, Writhing Stone x3, Writhing Shard x5	Obtain 35 different synthesis materials
+FALSE	Mythril Shard	Betwixt Shard x1, Twilight Shard x1	Obtain 6 different synthesis materials
+FALSE	Mythril Stone	Betwixt Stone x1, Twilight Stone x1	Obtain 15 different synthesis materials
+FALSE	Mythril Gem	Betwixt Gem x1, Twilight Gem x1	Obtain 32 different synthesis materials
+FALSE	Mythril Crystal	Betwixt Crystal x1, Twilight Crystal x1	Obtain 42 different synthesis materials
+FALSE	Soothing Crystal	Wellspring Crystal x1, Soothing Gem x2, Soothing Stone x3, Soothing Shard x5	Obtain 32 different synthesis materials
+
+=== Photo Missions ===
+	Photo Missions			0/20 completed  
+
+✓	#	Recipe Reward	Unlock condition	Location
+FALSE	1	Firefighter Rosette	Obtain Gummiphone	The moogle must want a picture of a Flame Core
+FALSE	2	Umbrella Rosette	Obtain Gummiphone	The moogle must want a picture of a Water Core
+FALSE	3	Mask Rosette	Complete Twilight Town	The moogle must want a picture of a Chief Puff
+FALSE	4	Cosmic Ring	Complete Twilight Town	The moogle must want a picture of the statue of Hercules (Olympus - Thebes)
+FALSE	5	Soldier's Earring	Visit Galaxy Toys	The moogle must want a picture of the big Beasts & Bugs wall display (Toy Box - Galaxy Toys)
+FALSE	6	Mage's Earring	Look at the Tower	The moogle must want a picture of Rapunzel's tower (Kingdom of Corona - The Forest)
+FALSE	7	Moon Amulet	Visit The Kingdom	The moogle must want a picture of the festival (Kingdom of Corona - The Kingdom)
+FALSE	8	Fire Chain	Complete Toy Box and Kingdom of Corona	The moogle must want a picture of the fire in the secluded forge (Olympus - Realm of the Gods)
+FALSE	9	Thunder Chain	Complete Toy Box and Kingdom of Corona	The moogle must want a picture of Zeus (Olympus)
+FALSE	10	Draw Ring	Complete Toy Box and Kingdom of Corona	The moogle must want a picture of the tram (Twilight Town - The Neighborhood)
+FALSE	11	Insulator Rosette	See the CDA agents	The moogle must want a picture of a CDA agent (Monstropolis - The Power Plant)
+FALSE	12	Blizzard Chain	Visit Arendelle	The moogle must want a picture of the ice palace (Arendelle - The North Mountain)
+FALSE	13	Snowman Rosette	Meet Olaf, Anna, Kristoff, and Sven	The moogle must want a picture of Olaf (Arendelle)
+FALSE	14	Fencer's Earring	Complete Monstropolis and Arendelle	The moogle must want a picture of the big green cactuar (Toy Box - Galaxy Toys)
+FALSE	15	Slayer's Earring	Visit 100 Acre Wood	The moogle must want a picture of the scarecrow in the fields (The Hundred Acre Wood - Rabbit's House)
+FALSE	16	Star Charm	Visit The City	The moogle must want a picture of the evening star. (San Fransokyo - The City)
+FALSE	17	Aero Armlet	Visit The City	The moogle must want a picture of the fish-shaped wind socks in broad daylight (San Fransokyo - The City)
+FALSE	18	Aqua Chaplet	Visit Port Royal	The moogle must want a picture of the waterfall in Port Royal (The Caribbean - Port Royal)
+FALSE	19	Dark Chain	Complete The Caribbean and San Fransokyo	The moogle must want a picture of a Demon Tower
+FALSE	20	Petite Ribbon	Complete The Caribbean and San Fransokyo	The moogle must want pictures of Sora's teammates
+
+=== Collector's Goals ===
+	Collector's Goals	0/82 completed  
+
+See Synthesis Materials for information on where to get them.
+✓	Goals	Reward
+FALSE	Obtain 1 material type	Ether
+FALSE	Obtain 2 material types	Synthesis recipes (Firaga Bangle, Shadow Anklet, Ability Ring+)
+FALSE	Obtain 4 material types	Synthesis recipes (Elven Bandanna, Thunder Trinket, Blizzard Choker)
+FALSE	Obtain 6 material types	Synthesis recipes (Mythril Shard)
+FALSE	Obtain 8 material types	Synthesis recipes (Wind Fan, AP Boost)
+FALSE	Obtain 10 material types	Synthesis recipes (Fira Bangle, Thundara Trinket, Blizzara Choker)
+FALSE	Obtain 12 material types	Synthesis recipes (Technician's Ring+, Hi-Ether, Mega-Potion)
+FALSE	Obtain 15 material types	Synthesis recipes (Dark Anklet, Mythril Stone)
+FALSE	Obtain 18 material types	Synthesis recipes (Warhammer+, Clockwork Shield+, Skill Ring+)
+FALSE	Obtain 20 material types	Synthesis recipes (Refocuser, Mega-Ether)
+FALSE	Obtain 22 material types	Synthesis recipes (Strength Boost, Magic Boost, Defense Boost)
+FALSE	Obtain 25 material types	Synthesis recipes (Firaga Bangle, Blizzaga Choker, Thundaga Trinket)
+FALSE	Obtain 28 material types	Synthesis recipes (Divine Bandanna, Storm Fan, Midnight Anklet)
+FALSE	Obtain 30 material types	Synthesis recipes (Pulsing Crystal, Blazing Crystal, Frost Crystal, Lightning Crystal)
+FALSE	Obtain 32 material types	Synthesis recipes (Hi-Refocuser, Mythril Gem, Lucid Crystal, Soothing Crystal)
+FALSE	Obtain 35 material types	Synthesis recipes (Phantom Ring, Sorcerer's Ring, Writhing Crystal)
+FALSE	Obtain 38 material types	Synthesis recipes (Firaza Bangle, Blizzaza Choker, Thundaza Trinket)
+FALSE	Obtain 40 material types	Synthesis recipes (Chaos Anklet, Acrisius)
+FALSE	Obtain 42 material types	Synthesis recipes (Aegis Shield+, Astrolabe+, Elixir, Mythril Crystal)
+FALSE	Obtain 45 material types	Synthesis recipes (Buster Band, Orichalcum Ring, Wisdom Ring)
+FALSE	Obtain 48 material types	Synthesis recipes (Heartless Maul, Nobody Guard)
+FALSE	Obtain 50 material types	Synthesis recipes (Buster Band+, Acrisius+, Megalixir)
+FALSE	Obtain 52 material types	Synthesis recipes (Heartless Maul+, Nobody Guard+)
+FALSE	Obtain 55 material types	Synthesis recipes (Save the Queen, Save the King, Cosmic Chain)
+FALSE	Obtain 58 material types	Synthesis recipes (Ultima Weapon, Save the Queen+, Save the King+)
+FALSE	Obtain all material types	Orichalcum
+FALSE	Obtain a total of 50 materials	Hungry Shard
+FALSE	Obtain a total of 100 materials	Hungry Stone
+FALSE	Obtain a total of 250 materials	Hungry Gem
+FALSE	Obtain a total of 500 materials	Hungry Crystal
+FALSE	Obtain a total of 1000 materials	Orichalcum
+FALSE	Obtain all  materials	Hungry Stone
+FALSE	Obtain all  materials	Hungry Gem
+FALSE	Obtain all  materials	Hungry Crystal
+FALSE	Obtain all  materials	Orichalcum
+FALSE	Obtain all Blazing materials	Hungry Gem
+FALSE	Obtain all Frost materials	Hungry Gem
+FALSE	Obtain all Lightning materials	Hungry Gem
+FALSE	Obtain all Lucid materials	Hungry Gem
+FALSE	Obtain all Soothing materials	Hungry Gem
+FALSE	Obtain all Pulsing materials	Hungry Gem
+FALSE	Obtain all Writhing materials	Hungry Crystal
+FALSE	Obtain all Betwixt materials	Hungry Crystal
+FALSE	Obtain all Twilight materials	Hungry Crystal
+FALSE	Obtain all Sinister materials	Defense Boost
+FALSE	Obtain all Mythril materials	AP Boost
+FALSE	Obtain all Wellspring materials	Strength Boost
+FALSE	Obtain all Hungry materials	Magic Boost
+FALSE	Obtain 30 Blazing Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Blazing Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Blazing Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Frost Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Frost Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Frost Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Lightning Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Lightning Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Lightning Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Lucid Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Lucid Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Lucid Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Soothing Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Soothing Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Soothing Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Pulsing Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Pulsing Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Pulsing Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Writhing Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Writhing Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Writhing Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Betwixt Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Betwixt Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Betwixt Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Twilight Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Twilight Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Twilight Gems	Available to buy in Moogle Shop
+FALSE	Obtain 30 Sinister Shards	Available to buy in Moogle Shop
+FALSE	Obtain 25 Sinister Stones	Available to buy in Moogle Shop
+FALSE	Obtain 20 Sinister Gems	Available to buy in Moogle Shop
+FALSE	Obtain all rank C Materials	Serenity Shard
+FALSE	Obtain all rank B Materials	Serenity Stone
+FALSE	Obtain all rank A Materials	Manifest Illusion
+FALSE	Obtain all rank S Materials	Lost Illusion
+
+=== Gummi Battles ===
+	Gummi Battles			0/33 completed  
+
+✓	Battle	Area	Rank A Score	Blueprint Requirement
+FALSE	Countdown 1	Starlight Way	100,000	Ghostabocky - Obtain Rank A
+FALSE	Countdown 2	Starlight Way	170,000	Supercar - Obtain Rank A
+FALSE	Countdown 3	Starlight Way	170,000	Craft Airplane - Obtain Rank A
+FALSE	Countdown 4	Starlight Way	240,000	Plush Sora - Obtain Rank A
+FALSE	Countdown 5	Misty Stream	300,000	Wubber Ducky - Obtain Rank A
+FALSE	Countdown 6	Misty Stream	400,000	Dino Soarer - Obtain Rank A
+FALSE	Countdown 7	Misty Stream	300,000	Gigas - Obtain Rank A
+FALSE	Countdown 8	Misty Stream	400,000	Galleon - Obtain Rank A
+FALSE	Countdown 9	Misty Stream	500,000	Necho Cat - Obtain Rank A
+FALSE	Countdown 10	Misty Stream	580,000	Locomotive - Obtain Rank A
+FALSE	Countdown 11	The Eclipse	600,000	Stationery Squadron - Obtain Rank A
+FALSE	Speed Skirmish 1	Starlight Way	40,000	Rhino Beetle - Obtain Rank A
+FALSE	Speed Skirmish 2	Starlight Way	50,000	Red Nocturne - Obtain Rank A
+FALSE	Speed Skirmish 3	Starlight Way	120,000	Question Mark - Obtain Rank A
+FALSE	Speed Skirmish 4	Misty Stream	120,000	Kooma Panda - Obtain Rank A
+FALSE	Speed Skirmish 5	Misty Stream	190,000	Submarine - Obtain Rank A
+FALSE	Speed Skirmish 6	Misty Stream	150,000	Cardboard Warrior - Obtain Rank A
+FALSE	Speed Skirmish 7	Misty Stream	280,000	Home Sweet Home - Obtain Rank A
+FALSE	Speed Skirmish 8	Misty Stream	280,000	Hot Rod - Obtain Rank A
+FALSE	Speed Skirmish 9	Misty Stream	250,000	Pavilion - Obtain Rank A
+FALSE	Speed Skirmish 10	Misty Stream	240,000	Palanquin - Obtain Rank A
+FALSE	Speed Skirmish 11	The Eclipse	300,000	Sweet Wheels - Obtain Rank A
+FALSE	Clash with the Astrowarrior	Starlight Way	160,000	No blueprint
+FALSE	Clash with the Flower Guardian	Starlight Way	200,000	No blueprint
+FALSE	Clash with the Comet Crawlers	Starlight Way	350,000	No blueprint
+FALSE	Clash with the Dreadshark	Misty Stream	100,000	No blueprint
+FALSE	Clash with the Glacial Fortress	Misty Stream	500,000	No blueprint
+FALSE	Clash with the Space Worm	Misty Stream	250,000	Airship - First clear
+FALSE	Clash with the Schwarzgeist	Misty Stream	1,000,000	Golden Highwind - First clear
+FALSE	Clash with the Colossus Pyramid	The Eclipse	700,000	No blueprint
+FALSE	Clash with the Supreme Warrior	The Eclipse	100,000	No blueprint
+FALSE	Clash with the Scarlet Shark	The Eclipse	100,000	No blueprint
+FALSE	Clash with the Omega Machina	The Eclipse	100,000	No blueprint
+
+=== Gummi Blueprints ===
+	
+Gummi Ship Blueprints	0/52 completed  
+
+✓	Model	How to get it
+FALSE	Highwind Lv.1	Default
+FALSE	Highwind Lv.2	Available for purchase (200 munny) after completing Toy Box and Kingdom of Corona
+FALSE	Highwind Lv.3	Available for purchase (300 munny) after completing Monstropolis and Arendelle
+FALSE	Highwind Lv.4	Available for purchase (400 munny) after completing The Caribbean and San Fransokyo
+FALSE	Highwind Peak	Available for purchase (1000 munny) after completing The Final World
+FALSE	Invincible Lv.1	Bought for 100 munny
+FALSE	Invincible Lv.2	Available for purchase (200 munny) after completing Toy Box and Kingdom of Corona
+FALSE	Invincible Lv.3	Available for purchase (300 munny) after completing Monstropolis and Arendelle
+FALSE	Invincible Lv.4	Available for purchase (400 munny) after completing The Caribbean and San Fransokyo
+FALSE	Invincible Peak	Available for purchase (1000 munny) after completing The Final World
+FALSE	Falcon Lv.1	Bought for 100 munny
+FALSE	Falcon Lv.2	Available for purchase (200 munny) after completing Toy Box and Kingdom of Corona
+FALSE	Falcon Lv.3	Available for purchase (300 munny) after completing Monstropolis and Arendelle
+FALSE	Falcon Lv.4	Available for purchase (400 munny) after completing The Caribbean and San Fransokyo
+FALSE	Falcon Peak	Available for purchase (1000 munny) after completing The Final World
+FALSE	Red Nocturne	Speed Skirmish 2 (A-rank)
+FALSE	Hot Rod	Speed Skirmish 8 (A-rank)
+FALSE	Necho Cat	Countdown 9 (A-rank)
+FALSE	Ghostabocky	Speed Skirmish 1 (A-rank)
+FALSE	Kooma Panda	Speed Skirmish 4 (A-rank)
+FALSE	Plush Sora	Countdown 4 (A-rank)
+FALSE	Gigas	Countdown 7 (A-rank)
+FALSE	Schwarzgeist	Clash with the Schwarzgeist (C-rank)
+FALSE	Moogle	Gummi Mission: Moogle Gazer
+FALSE	Bomb	Gummi Mission: Bomb Gazer
+FALSE	Cactuar	Gummi Mission: Cactuar Gazer
+FALSE	Imp	Gummi Mission: Imp Gazer
+FALSE	Tonberry	Gummi Mission: Tonberry Gazer
+FALSE	Endymion	Gummi Mission: Endymion Gazer
+FALSE	Ultros	Gummi Mission: Ultros Gazer
+FALSE	Bismarck	Gummi Mission: Bismarck Gazer
+FALSE	Omega	Gummi Mission: Omega Gazer
+FALSE	Galleon	Countdown 8 (A-rank)
+FALSE	Submarine	Speed Skirmish 5 (A-rank)
+FALSE	Locomotive	Countdown 10 (A-rank)
+FALSE	Supercar	Countdown 2 (A-rank)
+FALSE	Sweet Wheels	Speed Skirmish 11 (A-rank)
+FALSE	Airship	Clash with the Space Worm
+FALSE	Craft Airplane	Countdown 3 (A-rank)
+FALSE	Dino Soarer	Countdown 6 (A-rank)
+FALSE	Cardboard Warrior	Speed Skirmish 6 (A-rank)
+FALSE	Wubber Ducky	Countdown 5 (A-rank)
+FALSE	Rhino Beetle	Speed Skirmish 1 (A-rank)
+FALSE	Pavilion	Speed Skirmish 9 (A-rank)
+FALSE	Stationery Squadron	Countdown 11 (A-rank)
+FALSE	Home Sweet Home	Speed Skirmish 7 (A-rank)
+FALSE	Palanquin	Speed Skirmish 10 (A-rank)
+FALSE	Question Mark	Speed Skirmish 3 (A-rank)
+FALSE	Vega	Gummi Mission: Pro Builder
+FALSE	Sirius	Gummi Mission: Elite Builder
+FALSE	Shooting Star	Gummi Mission: Master Builder
+FALSE	Golden Highwind	Clash with the Schwarzgeist
+
+=== Gummi Treasures ===
+	
+Gummi Ship Treasures		0/36 completed  
+
+✓	Treasure	Area	How to get it
+FALSE	Flat Helm/G	Starlight Way	Astrowarrior First Clear Reward
+FALSE	Mini-Helm/G	Starlight Way	Astrowarrior/Flower Guardian Rank C Reward
+FALSE	Darkness/G	Starlight Way	Comet Crawlers Rank A Reward
+FALSE	Ghostabocky	Starlight Way	Countdown 1 Rank A Reward
+FALSE	Red Nocturne	Starlight Way	Speed Skirmish 2 Rank A Reward
+FALSE	Craft Airplane	Starlight Way	Countdown 3 Rank A Reward
+FALSE	Rhino Beetle	Starlight Way	Speed Skirmish 1 Rank A Reward
+FALSE	Plush Sora	Starlight Way	Countdown 4 Rank A Reward
+FALSE	Question Mark	Starlight Way	Speed Skirmish 3 Rank A Reward
+FALSE	Supercar	Starlight Way	Countdown 2 Rank A Reward
+FALSE	Solid Helm/G	Misty Stream	Dreadshark First Clear Reward
+FALSE	Long Helm/G	Misty Stream	Glacial Fortress Rank C Reward
+FALSE	Beetle Horn/G	Misty Stream	Dreadshark Rank C Reward
+FALSE	Angel/G	Misty Stream	Glacial Fortress Rank A Reward
+FALSE	Necho Cat	Misty Stream	Countdown 9 Rank A Reward
+FALSE	Kooma Panda	Misty Stream	Speed Skirmish 4 Rank A Reward
+FALSE	Hot Rod	Misty Stream	Speed Skirmish 8 Rank A Reward
+FALSE	Submarine	Misty Stream	Speed Skirmish 5 Rank A Reward
+FALSE	Locomotive	Misty Stream	Countdown 10 Rank A Reward
+FALSE	Wubber Ducky	Misty Stream	Countdown 5 Rank A Reward
+FALSE	Gigas	Misty Stream	Countdown 7 Rank A Reward
+FALSE	Schwarzgeist	Misty Stream	Schwarzgeist Rank C Reward
+FALSE	Dino Soarer	Misty Stream	Countdown 6 Rank A Reward
+FALSE	Cardboard Warrior	Misty Stream	Speed Skirmish 6 Rank A Reward
+FALSE	Airship	Misty Stream	Space Worms First Clear Reward
+FALSE	Pavilion	Misty Stream	Speed Skirmish 9 Rank A Reward
+FALSE	Home Sweet Home	Misty Stream	Speed Skirmish 7 Rank A Reward
+FALSE	Galleon	Misty Stream	Countdown 8 Rank A Reward
+FALSE	Palanquin	Misty Stream	Speed Skirmish 10 Rank A Reward
+FALSE	Golden Highwind	Misty Stream	Schwarzgeist First Clear Reward
+FALSE	Sphere Helm/G	The Eclipse	Colossus Pyramid First Clear Reward
+FALSE	Bridge/G	The Eclipse	Scarlet Shark Rank C Reward
+FALSE	Big Bridge/G	The Eclipse	Omega Machina Rank A Reward
+FALSE	Mast/G	The Eclipse	Scarlet Shark Rank A Reward
+FALSE	Sweet Wheels	The Eclipse	Speed Skirmish 11 Rank A Reward
+FALSE	Stationery Squadron	The Eclipse	Countdown 11 Rank A Reward
+
+=== Gummi Missions ===
+	
+Gummi Missions		0/45 completed  
+
+✓	Mission	Objective	Reward
+FALSE	Blast Off	Embark on your first voyage	Rainbow/S
+FALSE	Traveler	Find 3 waypoints	Soccer Ball/P
+FALSE	Master Traveler	Find 6 waypoints	Crowns/P
+FALSE	Ultimate Traveler	Find 9 waypoints	Crown/S
+FALSE	World Seeker	Discover 2 worlds	Geometric/P
+FALSE	Master World Seeker	Discover 6 worlds	Dazzle/P
+FALSE	Ultimate World Seeker	Discover 9 worlds	Kingdom Hearts/S
+FALSE	Astrowarrior Slayer	Defeat the Astrowarrior in Starlight Way	Firaga/G-01
+FALSE	Flower Guardian Slayer	Defeat the Flower Guardian in Starlight Way	Unversed/S
+FALSE	Comet Crawler Slayer	Defeat the Comet Crawlers in Starlight Way	Spirit/S
+FALSE	Dreadshark Slayer	Defeat the Dreadshark in Misty Stream	Excalibur/G
+FALSE	Glacial Fortress Slayer	Defeat the Glacial Fortress in Misty Stream	Nobody/S
+FALSE	Space Worm Slayer	Defeat the Space Worms in Misty Stream	Nightmare/S
+FALSE	Schwarzgeist Slayer	Defeat the Schwarzgeist in Misty Stream	Roxas/S
+FALSE	Colossus Pyramid Slayer	Defeat the Colossus Pyramid in The Eclipse	Ultima/G
+FALSE	Supreme Warrior Slayer	Defeat the Supreme Warrior in The Eclipse	Heartless/S
+FALSE	Scarlet Shark Slayer	Defeat the Scarlet Shark in The Eclipse	Keyblade/S
+FALSE	Omega Machina Slayer	Defeat the Omega Machina in The Eclipse	Eraqus/S
+FALSE	Heartless Hunter	Take out 500 Heartless with your gummi ship	Medal/S-01
+FALSE	Heartless Harrier	Take out 1500 Heartless with your gummi ship	Medal/S-02
+FALSE	Heartless Menacer	Take out 3000 Heartless with your gummi ship	Medal/S-03
+FALSE	Heartless Obliterator	Take out 5000 Heartless with your gummi ship	Medal/S-04
+FALSE	Special Weapon Dabbler	Obtain 3 different special weapons	Checkered/P
+FALSE	Special Weapon Collector	Obtain 5 different special weapons	Arabesque/P
+FALSE	Special Weapon Hoarder	Obtain 7 different special weapons	Wave Crests/P
+FALSE	Special Weapon Scholar	Obtain 10 different special weapons	Arrow Feathers/P
+FALSE	Special Weapon Authority	Obtain 13 different special weapons	χ-blade/S
+FALSE	Junior Treasure Hunter	Unlock a treasure sphere	Flower/P
+FALSE	Authorized Treasure Hunter	Unlock 3 treasure spheres	Foliage/P
+FALSE	Chief Treasure Hunter	Unlock 5 treasure spheres	Grid/P
+FALSE	Veteran Treasure Hunter	Unlock 7 treasure spheres	Lights/P
+FALSE	Champion Treasure Hunter	Unlock 9 treasure spheres	Roman Ten/S
+FALSE	Pro Builder	Retrieve all the blueprint fragments in Starlight Way	Vega
+FALSE	Elite Builder	Retrieve all the blueprint fragments in Misty Stream	Sirius
+FALSE	Master Builder	Retrieve all the blueprint fragments in The Eclipse	Shooting Star
+FALSE	Cactuar Gazer	Photograph the Cactuar constellation in Starlight Way	Cactuar
+FALSE	Bomb Gazer	Photograph the Bomb constellation in Starlight Way	Bomb
+FALSE	Moogle Gazer	Photograph the Moogle constellation in Starlight Way	Moogle
+FALSE	Endymion Gazer	Photograph the Endymion constellation in Misty Stream	Endymion
+FALSE	Tonberry Gazer	Photograph the Tonberry constellation in Misty Stream	Tonberry
+FALSE	Imp Gazer	Photograph the Imp constellation in Misty Stream	Imp
+FALSE	Bismark Gazer	Photograph the Bismark constellation in The Eclipse	Bismark
+FALSE	Ultros Gazer	Photograph the Ultros constellation in The Eclipse	Ultros
+FALSE	Omega Gazer	Photograph the Omega constellation in The Eclipse	Omega
+FALSE	Gummi Ship Completionist	Understand the true joy of gummi ships	Crown/G
+
+=== More Tips ===
+	
+More Tips
+	"Leveled Out" achievement
+	One of the best ways to level up quickly is to continuously farm Battlegate #1 in Olympus - Courtyard. For maximum efficiency, it is recommended to use the Ultima Weapon, using its Shotlock to quickly wipe out the enemies. If you run out of Focus Points, you can combine Thundaga and Aeroga to deal with the remaining enemies (use meals that increase your Max MP for more efficiency).
+
+This video showcases this method well.
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Kingdom Hearts III".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you haven't crossed-out yet, change the filter on the checkbox column to only show the ones with the "FALSE" value.
+
+This is not limited to checkboxes. For example, if you want to see only the Dalmatians located in Hollow Bastion, you should click on the filter icon next to the "World" column, clear the filter and select "Hollow Bastion" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	June 13, 2024	Initial release.
+1.01	July 20, 2024	Added more links in Other guides, changed the format of the Index and other minor changes.
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+-	-	-
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+KINGDOM HEARTS FINAL MIX Checklist
+
+KINGDOM HEARTS Re: Chain of Memories Checklist
+
+KINGDOM HEARTS II FINAL MIX Checklist
+
+KINGDOM HEARTS Birth by Sleep FINAL MIX Checklist
+
+KINGDOM HEARTS Dream Drop Distance Checklist
+
+KINGDOM HEARTS 0.2 Birth by Sleep -A fragmentary passage- Checklist
+
+[COMING SOON] KINGDOM HEARTS Melody of Memory Checklist
