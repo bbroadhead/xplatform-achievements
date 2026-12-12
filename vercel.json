@@ -1,0 +1,4 @@
+{
+  "buildCommand": "node scripts/build-guide-indexes.mjs && mkdir -p public && cp index.html public/ && cp -R guides public/ && if [ -f data.json ]; then cp data.json public/; fi",
+  "outputDirectory": "public"
+}
