@@ -1,0 +1,356 @@
+=== Welcome ===
+
+
+
+
+
+
+
+
+
+
+
+	 IMPORTANT
+	 MAKE A COPY OF THIS DOCUMENT
+
+	The purpose of this guide is to provide you with a checklist you can edit to keep track of your progress. In order to do so, you need to create a local copy in your Google Drive library.
+
+
+
+	 CLICK HERE TO MAKE A COPY 
+
+
+
+
+
+
+
+
+	GUIDE BY	VERSION	LAST UPDATE
+	xenodusk	1.20	Sep 3, 2024
+
+	If you like what I do, please consider buying me a coffee!
+
+=== Index ===
+
+	Achievements
+	Items		Equipment
+	Characters		Monsters
+	Mysterious Cards		More tips
+
+=== Achievements ===
+	ACHIEVEMENTS			0/48 unlocked  
+✓	Icon	Rarity	Trophy/Achievement	Description
+FALSE		Platinum	Ruler of the Dragon's Isle	Unlocked all achievements.
+FALSE		Gold	All-Seeing	Viewed all endings.
+FALSE		Gold	Card Collector	Completed your collection.
+FALSE		Silver	Item Collector	Collected all item cards.
+FALSE		Silver	Weapon Collector	Collected all equipment cards.
+FALSE		Silver	Antique Collector	Collected all key item cards.
+FALSE		Silver	Character Fanatic	Collected all character cards.
+FALSE		Silver	Jack-of-All-Trades	Collected all skill cards.
+FALSE		Silver	Master of Monsters	Collected all enemy cards.
+FALSE		Bronze	Journey in Pursuit	Completed Chapter 1.
+FALSE		Bronze	Bewildering Wood	Completed Chapter 2.
+FALSE		Bronze	Unionville	Completed Chapter 3.
+FALSE		Bronze	Shoreland	Completed Chapter 4.
+FALSE		Bronze	The Dragon's Tower	Completed Chapter 5.
+FALSE		Bronze	Isle of Blight	Completed Chapter 6.
+FALSE		Silver	Dragontear	Completed Chapter 7.
+FALSE		Bronze	Kindhearted Adventurer	Obtained Mysterious Card 1.
+FALSE		Bronze	Scrub, Scrub	Obtained Mysterious Card 2.
+FALSE		Bronze	Devoted Daughter	Obtained Mysterious Card 3.
+FALSE		Bronze	Water from a Well	Obtained Mysterious Card 4.
+FALSE		Bronze	Beautiful Blossom	Obtained Mysterious Card 5.
+FALSE		Bronze	Missing Medicine	Obtained Mysterious Card 6.
+FALSE		Bronze	Sealed Door	Obtained Mysterious Card 7.
+FALSE		Bronze	Engrossing Tale	Obtained Mysterious Card 8.
+FALSE		Bronze	Hellish Heat	Obtained Mysterious Card 9.
+FALSE		Bronze	Guarded Treasure	Obtained Mysterious Card 10.
+FALSE		Bronze	Filthy Rich!	Obtained more than 50,000G.
+FALSE		Bronze	Wielder of the Sacred Sword	Obtained the protagonist's strongest weapon.
+FALSE		Bronze	Divine Beast	Obtained Mar's strongest weapon.
+FALSE		Bronze	Successor of the Staff	Obtained Melanie's strongest weapon.
+FALSE		Bronze	Gold Lover	Obtained Ridis's strongest weapon.
+FALSE		Bronze	Prevailing Fist	Obtained Bruno's strongest weapon.
+FALSE		Silver	Peak Performance	Reached MAX LV with one character.
+FALSE		Bronze	Powered Up	Began a game using saved data carried over.
+FALSE		Gold	Liberator	Defeated the Dragon's lingering hatred in the Vexing Cave.
+FALSE		Bronze	Easy Win	Defeated all enemies without taking any damage.
+FALSE		Bronze	Battle Tactics	Struck foes with elements they are weak to thrice in a single battle.
+FALSE		Bronze	Gem-Packed	Saved up the maximum amount of gems.
+FALSE		Bronze	Live and Let Live	Successfully fled a battle.
+FALSE		Bronze	Wake Up!	Witnessed the game master fall asleep.
+FALSE		Bronze	Newfound Power	Learned a new skill from a suspicious doctor.
+FALSE		Bronze	Mysterious Knight	Won the battle against the mysterious knight.
+FALSE		Bronze	Island Hermit	Won the battle against the island hermit.
+FALSE		Bronze	Taking a Gamble	Played at a game parlor for the first time.
+FALSE		Bronze	Rookie Gambler	Won a round on Simple at the game parlor.
+FALSE		Bronze	Seasoned Gambler	Won a round on Add Skills at the game parlor.
+FALSE		Bronze	Passionate Gambler	Won a round on Add Events at the game parlor.
+FALSE		Bronze	Master Gambler	Won a round on Include All at the game parlor.
+
+=== Items ===
+	
+item collector	0/21 completed  
+
+✓	Item	How to get it
+FALSE	Salve	Apothecary
+FALSE	Quality Salve	Apothecary
+FALSE	Supreme Salve	Drops from monsters/events. Sold by Ivory Order Cleric (Mausoleum / 3rd Floor event).
+FALSE	Antidote	Apothecary
+FALSE	Curative	Apothecary
+FALSE	Defroster	Apothecary
+FALSE	Unsealer	Apothecary
+FALSE	Dispeller	Apothecary
+FALSE	Pepper-Upper	Apothecary
+FALSE	Serum	Apothecary
+FALSE	Invigorant	Apothecary
+FALSE	Protectorant	Apothecary
+FALSE	Inspirilixir	Apothecary
+FALSE	Bomb	Item Shop
+FALSE	Soothstone	Item Shop
+FALSE	Oil Pot	Item Shop
+FALSE	Corrosive	Item Shop
+FALSE	Destruct-o-Box	Item Shop
+FALSE	Zapsmoke	Drop from monsters. Sold during Rarities shop events on the Isle of Blight.
+FALSE	Torch Thriceton	Item Shop
+FALSE	Bellweather	Drop from monsters/events. Sold during Rarities shop events on the Isle of Blight.
+
+=== Equipment ===
+	
+Weapon Collector		0/54 completed  
+
+✓	Item	Location	How to get it
+FALSE	Iron Sword	Nexton	Armorer shop
+FALSE	Mercenary Sword	Thriceton	Armorer shop
+FALSE	Mistralblade	Unionville	Armorer shop
+FALSE	Evilsbane	Village of the Sick	Armorer shop
+FALSE	Phoenixflame	Advent	Buy for 20,000 G from the Blacksmith
+FALSE	Iron Claws	Nexton	Armorer shop
+FALSE	Ravagers	Woodland	Armorer shop
+FALSE	Deeptalons	Shoreland	Armorer shop
+FALSE	Crimson Claws	Village of the Sick	Armorer shop
+FALSE	Oldfangs	Mausoleum / 2nd Floor	Chest
+FALSE	Sacred Staff	Nexton	Armorer shop
+FALSE	Magic Staff	Thriceton	Armorer shop
+FALSE	Thunderstaff	Unionville	Armorer shop
+FALSE	Sage's Staff	Village of the Sick	Armorer shop
+FALSE	Darklore	Mausoleum / 3rd Floor	Chest
+FALSE	Dryad's Bow	Woodland	Armorer shop
+FALSE	Airsplitter	Unionville	Armorer shop
+FALSE	Assassin's Bow	Village of the Sick	Armorer shop
+FALSE	Gold Lightning	Isle of Blight	Chest in the east side after the Stolen Goods #3 memo event
+on the Isle of Blight
+FALSE	Combat Gloves	Shoreland	Armorer shop
+FALSE	Devilhands	Village of the Sick	Armorer shop
+FALSE	Fists of Goliath	Mausoleum / 1st Floor	Chest
+FALSE	Iron Armor	Nexton	Nexton
+FALSE	Knight's Armor	Woodland	Woodland
+FALSE	Frostmail	Shoreland	Shoreland
+FALSE	Darkmail	Village of the Sick	Village of the Sick
+FALSE	Hero's Armor	Isle of Blight	Event in the northeast side of the Isle of Blight
+FALSE	Divine Armor	Isle of Bliss	Defeat the Mysterious Knight
+FALSE	Simple Breastplate	Nexton	Armorer shop
+FALSE	Steel Breastplate	Thriceton	Armorer shop
+FALSE	Knight's Chainmail	Unionville	Armorer shop
+FALSE	Warrior's Mail	Village of the Sick	Armorer shop
+FALSE	Marine's Suit	Volcano / 2nd Floor	Chest
+FALSE	Dreamwoven	Mausoleum / 3rd Floor	Chest
+FALSE	Shadowcloth	Nexton	Armorer shop
+FALSE	Dryad's Garb	Woodland	Armorer shop
+FALSE	Adventurer's Attire	Woodland	Armorer shop
+FALSE	Fairy Dress	Unionville	Armorer shop
+FALSE	Witch's Wear	Village of the Sick	Armorer shop
+FALSE	Moonlit Gown	Isle of Blight	Treasure chest to the northwest of the island
+after getting monster memo with text written backwards
+FALSE	Purest Blessing	Isle of Blight	Defeat the Island Hermit
+FALSE	Ring of Protection	Nexton	Armorer shop
+FALSE	Firestay Ring	Unionville	Armorer shop
+FALSE	Waterstay Ring	Unionville	Armorer shop
+FALSE	Windstay Ring	Unionville	Armorer shop
+FALSE	Lightningstay Ring	Unionville	Armorer shop
+FALSE	Lightstay Ring	Isle of Blight	Rarities shop event in the open world
+FALSE	Darkstay Ring	Isle of Blight	Rarities shop event in the open world
+FALSE	Poisonstay Ring	Isle of Blight	Rarities shop event in the open world
+FALSE	Numbstay Ring	Isle of Blight	Rarities shop event in the open world;
+also in some chests throughout the game
+FALSE	Freezestay Ring	Isle of Blight	Rarities shop event in the open world;
+also in some chests throughout the game
+FALSE	Bindstay Ring	Isle of Blight	Rarities shop event in the open world;
+also in some chests throughout the game
+FALSE	Cursestay Ring	Isle of Blight	Rarities shop event in the open world;
+also in some chests throughout the game
+FALSE	Evilbane Ring		Start New Game+
+
+=== Characters ===
+	
+Character Fanatic	0/38 completed  
+
+✓	Character	Note
+Note: This section contains spoilers.
+You can also check my character card album for visual reference.
+FALSE	The Would-Be Hero	Main characters' back side require story progression and specific endings. Most NPCs' back sides can be unlocked by speaking to them, sometimes after their involvement in the story has concluded.
+FALSE	Mar
+FALSE	Melanie
+FALSE	Ridis
+FALSE	Bruno
+FALSE	Wynifred
+FALSE	Berwyn
+FALSE	Heddwyn
+FALSE	Sherwyn
+FALSE	Queen Nilla
+FALSE	Doctor Cyprie
+FALSE	Ridis's Mother
+FALSE	Village Headman
+FALSE	Vince
+FALSE	Aureo
+FALSE	Piscator
+FALSE	Seolfor
+FALSE	Monster Melanie
+FALSE	Ivory Order Knight
+FALSE	Ivory Order Disciple
+FALSE	Simple Boy
+FALSE	Plain Girl
+FALSE	Average Man
+FALSE	Woman
+FALSE	Man
+FALSE	Mature Man
+FALSE	Mature Woman
+FALSE	Aged Man
+FALSE	Woodlander Man
+FALSE	Woodlander Woman
+FALSE	Muscle Man
+FALSE	Muscle Maiden
+FALSE	Blacksmith	Shopkeepers can be unlocked by talking to them once in each town.
+FALSE	Item Shop Girl
+FALSE	Apothecary
+FALSE	Innkeeper
+FALSE	Game Parlor Reception
+FALSE	Carriage Master
+
+=== Monsters ===
+	
+Master of Monsters	0/40 completed  
+
+✓	Monster	Location
+For more detailed locations, please refer to Knightblazer's guide.
+You can also check my bestiary card album for visual reference.
+FALSE	Slime	Isle of Bliss
+FALSE	Armed Slime	Bewildering Wood
+FALSE	Mr. Flobby	Story Battle
+FALSE	Poison Slime	Isle of Blight
+FALSE	Molten Slime	Volcano
+FALSE	Red Fungo	Western Cave
+FALSE	Green Fungo	Bewildering Wood
+FALSE	Undead Fungo	Isle of Blight
+FALSE	Furball	Isle of Bliss
+FALSE	Fireball	Volcano
+FALSE	Goblin	Isle of Bliss
+FALSE	Umbral Goblin	Isle of Bliss
+FALSE	Ogre	Isle of Bliss
+FALSE	Menacing Ogre	Isle of Blight
+FALSE	Ogre Chieftain	Mausoleum / 3rd Floor
+FALSE	Orc Child	Isle of Bliss
+FALSE	Orc Wildling	Isle of Bliss
+FALSE	Sapling Treant	Bewildering Wood
+FALSE	Treant	Isle of Bliss
+FALSE	Undead Treant	Isle of Blight
+FALSE	Wraithwolf	Musty Tower / 1st Floor
+FALSE	Pyrowolf	Volcano / 1st Floor
+FALSE	Lightwolf	Mausoleum / 1st Floor
+FALSE	Harpy	Musty Tower
+FALSE	Elekyrie	Mausoleum
+FALSE	Dryad	Bewildering Wood
+FALSE	Skull Soldier	Western Cave
+FALSE	Skull Knight	Musty Tower / 3rd Floor
+FALSE	Skullomancer	Isle of Blight
+FALSE	Lost Soul	Mausoleum
+FALSE	Lizard Squire	Isle of Bliss
+FALSE	Lizard Warrior	Isle of Blight
+FALSE	Lizard Captain	Mausoleum / 3rd Floor
+FALSE	Aquarock	Isle of Blight
+FALSE	Fearock	Isle of Blight
+FALSE	Iron Tortoise	Musty Tower / 5th Floor
+FALSE	Magma Tortoise	Volcano
+FALSE	Dragon	Story Battle
+FALSE	The Dragon's Malice	Vexing Cave (post-game)
+FALSE	Ewyllyswyn	Story Battle
+
+=== Mysterious Cards ===
+	
+Mysterious Cards			0/10 completed  
+
+✓	Icon	Card #	Location	How to get it
+FALSE		1	Nexton	Find an injured woman and take her to the Apothecary.
+FALSE		2	Thriceton	Give an Antidote to the smelly man on the west side of the village.
+FALSE		3	Woodland	Talk to Ridis's mom inside her house and give her an item.
+FALSE		4	Woodland	After the fire-related story event, give a Salve to the old man next to the well.
+FALSE		5	Unionville	Give a Salve to the Goblin in the northeast corner of the town.
+FALSE		6	Shoreland	Talk to the woman in the southern part of the area. Next, talk to the woman to the northwest. Any option is valid to get the card.
+FALSE		7	Advent	After you get the Magical Key in the 2nd floor of the Musty Tower, go back to Advent and use it to unlock the door and get the card from the chest.
+FALSE		8	Village of the Sick	Talk to the man in the upper part of the town and give him the medicine.
+FALSE		9	Volcano / 2nd Floor	On the left side of the 3rd floor, you will find stairs heading to a section of the 2nd floor that you couldn't access before. The card is in a chest there. 
+FALSE		10	Mausoleum / 3rd Floor	Open a chest on the left side of the 3rd floor of the Mausoleum (the one with hidden doors).
+
+=== More tips ===
+	
+Additional tips
+Icon	Achievement	How to get it
+	All-Seeing	3 endings can be seen by finishing the game and choosing each of the 3 options. The fourth ending requires to have all 10 mysterious cards.
+	Jack-of-All-Trades	Simply get all your characters to level 23 (you will probably do so while doing the other stuff).
+	Filthy Rich!	You can hold on until you get this trophy before getting the Phoenixflame. The post-game boss gives 9999 G. The final boss also gives 9999 G, so if you beat them with +40k on your purse, you will get the trophy.
+
+If you have a decent amount (around 20-30k), you can also save your game, sell all your stuff (the strongest gear in the game can be sold for a hefty amount) until you reach 50k and then load your saved file.
+
+You can also fight as many times as you want against the Mysterious Knight on the Isle of Bliss (he rewards you with 1650 G each time).
+	Wake Up!	Just stand idle for around 3 minutes in any town except Advent and wait for the Game Master to fall asleep (you'll hear him snore).
+	Newfound Power	In the open world, you can encounter an event with the Suspicious Doctor, who offers you to try a medicine. Agree, and there's a chance the character you choose will get a new skill. If they don't, keep wandering until you get the event again and try again.
+
+If you didn't get this by the end of your playthrough, you can wait until you're in New Game+. When you start NG+, you'll get a ring that lets you skip battles against weak enemies, making it much less painful to look for this particular event.
+	Mysterious Knight	Defeat the Mysterious Knight waiting in the Isle of Bliss after reaching chapter 7.
+	Island Hermit	Defeat the Island Hermit (complete a series of events on the upper side of the Isle of Blight).
+
+=== Instructions ===
+	
+ABOUT THIS SPREADSHEET
+How can I edit this checklist to keep track of my progress?
+
+In order to edit this checklist, you first need to be logged in with a Google account. You can log in by clicking the button in the top right corner. If you don't have a Google account, please note that you need one in order to edit the checklist. Once you're logged in with your Google account, follow these steps:
+
+ 1. Go to the Welcome tab.
+ 2. Click on the "Click here to make a copy" button.
+ 3. A new tab will open. If you have not logged in with a Google account, you will need to log in or create a new one.
+ 4. If you have already logged in with a Google account, you will see a message asking you if you would like to create a copy of "Guide & Checklist — Voice of Cards: The Isle Dragon Roars".
+ 5. Click on "Make a copy". A copy of this spreadsheet will be automatically created in your Drive directory, and your copy of the document will open right away.
+
+And that's it! You already have your own checklist file, which you can edit to your heart's content. Below you will find a description of some features that you can take advantage of while tracking your progress.
+FEATURES
+Checkboxes		Obviously, the main point of using this checklist is to mark which elements you've already collected/found to keep track of your progress for a certain achievement. In order to mark a checkbox, you simply need to click on it. This will automatically cross-out that element for visual aid, allowing you to tell at a glance which collectibles you are missing.
+Tracking		You can track your progress towards the completion of a certain achievement by looking at the top right corner. You will see "#/# completed". This will be automatically calculated when you mark the checkboxes within that page.
+Progress bar		In the second row of each sheet, you will notice there is a "blank" cell. This cell will show a progress bar that will advance the more checkboxes you mark as done.
+Filters		This is probably one of the most useful features to track the collectibles you are missing. You will notice that, next to the column categories, there is an icon with three lines forming a triangle.
+
+If you click on this icon, you will be able to sort the content of that page or to filter what content you see. For example, if you click on the filter icon right next to the "✓", you can filter the checkboxes based on if they are checked or not. If you only want to see the elements that you have crossed-out yet, change the filter on the checkbox column to only show the ones with the value "FALSE".
+
+This is not limited to checkboxes. For example, if you want to see which equipment you can buy in Unionville, you should click on the filter icon next to the "Location" column, clear the filter and select "Unionville" only.
+There may be other useful features that I am unaware of (I am not a spreadsheet expert in the slightest). Once you have created your own copy of the checklist, feel free to add anything that will help you!
+
+=== Changelog ===
+	
+CHANGELOG
+Ver.	Date	Changes
+1.00	March 25th, 2022	Spreadsheet public release.
+1.01	June 23rd, 2022	Some minor changes and fixes.
+1.10	September 8th, 2022	Welcome page changed to add a button to easily create a copy of the spreadsheet. Minor changes were made to fit a new way of publishing the spreadsheet.
+1.11	July 7th, 2023	Added "Other guides" section.
+1.12	January 15th, 2024	Made some formatting changes to page width to provide a more consistent design across the document. Other minor changes such as font changes and fixes to the Instructions tab.
+1.20	September 3rd, 2024	Added "Index" section. Replaced all the external images with in-document images. Other minor changes.
+
+=== Other guides ===
+	
+OTHER GUIDES
+
+VOICE OF CARDS: THE FORSAKEN MAIDEN CHECKLIST
+
+VOICE OF CARDS: THE BEASTS OF BURDEN CHECKLIST
