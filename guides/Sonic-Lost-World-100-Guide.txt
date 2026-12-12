@@ -1,0 +1,195 @@
+﻿Sonic Lost World on Steam has 100 achievements, and they are tied to the game’s 100 Omochao missions—not to a conventional story-achievement list. The safest path is to keep taking Omochao’s three active missions, complete one during a stage, finish that stage to bank it, then immediately speak to Omochao again for the replacement mission. steamcommunity.com+1
+This guide gives you a completion workflow and a 100-achievement checklist so you can identify exactly what remains.
+---
+Before You Start
+· Do not wait until after the story to engage with achievements. Omochao provides three missions at a time, and completing one then clearing the stage opens a new mission slot. steamcommunity.com
+· A mission can appear to trigger during a level, but you must clear the level for it to count in the game’s mission system. steamcommunity.com
+· Steam’s 100 achievements are the Omochao missions. The achievement list is heavily focused on rings, movement techniques, combat methods, Wisps, clean clears, extra lives, bonus rooms, and boss encounters—not story completion. steamcommunity.com+1
+· Red Star Rings, Chaos Emeralds, and Super Sonic are separate from Steam achievement completion. They are still worth doing if you want a complete save file; collecting Red Star Rings is associated with obtaining Chaos Emeralds and unlocking Super Sonic. steamcommunity.com
+---
+Recommended 100% Route
+Phase 1 — Play normally, but always carry missions
+1. Start the story and speak to Omochao whenever he is available on the world map.
+2. Keep the three active missions visible; the Steam guide notes that they can be checked in-game with the left stick on a controller. steamcommunity.com
+3. Do not restart or abandon a run after satisfying a mission condition—reach the goal.
+4. After each successful mission clear, return to the map and talk to Omochao again.
+Priority while progressing:
+· Collect rings naturally.
+· Kill enemies using varied methods rather than only homing attacks.
+· Experiment with each Wisp.
+· Take safe opportunities for wall-running, wall-jumps, ledge climbs, bouncing, Spin Dashes, and multi-lock-on attacks.
+· For bosses, try for clean clears when you receive the relevant mission.
+This prevents the late-game grind from becoming much larger than necessary.
+---
+Phase 2 — Clear the passive cumulative milestones
+These should unlock naturally if you are collecting rings and defeating enemies, but replay stages as needed. The total-ring milestones go as high as 4,500 Rings, while the per-stage ring-clear requirement goes as high as 350 Rings in one completed zone. vgtimes.com+1
+Total rings — 13 achievements
+· Ring Saver — 500 Rings
+· Secret Rings — 750 Rings
+· Ring Collecting — 1,000 Rings
+· Deep Pockets — 1,250 Rings
+· Rings To Spare? — 1,500 Rings
+· Ring Gatherer — 1,750 Rings
+· Ring Hoarder — 2,000 Rings
+· Ringmaster — 2,250 Rings
+· Ringleader — 2,500 Rings
+· Ring Collector — 3,000 Rings
+· Shiny Rings — 3,500 Rings
+· An Ocean Of Rings — 4,000 Rings
+· 4500 Rings — 4,500 Rings
+Rings held at the end of one zone — 8 achievements
+· The 50 Zone
+· The 75 Zone
+· The 100 Zone
+· The 150 Zone
+· The 200 Zone
+· The 250 Zone
+· The 300 Zone
+· The 350 Zone
+Method: Pick one stage you know well with a high ring density. Avoid damage and hazards, because losing rings makes the higher thresholds unnecessarily difficult. The requirement is a completed zone with the stated number of rings, not merely touching that total during the stage. vgtimes.com
+General enemy defeats — 6 achievements
+· 50 Enemies
+· 75 Enemies
+· 100 Enemies
+· 200 Enemies
+· 250 Enemies
+· 300 enemies
+---
+Phase 3 — Deliberately farm movement and combat techniques
+Most of these can be done in a safe early section of a level, then completed by reaching the goal.
+Basic movement — 15 achievements
+· Up, Up and Away — 30 jumps
+· Up, Over and Gone! — 100 jumps
+· Blast Off — 250 jumps
+· Climbing Practice — ledge-climb milestone
+· Acrobat extraordinaire — ceiling-movement milestone
+· Go For A Spin — 2-second Spin Dash
+· Spin Dashing — 5-second Spin Dash
+· Rolling Around At The Speed Of Sound — 10-second Spin Dash
+· Wall Jumper — one wall jump
+· 5 Wall Jump — five consecutive wall jumps
+· Sonic Skills — 10 consecutive wall jumps
+· A Wall Jumper — 20 consecutive wall jumps
+· The Ground Is Lava — wall-run distance milestone
+· Wall Runner! — longer wall-run distance milestone
+· It’s Wall About Speed — longest wall-run distance milestone
+The Steam achievement descriptions confirm the jump, Spin Dash, wall-jump, and wall-run thresholds, including 250 jumps, a 10-second Spin Dash, 20 consecutive wall jumps, and a 30-meter wall run. vgtimes.com
+Combat-method achievements — 10 achievements
+· Dashing Through — 10 Spin-Dash enemy defeats
+· You’re Quite Dashing — 20 Spin-Dash enemy defeats
+· Spin And Win Time — 30 Spin-Dash enemy defeats
+· An Ounce of Bounce — 10 bounce defeats
+· Bounced About — 20 bounce defeats
+· The Bouncer — 30 bounce defeats
+· Lock On! — three lock-ons in one attack
+· Locked and Loaded — four lock-ons in one attack
+· Locksmith — six lock-ons in one attack
+· Homing In
+Method: When you find a cluster of weak enemies:
+· Use the lock-on reticle to mark as many targets as possible before attacking.
+· For Spin-Dash kills, start the Spin Dash early enough that the enemy is defeated by the rolling hit rather than by a homing attack.
+· For bounce kills, use the bounce move repeatedly on suitable enemies rather than attacking normally.
+The three Spin-Dash milestones, bounce milestones, and multi-lock-on requirements are explicitly listed in the achievement data. vgtimes.com
+---
+Phase 4 — Wisp rings and Wisp-specific missions
+You need to collect several types of Wisp Rings and complete Wisp-use tasks. Do these whenever Omochao assigns them; do not assume that simply obtaining a Wisp once will finish every related mission.
+Wisp Ring collection — 11 achievements
+· 10 Cyan Rings
+· 50 Cyan Rings
+· 10 Orange Rings
+· 50 Orange Rings
+· 50 Yellow Rings
+· 50 Black Rings
+· 50 Crimson Rings
+· Indigo 20
+· 100 Indigo Rings
+· 100 Magenta Rings
+· 200 Magenta Rings
+Wisp-use and environment actions — 17 achievements
+· Laser Guided
+· The Boot
+· Kicker
+· Peacemaker
+· Crimson Flight
+· Scrambled
+· Tiny Black Bomb
+· Black Bomb
+· Big Black Bomb
+· A Will To Drill
+· Drilled
+· Drill Jumper
+· Drill Jumper Master
+· Drill Jumper Extraordinaire
+· Rip Up The Place
+· Tear Up The Place
+· Destroy The Place
+Method: When one of these is active, choose a stage containing the appropriate Wisp and intentionally use that Wisp for the full run. The titles are less descriptive than the ring milestones, so use Omochao’s in-game wording as the controlling requirement for the specific action. The complete Steam achievement-name set includes all of the Wisp-ring and Wisp-action entries above. strategywiki.org
+---
+Phase 5 — Bonus rooms, lives, and clean-zone clears
+Bonus-room achievements — 4 achievements
+· Find The Bonus Room!
+· Small Bonus
+· Medium Bonus
+· Large Bonus
+Method: Explore alternate routes rather than following only the fastest route. If you receive one of these missions, prioritize hidden paths, elevated platforms, and routes that appear to lead away from the goal.
+Extra-life achievements — 3 achievements
+· 3-Ups
+· 6-Ups
+· 9-Ups
+Zone-survival achievements — 3 achievements
+· Zone Life
+· 3 Zone Life
+· 5 Zone Life
+Clean-zone achievements — 3 achievements
+· Clean Zone
+· 3 Clean Zones
+· 5 Clean Zones
+Practical rule: For a “clean” or life-preservation mission, stop rushing. Use a familiar stage, avoid optional dangerous routes, and restart early if the attempt is clearly compromised. Keep in mind that the stage still must be finished for the mission to register. steamcommunity.com+1
+---
+Phase 6 — Boss and encounter cleanup
+Save these for when the relevant Omochao mission appears, then replay the associated encounter until you get a clean execution.
+· Clean Zazz
+· Clean Zomom
+· Clean Zik
+· Clean Zeena
+· He’s A Zor Loser
+· Nothing Can Escape
+· Zavok Havoc
+Method: Learn one safe cycle at a time. Do not force damage windows. If the mission is a clean-clear type, prioritize survival over speed and restart immediately after a hit if necessary.
+---
+Full 100-Achievement Audit List
+Use this only as a “what am I missing?” index:
+Category Count
+Total Ring milestones 13
+Rings held on stage clear 8
+Movement techniques 15
+Enemy-defeat and attack-method tasks 16
+Wisp Ring collection 11
+Wisp/environment-use tasks 17
+Bonus-room tasks 4
+Extra-life tasks 3
+Zone-life tasks 3
+Clean-zone tasks 3
+Boss/encounter tasks 7
+Total 100 Steam lists exactly 100 total achievements for the PC version. steamcommunity.com
+---
+“I’m Stuck at 95–99 Achievements” Checklist
+If you are near completion, the usual overlooked categories are:
+1. 350 Rings in one completed zone
+2. 4-, 6-, or multi-target lock-on requirement
+3. 20 consecutive wall jumps
+4. 10-second Spin Dash
+5. Ceiling movement
+6. Large Bonus
+7. 9-Ups
+8. 5 Clean Zones
+9. A rare Wisp-use task, especially Black Bomb, Drill, or environment-destruction tasks
+10. One boss-specific clean mission
+Open your Steam achievement page and compare your locked names against the audit list above; then speak to Omochao and work only on the active mission that matches the missing achievement. Steam’s global list is useful for that comparison, while the in-game Omochao text provides the exact current objective. steamcommunity.com+1
+---
+Optional: “True Save-File 100%” Beyond Steam Achievements
+For a more complete in-game file after Steam 100%:
+· Collect all Red Star Rings.
+· Obtain all Chaos Emeralds.
+· Unlock Super Sonic.
+· Complete the included NiGHTMARE Zone content if desired.
