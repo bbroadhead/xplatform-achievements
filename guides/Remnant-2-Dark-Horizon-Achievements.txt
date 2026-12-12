@@ -1,0 +1,150 @@
+﻿Still Not a Janitor
+* Hear the Custodian’s confession
+
+
+This can be done in normal campaign, adventure or one shot mode.
+
+
+This content is a little different as you can just go straight to the world boss to defeat it whilst bypassing all dungeons, however doing this will void the achievement.
+
+
+You will need to make sure you clear the two boss dungeons, if you look on the fast travel map those dungeons have a line between and the world boss arena.
+
+
+After clearing out the boss dungeons you will see a floating diamonds with a beam of light, shoot it and then talk to it. There are two diamonds you can engage with.
+
+
+Once you have done this defeat the world boss, and return to 'the gardener', exhaust the discussion with him to learn that he is actually the custodian and he will tell you what happened to the Dryzr.
+
+
+Master of Technology
+* Acquire the Warden archetype
+
+
+Found in the Withered Necropolis
+
+
+Use the glider near the gardener and float down/forward out of the cave. When you hit the gust of wind outside the cave turn right and follow the path of upward drafts, on the penultimate draft turn right and land in the cave.
+
+
+Clear out the enemies and follow the main path, you will find the weathered component at the end. Head back to Wallis in Ward 13 and give him the material to get the command module engram.
+
+
+B.O.T.
+* Find the good in the Prototype
+
+
+To repair the prototype you need to find all 4 core components, head, arm, claw and memory.
+
+
+Head is located straight after the trolley crashes behind you in the Agronomy Sector.
+Arm is in the Agronomy Sector after you fly over a big canyon full of purple goop, in a cave by a ghost with blue web.
+Claw is in the withered necropolis at the end of a bridge, west of the gardener.
+The memory core is in the withered necropolis, float down and underneath the main area above the gardner.
+
+
+When you have the core open your inventory and press the button.
+
+
+Return to the Agronomy Sector, and down into the bottom of the canyon (same area as arm) on the west side is a tunnel into the cliff, you can find a repairable prototype there.
+
+
+Apply all the parts and wait for the convo to end.
+
+
+The Master Builder
+* Fulfill Spark’s Mission
+
+
+Location
+Spark can be found in the Agronomy Sector/Withered Necropolis on the planet N'erud, accessible through The Dark Horizon DLC.
+* My friend and I discovered Spark for the first time on the platform below the room where you assemble the prototype in the Agronomy Sector (below the Repair Lab crystal). You can only reach this area via an airlift. After talking to her once, we encountered her again on the third platform in the large pit (the one with a side route entrance).
+* Some people encountered her in various locations; she seems to wander around the map each time you reload the zone, for example, appearing in one of the many alien cornfields. (as reported by Dokkur Firewing)
+Spark’s Quest
+Background: Spark, identified as 1074-S3, believes she is a failure for not completing her task of cataloging planets.
+
+
+Dialogue Choices: You can invite Spark to Earth, which she eagerly accepts. However, she mentions a voice preventing her return.
+
+
+After Defeating the Final Boss:
+* Talk to Spark again. It may take a few tries due to her rebooting. Once she agrees to join you, head to Ward 13.
+* After defeating the boss, we found her in the room next to where you locate the Nanoplated Set (near the Dilapidated Auditorium crystal), sleeping in a corner.
+* Some players have reported finding her there before defeating the boss.
+* It’s rumored that turning the purple pillars yellow again might be necessary, but I can’t confirm if this is essential (we did it).
+* You may need to reload Ward 13 multiple times after she promises to follow you. In our case, exiting the multiplayer session helped us find her in our individual Wards.
+Spark’s Shop
+Once in Ward 13, Spark will be next to Dwell’s shop and will offer the Alloy Extractor to collect materials across various planets.
+
+
+Congratulations on making it this far! That was the "easy" part.
+
+
+To unlock the achievement, you must craft every item she offers—yes, all of them. This is for her to give you a bonus reward: a stylish pistol. My friend and I jokingly referred to her as the "insatiable *somethingnotnice*" because of this.
+
+
+Planet-Specific Alloys: On each of the three base game planets, there are three unique alloys you will need:
+* Ancient Alloy
+* Mythril Alloy
+* Alien Alloy
+You will need a significant amount of these alloys as the base for the nine secret crafting recipes she offers.
+Tip: Farming the alloys isn’t as bad as it seems. Since all players in a co-op session receive the alloys, but only one player has to use them, there’s a handy way to share the load. The co-op players can sell their extra alloys to one of the NPCs in Ward 13, and the player who is crafting all the items can then buy them back for 500 scrap each. With two extra players in your game, you'd only need to farm a third of every alloy, so only 100 in total for all the 9 items. (credit to ICoN xLeViAtHaN for this tip)
+
+
+When you return from one of the planets, you can share your findings with Spark. She will then ask you to collect three different quest items from each planet for her research, resulting in a total of nine items for nine recipes. She describes these items in riddles, but don’t worry—I’ve got the answers for you!
+
+
+Item List
+Yaesha:
+
+
+Ornate Lockbox + 50 Ancient Alloy
+Location: Widow's Court (guaranteed spawn in red queens campaign)
+
+
+Fruit of Death + 25 Ancient Alloy
+Location: Forbidden Grove (guaranteed spawn in ravagers campaign, need ravagers mark amulet)
+
+
+Kolket's Key + 25 Ancient Alloy
+Location: The Lament (optional dungeon)
+
+
+Losomn:
+
+
+Clockwork Pinion + 50 Mythril Alloy
+Location: Lemark District (optional dungeon)
+
+
+Nightweaver Stone Doll + 25 Mythril Alloy
+Location: Morrow Parish (guaranteed spawn in Nightweaver campaign)
+
+
+Crimson King Coin + 25 Mythril Alloy
+Location: Gilded Chambers (optional or mandatory dungeon)
+
+
+N'erud:
+
+
+Override Pin + 50 Alien Alloy
+Location: Timeless Horizon (guaranteed spawn in Sha'Halas campaign)
+
+
+House Lythla Glyph + 25 Alien Alloy
+Location: Vault of the Formless (optional dungeon)
+
+
+Decorum Cipher + 25 Alien Alloy
+Location: Terminus Station (optional dungeon)
+
+
+If you need help locating these basegame (or DLC) items, I recommend checking the Fextralife wiki for Remnant II, though keep in mind that the guides there may not be perfect.
+
+
+Drop Rates: I’m unsure of the drop rates for the alloys, but we had the most success farming them from large elite enemies, but they can drop from pretty much every enemy. Dropped Alloy will be a purple marker on the minimap.
+
+
+Final Steps
+After crafting all the items (and likely playing through the complete game again), talk to Spark again. She will give you the Redeemer and unlock the achievement!
