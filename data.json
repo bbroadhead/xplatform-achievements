@@ -120252,8 +120252,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/0e5b244b539269b32e0e8a4a6fe4b48e66b37cfd.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/3ff92e23716294795aeb8bb29a6cae1c65a4ceed.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-15T07:46:26+00:00"
         },
         {
           "id": "ACObsidian_Ach_30",
@@ -120261,8 +120261,8 @@
           "description": "Add one of each ship class to Kenway's fleet",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/7bbb9cb88ca403e44f81c196d9bde83ac8e2d0ae.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/1c55e7de491f33a37ebb5c5aa0141a5c3787e235.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-15T06:21:39+00:00"
         },
         {
           "id": "ACObsidian_Ach_31",
@@ -120432,15 +120432,15 @@
           "description": "Swim a total of 1000m underwater, excluding underwater shipwrecks",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/bb7e43952073ac992cfe5f94df0793065aedc311.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/c526ab32882f39937aa16d237723cca7bcd091db.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-15T03:06:27+00:00"
         }
       ],
       "total": 49,
-      "unlocked": 19,
+      "unlocked": 22,
       "name": "Assassin's Creed Black Flag Resynced",
-      "playtime": 1045,
-      "lastPlayed": 1797244471,
+      "playtime": 1664,
+      "lastPlayed": 1797338388,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751950/library_600x900.jpg",
       "definitions": [
         {
@@ -120788,9 +120788,9 @@
         }
       ],
       "schemaChecked": 1797136789,
-      "checked": 1797258554,
-      "syncedPlaytime": 1045,
-      "syncedLastPlayed": 1797244471,
+      "checked": 1797343745,
+      "syncedPlaytime": 1664,
+      "syncedLastPlayed": 1797338388,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5526159,
@@ -238575,8 +238575,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25630,
-      "lastPlayed": 1797246966,
+      "playtime": 25651,
+      "lastPlayed": 1797301128,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -238882,9 +238882,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797258554,
-      "syncedPlaytime": 25630,
-      "syncedLastPlayed": 1797246966,
+      "checked": 1797343745,
+      "syncedPlaytime": 25651,
+      "syncedLastPlayed": 1797301128,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -931754,8 +931754,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 12517,
-      "lastPlayed": 1797250050,
+      "playtime": 12577,
+      "lastPlayed": 1797342817,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -932110,9 +932110,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797258554,
-      "syncedPlaytime": 12517,
-      "syncedLastPlayed": 1797250050,
+      "checked": 1797343745,
+      "syncedPlaytime": 12577,
+      "syncedLastPlayed": 1797342817,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1025645,8 +1025645,8 @@
           "description": "Unlock Singular Houses",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/c27bd17ff739f8656c4e946234b4c97b98226996.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/b7cfa336ef6962ae62c63ba5cfccebf622f0d38d.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-15T01:40:20+00:00"
         },
         {
           "id": "ACH_653",
@@ -1025654,8 +1025654,8 @@
           "description": "Obtain your first Singular Zodiac",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/bbef76ddb93eed1fe4773c05ec6427c262889420.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/335dad6299c00e5a86425a06aff53498ac0fb2c7.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-15T02:16:51+00:00"
         },
         {
           "id": "ACH_654",
@@ -1026712,10 +1026712,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 650,
+      "unlocked": 652,
       "name": "Revolution Idle",
-      "playtime": 69398,
-      "lastPlayed": 1797247238,
+      "playtime": 69451,
+      "lastPlayed": 1797339177,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1032110,9 +1032110,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797258554,
-      "syncedPlaytime": 69398,
-      "syncedLastPlayed": 1797247238,
+      "checked": 1797343745,
+      "syncedPlaytime": 69451,
+      "syncedLastPlayed": 1797339177,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1510103,13 +1510103,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-14T14:29:14+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-15T14:09:05+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 8,
-      "checkedAt": "2026-12-14T14:29:14+00:00"
+      "requests": 7,
+      "checkedAt": "2026-12-15T14:09:05+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1510121,10 +1510121,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-14T14:29:14+00:00",
+  "updated": "2026-12-15T14:09:05+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797258554,
-  "raCursor": 1797258554,
+  "raCursor": 1797343745,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1510138,9 +1510138,9 @@
     "games": 1803,
     "imported": 1802,
     "remaining": 1,
-    "queued": 5,
+    "queued": 4,
     "processed": 4,
-    "failed": 1,
+    "failed": 0,
     "deferred": 1
   },
   "raSyncStats": {
