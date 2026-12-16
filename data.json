@@ -120009,8 +120009,8 @@
           "description": "Capture all forts",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/6dcb51151dd997f495b290f0e2d73b30497a372d.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/5acb28e2b2c0438eae87163a766c5752771f5698.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-16T06:58:10+00:00"
         },
         {
           "id": "ACObsidian_Ach_3",
@@ -120162,8 +120162,8 @@
           "description": "Use pistols to kill four enemies in a row within five seconds",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/2307456f3894cb46b60e39fa409f79fd436facb0.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/f35c563cd6efdfc1d6ac46362c101a803ce82bec.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-16T04:36:42+00:00"
         },
         {
           "id": "ACObsidian_Ach_20",
@@ -120437,10 +120437,10 @@
         }
       ],
       "total": 49,
-      "unlocked": 22,
+      "unlocked": 24,
       "name": "Assassin's Creed Black Flag Resynced",
-      "playtime": 1664,
-      "lastPlayed": 1797338388,
+      "playtime": 2201,
+      "lastPlayed": 1797409500,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751950/library_600x900.jpg",
       "definitions": [
         {
@@ -120788,9 +120788,9 @@
         }
       ],
       "schemaChecked": 1797136789,
-      "checked": 1797343745,
-      "syncedPlaytime": 1664,
-      "syncedLastPlayed": 1797338388,
+      "checked": 1797410519,
+      "syncedPlaytime": 2201,
+      "syncedLastPlayed": 1797409500,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5526159,
@@ -238575,8 +238575,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25651,
-      "lastPlayed": 1797301128,
+      "playtime": 25659,
+      "lastPlayed": 1797377146,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -238882,9 +238882,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797343745,
-      "syncedPlaytime": 25651,
-      "syncedLastPlayed": 1797301128,
+      "checked": 1797410519,
+      "syncedPlaytime": 25659,
+      "syncedLastPlayed": 1797377146,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -931949,8 +931949,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 12577,
-      "lastPlayed": 1797342817,
+      "playtime": 12625,
+      "lastPlayed": 1797410016,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -932305,9 +932305,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797343745,
-      "syncedPlaytime": 12577,
-      "syncedLastPlayed": 1797342817,
+      "checked": 1797410519,
+      "syncedPlaytime": 12625,
+      "syncedLastPlayed": 1797410016,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1026909,8 +1026909,8 @@
       "total": 770,
       "unlocked": 652,
       "name": "Revolution Idle",
-      "playtime": 69451,
-      "lastPlayed": 1797339177,
+      "playtime": 69466,
+      "lastPlayed": 1797376625,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1032305,9 +1032305,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797343745,
-      "syncedPlaytime": 69451,
-      "syncedLastPlayed": 1797339177,
+      "checked": 1797410519,
+      "syncedPlaytime": 69466,
+      "syncedLastPlayed": 1797376625,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1510298,35 +1510298,35 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-15T14:09:05+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-16T08:41:59+00:00"
     },
     "Steam": {
       "status": "partial",
       "requests": 7,
-      "checkedAt": "2026-12-15T14:09:05+00:00"
+      "checkedAt": "2026-12-16T08:41:59+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1797258567,
+      "attemptedAt": 1797410532,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-15T14:09:05+00:00",
+  "updated": "2026-12-16T08:41:59+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1797258554,
-  "raCursor": 1797343745,
+  "raReconciled": 1797410519,
+  "raCursor": 1797410519,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1797258554,
+  "raAwardsChecked": 1797410519,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
@@ -1510349,7 +1510349,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-14T14:29:30.308406+00:00",
+    "updated": "2026-12-16T08:42:20.875366+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
