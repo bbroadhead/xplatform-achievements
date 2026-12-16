@@ -932141,8 +932141,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 12625,
-      "lastPlayed": 1797410016,
+      "playtime": 13106,
+      "lastPlayed": 1797439983,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -932497,9 +932497,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797410519,
-      "syncedPlaytime": 12625,
-      "syncedLastPlayed": 1797410016,
+      "checked": 1797455604,
+      "syncedPlaytime": 13106,
+      "syncedLastPlayed": 1797439983,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1027101,8 +1027101,8 @@
       "total": 770,
       "unlocked": 652,
       "name": "Revolution Idle",
-      "playtime": 69466,
-      "lastPlayed": 1797376625,
+      "playtime": 69534,
+      "lastPlayed": 1797415224,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1032497,9 +1032497,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797410519,
-      "syncedPlaytime": 69466,
-      "syncedLastPlayed": 1797376625,
+      "checked": 1797455604,
+      "syncedPlaytime": 69534,
+      "syncedLastPlayed": 1797415224,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1510490,13 +1510490,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-16T08:41:59+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-16T21:13:24+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 7,
-      "checkedAt": "2026-12-16T08:41:59+00:00"
+      "requests": 5,
+      "checkedAt": "2026-12-16T21:13:24+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1510508,10 +1510508,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-16T08:41:59+00:00",
+  "updated": "2026-12-16T21:13:24+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797410519,
-  "raCursor": 1797410519,
+  "raCursor": 1797455604,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1510525,8 +1510525,8 @@
     "games": 1803,
     "imported": 1802,
     "remaining": 1,
-    "queued": 4,
-    "processed": 4,
+    "queued": 2,
+    "processed": 2,
     "failed": 0,
     "deferred": 1
   },
