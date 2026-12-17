@@ -120243,8 +120243,8 @@
           "description": "Recruit all Officers",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/dabe31db97282db9f6d12095a162f93a5ae5aff4.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/8d4a030e47a5698a623dfe6be5f43f4e43b83b18.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-17T14:12:00+00:00"
         },
         {
           "id": "ACObsidian_Ach_29",
@@ -120297,8 +120297,8 @@
           "description": "Dash ram a ramming Brig",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/7de70a7945cd58c8af8790ca4c221e465ed7b6be.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/acd6ab3b729c25d98c562d1d2ab6c27a95e80cd4.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-17T14:45:03+00:00"
         },
         {
           "id": "ACObsidian_Ach_35",
@@ -120437,10 +120437,10 @@
         }
       ],
       "total": 49,
-      "unlocked": 32,
+      "unlocked": 34,
       "name": "Assassin's Creed Black Flag Resynced",
-      "playtime": 2874,
-      "lastPlayed": 1797513213,
+      "playtime": 3012,
+      "lastPlayed": 1797521469,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751950/library_600x900.jpg",
       "definitions": [
         {
@@ -120788,9 +120788,9 @@
         }
       ],
       "schemaChecked": 1797136789,
-      "checked": 1797513952,
-      "syncedPlaytime": 2874,
-      "syncedLastPlayed": 1797513213,
+      "checked": 1797545663,
+      "syncedPlaytime": 3012,
+      "syncedLastPlayed": 1797521469,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5526159,
@@ -932700,8 +932700,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 13106,
-      "lastPlayed": 1797439983,
+      "playtime": 13173,
+      "lastPlayed": 1797527575,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -933056,9 +933056,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797455604,
-      "syncedPlaytime": 13106,
-      "syncedLastPlayed": 1797439983,
+      "checked": 1797545663,
+      "syncedPlaytime": 13173,
+      "syncedLastPlayed": 1797527575,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1027690,8 +1027690,8 @@
       "total": 770,
       "unlocked": 652,
       "name": "Revolution Idle",
-      "playtime": 69547,
-      "lastPlayed": 1797467767,
+      "playtime": 69648,
+      "lastPlayed": 1797527675,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1033086,9 +1033086,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797487550,
-      "syncedPlaytime": 69547,
-      "syncedLastPlayed": 1797467767,
+      "checked": 1797545663,
+      "syncedPlaytime": 69648,
+      "syncedLastPlayed": 1797527675,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1285524,7 +1285524,7 @@
       "unlocked": 159,
       "name": "Tap Ninja",
       "playtime": 48379,
-      "lastPlayed": 1794688233,
+      "lastPlayed": 1797545173,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1891700/library_600x900.jpg",
       "definitions": [
         {
@@ -1286649,9 +1286649,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1796068181,
+      "checked": 1797545663,
       "syncedPlaytime": 48379,
-      "syncedLastPlayed": 1794688233,
+      "syncedLastPlayed": 1797545173,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5319555,
@@ -1511079,13 +1511079,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-17T13:25:52+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-17T22:14:23+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 4,
-      "checkedAt": "2026-12-17T13:25:52+00:00"
+      "requests": 7,
+      "checkedAt": "2026-12-17T22:14:23+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1511097,10 +1511097,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-17T13:25:52+00:00",
+  "updated": "2026-12-17T22:14:23+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797513952,
-  "raCursor": 1797513952,
+  "raCursor": 1797545663,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1511114,8 +1511114,8 @@
     "games": 1803,
     "imported": 1802,
     "remaining": 1,
-    "queued": 1,
-    "processed": 1,
+    "queued": 4,
+    "processed": 4,
     "failed": 0,
     "deferred": 1
   },
