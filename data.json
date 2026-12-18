@@ -388714,8 +388714,8 @@
       "total": 46,
       "unlocked": 14,
       "name": "DRAGON QUEST MONSTERS: The Withered World",
-      "playtime": 578,
-      "lastPlayed": 1797597388,
+      "playtime": 607,
+      "lastPlayed": 1797599113,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3681610/library_600x900.jpg",
       "errors": 0,
       "retryAfter": 0,
@@ -389044,9 +389044,9 @@
         }
       ],
       "schemaChecked": 1796326752,
-      "checked": 1797598756,
-      "syncedPlaytime": 578,
-      "syncedLastPlayed": 1797597388,
+      "checked": 1797631813,
+      "syncedPlaytime": 607,
+      "syncedLastPlayed": 1797599113,
       "sgdbChecked": 1796390913,
       "sgdbRetryAfter": 1804166913
     },
@@ -932700,8 +932700,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 13289,
-      "lastPlayed": 1797586193,
+      "playtime": 13442,
+      "lastPlayed": 1797608769,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -933056,9 +933056,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797598756,
-      "syncedPlaytime": 13289,
-      "syncedLastPlayed": 1797586193,
+      "checked": 1797631813,
+      "syncedPlaytime": 13442,
+      "syncedLastPlayed": 1797608769,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1511669,43 +1511669,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-18T12:59:16+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-18T22:10:13+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 6,
-      "checkedAt": "2026-12-18T12:59:16+00:00"
+      "requests": 5,
+      "checkedAt": "2026-12-18T22:10:13+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1797513962,
+      "attemptedAt": 1797631825,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-18T12:59:16+00:00",
+  "updated": "2026-12-18T22:10:13+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1797513952,
-  "raCursor": 1797598756,
+  "raReconciled": 1797631813,
+  "raCursor": 1797631813,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1797513952,
+  "raAwardsChecked": 1797631813,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1803,
     "imported": 1802,
     "remaining": 1,
-    "queued": 3,
-    "processed": 3,
+    "queued": 2,
+    "processed": 2,
     "failed": 0,
     "deferred": 1
   },
@@ -1511720,7 +1511720,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-17T13:26:07.646559+00:00",
+    "updated": "2026-12-18T22:10:29.353795+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
