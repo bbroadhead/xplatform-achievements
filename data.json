@@ -120027,8 +120027,8 @@
           "description": "Fill all Art Collection and Equipment slots in the Great Inagua manor",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/7be85c50377b55ad41363b370cc7109b306e570b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/d66a3bd4506526993721f868f386e2b6015d06de.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-19T10:55:44+00:00"
         },
         {
           "id": "ACObsidian_Ach_5",
@@ -120189,8 +120189,8 @@
           "description": "Kick a berserk enemy caught in smoke off a ship",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/97f6503a2ed8490e339bfb1e34ec4abace0352d8.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/8461ffb76ff63f3a4ff4f943a8a2debec7982548.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-19T05:40:10+00:00"
         },
         {
           "id": "ACObsidian_Ach_23",
@@ -120315,8 +120315,8 @@
           "description": "Defeat all legendary ships",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/a61733d0d9a9bf44f2afaf2212d9ff90b8dd9027.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3751950/94c4347bc9f04935d72502e87a64cb7636019375.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-19T08:44:39+00:00"
         },
         {
           "id": "ACObsidian_Ach_37",
@@ -120437,10 +120437,10 @@
         }
       ],
       "total": 49,
-      "unlocked": 46,
+      "unlocked": 49,
       "name": "Assassin's Creed Black Flag Resynced",
-      "playtime": 3419,
-      "lastPlayed": 1797657781,
+      "playtime": 3685,
+      "lastPlayed": 1797677893,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751950/library_600x900.jpg",
       "definitions": [
         {
@@ -120788,9 +120788,9 @@
         }
       ],
       "schemaChecked": 1797136789,
-      "checked": 1797658022,
-      "syncedPlaytime": 3419,
-      "syncedLastPlayed": 1797657781,
+      "checked": 1797683386,
+      "syncedPlaytime": 3685,
+      "syncedLastPlayed": 1797677893,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5526159,
@@ -932700,8 +932700,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 13470,
-      "lastPlayed": 1797655942,
+      "playtime": 13530,
+      "lastPlayed": 1797683198,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -933056,9 +933056,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797658022,
-      "syncedPlaytime": 13470,
-      "syncedLastPlayed": 1797655942,
+      "checked": 1797683386,
+      "syncedPlaytime": 13530,
+      "syncedLastPlayed": 1797683198,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1026963,8 +1026963,8 @@
           "description": "Equip all 12 Singular Zodiacs",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/96ed2ee5b74f103bcf0fbe975436cd0c2bb72bf4.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/4d51bb9512bbd8380e83d1fdf0c98921decb227a.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-19T11:21:05+00:00"
         },
         {
           "id": "ACH_657",
@@ -1027994,10 +1027994,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 653,
+      "unlocked": 654,
       "name": "Revolution Idle",
-      "playtime": 69747,
-      "lastPlayed": 1797637566,
+      "playtime": 69807,
+      "lastPlayed": 1797682536,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1033392,9 +1033392,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797658022,
-      "syncedPlaytime": 69747,
-      "syncedLastPlayed": 1797637566,
+      "checked": 1797683386,
+      "syncedPlaytime": 69807,
+      "syncedLastPlayed": 1797682536,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1512065,12 +1512065,12 @@
     "RetroAchievements": {
       "status": "connected",
       "requests": 2,
-      "checkedAt": "2026-12-19T05:27:02+00:00"
+      "checkedAt": "2026-12-19T12:29:46+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 8,
-      "checkedAt": "2026-12-19T05:27:02+00:00"
+      "requests": 6,
+      "checkedAt": "2026-12-19T12:29:46+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1512082,10 +1512082,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-19T05:27:02+00:00",
+  "updated": "2026-12-19T12:29:46+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797631813,
-  "raCursor": 1797658022,
+  "raCursor": 1797683386,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1512099,8 +1512099,8 @@
     "games": 1803,
     "imported": 1802,
     "remaining": 1,
-    "queued": 6,
-    "processed": 6,
+    "queued": 3,
+    "processed": 3,
     "failed": 0,
     "deferred": 1
   },
