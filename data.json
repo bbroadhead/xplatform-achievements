@@ -1219851,7 +1219851,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5168403,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/2ec787605253160259e75efc0000e727.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1219869,7 +1219873,10 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5251234,
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 1805434050
     },
     {
       "platform": "Steam",
@@ -1221337,7 +1221344,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5338385,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/29640757e52e6a05c06b2b3e8908cf1f.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1222933,7 +1222944,11 @@
       "syncedPlaytime": 17,
       "syncedLastPlayed": 1640233433,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 17401,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/79c63b829d49bd6d020e36468e83c44a.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1223657,7 +1223672,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 18839,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/b4e187aceaf6b116de215b48ce0790ff.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1224301,7 +1224320,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5138394,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/669aee218851553304392c2497857c4d.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1225265,7 +1225288,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5442017,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/9cddcc96feade261665f0a3ef5dbe6ea.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1225973,7 +1226000,11 @@
       "syncedPlaytime": 36,
       "syncedLastPlayed": 1711276248,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 34796,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/2ca41752ccf4dbdb76d8fe88c488fd44.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1225991,7 +1226022,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5531,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/d08d5343774bbb48609d43f22d57ac66.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1226009,7 +1226044,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 7014,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/5fc93e0e387476d5375052cf83bac274.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1226027,7 +1226066,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 17126,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/b3d97fc266bb8892b7d48aadd19aca31.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1226045,7 +1226088,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5487,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/6a0de0c3cc39d88613eac5f05ba6c94f.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1226977,7 +1227024,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 1941,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/b58584d44e406b700f89ef6b42ea1440.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1226995,7 +1227046,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 10657,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/5807caa7a349ccd2000a3ea7ca3ca137.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1227013,7 +1227068,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 17034,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/87f7f8f823a0bc9edecdf4c22aa2007a.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1228423,7 +1228482,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5513,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/6fcbe11b19a4827c0a8ef7cfc1e33eaf.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1230099,7 +1230162,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 7546,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/3709fc58b2288748d62b0ef3ded1f7f3.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1231263,7 +1231330,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5500859,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/04315777da5e28f412c95d3e7c38d170.jpg",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1233659,7 +1233730,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5253096,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/6fe3448db2ec7f60dc6655173084abdc.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1234975,7 +1235050,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5401719,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/2591a9ffced4d42d082bfe781d0184e9.jpg",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1235379,7 +1235458,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 3091,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/d4e3c9e6e8b5cce6b903edb4742ec635.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1235943,7 +1236026,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 15874,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/1efcf613182214d333334ab255eb4d0e.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1236715,7 +1236802,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5428,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/1c4527b3fa342d63b4782883441fa469.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1237439,7 +1237530,11 @@
       "syncedPlaytime": 22,
       "syncedLastPlayed": 1698055721,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 4878716,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/1b01e5f50225e32934b3f5eb6010e6a3.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1238339,7 +1238434,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5263457,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/795de4fee6c66dcef995a6095c626422.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1241975,7 +1242074,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 3924,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/b2d07452cf118e98723c0dae380ea76b.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1243739,7 +1243842,11 @@
       "syncedPlaytime": 11,
       "syncedLastPlayed": 1732961624,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 17202,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/35fbc5cabe949451c985439831617924.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1243967,7 +1244074,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 15367,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/ef13fb5a5099d7a0ef5ce45e6632d35c.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1244547,7 +1244658,11 @@
       "syncedPlaytime": 21,
       "syncedLastPlayed": 1714791811,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5262195,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/6b2e61517f5965478204d7ee862b4f86.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1245367,7 +1245482,11 @@
       "syncedPlaytime": 131,
       "syncedLastPlayed": 1737633283,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5279704,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/d5e97c2a6c51a05ae3c6adae9d4b21b8.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1246787,7 +1246906,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5348342,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/cc6b5853d2862dd9be2fa283f460b275.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1248447,7 +1248570,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5310834,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/f99e65e8f3d0b75baecdc889eff698a5.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1249371,7 +1249498,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5322174,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/9df9df3b964beb7c11fb831e89d80435.jpg",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1249663,7 +1249794,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 16501,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/4b0546e790920e8f98ed581b41f80003.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1250403,7 +1250538,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 4958,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/29d0d6e6e44c1ab6933ac3a3a0fc147f.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1252503,7 +1252642,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 2620,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/fc5a33a1edbfce6519e15efd1b25edfb.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1253227,7 +1253370,11 @@
       "syncedPlaytime": 9,
       "syncedLastPlayed": 1721083702,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5344889,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/0608595eb75af8876658af136a30296f.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1253615,7 +1253762,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 13821,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/cba07c1b950fe291562d1d3347c8430e.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1254163,7 +1254314,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 9410,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/54f681153c0cdad6224312508205d5f6.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1254181,7 +1254336,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 1529,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/f4c9b739126de95687ceecf2ac6637c4.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1254199,7 +1254358,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 9417,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/efe805948c443f4f23bd13c4b7eb0922.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1254217,7 +1254380,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 9403,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/3e50a0fc0b92dacaa9f5aec3ab801fa6.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1255189,7 +1255356,11 @@
       "syncedPlaytime": 99,
       "syncedLastPlayed": 1738740351,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5306098,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/8e2e3a9ccdcb2c307fb090da632fc816.jpg",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1255737,7 +1255908,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 2791,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/48f8d79bf3ea10a2c3f2e70cd059c2f3.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1256365,7 +1256540,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 6972,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/c70339a0586567429f3f3791340e7a45.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1256833,7 +1257012,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5279234,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/ff79ea0d748a0e412caa1847e1cedb2c.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1256933,7 +1257116,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 13862,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/f320491ca6151bd16433aefee42d4771.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1257545,7 +1257732,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5258839,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/743f22641d174c1a957353b1fb848445.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1262821,7 +1263012,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 19641,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/92fe0f14f026db9c6631440f5b5cf0dc.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
@@ -1264209,7 +1264404,11 @@
       "syncedPlaytime": 0,
       "syncedLastPlayed": 0,
       "retryAfter": 0,
-      "errors": 0
+      "errors": 0,
+      "sgdbId": 5258776,
+      "sgdbCover": "https://cdn2.steamgriddb.com/grid/2e53df7d79dd2a372d77ed494697b4d4.png",
+      "sgdbChecked": 1797658050,
+      "sgdbRetryAfter": 0
     },
     {
       "platform": "Steam",
