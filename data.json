@@ -238575,8 +238575,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25717,
-      "lastPlayed": 1797636692,
+      "playtime": 25727,
+      "lastPlayed": 1797713739,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -238882,9 +238882,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797658022,
-      "syncedPlaytime": 25717,
-      "syncedLastPlayed": 1797636692,
+      "checked": 1797715707,
+      "syncedPlaytime": 25727,
+      "syncedLastPlayed": 1797713739,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -932700,8 +932700,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 13530,
-      "lastPlayed": 1797683198,
+      "playtime": 13544,
+      "lastPlayed": 1797683999,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -933056,9 +933056,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797683386,
-      "syncedPlaytime": 13530,
-      "syncedLastPlayed": 1797683198,
+      "checked": 1797715707,
+      "syncedPlaytime": 13544,
+      "syncedLastPlayed": 1797683999,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1027089,8 +1027089,8 @@
           "description": "Reach 1e18+ Infected in the Universe",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/90dbb7493c420b6cf2ddb42e55c6dffd3e2efb84.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/76f61fde0b543f739913667190216de6842676f9.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-19T20:43:13+00:00"
         },
         {
           "id": "ACH_670",
@@ -1027994,10 +1027994,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 654,
+      "unlocked": 655,
       "name": "Revolution Idle",
-      "playtime": 69807,
-      "lastPlayed": 1797682536,
+      "playtime": 69882,
+      "lastPlayed": 1797713062,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1033392,9 +1033392,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797683386,
-      "syncedPlaytime": 69807,
-      "syncedLastPlayed": 1797682536,
+      "checked": 1797715707,
+      "syncedPlaytime": 69882,
+      "syncedLastPlayed": 1797713062,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1286606,8 +1286606,8 @@
       "total": 160,
       "unlocked": 159,
       "name": "Tap Ninja",
-      "playtime": 48560,
-      "lastPlayed": 1797556027,
+      "playtime": 48590,
+      "lastPlayed": 1797715623,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1891700/library_600x900.jpg",
       "definitions": [
         {
@@ -1287732,9 +1287732,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797572199,
-      "syncedPlaytime": 48560,
-      "syncedLastPlayed": 1797556027,
+      "checked": 1797715707,
+      "syncedPlaytime": 48590,
+      "syncedLastPlayed": 1797715623,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5319555,
@@ -1512263,12 +1512263,12 @@
     "RetroAchievements": {
       "status": "connected",
       "requests": 2,
-      "checkedAt": "2026-12-19T12:29:46+00:00"
+      "checkedAt": "2026-12-19T21:28:27+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 6,
-      "checkedAt": "2026-12-19T12:29:46+00:00"
+      "requests": 7,
+      "checkedAt": "2026-12-19T21:28:27+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1512280,10 +1512280,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-19T12:29:46+00:00",
+  "updated": "2026-12-19T21:28:27+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797631813,
-  "raCursor": 1797683386,
+  "raCursor": 1797715707,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1512297,8 +1512297,8 @@
     "games": 1803,
     "imported": 1802,
     "remaining": 1,
-    "queued": 3,
-    "processed": 3,
+    "queued": 4,
+    "processed": 4,
     "failed": 0,
     "deferred": 1
   },
