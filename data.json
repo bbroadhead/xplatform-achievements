@@ -388714,8 +388714,8 @@
       "total": 46,
       "unlocked": 17,
       "name": "DRAGON QUEST MONSTERS: The Withered World",
-      "playtime": 907,
-      "lastPlayed": 1797742626,
+      "playtime": 1050,
+      "lastPlayed": 1797751237,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3681610/library_600x900.jpg",
       "errors": 0,
       "retryAfter": 0,
@@ -389044,9 +389044,9 @@
         }
       ],
       "schemaChecked": 1796326752,
-      "checked": 1797743788,
-      "syncedPlaytime": 907,
-      "syncedLastPlayed": 1797742626,
+      "checked": 1797770171,
+      "syncedPlaytime": 1050,
+      "syncedLastPlayed": 1797751237,
       "sgdbChecked": 1796390913,
       "sgdbRetryAfter": 1804166913
     },
@@ -932700,8 +932700,8 @@
       "total": 50,
       "unlocked": 9,
       "name": "Orb of Creation",
-      "playtime": 13544,
-      "lastPlayed": 1797683999,
+      "playtime": 13814,
+      "lastPlayed": 1797769059,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -933056,9 +933056,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797715707,
-      "syncedPlaytime": 13544,
-      "syncedLastPlayed": 1797683999,
+      "checked": 1797770171,
+      "syncedPlaytime": 13814,
+      "syncedLastPlayed": 1797769059,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1027996,8 +1027996,8 @@
       "total": 770,
       "unlocked": 655,
       "name": "Revolution Idle",
-      "playtime": 69882,
-      "lastPlayed": 1797713062,
+      "playtime": 69909,
+      "lastPlayed": 1797752840,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1033392,9 +1033392,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797715707,
-      "syncedPlaytime": 69882,
-      "syncedLastPlayed": 1797713062,
+      "checked": 1797770171,
+      "syncedPlaytime": 69909,
+      "syncedLastPlayed": 1797752840,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1512655,13 +1512655,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-20T05:16:28+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-20T12:36:11+00:00"
     },
     "Steam": {
       "status": "partial",
       "requests": 6,
-      "checkedAt": "2026-12-20T05:16:28+00:00"
+      "checkedAt": "2026-12-20T12:36:11+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1512673,10 +1512673,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-20T05:16:28+00:00",
+  "updated": "2026-12-20T12:36:11+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797743788,
-  "raCursor": 1797743788,
+  "raCursor": 1797770171,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1512691,8 +1512691,8 @@
     "imported": 1802,
     "remaining": 1,
     "queued": 3,
-    "processed": 2,
-    "failed": 1,
+    "processed": 3,
+    "failed": 0,
     "deferred": 1
   },
   "raSyncStats": {
