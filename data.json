@@ -128993,8 +128993,8 @@
       "total": 75,
       "unlocked": 69,
       "name": "Assassin's Creed Shadows",
-      "playtime": 10690,
-      "lastPlayed": 1797831555,
+      "playtime": 10848,
+      "lastPlayed": 1797841056,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -129524,9 +129524,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797832404,
-      "syncedPlaytime": 10690,
-      "syncedLastPlayed": 1797831555,
+      "checked": 1797867924,
+      "syncedPlaytime": 10848,
+      "syncedLastPlayed": 1797841056,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -932630,8 +932630,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/15df456cfa9bcf79c5243ec014c274767b196b42.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/b20fd03f16552cf8723d00ae90158e3cdafe1382.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-21T10:19:16+00:00"
         },
         {
           "id": "SPECIALIST",
@@ -932698,10 +932698,10 @@
         }
       ],
       "total": 50,
-      "unlocked": 9,
+      "unlocked": 10,
       "name": "Orb of Creation",
-      "playtime": 13993,
-      "lastPlayed": 1797781262,
+      "playtime": 14252,
+      "lastPlayed": 1797860371,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -933056,9 +933056,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797803116,
-      "syncedPlaytime": 13993,
-      "syncedLastPlayed": 1797781262,
+      "checked": 1797867924,
+      "syncedPlaytime": 14252,
+      "syncedLastPlayed": 1797860371,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1027996,8 +1027996,8 @@
       "total": 770,
       "unlocked": 656,
       "name": "Revolution Idle",
-      "playtime": 69936,
-      "lastPlayed": 1797816616,
+      "playtime": 70151,
+      "lastPlayed": 1797860632,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1033392,9 +1033392,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1797832404,
-      "syncedPlaytime": 69936,
-      "syncedLastPlayed": 1797816616,
+      "checked": 1797867924,
+      "syncedPlaytime": 70151,
+      "syncedLastPlayed": 1797860632,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1512979,13 +1512979,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-21T05:53:24+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-21T15:45:24+00:00"
     },
     "Steam": {
       "status": "partial",
       "requests": 6,
-      "checkedAt": "2026-12-21T05:53:24+00:00"
+      "checkedAt": "2026-12-21T15:45:24+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1512997,10 +1512997,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-21T05:53:24+00:00",
+  "updated": "2026-12-21T15:45:24+00:00",
   "initialImportComplete": false,
   "raReconciled": 1797832404,
-  "raCursor": 1797832404,
+  "raCursor": 1797867924,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
