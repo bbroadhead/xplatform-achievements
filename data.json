@@ -937836,8 +937836,8 @@
       "total": 50,
       "unlocked": 10,
       "name": "Orb of Creation",
-      "playtime": 15246,
-      "lastPlayed": 1798033087,
+      "playtime": 15289,
+      "lastPlayed": 1798035689,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -938192,9 +938192,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798034421,
-      "syncedPlaytime": 15246,
-      "syncedLastPlayed": 1798033087,
+      "checked": 1798067577,
+      "syncedPlaytime": 15289,
+      "syncedLastPlayed": 1798035689,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1032144,8 +1032144,8 @@
           "description": "Upgrade Singularity Tree Node 8 to Level 5+",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/c75b25ec3ed9dfbebfa2e55a16363d140db85d65.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/17e64ac3682f100c28201c9364bb03520bec5608.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-23T23:08:49+00:00"
         },
         {
           "id": "ACH_662",
@@ -1033130,10 +1033130,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 656,
+      "unlocked": 657,
       "name": "Revolution Idle",
       "playtime": 70298,
-      "lastPlayed": 1798020467,
+      "lastPlayed": 1798067210,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1038528,9 +1038528,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798034421,
+      "checked": 1798067577,
       "syncedPlaytime": 70298,
-      "syncedLastPlayed": 1798020467,
+      "syncedLastPlayed": 1798067210,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1521545,43 +1521545,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-23T14:00:21+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-23T23:12:57+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 6,
-      "checkedAt": "2026-12-23T14:00:21+00:00"
+      "requests": 5,
+      "checkedAt": "2026-12-23T23:12:57+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1797949214,
+      "attemptedAt": 1798067587,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-23T14:00:21+00:00",
+  "updated": "2026-12-23T23:12:57+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1797949202,
-  "raCursor": 1798034421,
+  "raReconciled": 1798067577,
+  "raCursor": 1798067577,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1797949202,
+  "raAwardsChecked": 1798067577,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1816,
     "imported": 1815,
     "remaining": 1,
-    "queued": 3,
-    "processed": 3,
+    "queued": 2,
+    "processed": 2,
     "failed": 0,
     "deferred": 1
   },
@@ -1521596,7 +1521596,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-22T14:20:17.651029+00:00",
+    "updated": "2026-12-23T23:13:13.196728+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
