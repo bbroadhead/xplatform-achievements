@@ -128815,8 +128815,8 @@
           "description": "Reach Level 80",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/a445b2d7b6d470715a80c4046536e215fc870435.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/cfb1bae28ec3e7a54894038544cd3543aff6c575.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-25T15:59:10+00:00"
         },
         {
           "id": "ACShadows_Ach_57",
@@ -128833,8 +128833,8 @@
           "description": "Obtain two golden katana",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/cd2b7aca4c110db8c8a857a5c9c7610435fdcf81.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/8d888ce68ec0bf3d08729ec362a2a3004b4a3e70.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-25T15:25:17+00:00"
         },
         {
           "id": "ACShadows_Ach_59",
@@ -128991,10 +128991,10 @@
         }
       ],
       "total": 75,
-      "unlocked": 69,
+      "unlocked": 71,
       "name": "Assassin's Creed Shadows",
-      "playtime": 11339,
-      "lastPlayed": 1798179487,
+      "playtime": 11852,
+      "lastPlayed": 1798214640,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -129524,9 +129524,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798179870,
-      "syncedPlaytime": 11339,
-      "syncedLastPlayed": 1798179487,
+      "checked": 1798224586,
+      "syncedPlaytime": 11852,
+      "syncedLastPlayed": 1798214640,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -625882,8 +625882,8 @@
         }
       ],
       "schemaChecked": 1796065658,
-      "errors": 9,
-      "retryAfter": 1798204588,
+      "errors": 10,
+      "retryAfter": 1798685386,
       "sgdbId": 17500,
       "sgdbCover": "https://cdn2.steamgriddb.com/grid/cfd13d78c79c890cd0cfa5b0cb960eda.png",
       "sgdbChecked": 1797258587,
@@ -937836,8 +937836,8 @@
       "total": 50,
       "unlocked": 10,
       "name": "Orb of Creation",
-      "playtime": 15643,
-      "lastPlayed": 1798122557,
+      "playtime": 15776,
+      "lastPlayed": 1798223254,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -938192,9 +938192,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798153465,
-      "syncedPlaytime": 15643,
-      "syncedLastPlayed": 1798122557,
+      "checked": 1798224586,
+      "syncedPlaytime": 15776,
+      "syncedLastPlayed": 1798223254,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1033132,8 +1033132,8 @@
       "total": 770,
       "unlocked": 657,
       "name": "Revolution Idle",
-      "playtime": 70475,
-      "lastPlayed": 1798177331,
+      "playtime": 70484,
+      "lastPlayed": 1798215195,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1038528,9 +1038528,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798179870,
-      "syncedPlaytime": 70475,
-      "syncedLastPlayed": 1798177331,
+      "checked": 1798224586,
+      "syncedPlaytime": 70484,
+      "syncedLastPlayed": 1798215195,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1521545,13 +1521545,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-25T06:24:30+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-25T18:49:46+00:00"
     },
     "Steam": {
       "status": "partial",
       "requests": 7,
-      "checkedAt": "2026-12-25T06:24:30+00:00"
+      "checkedAt": "2026-12-25T18:49:46+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1521563,10 +1521563,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-25T06:24:30+00:00",
+  "updated": "2026-12-25T18:49:46+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798179870,
-  "raCursor": 1798179870,
+  "raCursor": 1798224586,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1521581,8 +1521581,8 @@
     "imported": 1815,
     "remaining": 1,
     "queued": 4,
-    "processed": 4,
-    "failed": 0,
+    "processed": 3,
+    "failed": 1,
     "deferred": 1
   },
   "raSyncStats": {
