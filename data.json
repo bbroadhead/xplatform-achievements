@@ -128968,8 +128968,8 @@
           "description": "Defeat the Templars",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/70377cf967321ca3c97971a5ca5957cee2e1867f.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/12d543ffe96d67e58f8d89f2eb8c222722135d70.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T15:38:24+00:00"
         },
         {
           "id": "ACShadows_Ach_74",
@@ -128991,10 +128991,10 @@
         }
       ],
       "total": 75,
-      "unlocked": 71,
+      "unlocked": 72,
       "name": "Assassin's Creed Shadows",
-      "playtime": 11942,
-      "lastPlayed": 1798291383,
+      "playtime": 12206,
+      "lastPlayed": 1798307258,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -129524,9 +129524,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798291538,
-      "syncedPlaytime": 11942,
-      "syncedLastPlayed": 1798291383,
+      "checked": 1798322498,
+      "syncedPlaytime": 12206,
+      "syncedLastPlayed": 1798307258,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -937836,8 +937836,8 @@
       "total": 50,
       "unlocked": 10,
       "name": "Orb of Creation",
-      "playtime": 16219,
-      "lastPlayed": 1798278872,
+      "playtime": 16269,
+      "lastPlayed": 1798310314,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -938192,9 +938192,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798291538,
-      "syncedPlaytime": 16219,
-      "syncedLastPlayed": 1798278872,
+      "checked": 1798322498,
+      "syncedPlaytime": 16269,
+      "syncedLastPlayed": 1798310314,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1521545,13 +1521545,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-26T13:25:38+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-26T22:01:38+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 7,
-      "checkedAt": "2026-12-26T13:25:38+00:00"
+      "requests": 5,
+      "checkedAt": "2026-12-26T22:01:38+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1521563,10 +1521563,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-26T13:25:38+00:00",
+  "updated": "2026-12-26T22:01:38+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798291538,
-  "raCursor": 1798291538,
+  "raCursor": 1798322498,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1521580,8 +1521580,8 @@
     "games": 1816,
     "imported": 1815,
     "remaining": 1,
-    "queued": 4,
-    "processed": 4,
+    "queued": 2,
+    "processed": 2,
     "failed": 0,
     "deferred": 1
   },
