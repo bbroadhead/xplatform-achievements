@@ -238575,8 +238575,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25834,
-      "lastPlayed": 1798179090,
+      "playtime": 25849,
+      "lastPlayed": 1798259445,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -238882,9 +238882,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798179870,
-      "syncedPlaytime": 25834,
-      "syncedLastPlayed": 1798179090,
+      "checked": 1798265503,
+      "syncedPlaytime": 25849,
+      "syncedLastPlayed": 1798259445,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -937836,8 +937836,8 @@
       "total": 50,
       "unlocked": 10,
       "name": "Orb of Creation",
-      "playtime": 15776,
-      "lastPlayed": 1798223254,
+      "playtime": 15988,
+      "lastPlayed": 1798264893,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -938192,9 +938192,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798224586,
-      "syncedPlaytime": 15776,
-      "syncedLastPlayed": 1798223254,
+      "checked": 1798265503,
+      "syncedPlaytime": 15988,
+      "syncedLastPlayed": 1798264893,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1033132,8 +1033132,8 @@
       "total": 770,
       "unlocked": 657,
       "name": "Revolution Idle",
-      "playtime": 70484,
-      "lastPlayed": 1798215195,
+      "playtime": 70497,
+      "lastPlayed": 1798258505,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1038528,9 +1038528,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798224586,
-      "syncedPlaytime": 70484,
-      "syncedLastPlayed": 1798215195,
+      "checked": 1798265503,
+      "syncedPlaytime": 70497,
+      "syncedLastPlayed": 1798258505,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1521546,12 +1521546,12 @@
     "RetroAchievements": {
       "status": "connected",
       "requests": 2,
-      "checkedAt": "2026-12-25T18:49:46+00:00"
+      "checkedAt": "2026-12-26T06:11:43+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 7,
-      "checkedAt": "2026-12-25T18:49:46+00:00"
+      "requests": 6,
+      "checkedAt": "2026-12-26T06:11:43+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1521563,10 +1521563,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-25T18:49:46+00:00",
+  "updated": "2026-12-26T06:11:43+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798179870,
-  "raCursor": 1798224586,
+  "raCursor": 1798265503,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1521580,9 +1521580,9 @@
     "games": 1816,
     "imported": 1815,
     "remaining": 1,
-    "queued": 4,
+    "queued": 3,
     "processed": 3,
-    "failed": 1,
+    "failed": 0,
     "deferred": 1
   },
   "raSyncStats": {
