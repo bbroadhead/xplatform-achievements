@@ -97989,8 +97989,8 @@
           "description": "Craft your first potion",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/3ad5d6cf8c6640ac589239d3ae30b7c6c81fd06d.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/6f2d2d96b67bf978bd5ec1f66411d23dd14ee480.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T10:26:15+00:00"
         },
         {
           "id": "EXPLORER",
@@ -97998,8 +97998,8 @@
           "description": "Unlock your first location",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/9a7a2aa2a7b10e9c9816dd9b4c011de0fe8a32f1.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/3b0086b87653d23c3155c55ba3a8ef405a69643d.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T10:33:28+00:00"
         },
         {
           "id": "STARLIGHT_FINDER",
@@ -98007,8 +98007,8 @@
           "description": "Discover your first Starlight Shard",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/0818661e7b43511c22cb012fa3ce4eba9c605115.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/5e5679ab1bee795e6dda2af90ba2e9590ded6947.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T10:37:05+00:00"
         },
         {
           "id": "MILLIONAIRE",
@@ -98016,8 +98016,8 @@
           "description": "Earn 1,000,000 Essence",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/c95f6347ee111882d1416513ed3a52cf462fb506.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/564778bf194992c04384e212c10edecb36f87ae3.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T11:38:06+00:00"
         },
         {
           "id": "TRILLIONAIRE",
@@ -98025,8 +98025,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/90413b6466ec319ea0dc37e4cc14ac367aca5ba6.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/8fdb0b1bc7e88647ca26f159c9d78add933860bd.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T10:24:21+00:00"
         },
         {
           "id": "INFLUENCER",
@@ -98034,8 +98034,8 @@
           "description": "Attract 50 customers to your shop",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/13c84bf17aacd89e456155c26faf033cd48f5be0.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/6c375b7e593f0a02b6efd6e58ae1da7de1eccd91.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T11:40:09+00:00"
         },
         {
           "id": "APPRENTICE_ALCHEMIST",
@@ -98043,8 +98043,8 @@
           "description": "Discover 10 recipes",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/28c741ddd136708a87187e338a9ba42a3c1ee871.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/bca609c89dd9b8e2d297614e21924b1ee642e5b4.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T11:02:25+00:00"
         },
         {
           "id": "MASTER_ALCHEMIST",
@@ -98079,8 +98079,8 @@
           "description": "Prestige for the first time",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/5fd3b7c9be173a94a76d0accc0ab8d5f3b461eb4.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/a2fad65e2ebeccc4f79cacc397c487cd0fa119a6.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T11:19:40+00:00"
         },
         {
           "id": "STARLIGHT_MASTERY",
@@ -98124,8 +98124,8 @@
           "description": "Forage 100 ingredients",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/10872a97dedfafd0f777077fb3c943a50bccf029.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/64c2ebad31bf4305b0df28e5e7967aa06b5fdbd0.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T10:43:25+00:00"
         },
         {
           "id": "FORAGER_TWO",
@@ -98151,8 +98151,8 @@
           "description": "Craft 25 items",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/e1cd6a78cbfe5d7d9ff2817352ee244f198bd831.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4503640/e1cd6a78cbfe5d7d9ff2817352ee244f198bd831.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-26T10:41:46+00:00"
         },
         {
           "id": "ALCHEMY_TWO",
@@ -98174,10 +98174,10 @@
         }
       ],
       "total": 21,
-      "unlocked": 0,
+      "unlocked": 10,
       "name": "Alchemist's Garden",
-      "playtime": 0,
-      "lastPlayed": 0,
+      "playtime": 88,
+      "lastPlayed": 1798285949,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/4503640/library_600x900.jpg",
       "definitions": [
         {
@@ -98329,9 +98329,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796141751,
-      "syncedPlaytime": 0,
-      "syncedLastPlayed": 0,
+      "checked": 1798291538,
+      "syncedPlaytime": 88,
+      "syncedLastPlayed": 1798285949,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5520658,
@@ -128993,8 +128993,8 @@
       "total": 75,
       "unlocked": 71,
       "name": "Assassin's Creed Shadows",
-      "playtime": 11852,
-      "lastPlayed": 1798214640,
+      "playtime": 11942,
+      "lastPlayed": 1798291383,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -129524,9 +129524,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798224586,
-      "syncedPlaytime": 11852,
-      "syncedLastPlayed": 1798214640,
+      "checked": 1798291538,
+      "syncedPlaytime": 11942,
+      "syncedLastPlayed": 1798291383,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -937836,8 +937836,8 @@
       "total": 50,
       "unlocked": 10,
       "name": "Orb of Creation",
-      "playtime": 15988,
-      "lastPlayed": 1798264893,
+      "playtime": 16219,
+      "lastPlayed": 1798278872,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -938192,9 +938192,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798265503,
-      "syncedPlaytime": 15988,
-      "syncedLastPlayed": 1798264893,
+      "checked": 1798291538,
+      "syncedPlaytime": 16219,
+      "syncedLastPlayed": 1798278872,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1294204,8 +1294204,8 @@
       "total": 160,
       "unlocked": 159,
       "name": "Tap Ninja",
-      "playtime": 48634,
-      "lastPlayed": 1797718264,
+      "playtime": 48642,
+      "lastPlayed": 1798280169,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1891700/library_600x900.jpg",
       "definitions": [
         {
@@ -1295330,9 +1295330,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1797743788,
-      "syncedPlaytime": 48634,
-      "syncedLastPlayed": 1797718264,
+      "checked": 1798291538,
+      "syncedPlaytime": 48642,
+      "syncedLastPlayed": 1798280169,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5319555,
@@ -1521545,43 +1521545,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-26T06:11:43+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-26T13:25:38+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 6,
-      "checkedAt": "2026-12-26T06:11:43+00:00"
+      "requests": 7,
+      "checkedAt": "2026-12-26T13:25:38+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1798179883,
+      "attemptedAt": 1798291551,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-26T06:11:43+00:00",
+  "updated": "2026-12-26T13:25:38+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1798179870,
-  "raCursor": 1798265503,
+  "raReconciled": 1798291538,
+  "raCursor": 1798291538,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1798179870,
+  "raAwardsChecked": 1798291538,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1816,
     "imported": 1815,
     "remaining": 1,
-    "queued": 3,
-    "processed": 3,
+    "queued": 4,
+    "processed": 4,
     "failed": 0,
     "deferred": 1
   },
@@ -1521596,7 +1521596,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-25T06:24:45.997374+00:00",
+    "updated": "2026-12-26T13:25:57.460313+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
