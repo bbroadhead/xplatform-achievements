@@ -128993,8 +128993,8 @@
       "total": 75,
       "unlocked": 72,
       "name": "Assassin's Creed Shadows",
-      "playtime": 12206,
-      "lastPlayed": 1798307258,
+      "playtime": 12601,
+      "lastPlayed": 1798376374,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -129524,9 +129524,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798322498,
-      "syncedPlaytime": 12206,
-      "syncedLastPlayed": 1798307258,
+      "checked": 1798378598,
+      "syncedPlaytime": 12601,
+      "syncedLastPlayed": 1798376374,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -238575,8 +238575,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25849,
-      "lastPlayed": 1798259445,
+      "playtime": 25857,
+      "lastPlayed": 1798352573,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -238882,9 +238882,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798265503,
-      "syncedPlaytime": 25849,
-      "syncedLastPlayed": 1798259445,
+      "checked": 1798378598,
+      "syncedPlaytime": 25857,
+      "syncedLastPlayed": 1798352573,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -1033132,8 +1033132,8 @@
       "total": 770,
       "unlocked": 657,
       "name": "Revolution Idle",
-      "playtime": 70497,
-      "lastPlayed": 1798350335,
+      "playtime": 70527,
+      "lastPlayed": 1798352112,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1038528,9 +1038528,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798351125,
-      "syncedPlaytime": 70497,
-      "syncedLastPlayed": 1798350335,
+      "checked": 1798378598,
+      "syncedPlaytime": 70527,
+      "syncedLastPlayed": 1798352112,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1521545,43 +1521545,43 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2026-12-27T05:58:45+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-27T13:36:38+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 4,
-      "checkedAt": "2026-12-27T05:58:45+00:00"
+      "requests": 6,
+      "checkedAt": "2026-12-27T13:36:38+00:00"
     },
     "Battle.net": {
       "status": "connected",
       "requests": 2,
-      "attemptedAt": 1798291551,
+      "attemptedAt": 1798378610,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2026-12-27T05:58:45+00:00",
+  "updated": "2026-12-27T13:36:38+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1798291538,
-  "raCursor": 1798351125,
+  "raReconciled": 1798378598,
+  "raCursor": 1798378598,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1798291538,
+  "raAwardsChecked": 1798378598,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1816,
     "imported": 1815,
     "remaining": 1,
-    "queued": 1,
-    "processed": 1,
+    "queued": 3,
+    "processed": 3,
     "failed": 0,
     "deferred": 1
   },
@@ -1521596,7 +1521596,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-26T13:25:57.460313+00:00",
+    "updated": "2026-12-27T13:36:51.728488+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
