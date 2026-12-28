@@ -1521546,12 +1521546,12 @@
     "RetroAchievements": {
       "status": "connected",
       "requests": 2,
-      "checkedAt": "2026-12-27T22:27:21+00:00"
+      "checkedAt": "2026-12-28T06:55:44+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 4,
-      "checkedAt": "2026-12-27T22:27:21+00:00"
+      "requests": 3,
+      "checkedAt": "2026-12-28T06:55:44+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1521563,10 +1521563,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-27T22:27:21+00:00",
+  "updated": "2026-12-28T06:55:44+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798378598,
-  "raCursor": 1798410441,
+  "raCursor": 1798440944,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1521580,8 +1521580,8 @@
     "games": 1816,
     "imported": 1815,
     "remaining": 1,
-    "queued": 1,
-    "processed": 1,
+    "queued": 0,
+    "processed": 0,
     "failed": 0,
     "deferred": 1
   },
