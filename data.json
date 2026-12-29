@@ -241419,8 +241419,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 25915,
-      "lastPlayed": 1798451730,
+      "playtime": 26010,
+      "lastPlayed": 1798547091,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -241726,9 +241726,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798497698,
-      "syncedPlaytime": 25915,
-      "syncedLastPlayed": 1798451730,
+      "checked": 1798574925,
+      "syncedPlaytime": 26010,
+      "syncedLastPlayed": 1798547091,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -510128,8 +510128,8 @@
       "total": 60,
       "unlocked": 57,
       "name": "Gaiadon: Eternal Quest",
-      "playtime": 19043,
-      "lastPlayed": 1784038209,
+      "playtime": 19070,
+      "lastPlayed": 1798548781,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3000030/library_600x900.jpg",
       "definitions": [
         {
@@ -510554,9 +510554,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796141751,
-      "syncedPlaytime": 19043,
-      "syncedLastPlayed": 1784038209,
+      "checked": 1798574925,
+      "syncedPlaytime": 19070,
+      "syncedLastPlayed": 1798548781,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5453681,
@@ -942443,8 +942443,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/b2059749669fca642ce92cc3357ba900d0fafbd8.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/b20fd03f16552cf8723d00ae90158e3cdafe1382.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T17:13:23+00:00"
         },
         {
           "id": "VOID_ENDER",
@@ -942466,10 +942466,10 @@
         }
       ],
       "total": 50,
-      "unlocked": 11,
+      "unlocked": 12,
       "name": "Orb of Creation",
-      "playtime": 17465,
-      "lastPlayed": 1798502400,
+      "playtime": 17795,
+      "lastPlayed": 1798574388,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -942824,9 +942824,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798528999,
-      "syncedPlaytime": 17465,
-      "syncedLastPlayed": 1798502400,
+      "checked": 1798574925,
+      "syncedPlaytime": 17795,
+      "syncedLastPlayed": 1798574388,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1009285,8 +1009285,8 @@
           "description": "Start your first round in Roguelike Mode.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421660/0d65ff1b9cff31682861467a759922f9105ab3d6.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421660/dd84467f5718006db47fdb28480cdba586e254dd.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T13:36:23+00:00"
         },
         {
           "id": "ROGUE_FIRST_CLEAR",
@@ -1009339,8 +1009339,8 @@
           "description": "Defeat a mid-boss in Roguelike Mode.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421660/fd441e9f6bbce57f51b19aced41538def50d40b9.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421660/eb88165388d000854cae935b1a39dd71a5fb55c5.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T13:53:15+00:00"
         },
         {
           "id": "ROGUE_EFFECT_LV3",
@@ -1009348,8 +1009348,8 @@
           "description": "Hold 6 Awakening effects of Rare grade or higher in one run.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421660/14231c38b3986a5aa30f5eb4d6f66b389ab9881b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3421660/3e0f74bd0cd667014b54d03c647f3ae0baae1f69.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T13:56:49+00:00"
         },
         {
           "id": "ROGUE_SWORDLINE_FINAL",
@@ -1009398,10 +1009398,10 @@
         }
       ],
       "total": 53,
-      "unlocked": 26,
+      "unlocked": 29,
       "name": "Re:Blade",
-      "playtime": 1178,
-      "lastPlayed": 1792557573,
+      "playtime": 1271,
+      "lastPlayed": 1798554535,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3421660/library_600x900.jpg",
       "definitions": [
         {
@@ -1009777,9 +1009777,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1796141751,
-      "syncedPlaytime": 1178,
-      "syncedLastPlayed": 1792557573,
+      "checked": 1798574925,
+      "syncedPlaytime": 1271,
+      "syncedLastPlayed": 1798554535,
       "retryAfter": 0,
       "errors": 0,
       "sgdbChecked": 1796516096,
@@ -1037764,8 +1037764,8 @@
       "total": 770,
       "unlocked": 660,
       "name": "Revolution Idle",
-      "playtime": 70569,
-      "lastPlayed": 1798513478,
+      "playtime": 70586,
+      "lastPlayed": 1798541208,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1043160,9 +1043160,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798528999,
-      "syncedPlaytime": 70569,
-      "syncedLastPlayed": 1798513478,
+      "checked": 1798574925,
+      "syncedPlaytime": 70586,
+      "syncedLastPlayed": 1798541208,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1529128,12 +1529128,12 @@
     "RetroAchievements": {
       "status": "connected",
       "requests": 2,
-      "checkedAt": "2026-12-29T07:23:19+00:00"
+      "checkedAt": "2026-12-29T20:08:45+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 6,
-      "checkedAt": "2026-12-29T07:23:19+00:00"
+      "requests": 8,
+      "checkedAt": "2026-12-29T20:08:45+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1529145,10 +1529145,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-29T07:23:19+00:00",
+  "updated": "2026-12-29T20:08:45+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798497698,
-  "raCursor": 1798528999,
+  "raCursor": 1798574925,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1529162,8 +1529162,8 @@
     "games": 1831,
     "imported": 1830,
     "remaining": 1,
-    "queued": 3,
-    "processed": 3,
+    "queued": 5,
+    "processed": 5,
     "failed": 0,
     "deferred": 1
   },
