@@ -344358,8 +344358,8 @@
           "description": "Proof of obtaining your first monster companion",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4212210/435e22994da1ee032cb25072cd387109edcbe361.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4212210/741aa169384d985cf5bad486900b5d00172f2224.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T02:18:32+00:00"
         },
         {
           "id": "REPULSE_P25",
@@ -344385,8 +344385,8 @@
           "description": "Proof of defeating Sightseers",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4212210/435e22994da1ee032cb25072cd387109edcbe361.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4212210/741aa169384d985cf5bad486900b5d00172f2224.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T02:42:30+00:00"
         },
         {
           "id": "POWER10000",
@@ -344430,8 +344430,8 @@
           "description": "Proof of placing monster for the first time",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4212210/435e22994da1ee032cb25072cd387109edcbe361.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4212210/741aa169384d985cf5bad486900b5d00172f2224.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T01:55:38+00:00"
         },
         {
           "id": "MONSTER100",
@@ -344453,10 +344453,10 @@
         }
       ],
       "total": 18,
-      "unlocked": 0,
+      "unlocked": 3,
       "name": "Demon Castle Story",
-      "playtime": 0,
-      "lastPlayed": 0,
+      "playtime": 71,
+      "lastPlayed": 1798512889,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/4212210/library_600x900.jpg",
       "definitions": [
         {
@@ -344587,9 +344587,9 @@
         }
       ],
       "schemaChecked": 1798497698,
-      "checked": 1798497698,
-      "syncedPlaytime": 0,
-      "syncedLastPlayed": 0,
+      "checked": 1798528999,
+      "syncedPlaytime": 71,
+      "syncedLastPlayed": 1798512889,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5513177,
@@ -942468,8 +942468,8 @@
       "total": 50,
       "unlocked": 11,
       "name": "Orb of Creation",
-      "playtime": 17363,
-      "lastPlayed": 1798496230,
+      "playtime": 17465,
+      "lastPlayed": 1798502400,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -942824,9 +942824,9 @@
         }
       ],
       "schemaChecked": 1796068181,
-      "checked": 1798497698,
-      "syncedPlaytime": 17363,
-      "syncedLastPlayed": 1798496230,
+      "checked": 1798528999,
+      "syncedPlaytime": 17465,
+      "syncedLastPlayed": 1798502400,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1036713,8 +1036713,8 @@
           "description": "Have 3+ Singular Zodiacs in your inventory",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/f9a98e13c3eff28271cfe913f36e21b05905a4fc.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/3fb054fe5570e7a32d63fc909bb30a77a78fcca4.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T03:01:05+00:00"
         },
         {
           "id": "ACH_655",
@@ -1036767,8 +1036767,8 @@
           "description": "Obtain a Legendary+ Singular Zodiac",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/9ac746cce5dfa9eabb1a94ac36832504a8205dfc.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2763740/810d01a5bf7144ee189bc5da2a695c01e1deeaf2.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-29T02:59:01+00:00"
         },
         {
           "id": "ACH_661",
@@ -1037762,10 +1037762,10 @@
         }
       ],
       "total": 770,
-      "unlocked": 658,
+      "unlocked": 660,
       "name": "Revolution Idle",
-      "playtime": 70559,
-      "lastPlayed": 1798448200,
+      "playtime": 70569,
+      "lastPlayed": 1798513478,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1043160,9 +1043160,9 @@
         }
       ],
       "schemaChecked": 1796141751,
-      "checked": 1798497698,
-      "syncedPlaytime": 70559,
-      "syncedLastPlayed": 1798448200,
+      "checked": 1798528999,
+      "syncedPlaytime": 70569,
+      "syncedLastPlayed": 1798513478,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1529127,13 +1529127,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-28T22:41:38+00:00"
+      "requests": 2,
+      "checkedAt": "2026-12-29T07:23:19+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 36,
-      "checkedAt": "2026-12-28T22:41:38+00:00"
+      "requests": 6,
+      "checkedAt": "2026-12-29T07:23:19+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1529145,10 +1529145,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-28T22:41:38+00:00",
+  "updated": "2026-12-29T07:23:19+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798497698,
-  "raCursor": 1798497698,
+  "raCursor": 1798528999,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1529162,8 +1529162,8 @@
     "games": 1831,
     "imported": 1830,
     "remaining": 1,
-    "queued": 18,
-    "processed": 18,
+    "queued": 3,
+    "processed": 3,
     "failed": 0,
     "deferred": 1
   },
