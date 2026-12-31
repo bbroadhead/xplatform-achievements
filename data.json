@@ -63438,9 +63438,9 @@
         6,
         6
       ],
-      "raChecked": 1796068181,
-      "raRetryAfter": 1798682210,
-      "raErrors": 1,
+      "raChecked": 1798699676,
+      "raRetryAfter": 0,
+      "raErrors": 0,
       "sgdbChecked": 1796142374,
       "sgdbRetryAfter": 1803918374
     },
@@ -63546,9 +63546,9 @@
         6,
         6
       ],
-      "raChecked": 1796068181,
-      "raRetryAfter": 1798682210,
-      "raErrors": 1,
+      "raChecked": 1798699676,
+      "raRetryAfter": 0,
+      "raErrors": 0,
       "sgdbChecked": 1796142374,
       "sgdbRetryAfter": 1803918374
     },
@@ -630657,9 +630657,9 @@
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/611790/0a075ffef0b30e229f80033fbdd1d5618a34711f.jpg"
         }
       ],
-      "schemaChecked": 1796065658,
-      "errors": 10,
-      "retryAfter": 1798685386,
+      "schemaChecked": 1798699676,
+      "errors": 11,
+      "retryAfter": 1799160476,
       "sgdbId": 17500,
       "sgdbCover": "https://cdn2.steamgriddb.com/grid/cfd13d78c79c890cd0cfa5b0cb960eda.png",
       "sgdbChecked": 1797258587,
@@ -1534198,14 +1534198,14 @@
   ],
   "providers": {
     "RetroAchievements": {
-      "status": "partial",
-      "requests": 40,
-      "checkedAt": "2026-12-30T23:56:50+00:00"
+      "status": "connected",
+      "requests": 4,
+      "checkedAt": "2026-12-31T06:47:56+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 2654,
-      "checkedAt": "2026-12-30T23:56:50+00:00"
+      "requests": 5,
+      "checkedAt": "2026-12-31T06:47:56+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1534217,10 +1534217,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-30T23:56:50+00:00",
+  "updated": "2026-12-31T06:47:56+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798613312,
-  "raCursor": 1798675010,
+  "raCursor": 1798699676,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1534234,18 +1534234,18 @@
     "games": 1831,
     "imported": 1830,
     "remaining": 1,
-    "queued": 1390,
-    "processed": 1390,
-    "failed": 0,
+    "queued": 1,
+    "processed": 0,
+    "failed": 1,
     "deferred": 1
   },
   "raSyncStats": {
     "games": 39,
     "imported": 39,
     "remaining": 0,
-    "processed": 37,
-    "failed": 2,
-    "queued": 39
+    "processed": 2,
+    "failed": 0,
+    "queued": 2
   },
   "sc2Profile": {
     "displayName": "KnightEx",
