@@ -130855,8 +130855,8 @@
       "total": 75,
       "unlocked": 72,
       "name": "Assassin's Creed Shadows",
-      "playtime": 12601,
-      "lastPlayed": 1798376374,
+      "playtime": 12646,
+      "lastPlayed": 1798759817,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -131385,10 +131385,10 @@
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/da2ae8552e60c5aee344ecd82f30d4fea2d8e6bf.jpg"
         }
       ],
-      "schemaChecked": 1796141751,
-      "checked": 1798378598,
-      "syncedPlaytime": 12601,
-      "syncedLastPlayed": 1798376374,
+      "schemaChecked": 1798787618,
+      "checked": 1798787618,
+      "syncedPlaytime": 12646,
+      "syncedLastPlayed": 1798759817,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -942745,8 +942745,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/cf47fa6bd6c8d755c1e1a9f5a70cc4728878354b.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/b20fd03f16552cf8723d00ae90158e3cdafe1382.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2026-12-31T21:45:22+00:00"
         },
         {
           "id": "PERFECT_RUNES",
@@ -942930,10 +942930,10 @@
         }
       ],
       "total": 50,
-      "unlocked": 14,
+      "unlocked": 15,
       "name": "Orb of Creation",
-      "playtime": 18735,
-      "lastPlayed": 1798746730,
+      "playtime": 18998,
+      "lastPlayed": 1798765239,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -943288,9 +943288,9 @@
         }
       ],
       "schemaChecked": 1798675010,
-      "checked": 1798747121,
-      "syncedPlaytime": 18735,
-      "syncedLastPlayed": 1798746730,
+      "checked": 1798787618,
+      "syncedPlaytime": 18998,
+      "syncedLastPlayed": 1798765239,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1535527,13 +1535527,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2026-12-31T19:58:41+00:00"
+      "requests": 2,
+      "checkedAt": "2027-01-01T07:13:38+00:00"
     },
     "Steam": {
       "status": "partial",
-      "requests": 765,
-      "checkedAt": "2026-12-31T19:58:41+00:00"
+      "requests": 6,
+      "checkedAt": "2027-01-01T07:13:38+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1535545,10 +1535545,10 @@
       "status": "connected"
     }
   },
-  "updated": "2026-12-31T19:58:41+00:00",
+  "updated": "2027-01-01T07:13:38+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798747121,
-  "raCursor": 1798747121,
+  "raCursor": 1798787618,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1535562,8 +1535562,8 @@
     "games": 1831,
     "imported": 1830,
     "remaining": 1,
-    "queued": 394,
-    "processed": 394,
+    "queued": 2,
+    "processed": 2,
     "failed": 0,
     "deferred": 1
   },
