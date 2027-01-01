@@ -130855,8 +130855,8 @@
       "total": 75,
       "unlocked": 72,
       "name": "Assassin's Creed Shadows",
-      "playtime": 12646,
-      "lastPlayed": 1798759817,
+      "playtime": 13009,
+      "lastPlayed": 1798832248,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -131386,9 +131386,9 @@
         }
       ],
       "schemaChecked": 1798787618,
-      "checked": 1798787618,
-      "syncedPlaytime": 12646,
-      "syncedLastPlayed": 1798759817,
+      "checked": 1798833696,
+      "syncedPlaytime": 13009,
+      "syncedLastPlayed": 1798832248,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -241563,8 +241563,8 @@
       "total": 43,
       "unlocked": 42,
       "name": "Cell to Singularity - Evolution Never Ends",
-      "playtime": 26046,
-      "lastPlayed": 1798711227,
+      "playtime": 26127,
+      "lastPlayed": 1798810410,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/977400/library_600x900.jpg",
       "definitions": [
         {
@@ -241870,9 +241870,9 @@
         }
       ],
       "schemaChecked": 1798675010,
-      "checked": 1798747121,
-      "syncedPlaytime": 26046,
-      "syncedLastPlayed": 1798711227,
+      "checked": 1798833696,
+      "syncedPlaytime": 26127,
+      "syncedLastPlayed": 1798810410,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 32760,
@@ -1038372,8 +1038372,8 @@
       "total": 770,
       "unlocked": 660,
       "name": "Revolution Idle",
-      "playtime": 70665,
-      "lastPlayed": 1798708331,
+      "playtime": 70723,
+      "lastPlayed": 1798805413,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1043768,9 +1043768,9 @@
         }
       ],
       "schemaChecked": 1798747121,
-      "checked": 1798747121,
-      "syncedPlaytime": 70665,
-      "syncedLastPlayed": 1798708331,
+      "checked": 1798833696,
+      "syncedPlaytime": 70723,
+      "syncedLastPlayed": 1798805413,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1535527,13 +1535527,13 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 2,
-      "checkedAt": "2027-01-01T07:13:38+00:00"
+      "requests": 3,
+      "checkedAt": "2027-01-01T20:01:36+00:00"
     },
     "Steam": {
       "status": "partial",
       "requests": 6,
-      "checkedAt": "2027-01-01T07:13:38+00:00"
+      "checkedAt": "2027-01-01T20:01:36+00:00"
     },
     "Battle.net": {
       "status": "connected",
@@ -1535545,25 +1535545,25 @@
       "status": "connected"
     }
   },
-  "updated": "2027-01-01T07:13:38+00:00",
+  "updated": "2027-01-01T20:01:36+00:00",
   "initialImportComplete": false,
-  "raReconciled": 1798747121,
-  "raCursor": 1798787618,
+  "raReconciled": 1798833696,
+  "raCursor": 1798833696,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
     "BeatenHardcoreAwardsCount": 3,
     "BeatenSoftcoreAwardsCount": 0
   },
-  "raAwardsChecked": 1798747121,
+  "raAwardsChecked": 1798833696,
   "raDetailsComplete": true,
   "steamInitialComplete": false,
   "steamSyncStats": {
     "games": 1831,
     "imported": 1830,
     "remaining": 1,
-    "queued": 2,
-    "processed": 2,
+    "queued": 3,
+    "processed": 3,
     "failed": 0,
     "deferred": 1
   },
