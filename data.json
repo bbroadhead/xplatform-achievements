@@ -130803,8 +130803,8 @@
           "description": "Reach Hideout level 13",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/6453cf40bbbf08d646d29f6fb3f46b0cf94521b2.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3159330/2738f2d1f74ac3c8442e3d1f8bd13e141ab06bef.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2027-01-01T23:15:50+00:00"
         },
         {
           "id": "ACShadows_Ach_71",
@@ -130853,10 +130853,10 @@
         }
       ],
       "total": 75,
-      "unlocked": 72,
+      "unlocked": 73,
       "name": "Assassin's Creed Shadows",
-      "playtime": 13009,
-      "lastPlayed": 1798832248,
+      "playtime": 13212,
+      "lastPlayed": 1798847073,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/library_600x900.jpg",
       "definitions": [
         {
@@ -131386,9 +131386,9 @@
         }
       ],
       "schemaChecked": 1798787618,
-      "checked": 1798833696,
-      "syncedPlaytime": 13009,
-      "syncedLastPlayed": 1798832248,
+      "checked": 1798872275,
+      "syncedPlaytime": 13212,
+      "syncedLastPlayed": 1798847073,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5353927,
@@ -942727,8 +942727,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/a90d348a08559562e2e148dbb432d219659c8607.jpg",
           "lockedIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1910680/b20fd03f16552cf8723d00ae90158e3cdafe1382.jpg",
-          "unlocked": false,
-          "date": null
+          "unlocked": true,
+          "date": "2027-01-02T04:51:06+00:00"
         },
         {
           "id": "PERFECT_METABOLISM",
@@ -942930,10 +942930,10 @@
         }
       ],
       "total": 50,
-      "unlocked": 15,
+      "unlocked": 16,
       "name": "Orb of Creation",
-      "playtime": 18998,
-      "lastPlayed": 1798765239,
+      "playtime": 19305,
+      "lastPlayed": 1798866001,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1910680/library_600x900.jpg",
       "definitions": [
         {
@@ -943288,9 +943288,9 @@
         }
       ],
       "schemaChecked": 1798675010,
-      "checked": 1798787618,
-      "syncedPlaytime": 18998,
-      "syncedLastPlayed": 1798765239,
+      "checked": 1798872275,
+      "syncedPlaytime": 19305,
+      "syncedLastPlayed": 1798866001,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5321377,
@@ -1038372,8 +1038372,8 @@
       "total": 770,
       "unlocked": 660,
       "name": "Revolution Idle",
-      "playtime": 70723,
-      "lastPlayed": 1798805413,
+      "playtime": 70731,
+      "lastPlayed": 1798847573,
       "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2763740/library_600x900.jpg",
       "definitions": [
         {
@@ -1043768,9 +1043768,9 @@
         }
       ],
       "schemaChecked": 1798747121,
-      "checked": 1798833696,
-      "syncedPlaytime": 70723,
-      "syncedLastPlayed": 1798805413,
+      "checked": 1798872275,
+      "syncedPlaytime": 70731,
+      "syncedLastPlayed": 1798847573,
       "retryAfter": 0,
       "errors": 0,
       "sgdbId": 5449019,
@@ -1535527,28 +1535527,28 @@
   "providers": {
     "RetroAchievements": {
       "status": "connected",
-      "requests": 3,
-      "checkedAt": "2027-01-01T20:01:36+00:00"
+      "requests": 2,
+      "checkedAt": "2027-01-02T06:44:35+00:00"
     },
     "Steam": {
       "status": "partial",
       "requests": 6,
-      "checkedAt": "2027-01-01T20:01:36+00:00"
+      "checkedAt": "2027-01-02T06:44:35+00:00"
     },
     "Battle.net": {
       "status": "connected",
-      "requests": 3,
-      "attemptedAt": 1798747707,
+      "requests": 2,
+      "attemptedAt": 1798872285,
       "catalogVersion": 1
     },
     "SteamGridDB": {
       "status": "connected"
     }
   },
-  "updated": "2027-01-01T20:01:36+00:00",
+  "updated": "2027-01-02T06:44:35+00:00",
   "initialImportComplete": false,
   "raReconciled": 1798833696,
-  "raCursor": 1798833696,
+  "raCursor": 1798872275,
   "raAwards": {
     "MasteryAwardsCount": 2,
     "CompletionAwardsCount": 0,
@@ -1535578,7 +1535578,7 @@
   "sc2Profile": {
     "displayName": "KnightEx",
     "portrait": "https://static.starcraft2.com/starport/bda9a860-ca36-11ec-b5ea-4bed4e205979/portraits/15-15.jpg",
-    "updated": "2026-12-31T20:08:36.994684+00:00",
+    "updated": "2027-01-02T06:44:49.191275+00:00",
     "totalAchievementPoints": 115,
     "earnedAchievementCount": 1054
   },
